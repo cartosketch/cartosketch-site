@@ -1,7 +1,8 @@
 ---
+import type { Language } from '../lib/urls'
 import releases from "../data/releases.json"
 import copy from "../i18n/Changelog.json"
-interface Props {lang:string}
+interface Props {lang:Language}
 const {lang}=Astro.props
 ---
 <ol class="relative space-y-10 border-s border-border ps-6 md:ps-8">
@@ -14,7 +15,7 @@ const {lang}=Astro.props
           </div>
           {release.summary && <p class="text-muted-foreground leading-relaxed">{release.summary}</p>}
           {release.sections.map(section=><div class="space-y-3">
-            <span class="rounded-full border px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wide">{section.tag==="feature"?(copy.textLabel4[lang]||"Feature"):(copy.textLabel5[lang]||"Bug fixed")}</span>
+            <span class="rounded-full border px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wide">{section.tag==="feature"?(lang === "en" ? "Feature" : copy.textLabel4[lang]):(lang === "en" ? "Bug fixed" : copy.textLabel5[lang])}</span>
             <ul class="list-disc marker:text-primary ps-5 space-y-2.5 text-muted-foreground leading-relaxed">
               {section.items.map(item=><li>{item}</li>)}
             </ul>

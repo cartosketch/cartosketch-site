@@ -1,12 +1,12 @@
 import { getCollection, type CollectionEntry } from "astro:content";
-import { languages } from "./urls";
+import { og } from "./urls";
 export type Post = CollectionEntry<"articles">;
 export async function catalogue() {
   const entries = await getCollection("articles");
   const posts = new Map<string, Map<string, Post>>();
   for (const post of entries) {
     const [group, slug, lang] = post.id.split("/");
-    if (!languages.includes(lang) || !slug)
+    if (!Object.hasOwn(og, lang) || !slug)
       throw new Error("Unexpected source " + post.id);
     const path = "/" + group + "/" + slug;
     if (!posts.has(path)) posts.set(path, new Map());

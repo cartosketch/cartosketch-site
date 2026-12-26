@@ -1,6 +1,7 @@
 ---
+import type { Language } from '../../lib/urls'
 import copy from "../../i18n/Home.json"
-interface Props { lang:string }
+interface Props { lang:Language }
 const {lang}=Astro.props
 ---
 <section id="features" class="py-20 bg-muted/30 border-y border-border">

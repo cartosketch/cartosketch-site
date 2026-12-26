@@ -1,8 +1,9 @@
 ---
+import type { Language } from '../lib/urls'
 import prices from "../i18n/Pricing.json"
 import { createWorld, worldContent, worldGuide } from "../lib/world"
 import { localize } from "../lib/urls"
-interface Props { lang: string; guide?: boolean }
+interface Props { lang: Language; guide?: boolean }
 const { lang, guide = true } = Astro.props
 const { t } = worldContent(lang)
 ---

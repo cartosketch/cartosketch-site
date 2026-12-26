@@ -1,8 +1,9 @@
 ---
+import type { Language } from '../lib/urls'
 import {worldContent, createWorld, worldGuide} from "../lib/world"
 import copy from "../i18n/Footer.json"
 import {localize} from "../lib/urls"
-interface Props {lang: string; path: string}
+interface Props {lang: Language; path: string}
 const { lang } = Astro.props
 ---
 <footer class="py-12 border-t border-border bg-background">

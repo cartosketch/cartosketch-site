@@ -1,7 +1,8 @@
 ---
+import type { Language } from '../lib/urls'
 import copy from "../i18n/CaseF1CircuitPosters.json"
 import {localize} from "../lib/urls"
-interface Props {lang: string; path: string}
+interface Props {lang: Language; path: string}
 const { lang } = Astro.props
 ---
 <main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">

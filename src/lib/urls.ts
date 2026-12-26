@@ -1,5 +1,5 @@
 export const origin = "https://cartosketch.com";
-export const og: Record<string, string> = {
+export const og = {
   ar: "ar_AR",
   de: "de_DE",
   en: "en_US",
@@ -11,7 +11,8 @@ export const og: Record<string, string> = {
   pt: "pt_PT",
   zh: "zh_CN",
 };
-export const languages = Object.keys(og);
+export type Language = keyof typeof og;
+export const languages = Object.keys(og) as Language[];
 export const localize = (locale: string, path: string) =>
   locale === "en" ? path : "/" + locale + (path === "/" ? "" : path);
 export const canonical = (lang: string, path: string) =>

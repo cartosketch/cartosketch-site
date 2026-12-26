@@ -1,4 +1,5 @@
 ---
+import type { Language } from '../lib/urls'
 import WorldIntro from "./WorldIntro.astro"
 import Hero from "./home/Hero.astro"
 import Dioramas from "./home/Dioramas.astro"
@@ -10,7 +11,7 @@ import Faq from "./home/Faq.astro"
 import Testimonials from "./home/Testimonials.astro"
 import Resources from "./home/Resources.astro"
 import CallToAction from "./home/CallToAction.astro"
-interface Props {lang:string}
+interface Props {lang:Language}
 const {lang}=Astro.props
 ---
 <main>
