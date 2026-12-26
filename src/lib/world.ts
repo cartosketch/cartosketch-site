@@ -3,6 +3,12 @@ import copy from "../i18n/World.json";
 export const worldGuide = "/real-world-minecraft-generator";
 export const createWorld = "/dash/worlds/new";
 
+export const worldGuides = [
+  "/guides/turn-any-location-into-a-minecraft-world",
+  "/guides/choose-the-right-area-for-your-minecraft-world",
+  "/guides/minecraft-world-java-vs-bedrock",
+];
+
 export function worldContent(lang: string) {
   const t = copy[lang as keyof typeof copy];
   const cases = [

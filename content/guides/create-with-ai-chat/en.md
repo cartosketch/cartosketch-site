@@ -57,7 +57,7 @@ When your world is ready, preview the surface in 3D and select **Download ZIP**.
 
 **Importing older saves**
 
-World V3 creates Java Edition saves only. If you have an older Bedrock `.mcworld` file or Luanti ZIP, open the [import guide](/guides/minecraft-world-java-vs-bedrock) and expand the original article to find the steps for your game.
+World V3 creates Java Edition saves only. If you have an older Bedrock `.mcworld` file or Luanti ZIP, open the [import guide](/guides/minecraft-world-java-vs-bedrock#bedrock-luanti) for instructions for your game.
 
 ## A real proposal before generation
 

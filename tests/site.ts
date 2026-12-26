@@ -4,7 +4,7 @@ import { load } from "cheerio";
 import { article } from "../src/lib/markdown";
 import { languages, localize, origin } from "../src/lib/urls";
 import baseline from "./baseline.json";
-import { worldContent, worldGuide } from "../src/lib/world";
+import { worldContent, worldGuide, worldGuides } from "../src/lib/world";
 import routes from "../worker/generated.json";
 
 const read = (file: string) => readFileSync("dist/" + file, "utf8");
@@ -21,6 +21,17 @@ for (const url of sitemap) {
   assert(routes.files[path]?.file.endsWith(".html"), url);
   assert(!routes.files[path].headers["x-robots-tag"], url);
 }
+const worldArticles = [
+  ...worldGuides,
+  "/blog/cartosketch-vs-buildtheearth",
+  "/blog/cartosketch-vs-worldpainter",
+  "/blog/cartosketch-vs-mapsmith",
+];
+const importGuide = "/guides/minecraft-world-java-vs-bedrock";
+const chatGuide = "/guides/create-with-ai-chat";
+for (const path of [...worldArticles, chatGuide]) {
+  assert(read("llms.txt").includes(origin + path + ")"), path);
+}
 for (const lang of languages) {
   const { t, cases } = worldContent(lang);
   for (const path of [
@@ -30,7 +41,10 @@ for (const lang of languages) {
     "/guides",
     worldGuide,
     ...cases.map((c) => c.path),
-    "/guides/turn-any-location-into-a-minecraft-world",
+    ...worldArticles,
+    "/gallery/minecraft-style-map-art",
+    chatGuide,
+    "/changelog",
   ]) {
     const key = localize(lang, path);
     const $ = load(read(routes.files[key].file));
@@ -52,6 +66,48 @@ for (const lang of languages) {
       key,
     );
     assert(price.text().includes(t.billing), key);
+    if (worldArticles.includes(path)) {
+      assert(sitemap.has(origin + key), key);
+      assert.equal($("article details").length, 0, key);
+      assert.equal($("link[hreflang]").length, languages.length + 1, key);
+      const cover = $("article figure img").attr("src") || "";
+      assert.match(
+        cover,
+        /^\/content-examples\/2026-12\/world\/\w+\.webp$/,
+        key,
+      );
+      assert.equal(
+        $('meta[property="og:image"]').attr("content"),
+        origin + cover,
+        key,
+      );
+      assert($("article").text().includes("Java Edition 1.20.4"), key);
+      if (path !== importGuide)
+        assert.doesNotMatch(
+          $("article").text(),
+          /Bedrock|Luanti|\.mcworld/i,
+          key,
+        );
+    }
+    if (path === importGuide) {
+      const legacy = $("#bedrock-luanti").nextAll().text();
+      for (const name of [".mcworld", "Mineclonia", "world.mt", "map.sqlite"])
+        assert(legacy.includes(name), key);
+      assert($("article").text().includes("level.dat"), key);
+    }
+    if (path === chatGuide) {
+      const link = $('article a[href$="#bedrock-luanti"]').attr("href");
+      assert(link && routes.files[link.split("#")[0]], key);
+    }
+    if (path === "/guides" || path === worldGuide) {
+      for (const guide of worldGuides)
+        assert(
+          $('main a[href="' + localize(lang, guide) + '"]')
+            .text()
+            .trim(),
+          key,
+        );
+    }
     if (path === worldGuide || cases.some((c) => c.path === path)) {
       assert(sitemap.has(origin + key), key);
       assert.equal($("main h1").length, 1, key);
@@ -66,6 +122,13 @@ let pages = 0;
 for (const [key, entry] of Object.entries(routes.files)) {
   if (!entry.file.endsWith(".html")) continue;
   const html = read(entry.file);
+  assert.doesNotMatch(
+    html,
+    /world-eiffel-plan\.jpg|\/examples\/world\/|New Worlds and edits are closed/i,
+    key,
+  );
+  if (html.includes("data-world-area-pricing"))
+    assert.doesNotMatch(html, /km²|平方公里|平方千米|㎢|0[,.]01[–-]1/i, key);
   assert(
     !/csrf-token|translation missing|localhost:|<%[=#]|\{year\}|\/@vite\/client|x-(?:[a-z0-9]+-)*origin-key/i.test(
       html,

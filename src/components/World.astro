@@ -1,6 +1,7 @@
 ---
 import type { Language } from '../lib/urls'
-import {worldContent, createWorld} from "../lib/world"
+import {catalogue} from "../lib/articles"
+import {worldContent, createWorld, worldGuides} from "../lib/world"
 import {localize} from "../lib/urls"
 import WorldIntro from "./WorldIntro.astro"
 import WorldCases from "./WorldCases.astro"
@@ -8,6 +9,7 @@ import pricing from "../i18n/Pricing.json"
 interface Props {lang:Language; path:string}
 const {lang,path}=Astro.props
 const {t}=worldContent(lang)
+const articles=await catalogue()
 ---
 <main class="mx-auto max-w-6xl space-y-12 px-5 pt-10 pb-16 md:pt-16 md:space-y-16">
   <WorldIntro {lang} {path}/>
@@ -23,6 +25,9 @@ const {t}=worldContent(lang)
         <p class="leading-relaxed text-muted-foreground">{t.install}</p>
       </div>
     </div>
+    <ul class="space-y-2">
+      {worldGuides.map(guide=><li><a class="text-primary underline underline-offset-4" href={localize(lang,guide)}>{articles.get(guide)?.get(lang)?.data.title}</a></li>)}
+    </ul>
     <WorldCases {lang} {path}/>
     <div class="flex flex-wrap items-center justify-center gap-5 pt-4">
       <a class="rounded-full bg-primary px-6 py-3 font-semibold text-primary-foreground hover:bg-primary/90" href={createWorld}>{t.create}</a>

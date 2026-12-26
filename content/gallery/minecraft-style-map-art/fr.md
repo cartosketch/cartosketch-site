@@ -1,16 +1,15 @@
 ---
-title: 'Art cartographique Minecraft : transformez n’importe quel lieu en aventure
-  de blocs 3D'
-description: Cette page concerne des images Minecraft en deux dimensions, pas des
-  sauvegardes importables.
+title: Cartes 2D de style Minecraft
+description: Cette page concerne des images Minecraft en deux dimensions, pas des sauvegardes importables.
 category: Guide de style
 date: '2026-06-20'
 author: Jack Pan
-ctaHref: "/dash/chats"
-updated: '2026-10-24'
+ctaHref: /dash/chats
+updated: '2026-12-26'
 ---
+
 :::lead
-Cette page concerne des images Minecraft en deux dimensions, pas des sauvegardes importables. Pour explorer une petite zone dans le jeu, utilisez le parcours World distinct avec Java, Bedrock ou Luanti.
+Une carte de style Minecraft est une image 2D. Pour explorer le lieu dans Minecraft Java Edition 1.20.4, créez un [World](/dash/worlds/new).
 :::
 
 ## Exemples de style existants
@@ -22,7 +21,7 @@ Ces exemples existants ne sont pas des captures du nouveau chat. Routes, bâtime
 
 ## Créer et affiner
 
-Cette page concerne des images Minecraft en deux dimensions, pas des sauvegardes importables. Pour explorer une petite zone dans le jeu, utilisez le parcours World distinct avec Java, Bedrock ou Luanti.
+Pour une affiche, choisissez **Map** dans le [chat](/dash/chats) et demandez le style Minecraft. Vérifiez la composition et la résolution avant de lancer la génération.
 
 ## Télécharger et imprimer
 

@@ -21,7 +21,11 @@ export async function feed(group: "blog" | "gallery") {
   const items = posts.map(({ path, post }) => {
     const { title, description, date: published, category, author } = post.data;
     const image = escape(
-      absolute(article(post.body || "", "en").image || "/og/cartosketch.jpg"),
+      absolute(
+        post.data.coverImage ||
+          article(post.body || "", "en").image ||
+          "/og/cartosketch.jpg",
+      ),
     );
     const url = origin + path;
     const rich =
@@ -50,7 +54,9 @@ export async function feed(group: "blog" | "gallery") {
       image +
       '" medium="image"/><enclosure url="' +
       image +
-      '" type="image/jpeg" length="0"/><content:encoded>' +
+      '" type="' +
+      (image.endsWith(".webp") ? "image/webp" : "image/jpeg") +
+      '" length="0"/><content:encoded>' +
       escape(rich) +
       "</content:encoded></item>"
     );

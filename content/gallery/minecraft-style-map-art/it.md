@@ -1,16 +1,15 @@
 ---
-title: 'Arte cartografica Minecraft: trasforma qualsiasi luogo in un’avventura voxel
-  3D'
-description: Questa pagina riguarda immagini Minecraft bidimensionali, non salvataggi
-  importabili.
+title: Mappe 2D in stile Minecraft
+description: Questa pagina riguarda immagini Minecraft bidimensionali, non salvataggi importabili.
 category: Guida allo stile
 date: '2026-06-20'
 author: Jack Pan
-ctaHref: "/dash/chats"
-updated: '2026-10-24'
+ctaHref: /dash/chats
+updated: '2026-12-26'
 ---
+
 :::lead
-Questa pagina riguarda immagini Minecraft bidimensionali, non salvataggi importabili. Per esplorare una piccola area nel gioco, usa il flusso World separato con Java, Bedrock o Luanti.
+Una mappa in stile Minecraft è un’immagine 2D. Per esplorare il luogo in Minecraft Java Edition 1.20.4 crea un [World](/dash/worlds/new).
 :::
 
 ## Esempi di stile esistenti
@@ -22,7 +21,7 @@ Sono esempi esistenti, non riprese del nuovo flusso chat. Strade, edifici e scri
 
 ## Creare e perfezionare
 
-Questa pagina riguarda immagini Minecraft bidimensionali, non salvataggi importabili. Per esplorare una piccola area nel gioco, usa il flusso World separato con Java, Bedrock o Luanti.
+Per un poster, scegli **Map** in [chat](/dash/chats) e chiedi lo stile Minecraft. Controlla composizione e risoluzione prima di generare.
 
 ## Scaricare e stampare
 

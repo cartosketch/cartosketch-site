@@ -1,10 +1,19 @@
 ---
 import type { Language } from '../lib/urls'
+import WorldPrice from "./WorldPrice.astro"
+import {worldContent} from "../lib/world"
 import releases from "../data/releases.json"
 import copy from "../i18n/Changelog.json"
 interface Props {lang:Language}
 const {lang}=Astro.props
+const {t}=worldContent(lang)
 ---
+<aside class="mb-10 space-y-3 rounded-xl border bg-card p-6">
+  <h2 class="font-heading text-xl font-bold">World V3 · Minecraft Java Edition 1.20.4</h2>
+  <p>{t.intro}</p>
+  <p>{t.install}</p>
+  <WorldPrice {lang}/>
+</aside>
 <ol class="relative space-y-10 border-s border-border ps-6 md:ps-8">
       {releases.map(release=><li class="relative">
         <span class="absolute -left-[31px] md:-left-[39px] top-8 flex h-4 w-4 rounded-full border-4 border-background bg-primary"></span>

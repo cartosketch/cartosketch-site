@@ -46,7 +46,7 @@ const {lang}=Astro.props
         <img class="aspect-square h-full w-full object-cover transition-transform group-hover:scale-105" src="https://cdn.cartosketch.com/examples/map/styles/comic-chicago-sketch.jpg" alt="" />
         <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-2 pt-8 pb-3 text-center text-xs font-semibold text-white sm:text-sm">{copy.textComic[lang]}</span>
       </a>
-      <a href="/dash/photos/new?style=minecraft" class="group relative isolate overflow-hidden rounded-2xl bg-muted shadow-sm">
+      <a href={localize(lang,"/gallery/minecraft-style-map-art")} class="group relative isolate overflow-hidden rounded-2xl bg-muted shadow-sm">
         <img class="aspect-square h-full w-full object-cover transition-transform group-hover:scale-105" src="https://cdn.cartosketch.com/examples/map/styles/minecraft-grand-canyon-sketch.jpg" alt="" />
         <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-2 pt-8 pb-3 text-center text-xs font-semibold text-white sm:text-sm">{copy.textMinecraft[lang]}</span>
       </a>

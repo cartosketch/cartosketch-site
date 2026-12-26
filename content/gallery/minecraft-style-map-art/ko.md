@@ -1,14 +1,15 @@
 ---
-title: 'Minecraft 지도 아트: 소중한 장소를 복셀 블록의 모험 속으로'
+title: Minecraft 스타일 2D 지도 아트
 description: 이 페이지는 2차원 Minecraft 스타일 이미지이며 가져올 수 있는 게임 저장 파일이 아닙니다.
 category: 스타일 가이드
 date: '2026-06-20'
 author: Jack Pan
-ctaHref: "/dash/chats"
-updated: '2026-10-24'
+ctaHref: /dash/chats
+updated: '2026-12-26'
 ---
+
 :::lead
-이 페이지는 2차원 Minecraft 스타일 이미지이며 가져올 수 있는 게임 저장 파일이 아닙니다. 작은 지역을 게임에서 탐험하려면 별도의 World 흐름에서 Java, Bedrock 또는 Luanti를 선택하세요.
+Minecraft 스타일 지도는 2D 이미지입니다. Minecraft Java Edition 1.20.4에서 탐험하려면 [World](/dash/worlds/new)를 만드세요.
 :::
 
 ## 기존 스타일 예시
@@ -20,7 +21,7 @@ updated: '2026-10-24'
 
 ## 생성 및 조정
 
-이 페이지는 2차원 Minecraft 스타일 이미지이며 가져올 수 있는 게임 저장 파일이 아닙니다. 작은 지역을 게임에서 탐험하려면 별도의 World 흐름에서 Java, Bedrock 또는 Luanti를 선택하세요.
+인쇄용 이미지는 [채팅](/dash/chats)에서 **Map**을 선택하고 Minecraft 스타일을 요청하세요. 생성 전에 구도와 해상도를 확인하세요.
 
 ## 다운로드와 인쇄
 

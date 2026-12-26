@@ -1,14 +1,15 @@
 ---
-title: Minecraft 地图艺术：把任何地点变成体素方块的世界大冒险
+title: 用 Minecraft 方块风格绘制二维地图
 description: 本页讲的是二维 Minecraft 风格图片，不能作为游戏存档导入。
 category: 风格指南
 date: '2026-06-20'
 author: Jack Pan
-ctaHref: "/dash/chats"
-updated: '2026-10-24'
+ctaHref: /dash/chats
+updated: '2026-12-26'
 ---
+
 :::lead
-本页讲的是二维 Minecraft 风格图片，不能作为游戏存档导入。若希望在游戏里探索一小块真实区域，请使用独立的 World 流程，选择 Java、Bedrock 或 Luanti。
+Minecraft 风格地图是一张二维图片。想在 Minecraft Java 版 1.20.4 里探索这个地点，请创建 [World](/dash/worlds/new)。
 :::
 
 ## 已有风格示例
@@ -20,7 +21,7 @@ updated: '2026-10-24'
 
 ## 创建并调整作品
 
-本页讲的是二维 Minecraft 风格图片，不能作为游戏存档导入。若希望在游戏里探索一小块真实区域，请使用独立的 World 流程，选择 Java、Bedrock 或 Luanti。
+要制作印刷图片，请在[对话](/dash/chats)中选择 **Map**，指定 Minecraft 风格，生成前检查构图和分辨率。
 
 ## 下载与打印
 

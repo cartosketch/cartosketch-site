@@ -1,14 +1,15 @@
 ---
-title: 'Minecraft Style Map Art: Turn Any Place Into a Voxel Block Adventure'
+title: Minecraft-style map art in 2D
 description: This page describes a two-dimensional Minecraft-style image.
 category: Style Guide
 date: '2026-06-20'
 author: Jack Pan
-ctaHref: "/dash/chats"
-updated: '2026-10-24'
+ctaHref: /dash/chats
+updated: '2026-12-26'
 ---
+
 :::lead
-This page describes a two-dimensional Minecraft-style image. It cannot be imported as a playable save. For a small area you can explore in a game, use the separate World workflow and choose Java, Bedrock or Luanti.
+A Minecraft-style map is a 2D image. To explore the place in Minecraft Java Edition 1.20.4, create a [World](/dash/worlds/new).
 :::
 
 ## Existing style examples
@@ -20,7 +21,7 @@ These are existing style examples, not recordings of the new chat workflow. Arti
 
 ## Create and refine your artwork
 
-This page describes a two-dimensional Minecraft-style image. It cannot be imported as a playable save. For a small area you can explore in a game, use the separate World workflow and choose Java, Bedrock or Luanti.
+For a print, choose **Map** in [chat](/dash/chats) and ask for the Minecraft style. Check the composition and resolution before generating the image.
 
 ## Download and print
 

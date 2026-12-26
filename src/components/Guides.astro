@@ -1,5 +1,6 @@
 ---
 import type { Language } from '../lib/urls'
+import {worldGuides} from "../lib/world"
 import WorldIntro from "./WorldIntro.astro"
 import ArticleCard from "./ArticleCard.astro"
 import {catalogue} from "../lib/articles"
@@ -9,8 +10,8 @@ interface Props {lang: Language; path: string}
 const { lang } = Astro.props
 const articles = await catalogue()
 const lookup = (path:string) => articles.get(path)?.get(lang) || articles.get(path)?.get('en')
-const curated = new Set(["/guides/choose-a-diorama-area", "/guides/choose-map-art-resolution-for-printing", "/guides/choose-your-first-project", "/guides/create-a-3d-city-diorama", "/guides/create-with-ai-chat", "/guides/edit-map-art-with-ai-chat", "/guides/export-gpx-from-garmin-to-map-art", "/guides/famous-landmarks-as-map-art", "/guides/how-to-read-a-3d-city-diorama", "/guides/inspect-bridges-in-a-diorama", "/guides/turn-a-travel-photo-into-art", "/guides/turn-alltrails-route-into-map-art", "/guides/turn-komoot-route-into-map-art", "/guides/turn-your-marathon-gpx-into-wall-art"])
-const recent=[...articles.keys()].filter(path=>path.startsWith('/guides/')&&!curated.has(path)&&!path.match(/minecraft|world/))
+const curated = new Set([...worldGuides, "/guides/choose-a-diorama-area", "/guides/choose-map-art-resolution-for-printing", "/guides/choose-your-first-project", "/guides/create-a-3d-city-diorama", "/guides/create-with-ai-chat", "/guides/edit-map-art-with-ai-chat", "/guides/export-gpx-from-garmin-to-map-art", "/guides/famous-landmarks-as-map-art", "/guides/how-to-read-a-3d-city-diorama", "/guides/inspect-bridges-in-a-diorama", "/guides/turn-a-travel-photo-into-art", "/guides/turn-alltrails-route-into-map-art", "/guides/turn-komoot-route-into-map-art", "/guides/turn-your-marathon-gpx-into-wall-art"])
+const recent=[...articles.keys()].filter(path=>path.startsWith('/guides/')&&!curated.has(path))
 ---
 <main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">
   <div class="mx-auto max-w-6xl space-y-12 selection:bg-primary/30" data-guides-search-root>
@@ -148,6 +149,9 @@ const recent=[...articles.keys()].filter(path=>path.startsWith('/guides/')&&!cur
       </p>
     </section>
     <WorldIntro {lang}/>
+    <section class="grid gap-4 md:grid-cols-2 lg:grid-cols-3" data-guides-search-section>
+      {worldGuides.map(path=><ArticleCard {lang} {path} post={lookup(path)} label={copy.textReadGuide[lang]}/>)}
+    </section>
     <section class="space-y-4" data-guides-search-section>
       <div class="flex items-end justify-between gap-4">
         <div>

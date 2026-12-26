@@ -1,15 +1,13 @@
 ---
 title: Cartosketch vs. BuildTheEarth：个人世界生成与社区共建如何选择？
-description: BuildTheEarth 适合参观和参与共同重建地球的项目。Cartosketch 适合选择一小块区域，生成供自己下载的世界。
+description: "BuildTheEarth 让社区协作以 1:1 比例重建地球。Cartosketch 将整张可见地图按每方块 2 米生成个人 Java 存档。"
 category: 对比评测
 date: '2026-07-16'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
-readingTime: 约 3 分钟阅读
-ctaHref: "/dash/chats"
+ctaHref: /dash/worlds/new
+coverImage: /content-examples/2026-12/world/nyc.webp
 ---
-
-BuildTheEarth 适合参观和参与共同重建地球的项目。Cartosketch 适合选择一小块区域，生成供自己下载的世界。
 
 ## 什么时候选择 BuildTheEarth
 
@@ -19,25 +17,8 @@ BuildTheEarth 适合参观和参与共同重建地球的项目。Cartosketch 适
 
 ## 什么时候选择 Cartosketch
 
-想自己选择一个小型场地并请求生成存档，可以从 Cartosketch 对话开始，在 World 编辑器检查地点和范围，选择格式、模式后确认报价。这不是精细的 1:1 建筑复刻委托，也不能替代社区手工创作。两种流程都不保证特定建筑与现实完全一致。
+如果想围绕真实地标搭建，建议把通往地标的街道一起放进画面。Cartosketch 自动设置出生点，生成独立的 Java 存档。到 **Worlds** 旋转查看 3D 地表，再下载 ZIP。
 
-## World 的范围、下载与费用
-
-- **范围：**每次 0.01–1 km²，每边最多 1,024 米。适合小型场地，不是整座城市。
-- **费用：**当前范围内每次 World 生成 **1 credit**。确认失败或取消后退还积分。
-- **格式：**Java `.zip`、Bedrock `.mcworld`、Luanti `.zip`。Luanti 需要安装 Mineclonia。
-- **模式：**Objects only 在平地放置地图对象；Objects + Terrain 结合对象和真实 DEM 高程；Terrain only 仅使用真实 DEM 地形，不添加道路或建筑。
-
-Cartosketch 使用 AI 基于地图数据生成世界。对象模式使用 OpenStreetMap 数据（© OpenStreetMap contributors），地形模式使用高程数据。**每方块对应 2 米**，源数据缺失和方块近似都会限制还原程度；真实输入不保证精确的立面、高度或几何。格式转换也可能简化材质与方块状态。
-
-生成时间取决于任务及队列，不承诺固定完成时长。地形覆盖和高差限制可能导致某些选区无法生成。
-
-以上官方来源核查于 2026-10-24。本文由 Cartosketch 的创建者撰写。
-
-## 下一步
-
-- [了解真实地点 Minecraft 世界生成](/real-world-minecraft-generator)
-- [为世界选择合适的区域](/guides/choose-the-right-area-for-your-minecraft-world)
-- [选择世界格式并导入游戏](/guides/minecraft-world-java-vs-bedrock)
-
-[开始创作对话](/dash/chats)
+- [把真实地点做成 Minecraft 世界](/guides/turn-any-location-into-a-minecraft-world)
+- [Minecraft 世界选 256 米还是 512 米？](/guides/choose-the-right-area-for-your-minecraft-world)
+- [如何把 World 存档导入 Minecraft Java 版](/guides/minecraft-world-java-vs-bedrock)

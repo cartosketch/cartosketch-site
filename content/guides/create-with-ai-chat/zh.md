@@ -57,7 +57,7 @@ World 生成后，可以在线预览 3D 地表，再点 **Download ZIP** 下载�
 
 **导入旧存档**
 
-World V3 新建存档仅支持 Java Edition。如果你有旧版 Bedrock 的 `.mcworld` 文件或 Luanti 的 ZIP 存档，请打开[旧存档导入指南](/zh/guides/minecraft-world-java-vs-bedrock)，展开历史原文，查看对应游戏的导入步骤。
+World V3 新建存档仅支持 Java Edition。如果你有旧版 Bedrock 的 `.mcworld` 文件或 Luanti 的 ZIP 存档，请打开[旧存档导入指南](/zh/guides/minecraft-world-java-vs-bedrock#bedrock-luanti)，查看对应游戏的导入步骤。
 
 ## 生成前的真实方案
 

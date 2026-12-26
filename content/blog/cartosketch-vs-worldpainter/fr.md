@@ -1,17 +1,13 @@
 ---
 title: 'Cartosketch ou WorldPainter : un lieu réel ou un terrain à dessiner ?'
-description: Cartosketch génère un monde jouable à partir d’une petite zone réelle.
-  WorldPainter convient aux créateurs qui souhaitent façonner eux-mêmes le terrain
-  sur ordinateur.
+description: Cartosketch génère un monde jouable à partir d’une petite zone réelle. WorldPainter convient aux créateurs qui souhaitent façonner eux-mêmes le terrain sur ordinateur.
 category: Comparatif
 date: '2026-07-16'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
-readingTime: 3 min de lecture
-ctaHref: "/dash/chats"
+ctaHref: /dash/worlds/new
+coverImage: /content-examples/2026-12/world/lucerne.webp
 ---
-
-Cartosketch génère un monde jouable à partir d’une petite zone réelle. WorldPainter convient aux créateurs qui souhaitent façonner eux-mêmes le terrain sur ordinateur.
 
 ## Quand choisir WorldPainter
 
@@ -21,25 +17,10 @@ Ce n’est pas un éditeur universel de sauvegardes : la [FAQ officielle](https:
 
 ## Quand choisir Cartosketch
 
-Pour prendre un petit lieu réel comme point de départ, décrivez-le dans une conversation, vérifiez la zone dans l’éditeur World, choisissez format et mode, puis confirmez le coût. Le jeu correspondant reste nécessaire pour utiliser le téléchargement.
+Cadrez les deux rives. Faites pivoter l’aperçu 3D pour voir les rues monter depuis le fleuve.
 
-## World : périmètre, formats et coût
+Prenez un méandre. Cartosketch reprend les berges et les rues cartographiées. Pour dessiner une vallée avec une pente différente, commencez dans WorldPainter.
 
-- **Surface :** 0.01–1 km² par génération, avec un maximum de 1 024 mètres par côté. Un petit site, pas une ville entière.
-- **Coût :** actuellement **1 crédit par génération World** dans cette plage. Les crédits sont remboursés une fois l’échec ou l’annulation confirmé.
-- **Formats :** Java `.zip`, Bedrock `.mcworld`, Luanti `.zip`. Luanti nécessite Mineclonia.
-- **Modes :** Objects only place les objets cartographiques sur un sol plat ; Objects + Terrain combine objets et altitudes DEM réelles ; Terrain only utilise ces altitudes sans routes ni bâtiments.
-
-Cartosketch utilise l’IA pour générer des mondes à partir de données cartographiques. Les modes avec objets utilisent OpenStreetMap (© OpenStreetMap contributors), les modes terrain des données d’altitude. À **2 mètres par bloc**, les données manquantes et les approximations limitent la fidélité. Les entrées réelles ne garantissent pas des façades, hauteurs ou géométries exactes. La conversion peut simplifier matériaux et états des blocs.
-
-La durée dépend de la tâche et de la file d’attente, sans délai garanti. La couverture du relief et les limites de dénivelé peuvent empêcher certaines générations.
-
-Sources officielles ci-dessus vérifiées le 2026-10-24. Comparaison rédigée par le créateur de Cartosketch.
-
-## Pour aller plus loin
-
-- [Découvrir les mondes Minecraft issus de lieux réels](/real-world-minecraft-generator)
-- [Choisir la bonne zone pour votre monde](/guides/choose-the-right-area-for-your-minecraft-world)
-- [Choisir un format et importer votre monde](/guides/minecraft-world-java-vs-bedrock)
-
-[Démarrer une conversation créative](/dash/chats)
+- [Créer un monde Minecraft à partir d’un lieu réel](/guides/turn-any-location-into-a-minecraft-world)
+- [Quelle taille choisir pour votre monde Minecraft ?](/guides/choose-the-right-area-for-your-minecraft-world)
+- [Importer un ZIP de World dans Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)

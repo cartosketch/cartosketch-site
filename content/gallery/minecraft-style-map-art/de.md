@@ -1,15 +1,15 @@
 ---
-title: 'Minecraft-Kartenkunst: Verwandle jeden Ort in ein 3D-Voxel-Abenteuer'
-description: Diese Seite zeigt zweidimensionale Minecraft-Stil-Bilder, keine importierbaren
-  Spielstände.
+title: 2D-Karten im Minecraft-Stil
+description: Diese Seite zeigt zweidimensionale Minecraft-Stil-Bilder, keine importierbaren Spielstände.
 category: Stil-Ratgeber
 date: '2026-06-20'
 author: Jack Pan
-ctaHref: "/dash/chats"
-updated: '2026-10-24'
+ctaHref: /dash/chats
+updated: '2026-12-26'
 ---
+
 :::lead
-Diese Seite zeigt zweidimensionale Minecraft-Stil-Bilder, keine importierbaren Spielstände. Für einen kleinen spielbaren Bereich nutze den separaten World-Ablauf mit Java, Bedrock oder Luanti.
+Eine Karte im Minecraft-Stil ist ein 2D-Bild. Für einen Spielstand in Minecraft Java Edition 1.20.4 erstelle eine [World](/dash/worlds/new).
 :::
 
 ## Vorhandene Stilbeispiele
@@ -21,7 +21,7 @@ Dies sind vorhandene Stilbeispiele, keine Aufnahmen des neuen Chat-Ablaufs. Stra
 
 ## Erstellen und verfeinern
 
-Diese Seite zeigt zweidimensionale Minecraft-Stil-Bilder, keine importierbaren Spielstände. Für einen kleinen spielbaren Bereich nutze den separaten World-Ablauf mit Java, Bedrock oder Luanti.
+Für ein Poster wähle im [Chat](/dash/chats) **Map** und bitte um den Minecraft-Stil. Prüfe vorab Bildaufbau und Auflösung.
 
 ## Download und Druck
 

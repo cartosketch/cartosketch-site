@@ -1,0 +1,15 @@
+---
+interface Props { city: string; image: string; eager?: boolean }
+const { city, image, eager = false } = Astro.props
+const src = '/content-examples/2026-12/world/'+image+'.webp'
+const alt = 'World V3 · '+city+' · 3D'
+---
+  <figure class="min-w-0 space-y-2">
+    <button type="button" class="block w-full cursor-zoom-in overflow-hidden rounded-2xl bg-muted" data-marketing-lightbox-trigger data-src={src} data-alt={alt}>
+      <img class="w-full" width="1200" height="800" src={src} alt={alt} loading={eager?'eager':'lazy'}/>
+    </button>
+    <figcaption class="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
+      <span dir="ltr">World V3 · {city} · 512 × 512 m</span>
+      <span dir="ltr"><a class="underline" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · <a class="underline" href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen</a></span>
+    </figcaption>
+  </figure>

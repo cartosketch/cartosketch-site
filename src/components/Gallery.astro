@@ -127,7 +127,7 @@ const { lang } = Astro.props
       <a class="rounded-full border px-3 py-2 text-sm hover:border-primary" href="/dash/photos/new?style=oil_painting">{copy.textOilPainting[lang]}</a>
       <a class="rounded-full border px-3 py-2 text-sm hover:border-primary" href="/dash/photos/new?style=pencil_sketch">{copy.textPencilSketch[lang]}</a>
       <a class="rounded-full border px-3 py-2 text-sm hover:border-primary" href="/dash/photos/new?style=comic">{copy.textComic[lang]}</a>
-      <a class="rounded-full border px-3 py-2 text-sm hover:border-primary" href="/dash/photos/new?style=minecraft">{copy.textMinecraft[lang]}</a>
+      <a class="rounded-full border px-3 py-2 text-sm hover:border-primary" href={localize(lang,"/gallery/minecraft-style-map-art")}>{copy.textMinecraft[lang]}</a>
     </div>
     <section class="space-y-5" data-style-group="painterly">
       <h2 class="text-xs font-bold uppercase tracking-widest text-muted-foreground">{copy.textPainterly[lang]}</h2>
@@ -349,7 +349,7 @@ const { lang } = Astro.props
               <span class="me-1.5" aria-hidden="true">⛏️</span>
               {copy.textMinecraft[lang]}
             </h3>
-            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.text3DBlockyVoxelWorldRetro[lang]}</p>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textVoxelMapArt[lang]}</p>
             <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
               <span>Read the guide</span>
               <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">

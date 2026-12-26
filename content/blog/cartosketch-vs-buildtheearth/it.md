@@ -1,17 +1,13 @@
 ---
 title: 'Cartosketch vs. BuildTheEarth: un mondo personale o una costruzione collettiva?'
-description: BuildTheEarth permette di visitare e contribuire a una ricostruzione
-  collettiva della Terra. Cartosketch genera un salvataggio scaricabile di una piccola
-  area scelta da te.
+description: "BuildTheEarth riunisce una comunità per ricreare la Terra in scala 1:1. Cartosketch trasforma la mappa visibile in un salvataggio Java personale con 2 metri per blocco."
 category: Confronto
 date: '2026-07-16'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
-readingTime: 3 min di lettura
-ctaHref: "/dash/chats"
+ctaHref: /dash/worlds/new
+coverImage: /content-examples/2026-12/world/nyc.webp
 ---
-
-BuildTheEarth permette di visitare e contribuire a una ricostruzione collettiva della Terra. Cartosketch genera un salvataggio scaricabile di una piccola area scelta da te.
 
 ## Quando scegliere BuildTheEarth
 
@@ -21,25 +17,8 @@ I download esistono: la [pagina ufficiale](https://buildtheearth.net/download) p
 
 ## Quando scegliere Cartosketch
 
-Per richiedere un salvataggio generato di un piccolo sito, avvia una chat, controlla luogo e area nell’editor World e conferma formato, modalità e costo. Non è una commissione per una riproduzione architettonica dettagliata in scala 1:1 e non sostituisce il lavoro della comunità. Nessuno dei due percorsi garantisce una copia esatta di ogni edificio.
+Inquadra anche le strade che portano al monumento. Cartosketch imposta automaticamente il punto di comparsa. In **Worlds** puoi esaminare la superficie in 3D e scaricare il salvataggio Java in ZIP.
 
-## World: limiti, download e costi
-
-- **Area:** 0.01–1 km² per generazione, con ogni lato al massimo di 1.024 metri. Un piccolo sito, non una città intera.
-- **Costo:** attualmente **1 credito per generazione World** entro questo intervallo. I crediti vengono rimborsati quando il fallimento o l’annullamento è confermato.
-- **Formati:** Java `.zip`, Bedrock `.mcworld`, Luanti `.zip`. Luanti richiede Mineclonia.
-- **Modalità:** Objects only posiziona oggetti cartografici su terreno piatto; Objects + Terrain combina oggetti ed elevazione DEM reale; Terrain only usa elevazione DEM senza strade o edifici.
-
-Cartosketch usa l’IA per generare mondi a partire da dati cartografici. Le modalità con oggetti usano OpenStreetMap (© OpenStreetMap contributors); quelle con terreno usano dati altimetrici. A **2 metri per blocco**, dati mancanti e approssimazioni limitano la fedeltà. Gli input reali non garantiscono facciate, altezze o geometrie esatte. La conversione può semplificare materiali e stati dei blocchi.
-
-La durata dipende dal compito e dalla coda, senza un tempo fisso garantito. Copertura e limiti di dislivello possono impedire alcune generazioni.
-
-Fonti ufficiali collegate verificate il 2026-10-24. Questo confronto è scritto dal creatore di Cartosketch.
-
-## Prossimi passi
-
-- [Scopri i mondi Minecraft generati da luoghi reali](/real-world-minecraft-generator)
-- [Scegli l’area adatta per il tuo mondo](/guides/choose-the-right-area-for-your-minecraft-world)
-- [Scegli un formato e importa il tuo mondo](/guides/minecraft-world-java-vs-bedrock)
-
-[Avvia una conversazione creativa](/dash/chats)
+- [Crea un mondo Minecraft da un luogo reale](/guides/turn-any-location-into-a-minecraft-world)
+- [Quale dimensione scegliere per un mondo Minecraft?](/guides/choose-the-right-area-for-your-minecraft-world)
+- [Importare uno ZIP di World in Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)

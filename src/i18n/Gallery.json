@@ -923,18 +923,6 @@
     "pt": "Exemplo de mapa artístico no estilo Minecraft",
     "zh": "我的世界 地图艺术风格示例"
   },
-  "text3DBlockyVoxelWorldRetro": {
-    "en": "3D blocky voxel world, retro pixelated textures, sandbox game aesthetic",
-    "ar": "عالم مكعبات voxel، خامات بكسلية قديمة وجمالية لعبة صندوقية",
-    "de": "Blockige 3D-Voxelwelt mit pixeligen Retro-Texturen",
-    "es": "Mundo 3D de bloques con texturas de píxeles retro",
-    "fr": "Monde 3D en blocs avec textures pixel rétro",
-    "it": "Mondo voxel 3D a blocchi con texture retrò pixelate",
-    "ja": "ブロック状の 3D ボクセル世界とレトロなピクセル質感",
-    "ko": "블록형 3D 복셀 세계와 복고 픽셀 질감",
-    "pt": "Mundo 3D em blocos com texturas de pixel retrô",
-    "zh": "方块体素世界、复古像素纹理与沙盒游戏美学"
-  },
   "altMechaMapArtStyleExample": {
     "en": "Mecha map art style example",
     "ar": "مثال على نمط فن الخرائط ميكا",
@@ -1474,5 +1462,17 @@
     "ko": "만들기 시작",
     "pt": "Começar a criar",
     "zh": "开始创作"
+  },
+  "textVoxelMapArt": {
+    "en": "2D map art with a blocky voxel look",
+    "ar": "خريطة فنية ثنائية الأبعاد بأسلوب المكعبات",
+    "de": "2D-Kartenkunst in Blockoptik",
+    "es": "Mapa 2D con estética de bloques",
+    "fr": "Carte 2D en blocs façon voxel",
+    "it": "Mappa 2D in stile voxel",
+    "ja": "ブロック調の 2D 地図アート",
+    "ko": "블록 스타일의 2D 지도 아트",
+    "pt": "Arte de mapa 2D em blocos",
+    "zh": "方块像素风的二维地图画"
   }
 }

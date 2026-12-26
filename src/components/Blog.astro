@@ -10,7 +10,7 @@ const { lang } = Astro.props
 const articles = await catalogue()
 const lookup = (path:string) => articles.get(path)?.get(lang) || articles.get(path)?.get('en')
 const curated = new Set(["/blog/best-ai-map-art-generators-2026-comparison", "/blog/cartosketch-vs-adobe-firefly-canva", "/blog/cartosketch-vs-buildtheearth", "/blog/cartosketch-vs-chatgpt-image", "/blog/cartosketch-vs-doubao", "/blog/cartosketch-vs-etsy-custom-map-art", "/blog/cartosketch-vs-flux-stable-diffusion-controlnet", "/blog/cartosketch-vs-freepik-magnific", "/blog/cartosketch-vs-gemini-nano-banana", "/blog/cartosketch-vs-grafomap", "/blog/cartosketch-vs-ideogram", "/blog/cartosketch-vs-mapchart", "/blog/cartosketch-vs-mapiful", "/blog/cartosketch-vs-mapsmith", "/blog/cartosketch-vs-midjourney", "/blog/cartosketch-vs-positive-prints", "/blog/cartosketch-vs-recraft", "/blog/cartosketch-vs-snazzy-maps", "/blog/cartosketch-vs-sportymaps", "/blog/cartosketch-vs-strava-art-relive", "/blog/cartosketch-vs-wonderdraft", "/blog/cartosketch-vs-worldpainter", "/blog/diorama-view-comparison", "/blog/map-art-diorama-comparison"])
-const recent=[...articles.keys()].filter(path=>path.startsWith('/blog/')&&!curated.has(path)&&!path.match(/minecraft|world/))
+const recent=[...articles.keys()].filter(path=>path.startsWith('/blog/')&&!curated.has(path))
 ---
 <main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">
   <div class="max-w-5xl mx-auto space-y-10 selection:bg-primary/30">

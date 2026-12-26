@@ -1,17 +1,13 @@
 ---
 title: 'Cartosketch vs. BuildTheEarth: Eigene Welt oder gemeinsames Bauprojekt?'
-description: BuildTheEarth eignet sich zum Erkunden und Mitbauen an einer gemeinsamen
-  Nachbildung der Erde. Cartosketch erzeugt einen herunterladbaren Spielstand für
-  ein selbst gewähltes kleines Gebiet.
+description: "Bei BuildTheEarth entsteht die Erde gemeinsam im Maßstab 1:1. Cartosketch erstellt aus der sichtbaren Karte einen eigenen Java-Spielstand mit 2 Metern pro Block."
 category: Vergleich
 date: '2026-07-16'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
-readingTime: 3 Min. Lesezeit
-ctaHref: "/dash/chats"
+ctaHref: /dash/worlds/new
+coverImage: /content-examples/2026-12/world/nyc.webp
 ---
-
-BuildTheEarth eignet sich zum Erkunden und Mitbauen an einer gemeinsamen Nachbildung der Erde. Cartosketch erzeugt einen herunterladbaren Spielstand für ein selbst gewähltes kleines Gebiet.
 
 ## Wann BuildTheEarth passt
 
@@ -21,25 +17,8 @@ Downloads sind möglich: Die [Downloadseite](https://buildtheearth.net/download)
 
 ## Wann Cartosketch passt
 
-Für einen eigenen generierten Spielstand eines kleinen Standorts startest du einen Chat, prüfst Ort und Fläche im World-Editor und bestätigst Format, Modus und Kosten. Das ist kein Auftrag für eine detaillierte architektonische 1:1-Kopie und ersetzt nicht die Arbeit einer Bau-Community. Keiner der beiden Wege garantiert eine exakte Nachbildung jedes Gebäudes.
+Nimm auch die Zufahrtsstraßen zum Wahrzeichen ins Bild. Cartosketch setzt den Startpunkt automatisch. Unter **Worlds** kannst du die Oberfläche in 3D ansehen und deinen Java-Spielstand als ZIP herunterladen.
 
-## World: Umfang, Downloads und Kosten
-
-- **Fläche:** 0.01–1 km² pro Generierung, höchstens 1.024 Meter je Seite. Gedacht für kleine Standorte, nicht ganze Städte.
-- **Kosten:** derzeit **1 Credit pro World-Generierung** in diesem Bereich. Credits werden erstattet, sobald ein Fehlschlag oder Abbruch bestätigt ist.
-- **Formate:** Java `.zip`, Bedrock `.mcworld`, Luanti `.zip`. Luanti benötigt Mineclonia.
-- **Modi:** Objects only setzt Kartenobjekte auf flachen Boden; Objects + Terrain kombiniert Objekte und reale DEM-Höhendaten; Terrain only nutzt DEM-Höhen ohne Straßen oder Gebäude.
-
-Cartosketch erzeugt mit KI Welten aus Kartendaten. Objektmodi nutzen OpenStreetMap-Daten (© OpenStreetMap contributors), Geländemodi Höhendaten. Bei **2 Metern pro Block** begrenzen fehlende Quelldetails und Blockvereinfachungen die Genauigkeit. Reale Daten garantieren keine exakten Fassaden, Höhen oder Geometrien. Formatkonvertierung kann Materialien und Blockzustände vereinfachen.
-
-Die Dauer hängt von Aufgabe und Warteschlange ab; es gibt keine feste Zeitgarantie. Abdeckung und Höhenunterschiede können bestimmte Geländeausschnitte ausschließen.
-
-Die oben verlinkten offiziellen Quellen wurden am 2026-10-24 geprüft. Der Autor entwickelt Cartosketch.
-
-## Nächste Schritte
-
-- [Minecraft-Welten aus realen Orten entdecken](/real-world-minecraft-generator)
-- [Das passende Gebiet für deine Welt wählen](/guides/choose-the-right-area-for-your-minecraft-world)
-- [Ein Format wählen und die Welt importieren](/guides/minecraft-world-java-vs-bedrock)
-
-[Kreativ-Chat starten](/dash/chats)
+- [Aus einem realen Ort eine Minecraft-Welt erstellen](/guides/turn-any-location-into-a-minecraft-world)
+- [Welche Größe passt zu deiner Minecraft-Welt?](/guides/choose-the-right-area-for-your-minecraft-world)
+- [Eine World-ZIP in Minecraft Java Edition importieren](/guides/minecraft-world-java-vs-bedrock)

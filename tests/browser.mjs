@@ -105,6 +105,28 @@ try {
         .locator("[data-marketing-lightbox-image]")
         .waitFor({ state: "visible" });
       await page.keyboard.press("Escape");
+      await page.goto(base + prefix + "/guides/create-with-ai-chat");
+      await page.locator('article a[href$="#bedrock-luanti"]').click();
+      await page.locator("#bedrock-luanti").waitFor({ state: "visible" });
+      assert(
+        await page
+          .locator("article")
+          .getByText("map.sqlite", { exact: true })
+          .isVisible(),
+      );
+      assert(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth,
+        ),
+      );
+      const preview = page.locator("article figure img");
+      await preview.scrollIntoViewIfNeeded();
+      await preview.evaluate((img) => img.decode());
+      await preview.click();
+      await page
+        .locator("[data-marketing-lightbox-image]")
+        .waitFor({ state: "visible" });
+      await page.keyboard.press("Escape");
     }
   }
   assert.deepEqual(errors, []);

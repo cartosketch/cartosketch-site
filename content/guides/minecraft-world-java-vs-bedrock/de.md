@@ -1,39 +1,31 @@
 ---
-title: 'Java, Bedrock oder Luanti: Weltformat wählen und importieren'
-description: Importiere Java-ZIP, Bedrock-.mcworld oder Luanti-ZIP und beachte die Grenzen
-  bei Versionen und Konvertierung.
+title: Eine World-ZIP in Minecraft Java Edition importieren
+description: World V3 erstellt nur Spielstände für Java Edition 1.20.4. So findest du den Speicherordner, behebst Anzeigeprobleme und öffnest ältere Dateien.
 category: Welt-Guide
 date: '2026-07-15'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
-readingTime: 4 Min. Lesezeit
-ctaHref: "/dash/chats"
+ctaHref: /dash/worlds/new
+coverImage: /content-examples/2026-12/world/lucerne.webp
 ---
 
-:::lead
-Importiere Java-ZIP, Bedrock-.mcworld oder Luanti-ZIP und beachte die Grenzen bei Versionen und Konvertierung.
-:::
+## Minecraft Java Edition 1.20.4
 
-Der Generierungsmodus ändert den Importweg nicht. Wähle dein Format vor der Generierung im [neuen Chat](/dash/chats).
+Bewahre die ZIP als Sicherung auf. Existiert bereits ein Ordner `Cartosketch`, benenne den neuen um. Teste andere Spielversionen mit einer Kopie.
 
-## Das Format passend zum Spiel wählen
-
-- **Java → `.zip`**: Minecraft: Java Edition auf dem Desktop; Exportziel **Java 1.20.4**.
-- **Bedrock → `.mcworld`**: Minecraft Bedrock auf Windows oder Mobilgeräten; Konsolen benötigen einen zusätzlichen Übertragungsweg. Exportziel **Bedrock 1.20.50+**.
-- **Luanti → `.zip`**: Luanti mit installiertem **Mineclonia**, nicht der Minecraft-Client. Creative und Survival werden unterstützt, Spectator nicht.
-
-## Download importieren
+Entpacke den Ordner Cartosketch in deinen Ordner saves und öffne die Welt in Minecraft Java Edition 1.20.4 im Kreativmodus.
 
 **Java:** Entpacke das ZIP. Kopiere den Weltordner, der direkt `level.dat` und `region/` enthält, in `saves` deiner aktiven Spielinstallation. Standardpfade sind `%appdata%\.minecraft\saves` unter Windows, `~/Library/Application Support/minecraft/saves` unter macOS und `~/.minecraft/saves` unter Linux. Andere Launcher können eigene Verzeichnisse nutzen. Öffne Singleplayer. Fehlt die Welt, prüfe, ob du versehentlich einen zusätzlichen äußeren Ordner kopiert hast.
+
+## Bedrock / Luanti
+
+**Import älterer Spielstände**
+
+Diese Schritte gelten nur für bereits vorhandene Dateien. World V3 bietet diese beiden Exportformate nicht mehr an.
 
 **Bedrock:** Öffne die heruntergeladene `.mcworld` unter Windows mit Minecraft. Auf Mobilgeräten nutze, soweit verfügbar, „Öffnen mit“ oder „Teilen“ im Dateimanager. Warte auf die Importbestätigung und prüfe die Weltenliste. Öffnet sich ein Archivprogramm, wähle Minecraft als App. Das Umbenennen eines Java-ZIP konvertiert nichts. Konsolen bieten diesen direkten Dateiimport nicht; eventuell ist ein Transfer über einen Realm nach Import auf einem unterstützten Windows-/Mobilgerät möglich. Konto-, Abo- und Plattformbedingungen gelten weiterhin.
 
 **Luanti:** Installiere Mineclonia und entpacke den Download. Lege den Weltordner mit `world.mt` und `map.sqlite` in `worlds/` im Luanti-Benutzerdatenverzeichnis. Starte neu oder aktualisiere die Weltenliste. Bei Problemen prüfe Ordnerebenen, Datenpfad und die Mineclonia-Installation.
 
-## Versionskompatibilität
-
-Die genannten Exportziele garantieren nicht die Kompatibilität mit jeder Spielversion, jedem Gerät oder Modpack. Sichere die Welt vor dem Öffnen in einer anderen Version. Materialien und Blockzustände können zwischen Formaten angenähert werden; erwarte keine verlustfreie Übernahme von Entitäten, Redstone oder Behältern und keine identischen Ergebnisse aus getrennten Generierungen.
-
-Jede Generierung im aktuellen Bereich von **0.01–1 km²**, bei höchstens **1024 Metern je Seite**, kostet **2 Credits**, unabhängig von Format und Modus.
-
-**Weitere Anleitungen**: [Einen kleinen realen Ort in eine spielbare Minecraft-Welt verwandeln](/de/guides/turn-any-location-into-a-minecraft-world) · [Den passenden Bereich für deine Minecraft-Welt wählen](/de/guides/choose-the-right-area-for-your-minecraft-world)
+- [Aus einem realen Ort eine Minecraft-Welt erstellen](/guides/turn-any-location-into-a-minecraft-world)
+- [Welche Größe passt zu deiner Minecraft-Welt?](/guides/choose-the-right-area-for-your-minecraft-world)

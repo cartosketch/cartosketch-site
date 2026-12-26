@@ -13,7 +13,6 @@
     "terrain": "Follow the terrain",
     "terrainTip": "Trace a river from bank to bank. Rotate the 3D preview to see how the streets climb away from the water.",
     "guide": "World guide",
-    "legacy": "Earlier versions used different prices and formats. The original article is preserved below.",
     "allowance": "Maximum builds at each size using the credits above"
   },
   "zh": {
@@ -30,7 +29,6 @@
     "terrain": "沿着河岸看地形",
     "terrainTip": "让河流两岸同时入镜。旋转 3D 预览，看看街道如何从水边向高处延伸。",
     "guide": "World 使用指南",
-    "legacy": "旧版价格与存档格式有所不同，展开查看历史原文。",
     "allowance": "仅用上方积分按同一尺寸生成时的最多次数"
   },
   "de": {
@@ -47,7 +45,6 @@
     "terrain": "Dem Gelände folgen",
     "terrainTip": "Nimm beide Flussufer ins Bild. Drehe die 3D-Vorschau, um zu sehen, wie die Straßen vom Wasser aus ansteigen.",
     "guide": "Anleitung für World",
-    "legacy": "Frühere Preise und Formate weichen ab. Hier findest du den ursprünglichen Artikel.",
     "allowance": "Maximale Anzahl pro Größe mit den oben genannten Credits"
   },
   "es": {
@@ -64,7 +61,6 @@
     "terrain": "Sigue el relieve",
     "terrainTip": "Incluye ambas orillas del río. Gira la vista 3D para ver cómo suben las calles desde el agua.",
     "guide": "Guía de World",
-    "legacy": "Las versiones anteriores tenían otros precios y formatos. Consulta aquí el artículo original.",
     "allowance": "Máximo de creaciones por tamaño con los créditos indicados"
   },
   "fr": {
@@ -81,7 +77,6 @@
     "terrain": "Suivez le relief",
     "terrainTip": "Cadrez les deux rives. Faites pivoter l’aperçu 3D pour voir les rues monter depuis le fleuve.",
     "guide": "Guide de World",
-    "legacy": "Les anciens tarifs et formats diffèrent. Consultez ici l’article d’origine.",
     "allowance": "Nombre maximal de créations par taille avec les crédits indiqués"
   },
   "it": {
@@ -98,7 +93,6 @@
     "terrain": "Segui il terreno",
     "terrainTip": "Inquadra entrambe le rive del fiume. Ruota la vista 3D per vedere le strade salire dall’acqua.",
     "guide": "Guida a World",
-    "legacy": "I prezzi e i formati precedenti erano diversi. Qui trovi l’articolo originale.",
     "allowance": "Numero massimo di creazioni per dimensione con i crediti indicati"
   },
   "pt": {
@@ -115,7 +109,6 @@
     "terrain": "Siga o relevo",
     "terrainTip": "Enquadre ambas as margens do rio. Rode a vista 3D para ver como as ruas sobem a partir da água.",
     "guide": "Guia do World",
-    "legacy": "Os preços e formatos anteriores eram diferentes. Consulte aqui o artigo original.",
     "allowance": "Máximo de criações por tamanho com os créditos indicados"
   },
   "ar": {
@@ -132,7 +125,6 @@
     "terrain": "تتبّع التضاريس",
     "terrainTip": "اجمع ضفتي النهر في المشهد. أدر المعاينة ثلاثية الأبعاد لترى كيف ترتفع الشوارع بعيدًا عن الماء.",
     "guide": "دليل World",
-    "legacy": "اختلفت الأسعار والصيغ في الإصدارات السابقة. يمكنك عرض المقال الأصلي هنا.",
     "allowance": "الحد الأقصى لعدد عمليات الإنشاء لكل مقاس بالنقاط المذكورة أعلاه"
   },
   "ko": {
@@ -149,7 +141,6 @@
     "terrain": "지형 따라가기",
     "terrainTip": "강 양쪽을 화면에 담고 3D 미리보기를 돌려 강변에서 길이 어떻게 높아지는지 살펴보세요.",
     "guide": "World 가이드",
-    "legacy": "이전 버전은 가격과 형식이 다릅니다. 원문을 펼쳐 보세요.",
     "allowance": "위 크레딧으로 한 가지 크기만 만들 때 최대 생성 횟수"
   },
   "ja": {
@@ -166,7 +157,6 @@
     "terrain": "地形をたどる",
     "terrainTip": "川の両岸を収めて3Dプレビューを回すと、水辺から坂道が続く様子を確認できます。",
     "guide": "World ガイド",
-    "legacy": "以前の料金と形式は現在とは異なります。元の記事はこちらです。",
     "allowance": "上記のクレジットを同じサイズだけに使った場合の最大作成数"
   }
 }

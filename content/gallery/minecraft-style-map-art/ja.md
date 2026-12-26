@@ -1,14 +1,15 @@
 ---
-title: Minecraft マップアート：お気に入りの場所をマインクラフト風の3Dボクセル世界へ
+title: Minecraft 風の 2D 地図アート
 description: 本ページは二次元の Minecraft 風画像であり、ゲーム用セーブではありません。
 category: スタイルガイド
 date: '2026-06-20'
 author: Jack Pan
-ctaHref: "/dash/chats"
-updated: '2026-10-24'
+ctaHref: /dash/chats
+updated: '2026-12-26'
 ---
+
 :::lead
-本ページは二次元の Minecraft 風画像であり、ゲーム用セーブではありません。小さな地域をゲームで探索するには、別の World 作成手順で Java、Bedrock、Luanti を選びます。
+Minecraft 風の地図は 2D 画像です。Minecraft Java Edition 1.20.4 で探索するには [World](/dash/worlds/new) を作成します。
 :::
 
 ## 既存のスタイル例
@@ -20,7 +21,7 @@ updated: '2026-10-24'
 
 ## 作成と調整
 
-本ページは二次元の Minecraft 風画像であり、ゲーム用セーブではありません。小さな地域をゲームで探索するには、別の World 作成手順で Java、Bedrock、Luanti を選びます。
+印刷用には[チャット](/dash/chats)で **Map** を選び、Minecraft 風と指定します。作成前に構図と解像度を確認します。
 
 ## ダウンロードと印刷
 

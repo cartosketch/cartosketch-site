@@ -12,7 +12,7 @@
           "Try eight views of London, Chicago or Florence and open the same area in the editor.",
           "Photo lets you crop a picture locally, choose from six styles and return to a previous version.",
           "Overview now fills the screen with your map, route and Diorama projects.",
-          "Existing Worlds remain available for download. New Worlds and edits are closed."
+          "World creation was paused in this release. Existing saves remained downloadable. World V3 has since reopened creation."
         ]
       },
       {
@@ -27,7 +27,7 @@
     "version": "1.9.0",
     "date": "2026-10-12",
     "title": "Create with AI chat",
-    "summary": "Describe what you want to make and Cartosketch AI plans a map, route poster, or Minecraft world for you — nothing is charged until you confirm.",
+    "summary": "Chat introduced plans for maps, route posters and Minecraft worlds.",
     "sections": [
       {
         "tag": "feature",
@@ -68,7 +68,7 @@
           "Map, route, sketch, and Minecraft world editors now fit phones and tablets more naturally, with responsive previews, larger touch targets, safe-area support, and a three-position settings sheet.",
           "Map and Minecraft world search now accepts decimal latitude/longitude pairs directly, alongside place names and addresses.",
           "The Credit Pack is now $5 for 5 permanent credits, with no expiring balance or launch-promotion pricing.",
-          "Minecraft world generation now produces more realistic buildings and roofs, improved road and railway tunnels, better Luanti exports, richer tree cover and signage, and more reliable terrain and water across large areas.",
+          "The original World generator improved buildings, tunnels, vegetation, terrain and the former Luanti export.",
           "Product landing pages are now localized across all 10 supported marketing languages."
         ]
       },
@@ -87,19 +87,15 @@
   {
     "version": "1.7.0",
     "date": "2026-07-15",
-    "title": "Luanti worlds, richer terrain & world settings",
-    "summary": "Minecraft world generation levels up: a third playable format for the open-source Luanti engine, a terrain-only mode, game mode and time-of-day settings, plus far more detailed terrain, climate-aware biomes, and livelier cities.",
+    "title": "Legacy World exports and terrain settings",
+    "summary": "The earlier generator added more export formats and controls. These settings applied to the original editor only.",
     "sections": [
       {
         "tag": "feature",
         "items": [
-          "Luanti/Mineclonia support — generate worlds for the free and open-source Luanti engine as a third format alongside Java and Bedrock, downloaded as a ready-to-play world folder.",
-          "New Terrain-only generation mode renders pure real-world elevation — no buildings or roads — alongside the existing Objects + Terrain and Objects-only modes.",
-          "Pick your game mode (Creative, Survival, or Spectator) and starting time of day (Dawn, Day, Dusk, or Night); the region picker's map lighting previews your chosen time.",
-          "Much sharper terrain, built from high-resolution elevation data across 20+ countries — down to 1-meter detail in places.",
-          "Real-world climate now shapes each world's biomes and ground materials, with nearly 500 tree species planted to match — a Mediterranean town, an alpine valley, and a boreal forest each feel distinct.",
-          "Generated cities feel more alive: cars on parking lots, boats in the water, cranes on construction sites, fountains, and more; Java players now spawn with a full world map in hand.",
-          "A cleaner world editor sidebar that shows the selected area and credit cost at a glance before you craft."
+          "Luanti with Mineclonia joined the original Java and Bedrock export options.",
+          "The old editor added terrain-only builds, game mode and time of day controls.",
+          "Elevation, vegetation and street details were improved in this release."
         ]
       }
     ]
@@ -108,15 +104,14 @@
     "version": "1.6.0",
     "date": "2026-07-06",
     "title": "Minecraft world generation",
-    "summary": "Cartosketch now builds playable Minecraft worlds from real places: search a location, frame the area, and download a Java or Bedrock save. Free accounts can now download watermarked sketches, and the help center gets a full upgrade.",
+    "summary": "The original World generator launched alongside watermarked sketch downloads for free accounts and an updated help center.",
     "sections": [
       {
         "tag": "feature",
         "items": [
-          "Minecraft world generation — search any place, frame the area on the map, and generate a playable world with real streets, buildings, and terrain.",
-          "Both Minecraft editions are supported: Java (zipped save folder) and Bedrock (.mcworld), with Objects + Terrain or Objects-only generation modes and an optional custom spawn point.",
-          "World generation is credit-based by area: 1 credit per 10 km² (minimum 1), with automatic refunds if a generation fails.",
-          "Every generated world comes with a top-down map preview, and worlds appear alongside maps and routes on the dashboard overview.",
+          "The first generator supported Java and Bedrock saves with optional spawn and terrain settings.",
+          "The early area-based pricing was later replaced by fixed sizes in World V3.",
+          "A top-down preview accompanied each save on the dashboard.",
           "Free accounts can now download their sketches as watermarked JPEGs — no plan required.",
           "The guides section is now a full help center with featured articles, topic groups, FAQs, and in-page search.",
           "The blog is now a comparison hub with scorecard matrices across competitive comparisons, and the marketing site exposes RSS feeds.",
