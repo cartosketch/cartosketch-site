@@ -20,7 +20,6 @@ env:
 
 jobs:
   build:
-    if: github.event.repository.private == false || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -34,7 +33,21 @@ jobs:
         with:
           bun-version: 1.5.0
       - run: bun install --frozen-lockfile --ignore-scripts
-      - run: bun run build:pages
+      - run: bun run check && bun run lint && bun run format:check
+      - name: Preserve public assets during the compatibility window
+        if: github.event_name == 'push'
+        run: bun tools/compat.ts
+      - name: Build and record the intended Pages environment
+        env:
+          PAGES_ENVIRONMENT: ${{ github.event_name == 'push' && vars.PAGES_PRODUCTION_ENABLED == 'true' && 'pages-production' || 'pages-preview' }}
+          PUBLIC_GA_ID: ${{ github.event_name == 'push' && vars.PAGES_PRODUCTION_ENABLED == 'true' && vars.PUBLIC_GA_ID || '' }}
+        run: |
+          if [[ "$PAGES_ENVIRONMENT" == pages-production ]]; then
+            [[ "$PUBLIC_GA_ID" =~ ^G-[A-Z0-9]+$ ]] || { echo 'Missing or invalid GA measurement ID'; exit 1; }
+          fi
+          bun run build
+          bun run verify
+          echo "$PAGES_ENVIRONMENT" > pages-environment.txt
       - name: Exercise Pages and Chrome against the packaged site
         shell: bash
         run: |
@@ -44,3 +57,13 @@ jobs:
           curl -fsS --retry 25 --retry-connrefused --retry-delay 1 http://127.0.0.1:8907/ -o /dev/null || { cat "$RUNNER_TEMP/pages.log"; exit 1; }
           bun tests/preview.ts
           node tests/browser.mjs
+      - uses: actions/upload-artifact@v7
+        with:
+          name: pages
+          path: |
+            dist/
+            checksums.json
+            pages-environment.txt
+            worker/generated.json
+          retention-days: 7
+          if-no-files-found: error

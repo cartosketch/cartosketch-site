@@ -13,3 +13,5 @@
 *.key
 *.log
 .DS_Store
+
+/public/vite-static/assets/

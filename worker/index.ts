@@ -1,6 +1,9 @@
+import { touch } from "./touch.js";
 import routes from "./generated.json";
 
-// Serve only the public site in an isolated Pages preview.
+// Use a distinct Tunnel hostname. Same-host fetch would recurse through Pages.
+const publicHost = "https://cartosketch.com";
+import { validOrigin } from "./origin";
 const privateHeaders = {
   "cache-control": "private, no-store",
   "cdn-cache-control": "no-store",
@@ -13,19 +16,97 @@ function empty(status, extra = {}) {
   });
 }
 
+async function dynamic(request, env) {
+  if (env.MODE !== "rust" || !originReady(env))
+    return empty(503, { "Retry-After": "5" });
+  const url = new URL(request.url);
+  const headers = new Headers(request.headers);
+  headers.delete("host");
+  headers.set("X-CS-Origin-Key", env.ORIGIN_KEY);
+  for (const name of [
+    "X-Preview-Key",
+    "X-CS-Landing",
+    "X-P1-Case",
+    "X-P1-Fault",
+    "X-Preview-Touch",
+  ])
+    headers.delete(name);
+  try {
+    const upstream = new Request(
+      env.RUST_ORIGIN + url.pathname + url.search,
+      request,
+    );
+    const origin = await fetch(
+      new Request(upstream, { headers, redirect: "manual" }),
+      { cache: "no-store" },
+    );
+    // A disconnected tunnel can return an edge error document. Never cache,
+    // acknowledge or replay a write when the origin's outcome is unknown.
+    if ([502, 503, 504, 530].includes(origin.status)) {
+      origin.body?.cancel().catch(() => {});
+      return empty(503, { "Retry-After": "5" });
+    }
+    const response = new Response(origin.body, origin);
+    response.headers.delete("X-CS-Origin-Key");
+    for (const [key, value] of Object.entries(privateHeaders))
+      response.headers.set(key, value);
+    return response;
+  } catch {
+    return empty(503, { "Retry-After": "5" });
+  }
+}
+
+function originReady(env) {
+  return (
+    validOrigin(env.RUST_ORIGIN) &&
+    /^[a-f0-9]{64}$/.test(env.ORIGIN_KEY || "") &&
+    env.ORIGIN_KEY !== env.SIGNER_KEY
+  );
+}
+
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    const preview = env.MODE === "preview";
     const local = ["localhost", "127.0.0.1", "[::1]"].includes(url.hostname);
-    if (!local && !url.hostname.endsWith(".pages.dev")) return empty(403);
+    if (
+      preview
+        ? !local && !url.hostname.endsWith(".pages.dev")
+        : url.origin !== publicHost
+    )
+      return empty(403);
     const path = url.pathname;
     if (path.includes("//") || /%2f|%5c/i.test(path)) return empty(404);
+    // Only the configured proof may
+    // be served, without forwarding requests or running first-touch.
+    if (path === "/indexnow" || path.startsWith("/indexnow/")) {
+      const key = env.INDEXNOW_KEY;
+      if (env.MODE !== "rust") return empty(503, { "Retry-After": "5" });
+      if (
+        !["GET", "HEAD"].includes(request.method) ||
+        typeof key !== "string" ||
+        !/^[A-Za-z0-9-]{8,128}$/.test(key) ||
+        path !== "/indexnow/" + key + ".txt"
+      )
+        return empty(404);
+      return new Response(request.method === "HEAD" ? null : key, {
+        headers: {
+          ...privateHeaders,
+          "Content-Type": "text/plain; charset=utf-8",
+          "X-Content-Type-Options": "nosniff",
+        },
+      });
+    }
+    if (/^\/(ar|de|en|es|fr|it|ja|ko|pt|zh)\/login\/?$/.test(path)) {
+      return empty(302, { location: "/login" + url.search });
+    }
     if (
-      routes.dynamic.some(
+      [...routes.dynamic, "/p2-assets"].some(
         (base) => path === base || path.startsWith(base + "/"),
       )
-    )
-      return empty(503);
+    ) {
+      return dynamic(request, env);
+    }
     if (!["GET", "HEAD"].includes(request.method)) return empty(404);
     const key = path === "/" ? path : path.replace(/\/$/, "");
     const prefix = Object.keys(routes.prefixes).find((p) => key.startsWith(p));
@@ -44,6 +125,7 @@ export default {
     const entry = Object.hasOwn(routes.files, key) && routes.files[key];
     if (!entry) return empty(404);
     const html = entry.file.endsWith(".html");
+    if (html && request.headers.has("X-Inertia")) return empty(404);
     const assetPath = html ? key : "/" + entry.file;
     const file = await env.ASSETS.fetch(
       new Request(new URL(assetPath, url.origin), { method: request.method }),
@@ -57,13 +139,35 @@ export default {
       );
     headers.set("X-Content-Type-Options", "nosniff");
     headers.set("Referrer-Policy", "strict-origin-when-cross-origin");
-    headers.set("X-Robots-Tag", "noindex, nofollow");
+    if (preview) headers.set("X-Robots-Tag", "noindex, nofollow");
     if (html) {
       for (const [k, v] of Object.entries(privateHeaders)) headers.set(k, v);
+      if (
+        env.MODE === "rust" &&
+        request.method === "GET" &&
+        !/(?:^|;\s*)cs_utm=/.test(request.headers.get("cookie") || "")
+      ) {
+        const result =
+          env.SIGNER_KEY && originReady(env)
+            ? await touch(request, env, headers, key)
+            : "missing";
+        const region = request.cf?.colo;
+        if (/^[A-Z]{3}$/.test(region)) {
+          console.log(
+            JSON.stringify({
+              at: new Date().toISOString(),
+              region,
+              sign_ms: Number(headers.get("X-P1-Sign-Ms")),
+              touch: result,
+            }),
+          );
+        }
+        headers.delete("X-P1-Sign-Ms");
+      }
     } else {
       headers.set(
         "Cache-Control",
-        key.startsWith("/_astro/")
+        key.startsWith("/vite-static/assets/") || key.startsWith("/_astro/")
           ? "public, max-age=31536000, immutable"
           : "public, max-age=0, must-revalidate",
       );

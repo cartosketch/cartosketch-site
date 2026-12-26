@@ -2024,6 +2024,7 @@
     "/up",
     "/r",
     "/unsubscribe",
+    "/rails/active_storage",
     "/indexnow",
     "/ar/login",
     "/de/login",

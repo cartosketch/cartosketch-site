@@ -5,7 +5,7 @@ const local = "http://127.0.0.1:8907";
 const base = process.argv[2] || local;
 assert(
   base === local ||
-    /^https:\/\/[a-f0-9]+\.cartosketch-site\.pages\.dev$/.test(base),
+    /^https:\/\/[a-f0-9]+\.cartosketch-marketing\.pages\.dev$/.test(base),
 );
 const browser = await chromium.launch({ channel: "chrome", headless: true });
 try {

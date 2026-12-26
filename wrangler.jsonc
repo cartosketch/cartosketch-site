@@ -1,7 +1,17 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "cartosketch-site",
+  "name": "cartosketch-marketing",
   "pages_build_output_dir": "dist",
   "compatibility_date": "2026-06-01",
-  "send_metrics": false
+  "send_metrics": false,
+  "vars": {
+    "MODE": "preview"
+  },
+  "env": {
+    "preview": {
+      "vars": {
+        "MODE": "preview"
+      }
+    }
+  }
 }

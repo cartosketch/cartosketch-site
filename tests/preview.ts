@@ -4,7 +4,9 @@ import { readFileSync } from "node:fs";
 const dir = process.argv[3] ? process.argv[3] + "/" : "";
 const base = process.argv[2] || "http://127.0.0.1:8907";
 const local = base === "http://127.0.0.1:8907";
-assert(local || /^https:\/\/[\w-]+\.cartosketch-site\.pages\.dev$/.test(base));
+assert(
+  local || /^https:\/\/[\w-]+\.cartosketch-marketing\.pages\.dev$/.test(base),
+);
 async function visit(path: string, expected: number) {
   // New Pages URLs can serve the root before all other paths are ready.
   const fetchOnce = async () => {
@@ -41,9 +43,12 @@ for (const path of [
   "/auth/github",
   "/webhooks/polar",
   "/up",
+  "/p2-assets/app.js",
 ])
   await visit(path, 503);
 for (const path of [
+  "/internal/first-touch",
+  "/internal/ready",
   "/.env",
   "/src/components/Home.astro",
   "/_worker.js",
