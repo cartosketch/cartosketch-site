@@ -18,17 +18,17 @@ ctaHref: "/dash/chats"
 | --- | --- | --- |
 | 地点的数字插画 | Map 地图作品 | 地标或地址，以及城市和国家 |
 | 跑步、骑行或徒步纪念图 | Route 路线作品 | 你的 GPX 或 FIT 文件 |
-| 可玩的游戏存档 | World 世界 | 小范围真实地点和游戏格式 |
+| 可玩的游戏存档 | World 世界 | 地标或街道名称，以及所在城市和国家 |
 
-Minecraft 风格图片属于 Map；World 是导入游戏的存档。第一条消息可以明确说“可玩的世界”或“二维艺术图”，帮助对话区分。
+Minecraft 风格图片属于 Map；World V3 生成的是 Minecraft Java Edition 1.20.4 创造模式存档。第一条消息可以明确说“可玩的世界”或“二维艺术图”，帮助对话区分。
 
 ## 开始创建对话
 
 1. 打开[新建对话](/dash/chats)，实际创建入口是控制台的 **+ New**，也可[直接开始](/dash/chats)。
-2. 描述目标，例如“把法国巴黎埃菲尔铁塔画成竖版水彩地图，准备作为礼物”。路线作品要附上 GPX/FIT 文件；World 要说明具体的小范围地点，以及 Java、Bedrock 或 Luanti 格式。
+2. 描述目标，例如“把法国巴黎埃菲尔铁塔画成竖版水彩地图，准备作为礼物”。路线作品要附上 GPX/FIT 文件；要创建可玩的世界，选择 **World**，输入“法国巴黎埃菲尔铁塔”这样的具体地点。
 3. 回答必要问题。地点有重名时，核对城市和地图预览再选择。只给地名不能代替你实际记录的 GPS 轨迹。
-4. 检查方案。点 **Edit all settings** 查看风格、比例、分辨率，或 World 的格式、模式和范围。
-5. 核对积分报价，再点 **Confirm and generate**。讨论想法和调整方案本身不会启动付费生成。
+4. 创建 Map 或 Route 时，点 **Edit all settings** 查看风格、比例和分辨率。创建 World 时，点 **Review world** 打开地图。
+5. 创建 World 时，选好尺寸，填写世界名称，核对报价后点 **Create world**。生成图片时，核对报价后点 **Confirm and generate**。讨论想法和调整方案本身不会启动付费生成。
 6. 完成后打开作品编辑器检查并下载；之后可以回到已保存的对话。
 
 上面的提示词是写法示例，并非已经生成的结果。换成你自己的地点或活动，始终检查方案中的位置。
@@ -37,13 +37,13 @@ Minecraft 风格图片属于 Map；World 是导入游戏的存档。第一条消
 
 Map 和 Route 先选风格与构图。免费权限生成 1K；Plus/Pro 或有积分包余额的账户可选 1K、2K，成功交付一次图片分别消耗 1、2、3 个积分。所有账户都能选择支持的常规比例。
 
-World 要选实际使用的游戏格式，以及 Objects only、Objects + Terrain 或 Terrain only 模式。新世界范围为 0.01–1 km²，每边最多 1,024 米；如果编辑器显示更低上限，以它为准。当前允许范围内，每次 World 生成消耗 1 个积分。第一次可从小地标片区开始。
+创建 World V3 时，平移地图调整取景，整张可见地图就是生成范围。**256 × 256 米** 需要 **5 积分**。想把周边街道也纳入画面，可以选 **512 × 512 米**，需要 **8 积分**。切换尺寸后，再核对一次地图范围。
 
-新账户赠送 1 个积分。以具体任务显示的报价和余额为准。图片在成功交付时扣费；World 确认失败或取消后退还已扣积分。
+新账户赠送 1 个积分。以具体任务显示的报价和余额为准。图片和 World 均在成功交付时扣费。World 生成失败或取消不扣积分。
 
 ## 什么时候使用编辑器
 
-对话适合讨论想法、确认方案。精确调整地图取景、路线呈现、World 边界或出生点时，打开关联的编辑器。Map 的 GeoJSON 图层也在 Map 编辑器上传。改动取景后检查预览，再在编辑器生成或返回对话确认。
+对话适合讨论想法、确认方案。精确调整地图取景、路线呈现、World 尺寸时，打开关联的编辑器。Map 的 GeoJSON 图层也在 Map 编辑器上传。改动取景后检查预览，再在编辑器生成或返回对话确认。
 
 Map 或 Route 已有图片后，可以[在对话中提出视觉修改](/zh/guides/edit-map-art-with-ai-chat)。换地点、取景或其他输入设置则需要重新生成。World 存档不使用这套图片修改流程。
 
@@ -51,17 +51,18 @@ Map 或 Route 已有图片后，可以[在对话中提出视觉修改](/zh/guide
 
 准备并提交输入时保持页面打开。图片任务被接受、状态提示可在后台继续后，就可以离开并稍后返回。要取消正在运行的图片任务，使用对话输入框中的停止按钮。若图片已就绪但等待积分，充值后在到期前点 **Continue** 继续交付；结果最多保留 24 小时。
 
-免费图片下载为带水印 JPEG；当前付费权限或作品已有的无水印下载权益可取得原始 PNG。World 的 Java/Luanti 下载为 ZIP，Bedrock 为 `.mcworld`。导入方法见[格式指南](/zh/guides/minecraft-world-java-vs-bedrock)。
+免费图片下载为带水印 JPEG；当前付费权限或作品已有的无水印下载权益可取得原始 PNG。
+
+World 生成后，可以在线预览 3D 地表，再点 **Download ZIP** 下载存档。将压缩包里的 `Cartosketch` 文件夹解压到 Minecraft Java Edition 的 `saves` 目录，然后在单人游戏里打开。
+
+**导入旧存档**
+
+World V3 新建存档仅支持 Java Edition。如果你有旧版 Bedrock 的 `.mcworld` 文件或 Luanti 的 ZIP 存档，请打开[旧存档导入指南](/zh/guides/minecraft-world-java-vs-bedrock)，展开历史原文，查看对应游戏的导入步骤。
 
 ## 生成前的真实方案
 
 :::image src="/content-examples/2026-10/map-watercolor-plan.jpg" alt="真实科莫湖方案：Watercolor、3:4、1K，报价 1 credit。这是输入地图与设置，并非已生成的水彩作品。" caption="真实科莫湖方案：Watercolor、3:4、1K，报价 1 credit。这是输入地图与设置，并非已生成的水彩作品。"
 :::
-
-:::image src="/content-examples/2026-10/world-eiffel-plan.jpg" alt="真实铁塔方案：Java、Objects + Terrain、Creative、0.06 km²，报价 1 credit。这是规划界面，不是已导出的世界或游戏画面。" caption="真实铁塔方案：Java、Objects + Terrain、Creative、0.06 km²，报价 1 credit。这是规划界面，不是已导出的世界或游戏画面。"
-:::
-
-确认前请阅读实际设置。本例输入要求为 0.04 km²，而地点解析后得到的选区是 0.06 km²。需要精确边界时应打开 World 编辑器调整，不能只凭请求中的数字判断最终面积。
 
 ## 路线作品：已有成品示例
 
@@ -77,10 +78,10 @@ Map 或 Route 已有图片后，可以[在对话中提出视觉修改](/zh/guide
 这套流程需要导出并上传 GPX 或 FIT，路线坐标来自你提供的文件。
 
 ### 为什么对话要求更具体的地点？
-可能存在同名地点，或 World 区域过大。补充城市和国家、选择正确候选，或改用更小的地标片区。
+可能有多个同名地点。补充城市和国家，再对照地图确认位置。创建 World 时，可以从一个地标或路口开始。
 
 ### 试用一定要订阅吗？
-不需要。可以先用注册积分；需要更多时，除订阅外也可一次性购买积分包，见[价格说明](/zh/pricing)。
+不需要。注册赠送的 1 个积分可以生成一张 1K 图片。创建 World 至少需要 5 个积分，可以一次性购买积分包，也可以订阅。详见[价格说明](/zh/pricing)。
 :::
 
 继续阅读[地标作品](/zh/guides/famous-landmarks-as-map-art)、[马拉松路线](/zh/guides/turn-your-marathon-gpx-into-wall-art)或[第一个 World](/zh/guides/turn-any-location-into-a-minecraft-world)。准备礼物可看[个性地图礼物](/zh/use-cases/custom-map-gifts)。
