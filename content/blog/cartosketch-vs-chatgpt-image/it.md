@@ -6,12 +6,8 @@ category: Confronto
 date: '2026-05-08'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
- [ChatGPT](https://learn.chatgpt.com/docs/image-generation)
-:::lead
-ChatGPT supporta immagini di riferimento e modifiche via conversazione. Conta come prepari la mappa, conservi il percorso e consegni il file. Il solo nome di un luogo non garantisce precisione geografica.
-:::
 
 Fonti ufficiali verificate il 24/10/2026. Jack Pan è il creatore di Cartosketch. Non è un test controllato, una classifica o un confronto dei prezzi correnti.
 
@@ -21,9 +17,9 @@ Scegli ChatGPT per sviluppare idee con riferimenti tuoi e verificare autonomamen
 
 ## Cartosketch
 
-Cartosketch parte da una vista cartografica o GPX/FIT. Controlla luogo, stile, proporzioni, risoluzione e prezzo nella chat. Usa l’editor per inquadratura e livelli. Il percorso viene disegnato separatamente dalle coordinate dopo lo stile IA; la base artistica può cambiare.
+Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista. In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.
 
-Per una Map o Route esistente, chiedi una modifica visiva e conferma la scheda. Per cambiare luogo, inquadratura o proporzioni usa l’editor e genera di nuovo. Le versioni sono conservate. La modifica immagini non si applica ai Worlds giocabili.
+Scegli una versione, descrivi una modifica in Edit selected version e controlla il costo su Edit. Make current ripristina una versione precedente.
 
 Gratis: 1K. Plus, Pro o saldo pack consentono 2K. I livelli costano 1/2 crediti. Download gratuiti: JPEG con filigrana; versioni idonee: PNG senza filigrana. Calcola la stampa dai pixel effettivi e dal PPI desiderato.
 

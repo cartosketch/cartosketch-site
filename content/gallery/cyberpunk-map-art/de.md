@@ -6,6 +6,7 @@ date: '2026-06-26'
 author: Jack Pan
 readingTime: 4 Min. Lesezeit
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Der Cyberpunk-Stil verwandelt eine Karte in eine regennasse Vision der Zukunft. 
 
 :::summary title="Was du brauchst"
 - Einen Ort, den du liebst — eine dichte Stadt, ein belebtes Viertel oder eine dramatische Skyline.
-- Ein kostenloses Cartosketch-Konto — ein Credit reicht für deinen ersten Druck.
-- Etwa drei Minuten.
+- Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 :::
 
 ## Eine kurze Geschichte des Cyberpunk
@@ -26,18 +26,14 @@ Cyberpunk begann als literarische Bewegung in der Science-Fiction der 1980er, kr
 
 Ein Stadtplan bei Nacht ist bereits reines Cyberpunk-Material. Straßen werden zu Flüssen aus Licht, Blöcke glühen mit Neonkanten, und dichte Viertel lesen sich als Platine aus Schildern und Verkehr. Eine dunkle, kontrastreiche Palette, durchzogen von elektrischem Magenta, Cyan und Orange, verwandelt ein gewöhnliches Raster in eine aufgeladene, atmosphärische Szene. Am besten funktioniert der Stil bei dichten Stadtkernen, belebten Nachtlebenvierteln, Häfen und Skylines mit starker vertikaler Dramatik.
 
-Die Geografie bleibt exakt. Das Gewirr der Straßen, die Linie des Hafens, die Lage jedes Blocks — alles aus echten Mapbox-Daten bewahrt und dann von der KI in Neon zum Leuchten gebracht. Du erzeugst keine erfundene Stadt; du stilisierst den realen Ort, den du eingerahmt hast.
-
 :::compare before="/examples/map/styles/cyberpunk-mong-kok-input.png" after="/examples/map/styles/cyberpunk-mong-kok-sketch.jpg" alt="Mong Kok, Hongkong im Cyberpunk-Stil" caption="Mong Kok, Hongkong — eines der dichtesten Viertel der Welt, neu gefasst als neongetränktes Raster aus leuchtenden Straßen und Schildern." beforeLabel="Mapbox"
 :::
 
 ## So erstellst du dein eigenes Bild
 
-1. Öffne Cartosketch → Neue Karte, suche den Ort oder ziehe die Karte zurecht.
-2. Wähle Standard oder Satellit; stelle Zoom, Ausrichtung und Neigung ein, bis die Komposition stimmt.
-3. Wähle den Cyberpunk-Stil.
-4. Generieren — in Sekunden erhältst du ein fertiges Werk mit erhaltener echter Geografie.
-5. Lade bis zu 2K herunter und drucke oder rahme es. Kommerzielle Nutzung ist in jedem Tarif enthalten.
+1. Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt.
+2. Wähle den Cyberpunk-Stil.
+3. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 :::callout title="Setze auf dichte, elektrische Städte"
 Der Cyberpunk-Stil wirkt am markantesten auf dichten Stadtrastern und Nachtlebenvierteln — Hongkong, Tokio, New York oder Shanghai. Je enger und belebter die Straßen, desto mehr Neon zum Leuchten. Etwas Neigung für einen niedrigen, dramatischen Winkel lässt die Skyline aufragen.
@@ -45,24 +41,22 @@ Der Cyberpunk-Stil wirkt am markantesten auf dichten Stadtrastern und Nachtleben
 
 ## Druckgrößen & Auflösung
 
-| Tarif | Maximale Auflösung | Seitenverhältnis | Geeignet für |
-| --- | --- | --- | --- |
-| Free | 1K | Alle zehn Standardformate | Social-Media-Posts, ein schneller Testdruck |
-| Paid | Bis zu 2K | Beliebig (inkl. Hoch-/Querformat) | Gerahmte Wandkunst, großformatige Drucke |
-Caption: Tipp: Tiefe Schatten und feine Neon-Details profitieren von Auflösung. Für einen gerahmten Druck, der wirklich leuchtet, wähle einen kostenpflichtigen Tarif und generiere in 2K.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
+
+Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 
 ## Häufig gestellte Fragen
 
 :::faq
 ### Ist das KI?
-Ja. Cartosketch stilisiert echte Mapbox-Geografie mit einem KI-Modell neu — das Layout ist echt und bleibt erhalten; das Neonleuchten, die Schatten und die High-Tech-Atmosphäre werden generiert.
+Ja. Die KI interpretiert deine Karte im gewählten Stil. Prüfe vor dem Druck kleine Details am Original.
 
 ### Ist es der echte Ort oder eine generische Illustration?
-Der echte Ort. Er entsteht aus der tatsächlichen Kartenansicht, die du einrahmst, sodass Straßen, Häfen und Wahrzeichen der Realität entsprechen.
+Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 ### Darf ich es drucken und verkaufen?
-Drucke in jeder Größe bis zur Auflösung deines Tarifs; kommerzielle Nutzung ist in jedem Tarif enthalten. Verwende nur keinen offiziellen Namen oder kein Logo als Markenzeichen.
+Prüfe vor Veröffentlichung oder Verkauf die Nutzungsbedingungen und Rechte Dritter.
 
 ### Was kostet das?
-Neue Konten erhalten einen kostenlosen Credit. Kostenpflichtige Tarife bieten höhere Auflösung (bis zu 2K), benutzerdefinierte Seitenverhältnisse und mehr Credits.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
 :::

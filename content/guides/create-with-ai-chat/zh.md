@@ -6,10 +6,11 @@ date: '2026-10-24'
 author: Jack Pan
 readingTime: 5 分钟阅读
 ctaHref: "/dash/chats"
+updated: '2026-12-26'
 ---
 
 :::lead
-先说你想做什么：把有意义的地点画成艺术图、纪念一次运动，或在游戏里探索一小片真实地方。Cartosketch 创建对话会帮助你选择产品和设置，生成前由你确认方案。
+从一个地点开始制作地图，从一条实测轨迹开始绘制路线，或从一个地标开始搭建世界。扣点前，先在编辑器中检查取景。
 :::
 
 ## 选择想要的结果
@@ -24,14 +25,12 @@ Minecraft 风格图片属于 Map；World V3 生成的是 Minecraft Java Edition 
 
 ## 开始创建对话
 
-1. 打开[新建对话](/dash/chats)，实际创建入口是控制台的 **+ New**，也可[直接开始](/dash/chats)。
-2. 描述目标，例如“把法国巴黎埃菲尔铁塔画成竖版水彩地图，准备作为礼物”。路线作品要附上 GPX/FIT 文件；要创建可玩的世界，选择 **World**，输入“法国巴黎埃菲尔铁塔”这样的具体地点。
-3. 回答必要问题。地点有重名时，核对城市和地图预览再选择。只给地名不能代替你实际记录的 GPS 轨迹。
-4. 创建 Map 或 Route 时，点 **Edit all settings** 查看风格、比例和分辨率。创建 World 时，点 **Review world** 打开地图。
-5. 创建 World 时，选好尺寸，填写世界名称，核对报价后点 **Create world**。生成图片时，核对报价后点 **Confirm and generate**。讨论想法和调整方案本身不会启动付费生成。
-6. 完成后打开作品编辑器检查并下载；之后可以回到已保存的对话。
+1. 打开[新建](/dash/chats)。选择 **Map** 输入地标和城市，或选 **Route** 导入不超过 25 MB 的 GPX 或 FIT 文件。
+2. 发送请求后，在编辑器里检查项目。调整取景，核对地图四边、风格和分辨率。
+3. 核对 **Generate** 上的报价。创建 **World** 时点击 **Review world**，填写名称、核对尺寸后再点 **Create world**。
 
-上面的提示词是写法示例，并非已经生成的结果。换成你自己的地点或活动，始终检查方案中的位置。
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX" size="compact" caption="示例 GPX。保存前检查轨迹。"
+:::
 
 ## 确认前检查什么
 
@@ -43,13 +42,13 @@ Map 和 Route 先选风格与构图。免费权限生成 1K；Plus/Pro 或有积
 
 ## 什么时候使用编辑器
 
-对话适合讨论想法、确认方案。精确调整地图取景、路线呈现、World 尺寸时，打开关联的编辑器。Map 的 GeoJSON 图层也在 Map 编辑器上传。改动取景后检查预览，再在编辑器生成或返回对话确认。
+要添加 GeoJSON 图层，直接打开 [Map](/dash/maps/new)，使用 **Import GeoJSON** 导入不超过 1 MB 的文件。
 
-Map 或 Route 已有图片后，可以[在对话中提出视觉修改](/zh/guides/edit-map-art-with-ai-chat)。换地点、取景或其他输入设置则需要重新生成。World 存档不使用这套图片修改流程。
+[修改 Map 或 Route 插画](/guides/edit-map-art-with-ai-chat) · 选中一个版本，在 Edit selected version 中描述一处修改，核对 Edit 按钮上的费用。要恢复旧版，选中后点 Make current。
 
 ## 等待和下载
 
-准备并提交输入时保持页面打开。图片任务被接受、状态提示可在后台继续后，就可以离开并稍后返回。要取消正在运行的图片任务，使用对话输入框中的停止按钮。若图片已就绪但等待积分，充值后在到期前点 **Continue** 继续交付；结果最多保留 24 小时。
+从项目里查看进度。如果交付时余额不足，24 小时内补足积分并点击 **Settle**。
 
 免费图片下载为带水印 JPEG；当前付费权限或作品已有的无水印下载权益可取得原始 PNG。
 
@@ -59,9 +58,9 @@ World 生成后，可以在线预览 3D 地表，再点 **Download ZIP** 下载�
 
 World V3 新建存档仅支持 Java Edition。如果你有旧版 Bedrock 的 `.mcworld` 文件或 Luanti 的 ZIP 存档，请打开[旧存档导入指南](/zh/guides/minecraft-world-java-vs-bedrock#bedrock-luanti)，查看对应游戏的导入步骤。
 
-## 生成前的真实方案
+## 核对生成按钮上的积分
 
-:::image src="/content-examples/2026-10/map-watercolor-plan.jpg" alt="真实科莫湖方案：Watercolor、3:4、1K，报价 1 credit。这是输入地图与设置，并非已生成的水彩作品。" caption="真实科莫湖方案：Watercolor、3:4、1K，报价 1 credit。这是输入地图与设置，并非已生成的水彩作品。"
+:::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="示例余额"
 :::
 
 ## 路线作品：已有成品示例

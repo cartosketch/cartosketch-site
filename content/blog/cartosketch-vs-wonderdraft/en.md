@@ -8,6 +8,7 @@ date: '2026-04-16'
 author: Jack Pan
 readingTime: 9 min read
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -16,7 +17,7 @@ Cartosketch is an AI-powered web tool that styles real Mapbox geography into art
 
 :::summary title="TL;DR"
 - Wonderdraft excels at deep fantasy worldbuilding: you sculpt every coastline, place every mountain, and own the result forever for a one-time $29.99.
-- Cartosketch excels at turning any real place on Earth into polished map art in under two minutes, no illustration skills required.
+- In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.
 - The two tools are complementary: use Wonderdraft for invented continents, Cartosketch for real-world-inspired settings or presentation assets.
 - If your map needs to be recognizable as a real location, Cartosketch is the only choice. If you need a fully invented world with zero geographic constraints, Wonderdraft wins.
 :::
@@ -29,7 +30,7 @@ It costs $29.99 as a one-time purchase with no subscription. The software runs o
 
 ## What is Cartosketch?
 
-Cartosketch is a browser-based tool that fetches a Mapbox satellite or street-map tile of any real location and passes it through a Google Gemini image model to produce a stylized artistic rendering. You pick a place, pick a style (sketch, watercolor, cyberpunk, vintage, and more), optionally write a custom prompt, and download a PNG in under two minutes. Iterative editing via Modify and Inpainting lets you refine specific areas without regenerating the whole image.
+In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
 
 Because the source is always a real Mapbox tile, geographic accuracy is preserved automatically. The streets of Tokyo stay in the right place even when rendered in ink-wash style.
 
@@ -66,7 +67,7 @@ Cartosketch wins whenever the map must depict a real place, or whenever speed ma
 - You need the output in minutes, not hours.
 - You want multiple style variants of the same place to compare (watercolor vs. vintage vs. cyberpunk) without redrawing.
 - You plan to use the map in slides, social media, or a print that a real-world audience will recognize.
-- You want to iterate on a specific area of the image using Inpainting without touching the rest.
+- Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.
 
 ## Using both together
 
@@ -85,7 +86,7 @@ Design your fantasy continent in Wonderdraft. For a specific important city or r
 | Tool | Entry cost | Ongoing cost | Volume |
 | --- | --- | --- | --- |
 | Wonderdraft | $29.99 one-time | $0 | Unlimited maps, no restrictions |
-| Cartosketch Credit Pack | $5 (5 credits, never expire) | Pay as you go | 5 maps per pack |
+| Cartosketch Credit Pack | $5 (5 credits, never expire) | Pay as you go | 5 × 1K / 2 × 2K + 1 × 1K |
 | Cartosketch Plus | $10/mo | $10/mo | 30 credits/mo, up to 2K |
 | Cartosketch Pro | $20/mo | $20/mo | 100 credits/mo, up to 2K |
 
@@ -104,7 +105,7 @@ Not from scratch. Cartosketch always starts from a real Mapbox tile. It can appl
 For dedicated worldbuilders and TTRPG game masters who plan to create multiple detailed fictional maps, yes — the one-time cost and unlimited usage make it excellent value. For someone who needs one or two quick location maps for a presentation or campaign, Cartosketch's Credit Pack is cheaper and faster.
 
 ### Which tool produces higher resolution output?
-Wonderdraft can export up to 8192×8192 pixels, which is larger than Cartosketch's 2K (2048×2048) maximum. However, Cartosketch's 2K output is sufficient for most print uses up to A3 size, and the AI-generated detail is dense enough that it rarely looks pixelated at normal viewing distances.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery. Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 
 ### Can I use both tools for a TTRPG campaign?
 Absolutely — this is one of the most common hybrid workflows. Use Wonderdraft to create the overworld continent and major region maps, then use Cartosketch to produce stylized maps of specific real-world cities where sessions are set. The two outputs complement each other visually and logistically.

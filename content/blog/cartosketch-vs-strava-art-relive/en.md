@@ -6,7 +6,7 @@ description: Strava heatmaps and Relive flyovers are made for scrolling. Cartosk
   each tool is actually for.
 category: Comparison
 date: '2026-05-22'
-updated: '2026-07-10'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 6 min read
 ctaHref: "/dash/routes/new"
@@ -55,10 +55,8 @@ Strava and Relive are route-only. They are not really map-art tools — they are
 | Primary output | In-feed image / yearly heatmap | Flyover video | Printable art (still image) |
 | GPS route support | Native (it is the source) | Native | Native (GPX / FIT upload) |
 | Place-only (no route) | No | No | Yes (New Map flow) |
-| Style range | Strava's brand styling | Relive's flyover styling | 22 curated art styles |
+| Style range | Strava's brand styling | Relive's flyover styling | 26 curated art styles |
 | Resolution for print | Phone-sized | Video frames | Up to 2K |
-| Stats overlay | Native in feed | Native in video | Built-in stats card on print |
-| Commercial use | Personal/social use | Personal/social use | Included on every paid plan |
 
 ## When to use which
 
@@ -68,17 +66,14 @@ Strava captures the run, Relive makes the flyover, Cartosketch makes the keepsak
 
 ## How Cartosketch handles a route
 
-1. Export the GPX from Strava (Activity → ⋯ → Export GPX) or Garmin Connect, or use the official race course file.
-2. Open Cartosketch → New Route and drop the file in. The exact polyline renders on a Mapbox canvas with distance and elevation parsed.
-3. Pick a style — Ghibli, watercolor, and ink wash read as keepsakes; comic, blueprint, and cyberpunk feel bold and modern.
-4. Generate. The route shape is preserved by the canvas capture; only the look changes.
-5. Download up to 2K and frame or print. Commercial use is included on every paid plan.
+1. Import a GPX or FIT file up to 25 MB in Route. Save the project and check the full track in Adjust map. The line follows the uploaded coordinates. Add any race statistics separately.
+2. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
 
 ## Frequently asked questions
 
 :::faq
 ### Can I just export the Strava image and print it?
-You can, but the export is feed-sized — fine on a phone, soft on a frame. Cartosketch generates at print resolution and restyles the route in one of 22 art styles.
+You can, but the export is feed-sized — fine on a phone, soft on a frame. Cartosketch generates at print resolution and restyles the route in one of 26 art styles.
 
 ### Does Cartosketch animate the route like Relive?
 No — Cartosketch is a still-image tool. The two are complementary: Relive for the highlight reel, Cartosketch for the framed piece.

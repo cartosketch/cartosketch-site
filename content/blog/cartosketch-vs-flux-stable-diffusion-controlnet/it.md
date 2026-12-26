@@ -9,6 +9,7 @@ date: '2026-05-15'
 author: Jack Pan
 readingTime: 8 min di lettura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -36,9 +37,9 @@ Cartosketch nasconde tutto questo. Inquadri un luogo, scegli uno stile, il siste
 
 ## I percorsi alzano l'asticella
 
-I percorsi raddoppiano la salita del fai-da-te. Ti servono parser GPX/FIT, uno step di proiezione, un renderer di polilinee su una mappa base in stile Mapbox (o propria), un compositore di scheda statistiche (distanza, dislivello, tempo) e solo dopo un passaggio condizionato con ControlNet. Ogni step è uno script Python da mantenere. Insieme formano un piccolo prodotto.
 
-Cartosketch fornisce l'intera pipeline dei percorsi. Carichi un GPX, il browser lo analizza e lo disegna su una tela Mapbox, il modello ristilizza, e un overlay di statistiche viene impresso per la variante stampabile.
+
+Importa in Route un GPX o FIT fino a 25 MB. Salva il progetto e verifica il tracciato in Adjust map. La linea segue le coordinate. Aggiungi le statistiche di gara separatamente.
 
 :::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="NYC-Marathon-Route im Blueprint-Stil" caption="Maratona di NYC — il tracciato GPX esatto renderizzato su Mapbox, poi ristilizzato. Fattibile end-to-end con Flux + ControlNet, ma giorni di lavoro." beforeLabel="GPX on Mapbox"
 :::
@@ -50,7 +51,6 @@ Cartosketch fornisce l'intera pipeline dei percorsi. Carichi un GPX, il browser 
 - Cattura delle tile Mapbox | yes | no
 - Pipeline percorsi GPX/FIT | yes | no
 - Libreria di stili | yes | limited
-- Overlay scheda statistiche (percorsi) | yes | no
 - Risoluzione e filigrana | yes | limited
 - Diritti di output | yes | yes
 :::
@@ -63,11 +63,8 @@ Se ti piace costruire pipeline di immagini e vuoi pieno controllo sul modello, l
 
 ## Come Cartosketch mantiene la geometria senza ControlNet
 
-1. Il browser cattura la tela Mapbox live (Standard o Satellite) nell'inquadratura scelta dall'utente.
-2. Per i percorsi, il tracciato GPX/FIT viene analizzato e disegnato sulla stessa tela con statistiche di distanza e dislivello.
-3. Questa tela viene caricata come input del modello — non un prompt sul luogo, ma la tile effettivamente renderizzata.
-4. Un prompt specifico per lo stile da Sketches::Styles dice al modello come ristilizzare, senza alterare la disposizione.
-5. MiniMagick scala il risultato al livello del piano e imprime una filigrana Cartosketch nella variante.
+1. Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista.
+2. In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.
 
 ## Domande frequenti
 
@@ -82,5 +79,5 @@ Solo se possiedi già la GPU e ignori il tuo tempo. Per generazione, l'elettrici
 No, Cartosketch non apre l'addestramento del modello. Se le LoRA proprie sono centrali per te, lo stack fai-da-te è lo strumento giusto. La libreria di stili curata di Cartosketch offre una piccola selezione di look coerenti, non personalizzazione illimitata.
 
 ### Ottengo il PNG a piena risoluzione?
-Sì — i piani a pagamento ricevono il PNG originale senza filigrana fino a 2K, più la variante JPEG con filigrana. L'uso commerciale è incluso in ogni piano a pagamento.
+I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 :::

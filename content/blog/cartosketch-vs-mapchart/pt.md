@@ -10,10 +10,11 @@ date: '2026-04-17'
 author: Jack Pan
 readingTime: 8 min de leitura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
-O Cartosketch é uma ferramenta de estilização de mapas baseada em IA que transforma dados geográficos reais do Mapbox em ativos visuais artísticos — pinturas em aquarela, ilustrações em nanquim e esboços em desenho animado — em menos de 60 segundos. O Cartosketch e o MapChart vivem no espaço de palavras-chave de 'criador de mapas personalizados', mas produzem resultados completamente diferentes para tarefas totalmente distintas. O MapChart permite preencher países, estados e regiões com cores para criar mapas temáticos e políticos — ideal para infográficos e visualização de dados. O Cartosketch pega qualquer local real e o transforma em arte desenhada à mão gerada por IA — aquarela, nanquim ou esboço de desenho animado. Este guia detalha exatamente quando usar cada um.
+O Cartosketch e o MapChart vivem no espaço de palavras-chave de 'criador de mapas personalizados', mas produzem resultados completamente diferentes para tarefas totalmente distintas. O MapChart permite preencher países, estados e regiões com cores para criar mapas temáticos e políticos — ideal para infográficos e visualização de dados. O Cartosketch pega qualquer local real e o transforma em arte desenhada à mão gerada por IA — aquarela, nanquim ou esboço de desenho animado. Este guia detalha exatamente quando usar cada um.
 :::
 
 :::summary title="Em resumo"
@@ -31,7 +32,7 @@ Tem sido uma ferramenta essencial para criadores de infográficos, educadores e 
 
 ## O que é o Cartosketch?
 
-O Cartosketch é uma ferramenta web baseada em IA que busca um bloco de satélite ou de mapa de ruas do Mapbox de qualquer local real e o envia a um modelo de imagem Gemini do Google para produzir uma renderização artística estilizada. Você pesquisa por um local, enquadra a visualização, escolhe um estilo de arte (aquarela, nanquim, esboço de desenho animado, cyberpunk, vintage e mais) e baixa um PNG em menos de dois minutos.
+Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada. Em Artwork, escolha estilo e resolução. Confira o custo em Generate. Rótulos e edifícios podem diferir do mapa.
 
 Diferente da abordagem de preenchimento de regiões do MapChart, o Cartosketch trabalha ao nível da rua: ele captura a rede de estradas real, a geometria da linha costeira, as pegadas dos edifícios e o relevo de um lugar específico e transforma sua aparência visual — sem alterar a geografia subjacente.
 
@@ -67,7 +68,7 @@ O Cartosketch é a ferramenta certa sempre que você precisa de uma localizaçã
 - Você está narrando uma campanha de RPG de mesa e quer um mapa atmosférico desenhado à mão de um cenário do mundo real.
 - Você está criando ativos de jogos, ilustrações editoriais ou conteúdo social que requerem que um lugar pareça visualmente distinto.
 - Você deseja vários estilos de arte para o mesmo local — alterne entre versões de aquarela, nanquim e desenho animado.
-- Você precisa de refinar áreas específicas de um mapa usando inpainting sem regenerar a imagem inteira.
+- Escolha uma versão, descreva uma alteração em Edit selected version e confira o custo em Edit. Make current recupera uma versão anterior.
 - O mapa é a peça central estética, não um contêiner de dados.
 
 :::callout title="A distinção principal"

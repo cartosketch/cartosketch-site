@@ -6,7 +6,7 @@ category: Confronto
 date: '2026-05-29'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -32,7 +32,7 @@ Verifica luogo, percorso, pixel e condizioni d’uso. I riferimenti non garantis
 
 ## Cartosketch
 
-Cartosketch parte da una vista cartografica o GPX/FIT. Controlla luogo, stile, proporzioni, risoluzione e prezzo nella chat. Usa l’editor per inquadratura e livelli. Il percorso viene disegnato separatamente dalle coordinate dopo lo stile IA; la base artistica può cambiare.
+Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista. In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.
 
 Gratis: 1K. Plus, Pro o saldo pack consentono 2K. I livelli costano 1/2 crediti. Download gratuiti: JPEG con filigrana; versioni idonee: PNG senza filigrana. Calcola la stampa dai pixel effettivi e dal PPI desiderato.
 

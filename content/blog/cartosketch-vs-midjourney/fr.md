@@ -8,6 +8,7 @@ date: '2026-05-05'
 author: Jack Pan
 readingTime: 7 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -50,7 +51,6 @@ Chaque outil l'emporte sur des axes différents — Cartosketch sur la géograph
 ## Géographie réelle
 - Tracé réel des rues et des côtes préservé | yes | no
 - Import d'itinéraire GPS (GPX / FIT) | yes | no
-- Stats d'itinéraire en surimpression (distance, dénivelé, durée) | yes | no
 ## Qualité d'image et créativité
 - Liberté créative ouverte | limited | yes
 - Photoréalisme et texture picturale | limited | yes
@@ -70,11 +70,7 @@ Si l'image doit représenter un lieu réel — votre ville, votre parcours, un l
 
 ## Comment fait Cartosketch
 
-1. Pour un lieu : ouvrez Nouvelle carte, cherchez l'endroit, cadrez-le en Standard ou Satellite.
-2. Pour un itinéraire : ouvrez Nouvel itinéraire et déposez un fichier GPX ou FIT (Strava, Garmin ou le fichier officiel de la course).
-3. Choisissez un des styles soignés — aquarelle, BD, encre de Chine, ligne claire, blueprint, etc.
-4. Générez. La géographie réelle est verrouillée par la capture ; l'IA restyle ce qui est déjà là.
-5. Téléchargez jusqu'en 2K et imprimez. L'usage commercial est inclus sur chaque formule payante.
+Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte. Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 ## Questions fréquentes
 
@@ -89,5 +85,5 @@ Non. Midjourney accepte du texte et des références image ; il n'a aucune notio
 Ça dépend de ce que vous voulez accrocher. Un lieu réel — votre quartier, votre course, une côte de lune de miel — c'est le rôle de Cartosketch. Une scène purement imaginée, c'est celui de Midjourney.
 
 ### Cartosketch a-t-il vraiment son propre modèle ?
-Cartosketch tourne sur Gemini en arrière-plan, mais la valeur est dans le pipeline autour : capture Mapbox, rendu GPX, bibliothèque de styles, filigrane et sortie 2K prête à imprimer. L'accès direct au modèle seul ne fournit rien de tout ça.
+Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
 :::

@@ -6,6 +6,7 @@ date: '2026-04-20'
 author: Jack Pan
 readingTime: 7 min di lettura
 ctaHref: "/dash/routes/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -92,5 +93,5 @@ Sì. Cartosketch supporta workflow basati su dati GPX/FIT e poi stilizza il perc
 Usa Sportymaps se vuoi un formato di poster sportivo già pronto. Usa Cartosketch se vuoi che il percorso della maratona diventi arte cartografica stilizzata con IA.
 
 ### Posso aggiungere statistiche di gara in Cartosketch?
-Cartosketch può includere contesto di percorso e supporta generazione route-first. Per tipografia molto progettata, genera prima l'arte del percorso e completa il layout in uno strumento di design.
+Importa in Route un GPX o FIT fino a 25 MB. Salva il progetto e verifica il tracciato in Adjust map. La linea segue le coordinate. Aggiungi le statistiche di gara separatamente.
 :::

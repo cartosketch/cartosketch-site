@@ -60,16 +60,16 @@
     "zh": "512 × 512 米 · 8 积分"
   },
   "textCheckAnAreaForFree": {
-    "en": "Check an area for free. Pay once on delivery for the 3D model, preview and ZIP. Repeat downloads are free.",
-    "ar": "تحقّق من المنطقة مجانًا. تُخصم النقاط مرة واحدة عند تسليم النموذج ثلاثي الأبعاد والمعاينة وملف ZIP. إعادة التنزيل مجانية.",
-    "de": "Prüfe ein Gebiet kostenlos. Das 3D-Modell, das Vorschaubild und die ZIP-Datei werden erst bei Lieferung einmalig berechnet. Erneute Downloads sind kostenlos.",
-    "es": "Comprueba la zona gratis. Paga una sola vez al recibir el modelo 3D, la vista previa y el ZIP. Las descargas posteriores son gratuitas.",
-    "fr": "Vérifiez la zone gratuitement. Le modèle 3D, l’aperçu et le ZIP sont facturés une seule fois à la livraison. Les téléchargements suivants sont gratuits.",
-    "it": "Verifica l’area gratuitamente. Paga una sola volta alla consegna del modello 3D, dell’anteprima e dello ZIP. I download successivi sono gratuiti.",
-    "ja": "エリアの確認は無料です。3Dモデル、プレビュー、ZIPの納品時に一度だけ課金されます。再ダウンロードは無料です。",
-    "ko": "무료로 구역을 확인하세요. 3D 모델, 미리보기, ZIP 파일이 준비되면 한 번만 결제됩니다. 다시 다운로드하는 것은 무료입니다.",
-    "pt": "Verifique a área gratuitamente. Pague uma única vez na entrega do modelo 3D, da prévia e do ZIP. Os próximos downloads são gratuitos.",
-    "zh": "免费预检选区，成功交付 3D 模型、预览图和 ZIP 时扣一次积分，重复下载免费。"
+    "en": "Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.",
+    "zh": "平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。",
+    "de": "Verschiebe die Karte. Die gesamte sichtbare Fläche von 256 × 256 m wird zum Modell. Get quote ist kostenlos. Bestätige 5 Credits für den Bau. Die Abbuchung erfolgt bei Lieferung.",
+    "es": "Desplaza el mapa. Toda la vista de 256 × 256 m se convierte en el modelo. Get quote es gratis. Confirma 5 créditos para iniciar la creación. Se cobran al entregar el modelo.",
+    "fr": "Déplacez la carte. Toute la vue de 256 × 256 m devient le modèle. Get quote est gratuit. Confirmez les 5 crédits pour lancer la création. Ils sont débités à la livraison.",
+    "it": "Sposta la mappa. L’intera vista di 256 × 256 m diventa il modello. Get quote è gratuito. Conferma 5 crediti per iniziare. L’addebito avviene alla consegna.",
+    "pt": "Mova o mapa. Toda a vista de 256 × 256 m vira o modelo. Get quote é gratuito. Confirme 5 créditos para iniciar. A cobrança ocorre na entrega.",
+    "ja": "地図を動かして構図を決めます。表示中の 256 × 256 m 全体が模型になります。Get quote は無料です。5 クレジットの見積もりを承認すると作成が始まり、納品時に課金されます。",
+    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 256 × 256 m 전체가 모델이 됩니다. Get quote는 무료입니다. 5크레딧 견적을 확인하면 제작을 시작하고 전달 시 차감합니다.",
+    "ar": "حرّك الخريطة. يتحول المشهد المرئي كاملًا بحجم 256 × 256 م إلى مجسم. Get quote مجاني. أكّد تكلفة 5 أرصدة لبدء البناء ويُخصم المبلغ عند التسليم."
   },
   "textCompareAllPlansSideBy": {
     "en": "Compare all plans side by side",
@@ -708,16 +708,16 @@
     "zh": "仅 JPEG"
   },
   "textUnlimitedPNG": {
-    "en": "Unlimited PNG",
-    "ar": "PNG غير محدود",
-    "de": "PNG unbegrenzt",
-    "es": "PNG ilimitadas",
-    "fr": "PNG illimités",
-    "it": "PNG illimitato",
-    "ja": "PNG 無制限",
-    "ko": "PNG 무제한",
-    "pt": "PNG ilimitados",
-    "zh": "无限 PNG"
+    "en": "PNG",
+    "ar": "PNG",
+    "de": "PNG",
+    "es": "PNG",
+    "fr": "PNG",
+    "it": "PNG",
+    "ja": "PNG",
+    "ko": "PNG",
+    "pt": "PNG",
+    "zh": "PNG"
   },
   "textSketchMapsAllStyles": {
     "en": "Sketch maps (all styles)",
@@ -730,18 +730,6 @@
     "ko": "스케치 지도 (다양한 스타일)",
     "pt": "Mapas de esboço (todos os estilos)",
     "zh": "地图风格化 (全部风格)"
-  },
-  "textAIInpainting": {
-    "en": "AI inpainting",
-    "ar": "تنقيح موضعي بالذكاء الاصطناعي",
-    "de": "KI-Inpainting",
-    "es": "Inpainting con IA",
-    "fr": "Inpainting par IA",
-    "it": "Inpainting con IA",
-    "ja": "AIインペインティング",
-    "ko": "AI 인페인팅",
-    "pt": "Inpainting com IA",
-    "zh": "AI 局部重绘"
   },
   "textLosslessPNGExport": {
     "en": "Lossless PNG export",
@@ -826,5 +814,17 @@
     "ko": "무료로 사용해보기",
     "pt": "Teste grátis",
     "zh": "免费试用"
+  },
+  "textEditVersion": {
+    "en": "Edit a version",
+    "ar": "تعديل نسخة",
+    "de": "Version bearbeiten",
+    "es": "Editar versión",
+    "fr": "Modifier une version",
+    "it": "Modifica una versione",
+    "ja": "バージョンを編集",
+    "ko": "버전 편집",
+    "pt": "Editar versão",
+    "zh": "编辑作品版本"
   }
 }

@@ -6,6 +6,7 @@ date: '2026-06-26'
 author: Jack Pan
 readingTime: 4 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Le style cyberpunk transforme une carte en vision de futur luisante de pluie. N�
 
 :::summary title="Ce qu'il vous faut"
 - Un lieu que vous aimez — une ville dense, un quartier animé ou une skyline spectaculaire.
-- Un compte Cartosketch gratuit — un crédit suffit pour votre premier tirage.
-- Environ trois minutes.
+- Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 :::
 
 ## Petite histoire du cyberpunk
@@ -26,18 +26,14 @@ Le cyberpunk est né comme mouvement littéraire dans la science-fiction des ann
 
 Un plan de ville la nuit est déjà de la pure matière cyberpunk. Les rues deviennent des rivières de lumière, les îlots brillent de bords néon, et les quartiers denses se lisent comme une carte de circuit faite d'enseignes et de trafic. Une palette sombre et très contrastée traversée de magenta, cyan et orange électriques transforme une trame ordinaire en une scène chargée et atmosphérique. Le style fonctionne le mieux pour les cœurs urbains denses, les quartiers de vie nocturne animés, les ports et les skylines à forte dramaturgie verticale.
 
-La géographie reste exacte. L'enchevêtrement des rues, la ligne du port, la position de chaque îlot — tout est conservé à partir des données Mapbox réelles, puis illuminé par l'IA au néon. Vous ne générez pas une ville imaginaire ; vous stylisez le lieu réel que vous avez cadré.
-
 :::compare before="/examples/map/styles/cyberpunk-mong-kok-input.png" after="/examples/map/styles/cyberpunk-mong-kok-sketch.jpg" alt="Mong Kok, Hong Kong en style cyberpunk" caption="Mong Kok, Hong Kong — l'un des quartiers les plus denses du monde refondu en une trame baignée de néon, faite de rues et d'enseignes lumineuses." beforeLabel="Mapbox"
 :::
 
 ## Comment créer la vôtre
 
-1. Ouvrez Cartosketch → Nouvelle carte, recherchez le lieu ou faites glisser la carte pour le cadrer.
-2. Choisissez Standard ou Satellite ; réglez le zoom, l'orientation et l'inclinaison jusqu'à ce que la composition vous plaise.
-3. Choisissez le style Cyberpunk.
-4. Générez — en quelques secondes, vous obtenez une œuvre finie qui préserve la géographie réelle.
-5. Téléchargez jusqu'en 2K et imprimez ou encadrez. L'usage commercial est inclus dans toutes les formules.
+1. Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.
+2. Choisissez le style Cyberpunk.
+3. Dans Artwork, choisissez le style et la résolution. La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 :::callout title="Misez sur les villes denses et électriques"
 Le style cyberpunk est le plus saisissant sur les trames urbaines denses et les quartiers de vie nocturne — Hong Kong, Tokyo, New York ou Shanghai. Plus les rues sont serrées et animées, plus il y a de néon à faire briller. Ajouter un peu d'inclinaison pour un angle bas et spectaculaire fait s'élancer la skyline.
@@ -45,24 +41,22 @@ Le style cyberpunk est le plus saisissant sur les trames urbaines denses et les 
 
 ## Formats d'impression et résolution
 
-| Formule | Résolution max | Format | Idéal pour |
-| --- | --- | --- | --- |
-| Free | 1K | Les dix formats standard | Posts sociaux, un tirage test rapide |
-| Paid | Jusqu'à 2K | Tous (portrait/paysage inclus) | Art mural encadré, tirages grand format |
-Caption: Astuce : les ombres profondes et les fins détails néon gagnent en résolution. Pour un tirage encadré qui brille vraiment, choisissez une formule payante et générez en 2K.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
+
+Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 ## Foire aux questions
 
 :::faq
 ### Est-ce de l'IA ?
-Oui. Cartosketch restyle une géographie Mapbox réelle avec un modèle d'IA — la disposition est réelle et préservée ; l'éclat néon, les ombres et l'ambiance high-tech sont générés.
+Oui. L’IA interprète la carte selon le style choisi. Comparez les détails à l’original avant impression.
 
 ### Est-ce le lieu réel, ou une illustration générique ?
-Le lieu réel. Il est construit à partir de la vue cartographique que vous cadrez, donc rues, ports et monuments correspondent à la réalité.
+La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 ### Puis-je l'imprimer et le vendre ?
-Imprimez dans toute taille jusqu'à la résolution de votre formule ; l'usage commercial est inclus dans toutes les formules. Ne réutilisez simplement pas un nom ou un logo officiel comme marque.
+Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.
 
 ### Combien ça coûte ?
-Les nouveaux comptes reçoivent un crédit gratuit. Les formules payantes ajoutent une résolution supérieure (jusqu'en 2K), des téléchargements sans filigrane et plus de crédits.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
 :::

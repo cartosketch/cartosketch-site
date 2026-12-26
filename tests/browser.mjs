@@ -129,6 +129,37 @@ try {
       await page.keyboard.press("Escape");
     }
   }
+  if (base === local) {
+    for (const [prefix, width] of [
+      ["", 1280],
+      ["/zh", 390],
+      ["/ar", 390],
+    ]) {
+      await page.setViewportSize({ width, height: 844 });
+      for (const guide of [
+        "create-a-3d-city-diorama",
+        "turn-a-travel-photo-into-art",
+        "create-with-ai-chat",
+        "turn-your-marathon-gpx-into-wall-art",
+        "edit-map-art-with-ai-chat",
+      ]) {
+        await page.goto(base + prefix + "/guides/" + guide);
+        const examples = page.locator('article img[src*="/2026-12/studio/"]');
+        assert((await examples.count()) > 0, guide);
+        for (const img of await examples.all()) {
+          await img.scrollIntoViewIfNeeded();
+          await img.evaluate((el) => el.decode());
+        }
+        assert(
+          await page.evaluate(
+            () => document.documentElement.scrollWidth <= innerWidth,
+          ),
+          prefix + guide,
+        );
+      }
+    }
+    console.log("PASS Studio screenshots, desktop, mobile and RTL");
+  }
   assert.deepEqual(errors, []);
   console.log("PASS World on desktop, mobile and RTL");
   console.log(

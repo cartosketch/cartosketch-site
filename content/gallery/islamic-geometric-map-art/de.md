@@ -6,6 +6,7 @@ date: '2026-07-02'
 author: Jack Pan
 readingTime: 4 Min. Lesezeit
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Der islamisch-geometrische Stil verwandelt eine Karte in ein filigranes, verschr
 
 :::summary title="Was du brauchst"
 - Einen Ort, den du liebst — eine Stadt, ein altes Viertel, einen Platz oder eine Nachbarschaft.
-- Ein kostenloses Cartosketch-Konto — ein Guthaben reicht für deinen ersten Druck.
-- Etwa drei Minuten.
+- Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 :::
 
 ## Eine kurze Geschichte des islamisch-geometrischen Designs
@@ -26,18 +26,14 @@ In der gesamten islamischen Welt entwickelte die dekorative Kunst eine außergew
 
 Ein Stadtplan ist bereits eine Parkettierung — eine in verschränkte Formen geteilte Fläche —, was das Herz des geometrischen Ornaments ist. Blocks werden zu gekachelten Polygonen, Kreuzungen erblühen zu Sternen, und das ganze Layout verwebt sich zu einem einzigen durchgehenden Muster aus juwelenhell leuchtender Farbe und feiner Kontur. Es ist eine abstrakte, dekorative statt wörtliche Behandlung, daher funktioniert es für fast jeden Ort mit reichem, unregelmäßigem Straßengewebe — alte Viertel, historische Zentren, dichte Nachbarschaften und große Plätze übersetzen sich alle wunderbar in Fliesenwerk.
 
-Die Geografie bleibt exakt. Das Gewebe der Straßen, die Form jedes Blocks, die Linien der Plätze — alles aus echten Mapbox-Daten bewahrt und dann von der KI als verschränkte Geometrie neu gezeichnet. Du erzeugst kein generisches Muster; du stilisierst den echten Ort, den du gewählt hast.
-
 :::compare before="/examples/map/styles/islamic-geometric-isfahan-input.png" after="/examples/map/styles/islamic-geometric-isfahan-sketch.jpg" alt="Das historische Zentrum von Isfahan im islamisch-geometrischen Stil" caption="Das historische Zentrum von Isfahan — seine Plätze und Straßen neu gezeichnet als verschränkte Sterne und lückenloses Fliesenwerk." beforeLabel="Mapbox"
 :::
 
 ## So erstellst du dein eigenes
 
-1. Öffne Cartosketch → Neue Karte, suche den Ort oder ziehe die Karte zurecht.
-2. Wähle Standard oder Satellit; stelle Zoom, Ausrichtung und Neigung ein, bis die Komposition stimmt.
-3. Wähle den Stil Islamisch-geometrisch.
-4. Generieren — in Sekunden erhältst du ein fertiges Werk mit erhaltener echter Geografie.
-5. Lade bis 2K herunter und drucke oder rahme es. Kommerzielle Nutzung ist in jedem Tarif enthalten.
+1. Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt.
+2. Wähle den Stil Islamisch-geometrisch.
+3. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 :::callout title="Wähle ein reiches Straßengewebe"
 Der islamisch-geometrische Stil lebt von Verschlungenheit. Ein altes Viertel mit verwinkelten Gassen, ein historisches Zentrum oder ein dichtes Raster gibt dem Muster mehr Formen zum Verschränken. Wähle den Ausschnitt eher eng, damit einzelne Blocks zu lesbaren Kacheln werden, und lass das unregelmäßige Gewebe der Straßen den Entwurf bestimmen.
@@ -45,24 +41,22 @@ Der islamisch-geometrische Stil lebt von Verschlungenheit. Ein altes Viertel mit
 
 ## Druckgrößen & Auflösung
 
-| Tarif | Max. Auflösung | Seitenverhältnis | Gut für |
-| --- | --- | --- | --- |
-| Free | 1K | Alle zehn Standardformate | Social-Media-Posts, ein schneller Testdruck |
-| Paid | Bis 2K | Beliebig (inkl. Hoch-/Querformat) | Gerahmte Wandkunst, großformatige Drucke |
-Caption: Tipp: Feine Verflechtung und Fliesenwerk profitieren von Auflösung. Für einen Druck, bei dem jeder Stern scharf bleibt, wähle einen kostenpflichtigen Tarif und generiere in 2K.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
+
+Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 
 ## Häufig gestellte Fragen
 
 :::faq
 ### Ist das KI?
-Ja. Cartosketch stilisiert echte Mapbox-Geografie mit einem KI-Modell neu — das Layout ist echt und bleibt erhalten; das geometrische Muster, die Sterne und das Fliesenwerk werden generiert.
+Ja. Die KI interpretiert deine Karte im gewählten Stil. Prüfe vor dem Druck kleine Details am Original.
 
 ### Ist es der echte Ort oder eine generische Illustration?
-Der echte Ort. Es entsteht aus der tatsächlichen Kartenansicht, die du wählst, sodass Straßen, Plätze und Wahrzeichen der Realität entsprechen.
+Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 ### Darf ich es drucken und verkaufen?
-Drucke in jeder Größe bis zur Auflösung deines Tarifs; kommerzielle Nutzung ist in jedem Tarif enthalten. Verwende nur keinen offiziellen Namen oder kein Logo als Marke.
+Prüfe vor Veröffentlichung oder Verkauf die Nutzungsbedingungen und Rechte Dritter.
 
 ### Was kostet das?
-Neue Konten erhalten einen kostenlosen Credit. Kostenpflichtige Tarife bieten höhere Auflösung (bis 2K), Downloads ohne Wasserzeichen und mehr Guthaben.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
 :::

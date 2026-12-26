@@ -5,11 +5,8 @@ category: Stil-Leitfaden
 date: '2026-06-25'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
-:::lead
-Der Blueprint-Stil verwandelt eine Karte in einen Architektenplan. Klare weiße Linien auf tiefem Preußischblau, feine Raster und die kühle Präzision eines Zeichentischs lassen jeden Ort wirken, als wäre er in einem Ingenieurbüro entworfen worden. Er ist sauber, technisch und still selbstbewusst — eine markante Wahl für Designer, Architekten, Ingenieure und alle, die ein wohlgeordnetes Diagramm an der Wand lieben. Dieser Leitfaden zeigt, wie du jeden realen Ort in eine Blueprint-Karte verwandelst.
-:::
 
 Der Blueprint verdankt sein Aussehen der Cyanotypie, einem fotografischen Druckverfahren, das der Astronom Sir John Herschel 1842 erfand. Weil es billig und zuverlässig war, wurde es über ein Jahrhundert lang die Standardmethode, um Architektur- und Ingenieurzeichnungen zu kopieren: die ursprünglichen Linien wiedergegeben als klare weiße Linien auf tiefem preußischblauem Grund. Das Verfahren war so eng mit Entwurf und Bau verbunden, dass das Wort „blueprint" schließlich den Plan selbst meinte — ein detailliertes Schema dafür, wie etwas gebaut wird. Genau diese Verbindung von Präzision, Planung und Machen verleiht einer Blueprint-Karte ihre stille Autorität.
 
@@ -35,9 +32,9 @@ Siehe die [Marathon-Anleitung](/guides/turn-your-marathon-gpx-into-wall-art), de
 
 Blueprint ist ein Illustrationsstil, kein Vermessungs- oder Bauplan. Lade für GPS-Kunst GPX/FIT hoch. Die Koordinatenroute wird nach der Gestaltung separat überlagert. Nach einer Änderung der sauberen Basiskarte wird sie erneut gezeichnet; prüfe die Ausrichtung an den künstlerisch veränderten Straßen.
 
-Cartosketch beginnt mit einer Kartenansicht oder GPX/FIT-Datei. Wähle im Chat den richtigen Ort und prüfe Stil, Format, Auflösung und Preis. Ausschnitt und Overlays stellst du im Editor ein. Die Route wird anhand ihrer Koordinaten nach der KI-Gestaltung separat gezeichnet; die künstlerische Basiskarte kann abweichen.
+Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 
-Änderungen an bestehenden Map- oder Route-Bildern werden im jeweiligen Chat vorgeschlagen und über eine Karte bestätigt. Ort, Ausschnitt oder Format erfordern eine neue Generierung im Editor. Bildversionen bleiben erhalten. Diese Bildbearbeitung gilt nicht für spielbare Worlds.
+Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.
 
 ## Download und Druck
 

@@ -3,10 +3,10 @@ title: Komoot 경로를 AI 지도 아트로 만드는 방법
 description: Komoot Tour 또는 계획 경로를 GPX로 내보내 Cartosketch에 업로드하고, 정확한 자전거·하이킹·러닝 경로로 인쇄용 포스터를 만듭니다.
 category: 경로 가이드
 date: '2026-06-29'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 6분 읽기
-ctaHref: "/dash/chats"
+ctaHref: "/dash/routes/new"
 ---
 
 :::lead
@@ -16,7 +16,7 @@ Komoot는 어디를 타고, 걷고, 달릴지 계획하는 데 뛰어납니다. 
 :::summary title="빠른 흐름"
 - 웹에서 Komoot 경로 또는 Tour를 엽니다.
 - GPX 파일로 내보냅니다.
-- [Cartosketch 채팅](/dash/chats)에서 작품을 설명하고 GPX를 업로드한 뒤 제안을 확인하세요. 필요하면 편집기에서 세부 조정하고 생성을 확정한 후 다운로드하세요.
+- [Route](/dash/routes/new) · GPX / FIT
 :::
 
 ## 1. Komoot에서 GPX 내보내기
@@ -31,10 +31,12 @@ Komoot 웹 앱에서 경로 또는 완료한 Tour를 열고, 내보내기 또는
 
 ## 3. GPX를 Cartosketch에 업로드하기
 
-1. [Cartosketch 채팅](/dash/chats)을 열고 원하는 경로 포스터를 설명한 뒤 GPX 또는 FIT 파일을 첨부하세요. 경로는 업로드한 파일에서 가져옵니다. 지명이나 설명만으로 트랙이 만들어지지는 않습니다.
-2. 경로 미리보기, 스타일, 비율, 해상도와 크레딧 비용을 확인하세요. “Edit all settings”에서 제안을 수정할 수 있습니다. Watercolor와 Vintage Map은 기념품에, Comic과 Blueprint는 강렬한 표현에 어울립니다.
-3. 연결된 경로 편집기에서 구도, 지도 스타일, 조명과 라벨을 세밀하게 조정하고 가져온 통계를 확인하세요. 시간과 고도 정보는 원본 파일의 데이터에 따라 달라집니다. 준비되면 채팅에서 생성을 확정하거나 편집기에서 생성하세요.
-4. 완성 이미지를 확인하고 편집기에서 다운로드하세요. 채팅으로 시각적 변경을 요청할 수도 있으며, 수정 카드를 확인하고 확정한 뒤 새 버전이 생성됩니다.
+1. Route에서 최대 25MB의 GPX 또는 FIT를 가져오세요. 저장 후 Adjust map에서 경로를 확인하세요. 선은 좌표를 따릅니다. 경기 기록은 별도로 추가하세요.
+2. Artwork에서 스타일과 해상도를 선택하고 Generate의 비용을 확인하세요. 지명과 건물은 원본 지도와 다를 수 있습니다.
+3. 버전을 고르고 Edit selected version에 변경할 내용을 입력한 뒤 Edit의 비용을 확인하세요. 이전 버전은 Make current로 복원하세요.
+
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::
 
 Cartosketch는 GPX 또는 FIT 좌표에서 경로를 별도의 결정적 레이어로 그려 AI가 만든 예술적 배경 지도 위에 합성합니다. AI가 경로 선을 다시 그리거나 만들어 내지 않습니다. 원본의 GPS 오차는 여전히 영향을 주며, 배경의 도로, 지형과 해안선은 현실과 다를 수 있습니다. 내비게이션용 지도가 아닙니다.
 

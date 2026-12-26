@@ -9,6 +9,7 @@ date: '2026-05-22'
 author: Jack Pan
 readingTime: 6 min de lecture
 ctaHref: "/dash/routes/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -31,7 +32,7 @@ Relive a transformé l'itinéraire en récit. Leurs vidéos de survol — camér
 
 ## Là où Cartosketch s'inscrit
 
-Ni Strava ni Relive ne sont conçus pour imprimer. Les images de carte exportables sont dimensionnées pour un fil, et le style est celui de la plateforme, pas le vôtre. Cartosketch reprend le même GPX que vous avez déjà sur Strava ou Garmin et en fait une pièce prête à encadrer dans l'un des 22 styles d'art — aquarelle, BD, ghibli, blueprint, encre de Chine, etc. — jusqu'en 2K. La ligne au mur est la ligne que vous avez courue.
+Ni Strava ni Relive ne sont conçus pour imprimer. Les images de carte exportables sont dimensionnées pour un fil, et le style est celui de la plateforme, pas le vôtre. Cartosketch reprend le même GPX que vous avez déjà sur Strava ou Garmin et en fait une pièce prête à encadrer dans l'un des 26 styles d'art — aquarelle, BD, ghibli, blueprint, encre de Chine, etc. — jusqu'en 2K. La ligne au mur est la ligne que vous avez courue.
 
 :::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="Marathon de la Jungfrau en style Ghibli" caption="Marathon de la Jungfrau — le parcours alpin exact, restylé en pastorale Ghibli. Strava peut le montrer, Relive peut le survoler, Cartosketch vous permet de l'encadrer." beforeLabel="GPX on Mapbox"
 :::
@@ -50,10 +51,8 @@ Strava et Relive ne traitent que des itinéraires. Ce ne sont pas vraiment des o
 | Sortie principale | Image dans le fil / heatmap annuelle | Vidéo de survol | Art imprimable (image fixe) |
 | Itinéraires GPS | Natif (c'est la source) | Natif | Natif (chargement GPX / FIT) |
 | Lieu seul (sans itinéraire) | Non | Non | Oui (flux Nouvelle carte) |
-| Palette de styles | Style de marque Strava | Style de survol Relive | 22 styles d'art soignés |
+| Palette de styles | Style de marque Strava | Style de survol Relive | 26 styles d'art soignés |
 | Résolution pour l'impression | Taille téléphone | Images vidéo | Jusqu'à 2K |
-| Superposition de stats | Native dans le fil | Native en vidéo | Carte de stats intégrée à l'impression |
-| Usage commercial | Usage personnel/social | Usage personnel/social | Inclus sur chaque formule payante |
 
 ## Quand utiliser lequel
 
@@ -63,17 +62,14 @@ Strava capture la course, Relive fait le survol, Cartosketch fait le souvenir au
 
 ## Comment Cartosketch gère un itinéraire
 
-1. Exportez le GPX depuis Strava (Activité → ⋯ → Exporter GPX) ou Garmin Connect, ou utilisez le fichier officiel de la course.
-2. Ouvrez Cartosketch → Nouvel itinéraire et déposez le fichier. La polyligne exacte est rendue sur une vue Mapbox avec distance et dénivelé analysés.
-3. Choisissez un style — Ghibli, aquarelle et encre de Chine se lisent comme des souvenirs ; BD, blueprint et cyberpunk donnent une énergie audacieuse et moderne.
-4. Générez. La forme de l'itinéraire est préservée par la capture ; seul le rendu change.
-5. Téléchargez jusqu'en 2K et encadrez ou imprimez. L'usage commercial est inclus sur chaque formule payante.
+1. Importez un GPX ou FIT de 25 Mo maximum dans Route. Enregistrez et vérifiez le tracé dans Adjust map. La ligne suit les coordonnées. Ajoutez les statistiques de course séparément.
+2. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
 
 ## Questions fréquentes
 
 :::faq
 ### Puis-je juste exporter l'image Strava et l'imprimer ?
-Vous le pouvez, mais l'export est taille fil — correct sur un téléphone, flou dans un cadre. Cartosketch génère à la résolution d'impression et restyle l'itinéraire dans l'un des 22 styles d'art.
+Vous le pouvez, mais l'export est taille fil — correct sur un téléphone, flou dans un cadre. Cartosketch génère à la résolution d'impression et restyle l'itinéraire dans l'un des 26 styles d'art.
 
 ### Cartosketch anime-t-il l'itinéraire comme Relive ?
 Non — Cartosketch est un outil d'image fixe. Les deux sont complémentaires : Relive pour la vidéo de temps forts, Cartosketch pour la pièce encadrée.

@@ -8,6 +8,7 @@ date: '2026-05-22'
 author: Jack Pan
 readingTime: 6 Min. Lesezeit
 ctaHref: "/dash/routes/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -30,7 +31,7 @@ Relive macht aus der Route eine Geschichte. Ihre Flyover-Videos — die Kamera s
 
 ## Wo Cartosketch hineinpasst
 
-Weder Strava noch Relive sind zum Drucken gebaut. Die exportierbaren Kartenbilder sind feed-groß und das Styling ist das der Plattform, nicht deins. Cartosketch nimmt dieselbe GPX, die schon auf Strava oder Garmin liegt, und macht daraus in 22 Kunststilen — Aquarell, Comic, Ghibli, Blueprint, Tusche und mehr — ein rahmfertiges Stück bis 2K. Die Linie an der Wand ist die Linie, die du gelaufen bist.
+Weder Strava noch Relive sind zum Drucken gebaut. Die exportierbaren Kartenbilder sind feed-groß und das Styling ist das der Plattform, nicht deins. Cartosketch nimmt dieselbe GPX, die schon auf Strava oder Garmin liegt, und macht daraus in 26 Kunststilen — Aquarell, Comic, Ghibli, Blueprint, Tusche und mehr — ein rahmfertiges Stück bis 2K. Die Linie an der Wand ist die Linie, die du gelaufen bist.
 
 :::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="Jungfrau-Marathon-Route im Ghibli-Stil" caption="Jungfrau-Marathon — die exakte Alpenstrecke, in eine Ghibli-Pastorale umgesetzt. Strava kann sie zeigen, Relive kann darüber fliegen, Cartosketch macht sie rahmbar." beforeLabel="GPX on Mapbox"
 :::
@@ -49,10 +50,8 @@ Strava und Relive sind reine Routen-Tools. Sie sind nicht wirklich Karten-Kunst-
 | Primärer Output | Feed-Bild / Jahres-Heatmap | Flyover-Video | Druckfähige Kunst (Standbild) |
 | GPS-Routen-Support | Nativ (die Quelle) | Nativ | Nativ (GPX / FIT) |
 | Nur Ort (keine Route) | Nein | Nein | Ja (Neue-Karte-Flow) |
-| Stilbreite | Strava-Branding | Relive-Flyover-Styling | 22 kuratierte Kunststile |
+| Stilbreite | Strava-Branding | Relive-Flyover-Styling | 26 kuratierte Kunststile |
 | Druckauflösung | Handy-Größe | Videoframes | Bis 2K |
-| Statistik-Overlay | Nativ im Feed | Nativ im Video | Eingebaute Statistikkarte auf dem Druck |
-| Kommerzielle Nutzung | Privat / sozial | Privat / sozial | In jedem bezahlten Plan enthalten |
 
 ## Wann welches Tool
 
@@ -62,17 +61,14 @@ Strava hält den Lauf fest, Relive macht den Flyover, Cartosketch macht das Ande
 
 ## Wie Cartosketch eine Route verarbeitet
 
-1. Exportiere die GPX aus Strava (Aktivität → ⋯ → GPX exportieren) oder Garmin Connect, oder verwende die offizielle Streckendatei.
-2. Öffne Cartosketch → Neue Route und ziehe die Datei hinein. Die exakte Polylinie rendert auf einer Mapbox-Leinwand mit geparster Distanz und Höhe.
-3. Wähle einen Stil — Ghibli, Aquarell und Tusche wirken wie Andenken; Comic, Blueprint und Cyberpunk wirken modern und mutig.
-4. Generieren. Die Routenform wird durch die Leinwand-Erfassung erhalten; nur der Look ändert sich.
-5. Bis 2K herunterladen und rahmen oder drucken. Kommerzielle Nutzung ist in jedem bezahlten Plan enthalten.
+1. Importiere in Route eine GPX- oder FIT-Datei bis 25 MB. Speichere das Projekt und prüfe die Strecke in Adjust map. Die Linie folgt den Koordinaten. Ergänze Wettkampfdaten separat.
+2. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 
 ## Häufige Fragen
 
 :::faq
 ### Kann ich nicht einfach das Strava-Bild exportieren und drucken?
-Kannst du, aber der Export ist feed-groß — am Handy ok, im Rahmen weich. Cartosketch generiert in Druckauflösung und restyled die Route in einem von 22 Kunststilen.
+Kannst du, aber der Export ist feed-groß — am Handy ok, im Rahmen weich. Cartosketch generiert in Druckauflösung und restyled die Route in einem von 26 Kunststilen.
 
 ### Animiert Cartosketch die Route wie Relive?
 Nein — Cartosketch ist ein Standbild-Tool. Beide ergänzen sich: Relive für den Highlight-Reel, Cartosketch für das gerahmte Stück.

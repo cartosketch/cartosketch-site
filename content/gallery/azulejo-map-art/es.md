@@ -6,6 +6,7 @@ date: '2026-07-04'
 author: Jack Pan
 readingTime: 4 min de lectura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ El estilo azulejo convierte un mapa en un panel de azulejos pintado a mano. Las 
 
 :::summary title="Lo que necesitas"
 - Un lugar que ames — una ciudad, una ribera, un barrio antiguo o un monumento.
-- Una cuenta gratuita de Cartosketch — un crédito hace tu primera lámina.
-- Unos tres minutos.
+- Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 :::
 
 ## Breve historia del azulejo
@@ -26,18 +26,14 @@ El *azulejo* — del árabe *az-zulayj*, «piedra pulida» — es la tradición 
 
 Un mapa es un tema natural para el azulejo, porque ambos son dibujos de línea. Las calles y los ríos se vuelven pinceladas cobalto seguras, las manzanas campos suavemente sombreados de blanco y azul, y toda la composición se lee como un único panel pintado a mano y no como una retícula de baldosas. La paleta contenida de azul y blanco lo mantiene sereno e intemporal. Funciona de maravilla con ciudades ribereñas, barrios antiguos, ciudades portuarias y cualquier sitio con un fuerte frente de agua — los mismos lugares que el azulejo siempre ha amado representar.
 
-La geografía se mantiene exacta. El meandro del río, el trazado de las calles, la forma de cada manzana — todo preservado de datos reales de Mapbox, y luego repintado por la IA en cobalto y esmalte blanco. No generas un patrón genérico; estilizas el lugar real que encuadraste.
-
 :::compare before="/examples/map/styles/azulejo-porto-ribeira-input.png" after="/examples/map/styles/azulejo-porto-ribeira-sketch.jpg" alt="La Ribeira de Oporto y el Duero en estilo azulejo" caption="La Ribeira de Oporto — la ribera del Duero y el casco antiguo pintados como un panel de azulejos azul cobalto fluido sobre esmalte blanco." beforeLabel="Mapbox"
 :::
 
 ## Cómo crear el tuyo
 
-1. Abre Cartosketch → Nuevo mapa, busca el lugar o arrastra el mapa para encuadrarlo.
-2. Elige Estándar o Satélite; ajusta zoom, orientación e inclinación hasta que la composición te convenza.
-3. Elige el estilo Azulejo.
-4. Genera — en segundos obtienes una pieza terminada con la geografía real preservada.
-5. Descarga hasta 2K e imprime o enmarca. El uso comercial está incluido en todos los planes.
+1. Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista.
+2. Elige el estilo Azulejo.
+3. En Artwork elige el estilo y la resolución. Se parte de tu vista real del mapa. Las calles, los edificios y los rótulos pueden cambiar.
 
 :::callout title="Deja que un río guíe"
 El azulejo adora el frente de agua. Una ciudad ribereña, una ciudad portuaria o un barrio antiguo junto al agua da a la pincelada cobalto su fluidez y una línea natural que seguir. Encuadra de modo que el río o la costa ancle la composición, y deja que el azul y blanco haga el resto.
@@ -45,24 +41,22 @@ El azulejo adora el frente de agua. Una ciudad ribereña, una ciudad portuaria o
 
 ## Tamaños de impresión y resolución
 
-| Plan | Resolución máx. | Relación de aspecto | Ideal para |
-| --- | --- | --- | --- |
-| Free | 1K | Las diez proporciones estándar | Publicaciones sociales, una prueba rápida |
-| Paid | Hasta 2K | Cualquiera (incl. vertical/horizontal) | Arte mural enmarcado, impresiones de gran formato |
-Caption: Consejo: la pincelada fina y el craquelado del esmalte se benefician de la resolución. Para una impresión que se lea como azulejería real, elige un plan de pago y genera en 2K.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar.
+
+Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 
 ## Preguntas frecuentes
 
 :::faq
 ### ¿Esto es IA?
-Sí. Cartosketch reestiliza geografía real de Mapbox con un modelo de IA — el trazado es real y se conserva; la pincelada cobalto, el esmalte y el craquelado se generan.
+Sí. La IA interpreta el mapa con el estilo elegido. Compara los detalles con el original antes de imprimir.
 
 ### ¿Es el lugar real o una ilustración genérica?
-El lugar real. Se construye a partir de la vista de mapa que encuadras, así que calles, ríos y monumentos coinciden con la realidad.
+Se parte de tu vista real del mapa. Las calles, los edificios y los rótulos pueden cambiar.
 
 ### ¿Puedo imprimirlo y venderlo?
-Imprime a cualquier tamaño hasta la resolución de tu plan; el uso comercial está incluido en todos los planes. Solo no reutilices un nombre o logo oficial como marca.
+Revisa las condiciones y los derechos de terceros antes de publicar o vender la obra.
 
 ### ¿Cuánto cuesta?
-Las cuentas nuevas reciben un crédito gratis. Los planes de pago añaden mayor resolución (hasta 2K), descargas sin marca de agua y más créditos.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar.
 :::

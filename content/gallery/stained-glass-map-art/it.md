@@ -6,6 +6,7 @@ date: '2026-06-27'
 author: Jack Pan
 readingTime: 4 min di lettura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ La vetrata trasforma una mappa in una finestra luminosa. Strade e fiumi diventan
 
 :::summary title="Cosa ti serve"
 - Un luogo che ami — una città, un centro storico, una costa o un monumento.
-- Un account Cartosketch gratuito — un credito basta per la tua prima stampa.
-- Circa tre minuti.
+- I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 :::
 
 ## Breve storia della vetrata
@@ -26,18 +26,14 @@ La vetrata è una delle grandi arti decorative del mondo medievale, portata alla
 
 Una pianta stradale è già una rete di linee che divide lo spazio in forme — che è esattamente ciò che è una vetrata. Strade e fiumi diventano la piombatura scura; gli isolati, i parchi e le isole che racchiudono diventano vetri luminosi. Una palette satura, dai toni di gemma, illuminata come da dietro, trasforma una pianta ordinaria in una finestra radiosa. Funziona splendidamente con centri storici dal tracciato irregolare, isole dense e ovunque un fiume o una costa possa tracciare una linea forte nella composizione.
 
-La geografia resta esatta. Il percorso delle strade, l'ansa del fiume, il contorno di ogni isolato — tutto conservato da dati reali di Mapbox, poi re-illuminato dall'IA come vetro piombato. Non stai generando una finestra immaginaria; stai stilizzando il luogo reale che hai inquadrato.
-
 :::compare before="/examples/map/styles/stained-glass-sainte-chapelle-input.png" after="/examples/map/styles/stained-glass-sainte-chapelle-sketch.jpg" alt="La Sainte-Chapelle e l'Île de la Cité, Parigi, in stile vetrata" caption="L'Île de la Cité, Parigi — la Senna e i suoi ponti diventano piombatura scura attorno ai vetri luminosi della città vecchia." beforeLabel="Mapbox"
 :::
 
 ## Come crearne una tua
 
-1. Apri Cartosketch → Nuova mappa, cerca il luogo o trascina la mappa per inquadrarlo.
-2. Scegli Standard o Satellite; imposta zoom, orientamento e inclinazione finché la composizione ti convince.
-3. Scegli lo stile Vetrata.
-4. Genera — in pochi secondi ottieni un'opera finita con la geografia reale conservata.
-5. Scarica fino a 2K e stampa o incornicia. L'uso commerciale è incluso in ogni piano.
+1. Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista.
+2. Scegli lo stile Vetrata.
+3. In Artwork scegli stile e risoluzione. Si parte dalla vista reale della mappa. Strade, edifici ed etichette possono cambiare.
 
 :::callout title="Lascia che sia un fiume a lavorare"
 La vetrata si legge meglio quando linee forti dividono il quadro in vetri netti. Un fiume, una costa o un intrico di vie del centro storico danno alla piombatura un percorso da seguire. Ingrandisci abbastanza perché i singoli isolati diventino vetri leggibili invece di una maglia fine — più nette le divisioni, più il colore risplende.
@@ -45,24 +41,22 @@ La vetrata si legge meglio quando linee forti dividono il quadro in vetri netti.
 
 ## Dimensioni di stampa e risoluzione
 
-| Piano | Risoluzione max | Proporzioni | Ideale per |
-| --- | --- | --- | --- |
-| Free | 1K | Tutte le dieci proporzioni standard | Post social, una stampa di prova veloce |
-| Paid | Fino a 2K | Qualsiasi (incl. verticale/orizzontale) | Arte da parete incorniciata, stampe di grande formato |
-Caption: Suggerimento: i colori profondi e la piombatura fine traggono vantaggio dalla risoluzione. Per una stampa incorniciata che risplenda davvero, scegli un piano a pagamento e genera in 2K.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna.
+
+I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 
 ## Domande frequenti
 
 :::faq
 ### È IA?
-Sì. Cartosketch ri-stilizza geografia reale di Mapbox con un modello di IA — l'impianto è reale e conservato; il vetro piombato, il colore e la luce sono generati.
+Sì. L’IA interpreta la mappa nello stile scelto. Confronta i dettagli con l’originale prima di stampare.
 
 ### È il luogo reale o un'illustrazione generica?
-Il luogo reale. È costruito dalla vista di mappa che inquadri, quindi strade, fiumi e monumenti corrispondono alla realtà.
+Si parte dalla vista reale della mappa. Strade, edifici ed etichette possono cambiare.
 
 ### Posso stamparlo e venderlo?
-Stampa in qualsiasi dimensione fino alla risoluzione del tuo piano; l'uso commerciale è incluso in ogni piano. Solo non riutilizzare un nome o un logo ufficiale come marchio.
+Verifica condizioni e diritti di terzi prima di pubblicare o vendere il lavoro.
 
 ### Quanto costa?
-I nuovi account ricevono un credito gratuito. I piani a pagamento aggiungono risoluzione più alta (fino a 2K), download senza filigrana e più crediti.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna.
 :::

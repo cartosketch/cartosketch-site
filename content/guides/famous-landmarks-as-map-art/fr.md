@@ -4,10 +4,10 @@ description: De la tour Eiffel à l'Opéra de Sydney, transformez un monument en
   prête à imprimer. Avec de vrais exemples avant-après.
 category: Guide cartographique
 date: '2026-06-09'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 5 min de lecture
-ctaHref: "/dash/chats"
+ctaHref: "/dash/maps/new"
 ---
 
 :::lead
@@ -43,10 +43,12 @@ Cartosketch utilise la vue Mapbox réelle que vous cadrez comme référence pour
 
 ## Comment créer la vôtre
 
-1. Ouvrez le [chat Cartosketch](/dash/chats) et décrivez le monument, la ville et l’œuvre souhaitée. Vérifiez le lieu trouvé et précisez-le si nécessaire ; aucun GPX n’est requis pour une carte de monument.
-2. Vérifiez la proposition et le coût en crédits. Utilisez « Edit all settings » pour choisir style, format et résolution.
-3. Ouvrez l’éditeur de carte lié pour cadrer précisément le monument. Choisissez Standard ou Satellite, puis réglez zoom, orientation, inclinaison et libellés. Confirmez la génération dans le chat ou lancez-la dans l’éditeur.
-4. Vérifiez l’image et téléchargez-la depuis l’éditeur. Pour une retouche visuelle, décrivez-la dans le chat, vérifiez la carte de modification et son coût, puis confirmez la nouvelle version.
+1. Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.
+2. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
+3. Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.
+
+:::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Solde illustratif"
+:::
 
 :::callout title="Choisissez un style adapté au lieu"
 Aquarelle ou huile pour les lieux historiques, Ligne Claire pour les monuments européens, bande dessinée ou Blueprint pour les skylines modernes. Comparez les détails générés à la référence avant impression.
@@ -73,5 +75,5 @@ L’œuvre part du monument réel choisi, mais les détails générés peuvent d
 Choisissez le format d’impression selon les pixels réels et les PPI visés. L’usage commercial est inclus dans toutes les formules ; n’utilisez pas de nom ou logo officiel comme votre propre marque.
 
 ### Combien ça coûte ?
-La génération 1K coûte 1 crédit et est accessible aux comptes gratuits. Un abonnement Plus/Pro actif ou un solde positif de crédits pack permet aussi de choisir 2K pour 2 crédits. Les formats courants sont accessibles à tous.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
 :::

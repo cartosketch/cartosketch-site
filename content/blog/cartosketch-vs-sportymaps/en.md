@@ -3,7 +3,7 @@ title: 'Cartosketch vs. Sportymaps: Sports Achievement Prints vs AI GPX Route Ar
 description: 'Sportymaps creates personalized sports achievement prints. Cartosketch turns real GPX and FIT routes into AI-styled route art for runners, cyclists, hikers, and race finishers.'
 category: Comparison
 date: '2026-04-20'
-updated: '2026-07-10'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 7 min read
 ctaHref: "/dash/routes/new"
@@ -97,5 +97,5 @@ Yes. Cartosketch supports route workflows based on GPX/FIT data, then styles the
 Use Sportymaps if you want a ready-made sports poster format. Use Cartosketch if you want the marathon route itself to become AI-styled map art.
 
 ### Can I add race stats in Cartosketch?
-Cartosketch can include route context and supports route-focused generation. For heavily designed typography, generate the route art first and finish the layout in a design tool.
+Import a GPX or FIT file up to 25 MB in Route. Save the project and check the full track in Adjust map. The line follows the uploaded coordinates. Add any race statistics separately.
 :::

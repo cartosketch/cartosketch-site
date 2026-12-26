@@ -8,6 +8,7 @@ date: '2026-04-16'
 author: Jack Pan
 readingTime: 9 Min. Lesezeit
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -16,7 +17,7 @@ Cartosketch ist ein KI-gestütztes Webwerkzeug, das echte Mapbox-Geografie in we
 
 :::summary title="Kurzfassung"
 - Wonderdraft glänzt beim tiefen Fantasy-Weltenbau: Du formst jede Küste, platzierst jeden Berg und besitzt das Ergebnis für einmalig 29,99 $ dauerhaft.
-- Cartosketch verwandelt jeden realen Ort der Erde in weniger als zwei Minuten in ausgereifte Kartenkunst, ohne dass du zeichnen können musst.
+- Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt.
 - Beide Werkzeuge ergänzen sich: Wonderdraft für erfundene Kontinente, Cartosketch für real inspirierte Schauplätze oder Präsentationsmaterial.
 - Muss die Karte als realer Ort erkennbar sein, ist Cartosketch die einzige Wahl. Für eine vollständig erfundene Welt ohne geografische Grenzen gewinnt Wonderdraft.
 :::
@@ -29,7 +30,7 @@ Wonderdraft kostet einmalig 29,99 $ ohne Abonnement und läuft unter Windows, ma
 
 ## Was ist Cartosketch?
 
-Cartosketch ruft im Browser eine Satelliten- oder Straßenkartenansicht eines realen Ortes von Mapbox ab und lässt sie vom Bildmodell Google Gemini künstlerisch rendern. Du wählst Ort und Stil, etwa Skizze, Aquarell, Cyberpunk oder Vintage, ergänzt optional einen eigenen Prompt und lädst in weniger als zwei Minuten eine PNG-Datei herunter. Mit Modify und Inpainting lassen sich einzelne Bereiche verfeinern, ohne das ganze Bild neu zu erzeugen.
+Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 
 Da die Quelle immer eine echte Mapbox-Kachel ist, bleibt die geografische Genauigkeit automatisch erhalten. Tokios Straßen liegen auch im Tusche-Stil an der richtigen Stelle.
 
@@ -66,7 +67,7 @@ Cartosketch gewinnt, wenn die Karte einen realen Ort zeigen muss oder Geschwindi
 - Du brauchst das Ergebnis in Minuten statt Stunden.
 - Du möchtest mehrere Stilvarianten desselben Ortes vergleichen, ohne neu zu zeichnen.
 - Du willst die Karte in Folien, Social Media oder einem Druck verwenden, den ein reales Publikum wiedererkennt.
-- Du möchtest mit Inpainting einen bestimmten Bildbereich bearbeiten, ohne den Rest zu verändern.
+- Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.
 
 ## Beide gemeinsam verwenden
 
@@ -85,7 +86,7 @@ Entwirf deinen Fantasy-Kontinent in Wonderdraft. Suche für eine wichtige Stadt 
 | Werkzeug | Einstiegspreis | Laufende Kosten | Umfang |
 | --- | --- | --- | --- |
 | Wonderdraft | Einmalig 29,99 $ | 0 $ | Unbegrenzte Karten, keine Einschränkungen |
-| Cartosketch Credit Pack | 5 $ (5 Credits, verfallen nie) | Nach Verbrauch | 5 Karten pro Pack |
+| Cartosketch Credit Pack | 5 $ (5 Credits, verfallen nie) | Nach Verbrauch | 5 × 1K / 2 × 2K + 1 × 1K |
 | Cartosketch Plus | 10 $/Monat | 10 $/Monat | 30 Credits/Monat, bis 2K |
 | Cartosketch Pro | 20 $/Monat | 20 $/Monat | 100 Credits/Monat, bis 2K |
 
@@ -104,7 +105,7 @@ Nicht von Grund auf. Cartosketch beginnt immer mit einer echten Mapbox-Kachel. E
 Für engagierte Weltenbauer und TTRPG-Spielleiter, die mehrere detaillierte fiktive Karten erstellen wollen, ja: Einmalpreis und unbegrenzte Nutzung bieten hohen Wert. Für ein oder zwei schnelle Ortskarten für eine Präsentation oder Kampagne ist Cartosketchs Credit Pack günstiger und schneller.
 
 ### Welches Werkzeug liefert die höhere Auflösung?
-Wonderdraft exportiert bis zu 8192×8192 Pixel und damit mehr als Cartosketchs Maximum von 2K (2048×2048). Cartosketchs 2K reichen jedoch für die meisten Drucke bis A3, und die dichten KI-Details wirken bei normalem Betrachtungsabstand selten pixelig.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung. Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 
 ### Kann ich beide Werkzeuge für eine TTRPG-Kampagne verwenden?
 Ja. Nutze Wonderdraft für den Kontinent und große Regionskarten und Cartosketch für stilisierte Karten bestimmter realer Städte, in denen Sitzungen stattfinden. Die Ergebnisse ergänzen sich visuell und im Arbeitsablauf.

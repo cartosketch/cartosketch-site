@@ -6,11 +6,8 @@ category: Guida agli stili
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
-:::lead
-L'acquerello porta un luogo alla parete nel modo più delicato. Velature morbide e bordi sfumati rendono quieto e caldo persino il più fitto reticolo di strade. Questa guida mostra come trasformare qualsiasi luogo reale in una mappa ad acquerello da incorniciare.
-:::
 
 L'acquerello nacque come mezzo pratico per naturalisti e topografi. Nel Settecento e Ottocento britannici, Turner e Thomas Girtin ne fecero, con le sue velature luminose, grande arte paesaggistica; la pittura a inchiostro dell'Asia orientale esplorava già da secoli acqua, pigmento e spazio vuoto. Questo legame tra topografia e atmosfera si addice perfettamente alla mappa.
 
@@ -38,18 +35,18 @@ Confronta visibilità della linea, paesaggio e spazio attorno al percorso. Gli e
 
 Consulta la [guida maratona](/guides/turn-your-marathon-gpx-into-wall-art), l’[esportazione Garmin](/guides/export-gpx-from-garmin-to-map-art) e i [formati di stampa](/guides/choose-map-art-resolution-for-printing).
 
-## Una proposta reale prima della generazione
+## Watercolor · 1K
 
-:::image src="/content-examples/2026-10/map-watercolor-plan.jpg" alt="Proposta reale del Lago di Como: Watercolor, 3:4, 1K, 1 credito. Sono mappa di origine e impostazioni, non un acquerello finito." caption="Proposta reale del Lago di Como: Watercolor, 3:4, 1K, 1 credito. Sono mappa di origine e impostazioni, non un acquerello finito."
+:::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Saldo di esempio"
 :::
 
 ## Creare e perfezionare
 
 Per un regalo ad acquerello, scegli un luogo significativo e colori delicati. Poi chiedi una modifica alla volta, come toni più caldi. Controlla scheda e risultato: chiedere di conservare la composizione non garantisce dettagli identici.
 
-Cartosketch parte da una vista cartografica o GPX/FIT. Controlla luogo, stile, proporzioni, risoluzione e prezzo nella chat. Usa l’editor per inquadratura e livelli. Il percorso viene disegnato separatamente dalle coordinate dopo lo stile IA; la base artistica può cambiare.
+Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista. In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.
 
-Per una Map o Route esistente, chiedi una modifica visiva e conferma la scheda. Per cambiare luogo, inquadratura o proporzioni usa l’editor e genera di nuovo. Le versioni sono conservate. La modifica immagini non si applica ai Worlds giocabili.
+Scegli una versione, descrivi una modifica in Edit selected version e controlla il costo su Edit. Make current ripristina una versione precedente.
 
 ## Scaricare e stampare
 

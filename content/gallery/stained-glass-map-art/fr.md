@@ -6,6 +6,7 @@ date: '2026-06-27'
 author: Jack Pan
 readingTime: 4 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Le vitrail transforme une carte en fenêtre lumineuse. Les rues et les fleuves d
 
 :::summary title="Ce qu'il vous faut"
 - Un lieu que vous aimez — une ville, une vieille ville, un littoral ou un monument.
-- Un compte Cartosketch gratuit — un crédit suffit pour votre premier tirage.
-- Environ trois minutes.
+- Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 :::
 
 ## Une brève histoire du vitrail
@@ -26,18 +26,14 @@ Le vitrail est l'un des grands arts décoratifs du monde médiéval, porté à s
 
 Un plan de rues est déjà un réseau de lignes divisant l'espace en formes — ce qui est exactement un vitrail. Les routes et les fleuves deviennent le sertissage de plomb sombre ; les îlots, parcs et îles qu'ils enserrent deviennent des verres lumineux. Une palette saturée, aux tons de joyaux, éclairée comme par-derrière, transforme un plan ordinaire en fenêtre rayonnante. Cela fonctionne à merveille pour les vieilles villes au tracé irrégulier, les îles denses, et partout où un fleuve ou un littoral peut tracer une ligne forte dans la composition.
 
-La géographie reste exacte. Le tracé des rues, le méandre du fleuve, le contour de chaque îlot — tout est préservé des données Mapbox réelles, puis ré-éclairé par l'IA en verre serti de plomb. Vous ne générez pas une fenêtre imaginaire ; vous stylisez le lieu réel que vous avez cadré.
-
 :::compare before="/examples/map/styles/stained-glass-sainte-chapelle-input.png" after="/examples/map/styles/stained-glass-sainte-chapelle-sketch.jpg" alt="La Sainte-Chapelle et l'Île de la Cité, Paris, en style vitrail" caption="L'Île de la Cité, Paris — la Seine et ses ponts deviennent un sertissage de plomb sombre autour des verres lumineux de la vieille ville." beforeLabel="Mapbox"
 :::
 
 ## Comment créer la vôtre
 
-1. Ouvrez Cartosketch → Nouvelle carte, cherchez le lieu ou faites glisser la carte pour la cadrer.
-2. Choisissez Standard ou Satellite ; réglez zoom, orientation et inclinaison jusqu'à ce que la composition vous plaise.
-3. Choisissez le style Vitrail.
-4. Générez — en quelques secondes, vous obtenez une œuvre finie avec la géographie réelle préservée.
-5. Téléchargez jusqu'en 2K et imprimez ou encadrez. L'usage commercial est inclus dans tous les forfaits.
+1. Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.
+2. Choisissez le style Vitrail.
+3. Dans Artwork, choisissez le style et la résolution. La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 :::callout title="Laissez un fleuve faire le travail"
 Le vitrail se lit le mieux quand des lignes fortes divisent le cadre en verres nets. Un fleuve, un littoral ou un entrelacs de ruelles de vieille ville donne au plomb un tracé à suivre. Zoomez assez pour que chaque îlot devienne un verre lisible plutôt qu'un fin maillage — plus les divisions sont franches, plus la couleur rayonne.
@@ -45,24 +41,22 @@ Le vitrail se lit le mieux quand des lignes fortes divisent le cadre en verres n
 
 ## Tailles d'impression et résolution
 
-| Forfait | Résolution max. | Format | Idéal pour |
-| --- | --- | --- | --- |
-| Free | 1K | Les dix formats standard | Posts sociaux, un tirage d'essai rapide |
-| Paid | Jusqu'à 2K | Tout (portrait/paysage inclus) | Art mural encadré, tirages grand format |
-Caption: Astuce : les couleurs profondes et le plomb fin gagnent à la résolution. Pour un tirage encadré qui rayonne vraiment, choisissez un forfait payant et générez en 2K.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
+
+Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 ## Foire aux questions
 
 :::faq
 ### Est-ce de l'IA ?
-Oui. Cartosketch restyle une géographie Mapbox réelle avec un modèle d'IA — la disposition est réelle et préservée ; le verre serti, la couleur et la lumière sont générés.
+Oui. L’IA interprète la carte selon le style choisi. Comparez les détails à l’original avant impression.
 
 ### Est-ce le lieu réel ou une illustration générique ?
-Le lieu réel. Il est construit à partir de la vue cartographique que vous cadrez, donc rues, fleuves et monuments correspondent à la réalité.
+La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 ### Puis-je l'imprimer et le vendre ?
-Imprimez à n'importe quelle taille jusqu'à la résolution de votre forfait ; l'usage commercial est inclus dans tous les forfaits. Ne réutilisez simplement pas un nom ou un logo officiel comme marque.
+Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.
 
 ### Combien ça coûte ?
-Les nouveaux comptes reçoivent un crédit gratuit. Les forfaits payants ajoutent une résolution plus élevée (jusqu'en 2K), des téléchargements sans filigrane et plus de crédits.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
 :::

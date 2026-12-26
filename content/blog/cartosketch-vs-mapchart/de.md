@@ -9,10 +9,11 @@ date: '2026-04-17'
 author: Jack Pan
 readingTime: 8 Min. Lesezeit
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
-Cartosketch ist ein KI-gestütztes Werkzeug zur Kartengestaltung, das echte Mapbox-Geodaten in weniger als 60 Sekunden in künstlerische Bildmedien wie Aquarelle, Tuscheillustrationen und Cartoon-Skizzen verwandelt. Cartosketch und MapChart erscheinen beide im Suchraum „Custom Map Maker“, liefern aber völlig unterschiedliche Ergebnisse für unterschiedliche Aufgaben. Mit MapChart färbst du Länder, Bundesstaaten und Regionen für thematische und politische Karten — ideal für Infografiken und Datenvisualisierung. Cartosketch verwandelt jeden realen Ort in KI-generierte handgezeichnete Kunst. Dieser Leitfaden zeigt genau, wann welches Werkzeug passt.
+Cartosketch und MapChart erscheinen beide im Suchraum „Custom Map Maker“, liefern aber völlig unterschiedliche Ergebnisse für unterschiedliche Aufgaben. Mit MapChart färbst du Länder, Bundesstaaten und Regionen für thematische und politische Karten — ideal für Infografiken und Datenvisualisierung. Cartosketch verwandelt jeden realen Ort in KI-generierte handgezeichnete Kunst. Dieser Leitfaden zeigt genau, wann welches Werkzeug passt.
 :::
 
 :::summary title="Das Wichtigste"
@@ -30,7 +31,7 @@ Seit dem Start gehört MapChart zum Standardwerkzeug von Infografik-Erstellern, 
 
 ## Was ist Cartosketch?
 
-Cartosketch ruft eine Satelliten- oder Straßenkartenansicht jedes realen Ortes von Mapbox ab und lässt sie vom Bildmodell Google Gemini künstlerisch rendern. Du suchst einen Ort, legst den Ausschnitt fest, wählst einen Stil wie Aquarell, Tusche, Cartoon, Cyberpunk oder Vintage und lädst in weniger als zwei Minuten eine PNG-Datei herunter.
+Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 
 Anders als MapCharts flächige Regionsfärbung arbeitet Cartosketch auf Straßenebene: Es erfasst das tatsächliche Straßennetz, Küstenlinien, Gebäudegrundrisse und Gelände eines Ortes und verändert deren visuelles Erscheinungsbild, ohne die zugrunde liegende Geografie zu ändern.
 
@@ -66,7 +67,7 @@ Cartosketch ist richtig, wenn ein bestimmter Ort schön dargestellt statt eine R
 - Du leitest eine TTRPG-Kampagne und möchtest eine atmosphärische handgezeichnete Karte eines realen Schauplatzes.
 - Du erstellst Spielgrafik, redaktionelle Illustrationen oder Social Content, in denen ein Ort visuell unverwechselbar wirken soll.
 - Du möchtest denselben Ort in mehreren Kunststilen wie Aquarell, Tusche und Cartoon vergleichen.
-- Du willst einzelne Kartenbereiche mit Inpainting verfeinern, ohne das gesamte Bild neu zu erzeugen.
+- Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.
 - Die Karte ist der ästhetische Mittelpunkt und kein Datenbehälter.
 
 :::callout title="Der Kernunterschied"
@@ -122,7 +123,7 @@ MapChart eignet sich besser für geografische Fakten, politische Gliederungen un
 
 MapChart und Cartosketch teilen Suchbegriffe, besetzen aber völlig verschiedene Nischen. MapChart verwandelt Geodaten am schnellsten in lesbare politische oder thematische Karten: kostenlos, ohne Konto und mit sauberer Vektorqualität in Minuten. Es ist das richtige Werkzeug für Datenkommunikation.
 
-Cartosketch verwandelt jeden realen Ort am schnellsten in ausgereifte Kartenkunst: Es übernimmt echte Mapbox-Geometrie, wendet einen KI-Kunststil an und liefert in weniger als zwei Minuten eine hochauflösende PNG-Datei. Es passt zu kreativer Arbeit, bei der die Karte selbst die Ästhetik und nicht der Behälter für Daten ist.
+Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 
 Nutze MapChart, wenn du zeigen musst, was wo liegt. Nutze Cartosketch, wenn ein Ort wie Kunst aussehen soll.
 

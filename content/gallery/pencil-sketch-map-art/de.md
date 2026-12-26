@@ -6,6 +6,7 @@ date: '2026-06-28'
 author: Jack Pan
 readingTime: 4 Min. Lesezeit
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Eine Bleistiftzeichnung ist die ehrlichste Art, einen Ort festzuhalten. Nur Grap
 
 :::summary title="Was du brauchst"
 - Einen Ort, den du liebst — eine Stadt, eine Altstadt, einen Platz oder ein Wahrzeichen.
-- Ein kostenloses Cartosketch-Konto — ein Guthaben reicht für deinen ersten Druck.
-- Etwa drei Minuten.
+- Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 :::
 
 ## Eine kurze Geschichte der Bleistiftzeichnung
@@ -26,18 +26,14 @@ Der Graphitstift ist ein erstaunlich modernes Werkzeug. Reiner Graphit wurde im 
 
 Eine Karte ist bereits eine Zeichnung aus Linien, was sie zum natürlichen Verbündeten des Bleistifts macht. Straßen werden zu selbstbewussten Strichen, Parks und Plätze füllen sich mit weicher Schattierung, und die Papierstruktur verleiht dem ganzen Bild eine warme, handgemachte Körnung. Eine zurückhaltende Palette — Graphitgrau auf Cremeweiß, mit dem leisesten Hauch von Ton — hält den Fokus auf der Struktur statt auf der Farbe. Besonders gut passt das zu Altstädten, Universitätsvierteln und großen Stadtplätzen: Orte mit starker Architektur und klarem Grundriss, die sorgfältige Linienführung belohnen.
 
-Die Geografie bleibt exakt. Der Verlauf der Straßen, die Form des Platzes, die Linie des Flusses — alles aus echten Mapbox-Daten bewahrt und dann von der KI in Graphit neu gezeichnet. Du erzeugst keine erfundene Skizze; du stilisierst den echten Ort, den du gewählt hast.
-
 :::compare before="/examples/map/styles/pencil-sketch-prague-old-town-input.png" after="/examples/map/styles/pencil-sketch-prague-old-town-sketch.jpg" alt="Prager Altstadt und die Moldau im Bleistift-Stil" caption="Prager Altstadt — der mittelalterliche Platz und die Biegung der Moldau in weicher Graphitlinie und Schattierung." beforeLabel="Mapbox"
 :::
 
 ## So erstellst du dein eigenes
 
-1. Öffne Cartosketch → Neue Karte, suche den Ort oder ziehe die Karte zurecht.
-2. Wähle Standard oder Satellit; stelle Zoom, Ausrichtung und Neigung ein, bis die Komposition stimmt.
-3. Wähle den Stil Bleistiftzeichnung.
-4. Generieren — in Sekunden erhältst du ein fertiges Werk mit erhaltener echter Geografie.
-5. Lade bis 2K herunter und drucke oder rahme es. Kommerzielle Nutzung ist in jedem Tarif enthalten.
+1. Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt.
+2. Wähle den Stil Bleistiftzeichnung.
+3. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 :::callout title="Wähle einen Ort mit starker Struktur"
 Die Bleistiftzeichnung belohnt klare Linien und gute Knochen — ein Altstadtplatz, ein prächtiger Boulevard, ein Flussufer oder ein Campus. Das Medium liest sich als Zeichnung, daher kommen Orte mit markanter Architektur und lesbarem Straßennetz am besten zur Geltung. Halte den Bildausschnitt eher eng, damit einzelne Straßen scharf bleiben.
@@ -45,24 +41,22 @@ Die Bleistiftzeichnung belohnt klare Linien und gute Knochen — ein Altstadtpla
 
 ## Druckgrößen & Auflösung
 
-| Tarif | Max. Auflösung | Seitenverhältnis | Gut für |
-| --- | --- | --- | --- |
-| Free | 1K | Alle zehn Standardformate | Social-Media-Posts, ein schneller Testdruck |
-| Paid | Bis 2K | Beliebig (inkl. Hoch-/Querformat) | Gerahmte Wandkunst, großformatige Drucke |
-Caption: Tipp: Feine Linienführung und Papierkörnung profitieren von Auflösung. Für einen gerahmten Druck, der jeden Strich scharf hält, wähle einen kostenpflichtigen Tarif und generiere in 2K.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
+
+Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 
 ## Häufig gestellte Fragen
 
 :::faq
 ### Ist das KI?
-Ja. Cartosketch stilisiert echte Mapbox-Geografie mit einem KI-Modell neu — das Layout ist echt und bleibt erhalten; Graphitlinie, Schattierung und Papierstruktur werden generiert.
+Ja. Die KI interpretiert deine Karte im gewählten Stil. Prüfe vor dem Druck kleine Details am Original.
 
 ### Ist es der echte Ort oder eine generische Illustration?
-Der echte Ort. Es entsteht aus der tatsächlichen Kartenansicht, die du wählst, sodass Straßen, Plätze und Wahrzeichen der Realität entsprechen.
+Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 ### Darf ich es drucken und verkaufen?
-Drucke in jeder Größe bis zur Auflösung deines Tarifs; kommerzielle Nutzung ist in jedem Tarif enthalten. Verwende nur keinen offiziellen Namen oder kein Logo als Marke.
+Prüfe vor Veröffentlichung oder Verkauf die Nutzungsbedingungen und Rechte Dritter.
 
 ### Was kostet das?
-Neue Konten erhalten einen kostenlosen Credit. Kostenpflichtige Tarife bieten höhere Auflösung (bis 2K), Downloads ohne Wasserzeichen und mehr Guthaben.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
 :::

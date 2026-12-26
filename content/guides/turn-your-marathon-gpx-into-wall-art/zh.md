@@ -1,13 +1,13 @@
 ---
 title: 把你的马拉松 GPX 变成装裱挂画 —— 分步指南
-description: "用 Cartosketch 把马拉松 GPX 做成个人路线艺术：上传轨迹、核对方案、生成作品，再按下载文件的实际像素选择打印尺寸。"
+description: "在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。"
 category: 路线指南
 date: '2026-06-05'
-updated: '2026-12-18'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 约 6 分钟阅读
 useCaseSlug: marathon-posters
-ctaHref: "/dash/chats"
+ctaHref: "/dash/routes/new"
 ---
 
 :::lead
@@ -17,7 +17,7 @@ ctaHref: "/dash/chats"
 :::summary title="你需要准备"
 - 你比赛的 GPX 文件（可从 Strava、Garmin 或赛事官方赛道文件导出）。
 - 一个免费的 Cartosketch 账号——1 积分可生成首张 1K 作品；免费下载为带水印 JPEG。
-- 生成前先核对方案；完成时间会有所不同。
+- 在 Artwork 选择风格和分辨率，核对 Generate 按钮上的积分。图片细节可能与地图不同，尤其是标注和建筑。
 :::
 
 ## 为什么你的路线比千篇一律的城市地图更适合做艺术
@@ -40,11 +40,12 @@ Cartosketch 根据上传的 GPX 或 FIT 坐标，将路线作为独立、确定�
 
 ## 如何自己动手做
 
-1. 从 Strava、Garmin Connect 或赛事官网导出你比赛的 GPX（任意标准 .gpx 均可）。
-2. 打开 [Cartosketch 对话](/dash/chats)，描述想做的路线海报，并上传 GPX 或 FIT 文件。路线来自上传的轨迹，不能只靠地名或文字描述获得。
-3. 核对路线预览、推荐风格、比例、分辨率和积分报价，可用「Edit all settings」调整方案。水彩和复古地图适合纪念作品，漫画和蓝图更鲜明。
-4. 通过资源链接进入路线编辑器，精细调整取景、地图样式、光照和标签，并核对导入的统计信息。用时、爬升等取决于源文件是否提供相应数据。准备好后，在对话中确认生成，或在编辑器中生成。
-5. 生成完成后检查成品，在编辑器中下载。也可在对话中描述视觉修改，核对并确认修改卡片后生成新版本。
+1. 在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。
+2. 在 Artwork 选择风格和分辨率，核对 Generate 按钮上的积分。图片细节可能与地图不同，尤其是标注和建筑。
+3. 选中一个版本，在 Edit selected version 中描述一处修改，核对 Edit 按钮上的费用。要恢复旧版，选中后点 Make current。
+
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::
 
 :::callout title="完赛礼物灵感"
 给别人的比赛做一张？选一个与对方家居搭配的风格，在标题里加上赛事名称，并在旁边留出放奖牌的位置一起装裱。比再买一个奖牌架强多了。
@@ -71,5 +72,5 @@ Cartosketch 根据上传的 GPX 或 FIT 坐标，将路线作为独立、确定�
 请按实际像素和目标 PPI 选择打印尺寸。所有套餐均包含商用授权；不要把官方名称或标志用作自己的品牌。
 
 ### 多少钱？
-1K 消耗 1 积分，免费账号即可使用。有效的 Plus/Pro 订阅或大于零的 pack 积分余额还可选择 2K（2 积分）。常规比例对所有用户开放。
+Map、Route 和 Photo 均有 26 种风格。1K 每张 1 积分，2K 每张 2 积分。2K 需要 Plus、Pro 或积分包仍有余额，成功交付时扣点。
 :::

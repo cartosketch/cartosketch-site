@@ -6,6 +6,7 @@ date: '2026-10-24'
 author: Jack Pan
 readingTime: 4 min read
 ctaHref: "/dash/chats"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -42,11 +43,12 @@ One checked 1K portrait output measured **848×1264 pixels**. Its calculated dim
 
 This is a sizing calculation from a measured image, not a print-quality test. Choosing a lower PPI makes the print larger, not more detailed. Check your own 2K file in the same way; a tier label alone does not guarantee A2 or A3 quality. Changing a file's PPI metadata does not add pixels.
 
-A completed 2K Map and its chat-edited version were also checked: both original PNGs are **1792×2400 pixels**. That gives **15.2×20.3 cm at 300 PPI**, or **30.3×40.6 cm at 150 PPI**. See the [actual edit comparison](/guides/edit-map-art-with-ai-chat). These figures describe those two files; they do not establish the dimensions of every 2K ratio.
+:::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Example balance"
+:::
 
 ## Choose the correct download
 
-Free downloads are watermarked JPEGs. An active Plus/Pro subscription, a remaining pack balance or an existing entitlement for that specific version allows the clean original PNG. A version with permanent clean-download rights remains unlocked when pack credits run out; that does not unlock every future version or higher-resolution generation.
+Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 
 Use the downloaded original for a clean print when you have access. A screenshot or a public preview can have fewer pixels and a watermark. Check spelling, roads, landmarks and the full route before paying a printer; AI artwork can change background details even when the route overlay follows your uploaded track.
 

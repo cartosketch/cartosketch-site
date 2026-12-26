@@ -8,6 +8,7 @@ date: '2026-05-05'
 author: Jack Pan
 readingTime: 7 min de lectura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -50,7 +51,6 @@ Cada herramienta gana en ejes distintos: Cartosketch en geografía real y flujo 
 ## Geografía real
 - Trazado real de calles y costas conservado | yes | no
 - Importación de ruta GPS (GPX / FIT) | yes | no
-- Tarjeta de estadísticas de ruta (distancia, desnivel, tiempo) | yes | no
 ## Calidad de imagen y creatividad
 - Rango creativo abierto | limited | yes
 - Fotorrealismo y textura pictórica | limited | yes
@@ -70,11 +70,7 @@ Si la imagen tiene que ser de un lugar real —tu ciudad, tu ruta, un lugar de b
 
 ## Cómo lo hace Cartosketch
 
-1. Para un lugar: abre Nuevo mapa, busca la ubicación y encuádrala en Standard o Satellite.
-2. Para una ruta: abre Nueva ruta y suelta un archivo GPX o FIT (de Strava, Garmin o el archivo oficial del recorrido).
-3. Elige uno de los estilos comisariados: acuarela, cómic, tinta, ligne claire, blueprint y más.
-4. Genera. La geografía real queda fijada por la captura del lienzo; la IA reestiliza lo que ya está ahí.
-5. Descarga hasta 2K e imprime. El uso comercial está incluido en todos los planes de pago.
+Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista. En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa. Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 
 ## Preguntas frecuentes
 
@@ -89,5 +85,5 @@ No. Midjourney acepta prompts de texto y referencias de imagen; no entiende GPX 
 Depende de qué quieres en la pared. Un lugar real —tu barrio, tu carrera, una costa de luna de miel— es para lo que está Cartosketch. Una escena puramente imaginada es para lo que está Midjourney.
 
 ### ¿Cartosketch ejecuta de verdad su propio modelo?
-Cartosketch funciona con Gemini por debajo, pero el valor está en la canalización que lo rodea: captura de Mapbox, renderizado de GPX, una biblioteca de estilos comisariada, marca de agua y salida lista para imprimir a 2K. El acceso directo al modelo, por sí solo, no te da nada de eso.
+Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista. En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.
 :::

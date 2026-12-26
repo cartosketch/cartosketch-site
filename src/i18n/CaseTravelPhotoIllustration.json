@@ -72,28 +72,28 @@
     "zh": "Photo 编辑器里佛罗伦萨模型的两种取景 — 1:1"
   },
   "textFindTheBoatOnThe": {
-    "en": "Find the boat on the right. Both views show the same public miniature before generation.",
-    "ar": "Find the boat on the right. Both views show the same public miniature before generation.",
-    "de": "Find the boat on the right. Both views show the same public miniature before generation.",
-    "es": "Find the boat on the right. Both views show the same public miniature before generation.",
-    "fr": "Find the boat on the right. Both views show the same public miniature before generation.",
-    "it": "Find the boat on the right. Both views show the same public miniature before generation.",
-    "ja": "Find the boat on the right. Both views show the same public miniature before generation.",
-    "ko": "Find the boat on the right. Both views show the same public miniature before generation.",
-    "pt": "Find the boat on the right. Both views show the same public miniature before generation.",
-    "zh": "留意右边的小船。两张图都来自同一个公开微缩模型，展示生成前的取景。"
+    "en": "Compare the bridge and river at 3:2 and 1:1 using the same Florence miniature.",
+    "ar": "قارن الجسر والنهر في مجسم فلورنسا نفسه بنسبتي 3:2 و1:1.",
+    "de": "Vergleiche Brücke und Fluss desselben Florenz-Modells in 3:2 und 1:1.",
+    "es": "Compara el puente y el río de la misma maqueta de Florencia en 3:2 y 1:1.",
+    "fr": "Comparez le pont et la rivière de la même maquette de Florence en 3:2 et en 1:1.",
+    "it": "Confronta ponte e fiume dello stesso modello di Firenze in 3:2 e 1:1.",
+    "ja": "フィレンツェの同じ模型で橋と川の見え方を 3:2 と 1:1 で比較します。",
+    "ko": "피렌체 모형의 다리와 강을 3:2와 1:1로 비교하세요.",
+    "pt": "Compare a ponte e o rio da mesma maquete de Florença em 3:2 e 1:1.",
+    "zh": "用同一张佛罗伦萨模型图，对照 3:2 和 1:1 构图中的桥梁与河岸。"
   },
   "textOpenAPhotoYouHave": {
-    "en": "Open a photo you have permission to use. Move the crop until the subject and the small detail are both inside the light area. Check the edges before you confirm. In a square album, you might need to move the frame to one side.",
-    "ar": "Open a photo you have permission to use. Move the crop until the subject and the small detail are both inside the light area. Check the edges before you confirm. In a square album, you might need to move the frame to one side.",
-    "de": "Open a photo you have permission to use. Move the crop until the subject and the small detail are both inside the light area. Check the edges before you confirm. In a square album, you might need to move the frame to one side.",
-    "es": "Open a photo you have permission to use. Move the crop until the subject and the small detail are both inside the light area. Check the edges before you confirm. In a square album, you might need to move the frame to one side.",
-    "fr": "Open a photo you have permission to use. Move the crop until the subject and the small detail are both inside the light area. Check the edges before you confirm. In a square album, you might need to move the frame to one side.",
-    "it": "Open a photo you have permission to use. Move the crop until the subject and the small detail are both inside the light area. Check the edges before you confirm. In a square album, you might need to move the frame to one side.",
-    "ja": "Open a photo you have permission to use. Move the crop until the subject and the small detail are both inside the light area. Check the edges before you confirm. In a square album, you might need to move the frame to one side.",
-    "ko": "Open a photo you have permission to use. Move the crop until the subject and the small detail are both inside the light area. Check the edges before you confirm. In a square album, you might need to move the frame to one side.",
-    "pt": "Open a photo you have permission to use. Move the crop until the subject and the small detail are both inside the light area. Check the edges before you confirm. In a square album, you might need to move the frame to one side.",
-    "zh": "打开自己有权使用的照片，移动裁切框，让主体和那处小细节都留在亮区。确认前看一眼四周的暗区。如果相册用的是正方形版式，试着把取景框向一侧移动。"
+    "en": "Open Photo and choose Upload privately. Set Photo ratio, then drag or zoom to frame the subject. Compare original shows the source. Sharing the illustration keeps the original private.",
+    "ar": "افتح Photo واختر Upload privately. اضبط Photo ratio ثم اسحب أو كبّر لضبط الإطار. يعرض Compare original المصدر. تبقى الصورة الأصلية خاصة عند مشاركة الرسم.",
+    "de": "Öffne Photo und wähle Upload privately. Stelle Photo ratio ein und passe den Ausschnitt durch Ziehen oder Zoomen an. Compare original zeigt die Vorlage. Beim Teilen bleibt das Original privat.",
+    "es": "Abre Photo y pulsa Upload privately. Ajusta Photo ratio y arrastra o amplía para encuadrar. Compare original muestra la foto de origen. Al compartir la ilustración, la foto sigue siendo privada.",
+    "fr": "Ouvrez Photo et cliquez sur Upload privately. Réglez Photo ratio et ajustez le cadre par glissement ou zoom. Compare original affiche la source. La photo reste privée lors du partage de l’illustration.",
+    "it": "Apri Photo e scegli Upload privately. Imposta Photo ratio e trascina o ingrandisci per inquadrare. Compare original mostra la fonte. Quando condividi l’illustrazione la foto resta privata.",
+    "ja": "Photo を開いて Upload privately を押します。Photo ratio を選び、ドラッグやズームで調整します。Compare original で元画像を確認できます。イラストを共有しても元画像は非公開です。",
+    "ko": "Photo에서 Upload privately를 누르세요. Photo ratio를 정하고 드래그하거나 확대하세요. Compare original로 원본을 확인하세요. 그림을 공유해도 원본은 비공개입니다.",
+    "pt": "Abra Photo e use Upload privately. Defina Photo ratio e arraste ou amplie para enquadrar. Compare original mostra a foto de origem. Ao compartilhar a ilustração a foto continua privada.",
+    "zh": "打开 Photo，点击 Upload privately 私密上传。设置 Photo ratio，再拖动或缩放取景。用 Compare original 对比原图。分享插画时原图仍然私密。"
   },
   "textAfterGenerationCompareTheResult": {
     "en": "After generation, compare the result with your original. Fine details can change.",

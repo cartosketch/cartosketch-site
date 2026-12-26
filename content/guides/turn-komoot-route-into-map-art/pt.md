@@ -3,10 +3,10 @@ title: Transforme uma rota do Komoot em arte de mapa com IA
 description: Exporte um Tour ou rota planejada do Komoot como GPX, envie para a Cartosketch e crie um pôster imprimível a partir da linha exata de bike, trilha ou corrida.
 category: Guia de rota
 date: '2026-06-29'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 6 min de leitura
-ctaHref: "/dash/chats"
+ctaHref: "/dash/routes/new"
 ---
 
 :::lead
@@ -16,7 +16,7 @@ O Komoot é ótimo para planejar onde você vai pedalar, caminhar ou correr. A C
 :::summary title="Fluxo rápido"
 - Abra a rota ou Tour do Komoot na web.
 - Exporte como arquivo GPX.
-- Descreva a obra no [chat da Cartosketch](/dash/chats), envie o GPX e confira a proposta. Ajuste os detalhes no editor, confirme a geração e baixe.
+- [Route](/dash/routes/new) · GPX / FIT
 :::
 
 ## 1. Exporte o GPX pelo Komoot
@@ -31,10 +31,12 @@ Antes de enviar, confira se a rota tem loops duplicados, pontos de partida errad
 
 ## 3. Envie o GPX para a Cartosketch
 
-1. Abra o [chat da Cartosketch](/dash/chats), descreva seu pôster e anexe o arquivo GPX ou FIT. O traçado vem do arquivo; um nome de lugar ou prompt sozinho não fornece a rota.
-2. Confira a prévia, o estilo, a proporção, a resolução e o custo em créditos. Use “Edit all settings” para ajustar a proposta. Watercolor e Vintage Map combinam com lembranças; Comic e Blueprint dão um resultado mais marcante.
-3. Abra o editor de rotas vinculado para ajustar enquadramento, estilo do mapa, iluminação e rótulos e conferir as estatísticas importadas. Tempo e elevação dependem dos dados do arquivo. Depois, confirme a geração no chat ou gere pelo editor.
-4. Confira o resultado e baixe pelo editor. Você também pode pedir uma mudança visual no chat e confirmar o cartão de modificação antes de gerar uma nova versão.
+1. Importe um GPX ou FIT de até 25 MB em Route. Salve o projeto e confira o trajeto em Adjust map. A linha segue as coordenadas. Adicione as estatísticas da prova separadamente.
+2. Em Artwork, escolha estilo e resolução. Confira o custo em Generate. Rótulos e edifícios podem diferir do mapa.
+3. Escolha uma versão, descreva uma alteração em Edit selected version e confira o custo em Edit. Make current recupera uma versão anterior.
+
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::
 
 A Cartosketch desenha a rota a partir das coordenadas GPX ou FIT como uma camada separada e determinística sobre o mapa artístico gerado por IA. A IA não redesenha nem inventa a linha. Erros de GPS da fonte continuam relevantes; ruas, terreno e litoral do fundo artístico podem diferir da realidade. O resultado não é um mapa de navegação.
 

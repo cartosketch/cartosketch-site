@@ -3,7 +3,7 @@ title: How to Read a 3D City Diorama
 description: Drag four sliders to see which details come from a map and which ones the artist infers, from the skyline of Frankfurt to the spires of Milan Cathedral.
 category: Field Notes
 date: '2026-12-14'
-updated: '2026-12-18'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 3 min read
 ctaHref: "/dash/dioramas/new"
@@ -11,6 +11,8 @@ aiDisclosure: "These early Diorama studies show 3D models built from OpenStreetM
 ---
 
 Ready to make one? [Check a London square, create a model and download it](/guides/create-a-3d-city-diorama).
+
+These earlier renders illustrate how to read the model. New builds use a fixed 256 × 256 m view.
 
 :::lead
 Start on the lawn outside the Reichstag in Berlin. Drag the slider from one end to the other and follow a diagonal path across the grass. The junction stays put as the pale blocks at the end of the path become a building with a glass dome. Drag back again, this time watching just the dome.

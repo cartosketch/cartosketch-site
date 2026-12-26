@@ -6,6 +6,7 @@ date: '2026-07-02'
 author: Jack Pan
 readingTime: 4 min di lettura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Lo stile geometrico islamico trasforma una mappa in un motivo minuzioso e intrec
 
 :::summary title="Cosa ti serve"
 - Un luogo che ami — una città, un quartiere antico, una piazza o un vicinato.
-- Un account Cartosketch gratuito — un credito basta per la tua prima stampa.
-- Circa tre minuti.
+- I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 :::
 
 ## Breve storia del design geometrico islamico
@@ -26,18 +26,14 @@ In tutto il mondo islamico, l'arte decorativa sviluppò una straordinaria maestr
 
 Una pianta stradale è già una tassellatura — una superficie divisa in forme intrecciate —, che è il cuore dell'ornamento geometrico. Gli isolati diventano poligoni piastrellati, gli incroci sbocciano in stelle, e l'intero impianto si intreccia in un unico motivo continuo di colore brillante come una gemma e contorno fine. È un trattamento astratto e decorativo anziché letterale, perciò funziona per quasi ogni luogo dal ricco e irregolare tessuto stradale — quartieri antichi, centri storici, vicinati densi e grandi piazze si traducono tutti splendidamente in piastrelle.
 
-La geografia resta esatta. La trama delle strade, la forma di ogni isolato, le linee delle piazze — tutto conservato da dati reali di Mapbox, poi ridisegnato dall'IA come geometria intrecciata. Non stai generando un motivo generico; stai stilizzando il luogo reale che hai inquadrato.
-
 :::compare before="/examples/map/styles/islamic-geometric-isfahan-input.png" after="/examples/map/styles/islamic-geometric-isfahan-sketch.jpg" alt="Il centro storico di Isfahan in stile geometrico islamico" caption="Il centro storico di Isfahan — le sue piazze e strade ridisegnate come stelle intrecciate e piastrelle che tassellano lo spazio." beforeLabel="Mapbox"
 :::
 
 ## Come crearne una tua
 
-1. Apri Cartosketch → Nuova mappa, cerca il luogo o trascina la mappa per inquadrarlo.
-2. Scegli Standard o Satellite; imposta zoom, orientamento e inclinazione finché la composizione ti convince.
-3. Scegli lo stile Geometrico islamico.
-4. Genera — in pochi secondi ottieni un'opera finita con la geografia reale conservata.
-5. Scarica fino a 2K e stampa o incornicia. L'uso commerciale è incluso in ogni piano.
+1. Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista.
+2. Scegli lo stile Geometrico islamico.
+3. In Artwork scegli stile e risoluzione. Si parte dalla vista reale della mappa. Strade, edifici ed etichette possono cambiare.
 
 :::callout title="Scegli un ricco tessuto stradale"
 Lo stile geometrico islamico prospera sulla complessità. Un quartiere antico dalle vie tortuose, un centro storico o una griglia densa dà al motivo più forme da intrecciare. Inquadra piuttosto stretto perché gli isolati diventino piastrelle leggibili, e lascia che la trama irregolare delle strade guidi il disegno.
@@ -45,24 +41,22 @@ Lo stile geometrico islamico prospera sulla complessità. Un quartiere antico da
 
 ## Dimensioni di stampa e risoluzione
 
-| Piano | Risoluzione max | Proporzioni | Ideale per |
-| --- | --- | --- | --- |
-| Free | 1K | Tutte le dieci proporzioni standard | Post social, una stampa di prova veloce |
-| Paid | Fino a 2K | Qualsiasi (incl. verticale/orizzontale) | Arte da parete incorniciata, stampe di grande formato |
-Caption: Suggerimento: l'intreccio fine e le piastrelle traggono vantaggio dalla risoluzione. Per una stampa in cui ogni stella resti nitida, scegli un piano a pagamento e genera in 2K.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna.
+
+I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 
 ## Domande frequenti
 
 :::faq
 ### È IA?
-Sì. Cartosketch ri-stilizza geografia reale di Mapbox con un modello di IA — l'impianto è reale e conservato; il motivo geometrico, le stelle e le piastrelle sono generati.
+Sì. L’IA interpreta la mappa nello stile scelto. Confronta i dettagli con l’originale prima di stampare.
 
 ### È il luogo reale o un'illustrazione generica?
-Il luogo reale. È costruito dalla vista di mappa che inquadri, quindi strade, piazze e monumenti corrispondono alla realtà.
+Si parte dalla vista reale della mappa. Strade, edifici ed etichette possono cambiare.
 
 ### Posso stamparlo e venderlo?
-Stampa in qualsiasi dimensione fino alla risoluzione del tuo piano; l'uso commerciale è incluso in ogni piano. Solo non riutilizzare un nome o un logo ufficiale come marchio.
+Verifica condizioni e diritti di terzi prima di pubblicare o vendere il lavoro.
 
 ### Quanto costa?
-I nuovi account ricevono un credito gratuito. I piani a pagamento aggiungono risoluzione più alta (fino a 2K), download senza filigrana e più crediti.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna.
 :::

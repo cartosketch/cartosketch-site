@@ -5,10 +5,10 @@ description: From the Eiffel Tower to the Sydney Opera House — frame any landm
   real before-and-after examples.
 category: Map Guide
 date: '2026-06-09'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 5 min read
-ctaHref: "/dash/chats"
+ctaHref: "/dash/maps/new"
 ---
 
 :::lead
@@ -18,7 +18,7 @@ A postcard of the Eiffel Tower looks like everyone else's postcard. But the towe
 :::summary title="What you'll need"
 - A landmark in mind — a building, monument, square, or skyline you love.
 - A free Cartosketch account — 1 credit makes your first 1K artwork; free downloads are watermarked JPEGs.
-- Review the proposal before generation; completion time varies.
+- Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
 :::
 
 ## Why a landmark makes great wall art
@@ -44,10 +44,12 @@ Cartosketch uses the real Mapbox view you frame as the reference for AI artwork.
 
 ## How to make your own
 
-1. Open [Cartosketch chat](/dash/chats) and describe the landmark, city, and artwork you want. Review the matched place and clarify it if needed; no GPX upload is needed for a landmark map.
-2. Review the proposal and credit cost, and use “Edit all settings” to choose the style, ratio, and resolution.
-3. Open the linked map editor to frame the landmark precisely. Choose Standard or Satellite and adjust zoom, bearing, pitch, and labels before confirming generation in chat or generating from the editor.
-4. Review the finished image and download from the editor. For a visual change, describe it in chat, review the modification card and cost, then confirm to create a new version.
+1. In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.
+2. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
+3. Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.
+
+:::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Example balance"
+:::
 
 :::callout title="Pick a style that fits the place"
 Match the mood to the landmark: watercolor or oil for romantic and historic places, Ligne Claire for European monuments, comic or blueprint for dense modern skylines. Check the generated details against the reference before printing.
@@ -74,5 +76,5 @@ It starts from your chosen real landmark, but the generated details may differ. 
 Choose a print size that suits the actual pixels and target PPI. Commercial use is included on every plan; do not reuse an official name or logo as your own branding.
 
 ### How much does it cost?
-1K costs 1 credit and is available to free accounts. Active Plus/Pro subscribers or users with a positive pack credit balance can also choose 2K for 2 credits. Regular aspect ratios are available to everyone.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
 :::

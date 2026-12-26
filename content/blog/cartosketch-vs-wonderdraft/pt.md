@@ -10,6 +10,7 @@ date: '2026-04-16'
 author: Jack Pan
 readingTime: 9 min de leitura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -18,7 +19,7 @@ O Cartosketch é uma ferramenta web baseada em IA que estiliza a geografia real 
 
 :::summary title="Em resumo"
 - Wonderdraft = se destaca na construção profunda de mundos de fantasia: esculpindo cada linha costeira, montanha e elemento por $29.99 pago uma única vez.
-- Cartosketch = se destaca em transformar qualquer local real em arte de mapa estilizada em menos de 2 minutos, sem precisar desenhar.
+- Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada.
 - Complementares = use Wonderdraft para continentes inventados e Cartosketch para regiões reais ou inspiradas na realidade.
 - Decisão = se o mapa deve ser um local real reconhecível, escolha Cartosketch. Se for um mundo totalmente inventado do zero, escolha Wonderdraft.
 :::
@@ -31,7 +32,7 @@ Ele custa $29,99 em uma compra única, sem assinatura. O software roda em Window
 
 ## O que é o Cartosketch?
 
-O Cartosketch é uma ferramenta baseada no navegador que busca um bloco de satélite ou de mapa de ruas do Mapbox de qualquer local real e o envia a um modelo de imagem Gemini do Google para produzir uma renderização artística estilizada. Você escolhe um lugar, escolhe um estilo (esboço, aquarela, cyberpunk, vintage e mais), escreve opcionalmente um prompt personalizado e baixa um PNG em menos de dois minutos. A edição iterativa via Modificar e Inpainting permite refinar áreas específicas sem regenerar a imagem inteira.
+Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada. Em Artwork, escolha estilo e resolução. Confira o custo em Generate. Rótulos e edifícios podem diferir do mapa.
 
 Como a origem é sempre um bloco real do Mapbox, a precisão geográfica é preservada de forma automática. As ruas de Tóquio permanecem no lugar certo mesmo quando renderizadas em estilo nanquim.
 
@@ -68,7 +69,7 @@ O Cartosketch vence sempre que o mapa precisa retratar um lugar real, ou quando 
 - Você precisa do resultado em minutos, não em horas.
 - Você deseja comparar várias variantes de estilo do mesmo lugar (aquarela vs. vintage vs. cyberpunk) sem precisar redesenhar.
 - Você planeja usar o mapa em slides, mídias sociais ou uma impressão que um público do mundo real reconhecerá.
-- Você deseja iterar em uma área específica da imagem usando Inpainting sem alterar o restante.
+- Escolha uma versão, descreva uma alteração em Edit selected version e confira o custo em Edit. Make current recupera uma versão anterior.
 
 ## Usando ambos juntos
 
@@ -106,7 +107,7 @@ Não do zero. O Cartosketch sempre começa a partir de um bloco real do Mapbox. 
 Para dedicados criadores de mundos e mestres de RPG de mesa que planejam criar vários mapas fictícios detalhados, sim — o custo único e o uso ilimitado o tornam um excelente valor. Para quem precisa de um ou dois mapas rápidos de localização para uma apresentação ou campanha, o Pacote de Créditos do Cartosketch é mais barato e rápido.
 
 ### Qual ferramenta produz resultados de maior resolução?
-O Wonderdraft pode exportar em até 8192×8192 pixels, o que é maior do que o máximo de 2K (2048×2048) do Cartosketch. No entanto, o resultado em 2K do Cartosketch é suficiente para a maioria dos usos de impressão até o tamanho A3, e os detalhes gerados por IA são densos o suficiente para que raramente pareçam pixelados a distâncias normais de visualização.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega. Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 
 ### Posso usar ambas as ferramentas para uma campanha de RPG de mesa?
 Com certeza — este é um dos fluxos de trabalho híbridos mais comuns. Use o Wonderdraft to create the overworld continent and major region maps, then use Cartosketch to produce stylized maps of specific real-world cities where sessions are set. The two outputs complement each other visually and logistically.

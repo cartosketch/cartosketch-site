@@ -5,7 +5,7 @@ category: 对比评测
 date: '2026-05-29'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -31,7 +31,7 @@ updated: '2026-10-24'
 
 ## Cartosketch
 
-Cartosketch 从选定地图视图或上传的 GPX/FIT 路线开始。在创建对话中选择正确地点，核对风格、比例、分辨率与报价后确认。精细取景与叠加层设置在编辑器完成。路线坐标定义独立叠加层，在 AI 绘制底图后叠加；艺术底图细节仍可能变化。
+在 Map 搜索地点并保存项目。平移地图、调整视角并检查四边，生成范围就是整张可见地图。 在 Artwork 选择风格和分辨率，核对 Generate 按钮上的积分。图片细节可能与地图不同，尤其是标注和建筑。
 
 Cartosketch 免费生成支持 1K。Plus、Pro 或有 pack 余额可选 2K，1K/2K 分别消耗 1/2 credits。免费下载为带水印 JPEG，有权益的版本可下载无水印 PNG。按下载文件实际像素和打印服务的 PPI 要求计算尺寸，不能从档位直接推断海报尺寸。
 

@@ -6,6 +6,7 @@ date: '2026-07-01'
 author: Jack Pan
 readingTime: 4 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Le style topographique transforme un paysage dans la langue tranquille des courb
 
 :::summary title="Ce qu'il vous faut"
 - Un lieu au relief réel — une montagne, un canyon, un volcan ou une côte escarpée.
-- Un compte Cartosketch gratuit — un crédit suffit pour votre premier tirage.
-- Environ trois minutes.
+- Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 :::
 
 ## Une brève histoire de la cartographie topographique
@@ -26,18 +26,14 @@ La cartographie topographique est née du besoin pratique de porter la troisièm
 
 C'est le seul style qui parle d'altitude, il récompense donc les lieux au relief réel plutôt que les damiers urbains plats. Les crêtes et les vallées se résolvent en anneaux de courbes imbriqués ; les sommets deviennent des cibles serrées de lignes empilées ; un doux ombrage et des teintes étagées donnent à toute la scène de la profondeur et un sentiment de hauteur. Il est fait pour les montagnes, les canyons, les volcans, les vallées alpines et les côtes escarpées — partout où le terrain monte et descend de façon spectaculaire. Sur un terrain plat, les courbes ont peu à décrire, alors choisissez un sujet qui a de la forme.
 
-La géographie reste exacte. La forme de la crête, la profondeur de la vallée, la ligne de la côte — tout est préservé de l'altitude Mapbox réelle, puis dessiné par l'IA en courbes et relief. Vous ne générez pas un paysage inventé ; vous stylisez le terrain réel que vous avez cadré.
-
 :::compare before="/examples/map/styles/topographic-matterhorn-input.png" after="/examples/map/styles/topographic-matterhorn-sketch.jpg" alt="Le Cervin près de Zermatt en style topographique" caption="Le Cervin — le sommet pyramidal et ses vallées résolus en anneaux de courbes serrés et en relief doucement ombré." beforeLabel="Mapbox"
 :::
 
 ## Comment créer la vôtre
 
-1. Ouvrez Cartosketch → Nouvelle carte, cherchez le lieu ou faites glisser la carte pour la cadrer.
-2. Choisissez Standard ou Satellite ; réglez zoom, orientation et inclinaison jusqu'à ce que la composition vous plaise.
-3. Choisissez le style Topographique.
-4. Générez — en quelques secondes, vous obtenez une œuvre finie avec la géographie réelle préservée.
-5. Téléchargez jusqu'en 2K et imprimez ou encadrez. L'usage commercial est inclus dans tous les forfaits.
+1. Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.
+2. Choisissez le style Topographique.
+3. Dans Artwork, choisissez le style et la résolution. La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 :::callout title="Choisissez un terrain à hauteur réelle"
 Le style topographique a besoin de quelque chose à mesurer. Une montagne, un rebord de canyon, un volcan ou une côte abrupte donne aux courbes leur drame — plus le dénivelé est grand, plus les anneaux sont saisissants. Pour les villes plates, presque tout autre style vous servira mieux ; gardez celui-ci pour les paysages qui montent et descendent.
@@ -45,24 +41,22 @@ Le style topographique a besoin de quelque chose à mesurer. Une montagne, un re
 
 ## Tailles d'impression et résolution
 
-| Forfait | Résolution max. | Format | Idéal pour |
-| --- | --- | --- | --- |
-| Free | 1K | Les dix formats standard | Posts sociaux, un tirage d'essai rapide |
-| Paid | Jusqu'à 2K | Tout (portrait/paysage inclus) | Art mural encadré, tirages grand format |
-Caption: Astuce : les courbes fines gagnent à la résolution. Pour un tirage où chaque anneau reste net, choisissez un forfait payant et générez en 2K.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
+
+Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 ## Foire aux questions
 
 :::faq
 ### Est-ce de l'IA ?
-Oui. Cartosketch restyle une géographie Mapbox réelle avec un modèle d'IA — la disposition et le terrain sont réels et préservés ; les courbes, l'ombrage et les teintes sont générés.
+Oui. L’IA interprète la carte selon le style choisi. Comparez les détails à l’original avant impression.
 
 ### Est-ce le lieu réel ou une illustration générique ?
-Le lieu réel. Il est construit à partir de la vue cartographique que vous cadrez, donc crêtes, vallées et côtes correspondent à la réalité.
+La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 ### Puis-je l'imprimer et le vendre ?
-Imprimez à n'importe quelle taille jusqu'à la résolution de votre forfait ; l'usage commercial est inclus dans tous les forfaits. Ne réutilisez simplement pas un nom ou un logo officiel comme marque.
+Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.
 
 ### Combien ça coûte ?
-Les nouveaux comptes reçoivent un crédit gratuit. Les forfaits payants ajoutent une résolution plus élevée (jusqu'en 2K), des téléchargements sans filigrane et plus de crédits.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
 :::

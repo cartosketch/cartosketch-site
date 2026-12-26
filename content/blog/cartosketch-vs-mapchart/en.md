@@ -5,14 +5,14 @@ description: MapChart colors and labels political regions for data visualization
   Compare both tools to find the right custom map maker for your project.
 category: Comparison
 date: '2026-04-17'
-updated: '2026-09-17'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 8 min read
 ctaHref: "/dash/maps/new"
 ---
 
 :::lead
-Cartosketch is an AI-powered map styling tool that transforms real geographic data from Mapbox into artistic visual assets — watercolor paintings, ink wash illustrations, and cartoon sketches — in under 60 seconds. Cartosketch and MapChart both live in the "custom map maker" keyword space, but they produce completely different outputs for completely different jobs. MapChart lets you color-fill countries, states, and regions to build thematic and political maps — ideal for infographics and data visualization. Cartosketch takes any real location and transforms it into AI-generated hand-drawn art — watercolor, ink wash, or cartoon sketch. This guide breaks down exactly when to use each.
+Cartosketch and MapChart both live in the "custom map maker" keyword space, but they produce completely different outputs for completely different jobs. MapChart lets you color-fill countries, states, and regions to build thematic and political maps — ideal for infographics and data visualization. Cartosketch takes any real location and transforms it into AI-generated hand-drawn art — watercolor, ink wash, or cartoon sketch. This guide breaks down exactly when to use each.
 :::
 
 :::callout title="Official source and practical examples"
@@ -21,7 +21,6 @@ Explore the region templates and current export options on the official [MapChar
 
 :::compare before="/examples/map/styles/watercolor-lake-como-input.png" after="/examples/map/styles/watercolor-lake-como-sketch.jpg" alt="Lake Como Mapbox view and Cartosketch watercolor artwork" caption="Cartosketch example: the Lake Como map view becomes watercolor art. This illustrates location styling, rather than MapChart region coloring." beforeLabel="Mapbox"
 :::
-
 
 :::summary title="TL;DR"
 - MapChart is free and optimized for thematic/political maps: fill regions, add data labels, export as PNG/SVG.
@@ -38,7 +37,7 @@ It has been a staple of infographic creators, educators, and data journalists si
 
 ## What is Cartosketch?
 
-Cartosketch is an AI-powered web tool that fetches a Mapbox satellite or street-map tile of any real location and passes it through a Google Gemini image model to produce a stylized artistic rendering. You search for a location, frame the view, pick an art style (watercolor, ink wash, cartoon sketch, cyberpunk, vintage, and more), and download a PNG in under two minutes.
+In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
 
 Unlike MapChart's region-fill approach, Cartosketch works at street level: it captures the actual road network, coastline geometry, building footprints, and terrain of a specific place and transforms their visual appearance — without altering the underlying geography.
 
@@ -74,7 +73,7 @@ Cartosketch is the right tool whenever you need a specific location depicted bea
 - You're running a TTRPG campaign and want an atmospheric hand-drawn map of a real-world setting.
 - You're creating game assets, editorial illustrations, or social content that requires a place to look visually distinct.
 - You want multiple art styles for the same location — iterate between watercolor, ink wash, and cartoon versions.
-- You need to refine specific areas of a map using inpainting without regenerating the whole image.
+- Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.
 - The map is the aesthetic centerpiece, not a data container.
 
 :::callout title="The core distinction"
@@ -130,7 +129,7 @@ MapChart is better for teaching geographic facts, political divisions, and regio
 
 MapChart and Cartosketch share a keyword space but occupy completely different niches. MapChart is the fastest way to turn geographic data into a readable political or thematic map — it's free, requires no account, and produces clean vector-quality output in minutes. It's the right tool for data communication.
 
-Cartosketch is the fastest way to turn any real place on Earth into polished map art — it fetches actual Mapbox geometry, applies an AI art style, and returns a high-resolution PNG in under two minutes. It's the right tool for creative and visual work where the map is the aesthetic, not the container for data.
+Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 
 Use MapChart when you need to show what's where. Use Cartosketch when you need a place to look like art.
 

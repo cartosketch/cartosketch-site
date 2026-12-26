@@ -6,6 +6,7 @@ date: '2026-07-05'
 author: Jack Pan
 readingTime: 4 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Le style Bauhaus transforme une carte en une pièce de design moderniste. Les î
 
 :::summary title="Ce qu'il vous faut"
 - Un lieu que vous aimez — une ville, un quartier, une trame ou un front d'eau.
-- Un compte Cartosketch gratuit — un crédit suffit pour votre premier tirage.
-- Environ trois minutes.
+- Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 :::
 
 ## Une brève histoire du Bauhaus
@@ -26,18 +26,14 @@ Le Bauhaus était une école de design fondée par Walter Gropius à Weimar en 1
 
 Un plan de ville regorge de la matière première qu'aime le Bauhaus : lignes, trames et îlots qui n'attendent que d'être abstraits. Les rues deviennent des traits nets, les îlots se résolvent en rectangles, cercles et triangles, et tout l'agencement se compose comme une affiche en couleurs primaires aplaties. Une palette retenue et un ordre géométrique fort transforment une carte ordinaire en une pièce de design assurée. Cela fonctionne le mieux avec les villes en damier, les quartiers modernes et les fronts d'eau — partout où une structure forte et simple récompense la réduction à la pure forme.
 
-La géographie reste exacte. Le tracé des rues, la forme des îlots, la ligne de l'eau — tout est préservé des données Mapbox réelles, puis recomposé par l'IA en géométrie aplatie. Vous ne générez pas un motif abstrait à partir de rien ; vous stylisez le lieu réel que vous avez cadré.
-
 :::compare before="/examples/map/styles/bauhaus-dessau-input.png" after="/examples/map/styles/bauhaus-dessau-sketch.jpg" alt="Dessau en style Bauhaus" caption="Dessau — berceau du bâtiment du Bauhaus, ses rues et ses îlots composés en une géométrie nette aux couleurs primaires." beforeLabel="Mapbox"
 :::
 
 ## Comment créer la vôtre
 
-1. Ouvrez Cartosketch → Nouvelle carte, cherchez le lieu ou faites glisser la carte pour la cadrer.
-2. Choisissez Standard ou Satellite ; réglez zoom, orientation et inclinaison jusqu'à ce que la composition vous plaise.
-3. Choisissez le style Bauhaus.
-4. Générez — en quelques secondes, vous obtenez une œuvre finie avec la géographie réelle préservée.
-5. Téléchargez jusqu'en 2K et imprimez ou encadrez. L'usage commercial est inclus dans tous les forfaits.
+1. Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.
+2. Choisissez le style Bauhaus.
+3. Dans Artwork, choisissez le style et la résolution. La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 :::callout title="Choisissez une structure forte et simple"
 Le Bauhaus prospère sur une géométrie claire, alors une ville en damier, un quartier moderne ou un front d'eau aux formes audacieuses lui donne le plus à composer. Cadrez de sorte que quelques lignes fortes — une grande avenue, un fleuve, une voie ferrée — ancrent l'agencement, et laissez la palette primaire et les formes nettes faire le reste.
@@ -45,24 +41,22 @@ Le Bauhaus prospère sur une géométrie claire, alors une ville en damier, un q
 
 ## Tailles d'impression et résolution
 
-| Forfait | Résolution max. | Format | Idéal pour |
-| --- | --- | --- | --- |
-| Free | 1K | Les dix formats standard | Posts sociaux, un tirage d'essai rapide |
-| Paid | Jusqu'à 2K | Tout (portrait/paysage inclus) | Art mural encadré, tirages grand format |
-Caption: Astuce : la couleur aplatie et les bords nets sont superbes en grand format. Pour un tirage façon affiche, choisissez un forfait payant et générez en 2K — un format portrait épouse l'allure moderniste.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
+
+Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 ## Foire aux questions
 
 :::faq
 ### Est-ce de l'IA ?
-Oui. Cartosketch restyle une géographie Mapbox réelle avec un modèle d'IA — la disposition est réelle et préservée ; la géométrie, les couleurs primaires et la composition d'affiche sont générées.
+Oui. L’IA interprète la carte selon le style choisi. Comparez les détails à l’original avant impression.
 
 ### Est-ce le lieu réel ou une illustration générique ?
-Le lieu réel. Il est construit à partir de la vue cartographique que vous cadrez, donc rues, îlots et monuments correspondent à la réalité.
+La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 ### Puis-je l'imprimer et le vendre ?
-Imprimez à n'importe quelle taille jusqu'à la résolution de votre forfait ; l'usage commercial est inclus dans tous les forfaits. Ne réutilisez simplement pas un nom ou un logo officiel comme marque.
+Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.
 
 ### Combien ça coûte ?
-Les nouveaux comptes reçoivent un crédit gratuit. Les forfaits payants ajoutent une résolution plus élevée (jusqu'en 2K), des téléchargements sans filigrane et plus de crédits.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
 :::

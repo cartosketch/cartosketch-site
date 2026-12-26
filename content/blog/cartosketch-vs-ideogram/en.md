@@ -8,6 +8,7 @@ date: '2026-05-21'
 author: Jack Pan
 readingTime: 6 min read
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -55,10 +56,8 @@ Use Ideogram when the composition lives or dies on typography. Use Cartosketch w
 
 ## How Cartosketch handles text-heavy designs
 
-1. The map or route is rendered first, so labels and route stats sit on top of real geometry.
-2. Styles are tuned for readable posters, not free-form experimental art.
-3. The output is sized for print, so you can finish it in a design app after download.
-4. Commercial use is included on every paid plan.
+1. In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.
+2. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
 
 ## Frequently asked questions
 
@@ -73,5 +72,5 @@ No. It is a prompt-first image tool, not a route parser.
 Only when the poster is mostly about text and layout. For a real place or a real route, Cartosketch is the better fit because the geometry is grounded first.
 
 ### Can I use Cartosketch output in commercial work?
-Yes. Commercial use is included on every paid plan.
+See the terms and any applicable third-party rights before publishing or selling your work.
 :::

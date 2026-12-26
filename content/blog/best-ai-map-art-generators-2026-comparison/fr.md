@@ -6,7 +6,7 @@ category: Comparatif
 date: '2026-05-29'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -32,7 +32,7 @@ Vérifiez lieu, parcours, pixels et conditions d’utilisation. Une référence 
 
 ## Cartosketch
 
-Cartosketch utilise une vue cartographique ou un GPX/FIT. Dans le chat, vérifiez lieu, style, format, résolution et prix. Ajustez cadrage et calques dans l’éditeur. Les coordonnées définissent un tracé ajouté séparément après le traitement IA ; le fond artistique peut varier.
+Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
 
 La génération gratuite est en 1K. Plus, Pro ou un solde de pack permettent 2K. Les niveaux coûtent 1/2 crédits. Téléchargements gratuits : JPEG avec filigrane ; versions éligibles : PNG sans filigrane. Calculez le format imprimé avec les pixels réels et le PPI visé.
 

@@ -60,16 +60,16 @@
     "zh": "从八个角度看城市街区"
   },
   "textTurnTheModelToSee": {
-    "en": "Turn the model to see what’s behind the first row of buildings. Open the same area to check the map for free.",
-    "ar": "غيّر زاوية الرؤية لتكتشف الشوارع خلف المباني. يمكنك التحقق من بيانات المنطقة نفسها مجانًا.",
-    "de": "Wechsle die Ansicht und entdecke die Straßen hinter den Häusern. Prüfe die Kartendaten für denselben Ausschnitt kostenlos.",
-    "es": "Cambia el ángulo para ver las calles detrás de los edificios. Comprueba gratis los datos de la misma zona.",
-    "fr": "Changez d’angle pour voir les rues derrière les façades. Vérifiez gratuitement les données de la même zone.",
-    "it": "Cambia angolazione per vedere le strade dietro gli edifici. Verifica gratis i dati della stessa zona.",
-    "ja": "角度を変えて建物の裏の通りを探してみましょう。同じ範囲の地図データを無料で確認できます。",
-    "ko": "시점을 바꿔 건물 뒤의 거리를 찾아보세요. 같은 구역의 지도 데이터를 무료로 확인할 수 있습니다.",
-    "pt": "Mude o ângulo para ver as ruas atrás dos edifícios. Confira os dados da mesma área gratuitamente.",
-    "zh": "切换视角，看看前排建筑背后的街道。也可以用同一选区免费预检地图数据。"
+    "en": "Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.",
+    "ar": "حرّك الخريطة. يتحول المشهد المرئي كاملًا بحجم 256 × 256 م إلى مجسم. Get quote مجاني. أكّد تكلفة 5 أرصدة لبدء البناء ويُخصم المبلغ عند التسليم.",
+    "de": "Verschiebe die Karte. Die gesamte sichtbare Fläche von 256 × 256 m wird zum Modell. Get quote ist kostenlos. Bestätige 5 Credits für den Bau. Die Abbuchung erfolgt bei Lieferung.",
+    "es": "Desplaza el mapa. Toda la vista de 256 × 256 m se convierte en el modelo. Get quote es gratis. Confirma 5 créditos para iniciar la creación. Se cobran al entregar el modelo.",
+    "fr": "Déplacez la carte. Toute la vue de 256 × 256 m devient le modèle. Get quote est gratuit. Confirmez les 5 crédits pour lancer la création. Ils sont débités à la livraison.",
+    "it": "Sposta la mappa. L’intera vista di 256 × 256 m diventa il modello. Get quote è gratuito. Conferma 5 crediti per iniziare. L’addebito avviene alla consegna.",
+    "ja": "地図を動かして構図を決めます。表示中の 256 × 256 m 全体が模型になります。Get quote は無料です。5 クレジットの見積もりを承認すると作成が始まり、納品時に課金されます。",
+    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 256 × 256 m 전체가 모델이 됩니다. Get quote는 무료입니다. 5크레딧 견적을 확인하면 제작을 시작하고 전달 시 차감합니다.",
+    "pt": "Mova o mapa. Toda a vista de 256 × 256 m vira o modelo. Get quote é gratuito. Confirme 5 créditos para iniciar. A cobrança ocorre na entrega.",
+    "zh": "平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。"
   },
   "dataguidessearchtextDiorama3DLondonNottingHill": {
     "en": "Diorama 3D london Notting Hill, London Follow the terraces around the bend. 256",
@@ -180,40 +180,40 @@
     "zh": "256 × 256 米 · 5 积分"
   },
   "arialabelUseThisAreaNottingHill": {
-    "en": "Use this area · Notting Hill, London",
-    "ar": "استخدم هذه المنطقة · نوتينغ هيل، لندن",
-    "de": "Ausschnitt nutzen · Notting Hill, London",
-    "es": "Usar esta zona · Notting Hill, Londres",
-    "fr": "Utiliser cette zone · Notting Hill, Londres",
-    "it": "Usa questa zona · Notting Hill, Londra",
-    "ja": "この範囲を使う · ロンドン・ノッティングヒル",
-    "ko": "이 구역 사용 · 런던 노팅힐",
-    "pt": "Usar esta área · Notting Hill, Londres",
-    "zh": "使用此选区 · 伦敦 · 诺丁山"
+    "en": "Open this location · Notting Hill, London",
+    "ar": "افتح الموقع · نوتينغ هيل، لندن",
+    "de": "Ort öffnen · Notting Hill, London",
+    "es": "Abrir ubicación · Notting Hill, Londres",
+    "fr": "Ouvrir ce lieu · Notting Hill, Londres",
+    "it": "Apri il luogo · Notting Hill, Londra",
+    "ja": "この場所を開く · ロンドン・ノッティングヒル",
+    "ko": "이 위치 열기 · 런던 노팅힐",
+    "pt": "Abrir local · Notting Hill, Londres",
+    "zh": "打开此地点 · 诺丁山"
   },
   "textUseThisArea": {
-    "en": "Use this area →",
-    "ar": "استخدم هذه المنطقة →",
-    "de": "Ausschnitt nutzen →",
-    "es": "Usar esta zona →",
-    "fr": "Utiliser cette zone →",
-    "it": "Usa questa zona →",
-    "ja": "この範囲を使う →",
-    "ko": "이 구역 사용 →",
-    "pt": "Usar esta área →",
-    "zh": "使用此选区 →"
+    "en": "Open this location",
+    "ar": "افتح الموقع",
+    "de": "Ort öffnen",
+    "es": "Abrir ubicación",
+    "fr": "Ouvrir ce lieu",
+    "it": "Apri il luogo",
+    "ja": "この場所を開く",
+    "ko": "이 위치 열기",
+    "pt": "Abrir local",
+    "zh": "打开此地点"
   },
   "dataguidessearchtextDiorama3DChicagoTheLoop": {
-    "en": "Diorama 3D chicago The Loop, Chicago Find the street hidden behind the towers. 512",
-    "ar": "Diorama 3D chicago ذا لوب، شيكاغو ابحث عن الشارع خلف الأبراج. 512",
-    "de": "Diorama 3D chicago The Loop, Chicago Finde die Straße hinter den Hochhäusern. 512",
-    "es": "Diorama 3D chicago The Loop, Chicago Encuentra la calle oculta por las torres. 512",
-    "fr": "Diorama 3D chicago The Loop, Chicago Repérez la rue cachée derrière les tours. 512",
-    "it": "Diorama 3D chicago The Loop, Chicago Trova la strada nascosta dalle torri. 512",
-    "ja": "Diorama 3D chicago シカゴ・ループ 高層ビルに隠れた通りを探してみましょう。 512",
-    "ko": "Diorama 3D chicago 시카고 루프 빌딩 뒤에 가려진 거리를 찾아보세요. 512",
-    "pt": "Diorama 3D chicago The Loop, Chicago Encontre a rua escondida pelas torres. 512",
-    "zh": "Diorama 3D chicago 芝加哥 · 卢普区 转个方向，看看高楼挡住了哪条街。 512"
+    "en": "Diorama 3D chicago The Loop, Chicago Find the street hidden behind the towers. 256",
+    "ar": "Diorama 3D chicago ذا لوب، شيكاغو ابحث عن الشارع خلف الأبراج. 256",
+    "de": "Diorama 3D chicago The Loop, Chicago Finde die Straße hinter den Hochhäusern. 256",
+    "es": "Diorama 3D chicago The Loop, Chicago Encuentra la calle oculta por las torres. 256",
+    "fr": "Diorama 3D chicago The Loop, Chicago Repérez la rue cachée derrière les tours. 256",
+    "it": "Diorama 3D chicago The Loop, Chicago Trova la strada nascosta dalle torri. 256",
+    "ja": "Diorama 3D chicago シカゴ・ループ 高層ビルに隠れた通りを探してみましょう。 256",
+    "ko": "Diorama 3D chicago 시카고 루프 빌딩 뒤에 가려진 거리를 찾아보세요. 256",
+    "pt": "Diorama 3D chicago The Loop, Chicago Encontre a rua escondida pelas torres. 256",
+    "zh": "Diorama 3D chicago 芝加哥 · 卢普区 转个方向，看看高楼挡住了哪条街。 256"
   },
   "dataaltTheLoopChicago": {
     "en": "The Loop, Chicago",
@@ -287,41 +287,29 @@
     "pt": "Próxima vista · The Loop, Chicago",
     "zh": "下一个视角 · 芝加哥 · 卢普区"
   },
-  "text512512M8Credits": {
-    "en": "512 × 512 m · 8 credits",
-    "ar": "512 × 512 م · 8 نقاط",
-    "de": "512 × 512 m · 8 Credits",
-    "es": "512 × 512 m · 8 créditos",
-    "fr": "512 × 512 m · 8 crédits",
-    "it": "512 × 512 m · 8 crediti",
-    "ja": "512 × 512 m · 8 クレジット",
-    "ko": "512 × 512m · 8크레딧",
-    "pt": "512 × 512 m · 8 créditos",
-    "zh": "512 × 512 米 · 8 积分"
-  },
   "arialabelUseThisAreaTheLoop": {
-    "en": "Use this area · The Loop, Chicago",
-    "ar": "استخدم هذه المنطقة · ذا لوب، شيكاغو",
-    "de": "Ausschnitt nutzen · The Loop, Chicago",
-    "es": "Usar esta zona · The Loop, Chicago",
-    "fr": "Utiliser cette zone · The Loop, Chicago",
-    "it": "Usa questa zona · The Loop, Chicago",
-    "ja": "この範囲を使う · シカゴ・ループ",
-    "ko": "이 구역 사용 · 시카고 루프",
-    "pt": "Usar esta área · The Loop, Chicago",
-    "zh": "使用此选区 · 芝加哥 · 卢普区"
+    "en": "Open this location · The Loop, Chicago",
+    "ar": "افتح الموقع · ذا لوب، شيكاغو",
+    "de": "Ort öffnen · The Loop, Chicago",
+    "es": "Abrir ubicación · The Loop, Chicago",
+    "fr": "Ouvrir ce lieu · The Loop, Chicago",
+    "it": "Apri il luogo · The Loop, Chicago",
+    "ja": "この場所を開く · シカゴ・ループ",
+    "ko": "이 위치 열기 · 시카고 루프",
+    "pt": "Abrir local · The Loop, Chicago",
+    "zh": "打开此地点 · 卢普区"
   },
   "dataguidessearchtextDiorama3DFlorencePonteVecchio": {
-    "en": "Diorama 3D florence Ponte Vecchio, Florence Trace the shops across the river. 512",
-    "ar": "Diorama 3D florence بونتي فيكيو، فلورنسا تتبّع المتاجر من ضفة إلى أخرى. 512",
-    "de": "Diorama 3D florence Ponte Vecchio, Florenz Folge den Läden über den Fluss. 512",
-    "es": "Diorama 3D florence Ponte Vecchio, Florencia Sigue las tiendas de una orilla a otra. 512",
-    "fr": "Diorama 3D florence Ponte Vecchio, Florence Suivez les boutiques d’une rive à l’autre. 512",
-    "it": "Diorama 3D florence Ponte Vecchio, Firenze Segui le botteghe da una riva all’altra. 512",
-    "ja": "Diorama 3D florence フィレンツェ・ヴェッキオ橋 対岸まで続く橋の上の店をたどってみましょう。 512",
-    "ko": "Diorama 3D florence 피렌체 베키오 다리 강 건너편까지 늘어선 상점을 따라가 보세요. 512",
-    "pt": "Diorama 3D florence Ponte Vecchio, Florença Siga as lojas de uma margem à outra. 512",
-    "zh": "Diorama 3D florence 佛罗伦萨 · 老桥 顺着桥上的商铺，从河岸走到对岸。 512"
+    "en": "Diorama 3D florence Ponte Vecchio, Florence Trace the shops across the river. 256",
+    "ar": "Diorama 3D florence بونتي فيكيو، فلورنسا تتبّع المتاجر من ضفة إلى أخرى. 256",
+    "de": "Diorama 3D florence Ponte Vecchio, Florenz Folge den Läden über den Fluss. 256",
+    "es": "Diorama 3D florence Ponte Vecchio, Florencia Sigue las tiendas de una orilla a otra. 256",
+    "fr": "Diorama 3D florence Ponte Vecchio, Florence Suivez les boutiques d’une rive à l’autre. 256",
+    "it": "Diorama 3D florence Ponte Vecchio, Firenze Segui le botteghe da una riva all’altra. 256",
+    "ja": "Diorama 3D florence フィレンツェ・ヴェッキオ橋 対岸まで続く橋の上の店をたどってみましょう。 256",
+    "ko": "Diorama 3D florence 피렌체 베키오 다리 강 건너편까지 늘어선 상점을 따라가 보세요. 256",
+    "pt": "Diorama 3D florence Ponte Vecchio, Florença Siga as lojas de uma margem à outra. 256",
+    "zh": "Diorama 3D florence 佛罗伦萨 · 老桥 顺着桥上的商铺，从河岸走到对岸。 256"
   },
   "dataaltPonteVecchioFlorence": {
     "en": "Ponte Vecchio, Florence",
@@ -396,16 +384,16 @@
     "zh": "下一个视角 · 佛罗伦萨 · 老桥"
   },
   "arialabelUseThisAreaPonteVecchio": {
-    "en": "Use this area · Ponte Vecchio, Florence",
-    "ar": "استخدم هذه المنطقة · بونتي فيكيو، فلورنسا",
-    "de": "Ausschnitt nutzen · Ponte Vecchio, Florenz",
-    "es": "Usar esta zona · Ponte Vecchio, Florencia",
-    "fr": "Utiliser cette zone · Ponte Vecchio, Florence",
-    "it": "Usa questa zona · Ponte Vecchio, Firenze",
-    "ja": "この範囲を使う · フィレンツェ・ヴェッキオ橋",
-    "ko": "이 구역 사용 · 피렌체 베키오 다리",
-    "pt": "Usar esta área · Ponte Vecchio, Florença",
-    "zh": "使用此选区 · 佛罗伦萨 · 老桥"
+    "en": "Open this location · Ponte Vecchio, Florence",
+    "ar": "افتح الموقع · بونتي فيكيو، فلورنسا",
+    "de": "Ort öffnen · Ponte Vecchio, Florenz",
+    "es": "Abrir ubicación · Ponte Vecchio, Florencia",
+    "fr": "Ouvrir ce lieu · Ponte Vecchio, Florence",
+    "it": "Apri il luogo · Ponte Vecchio, Firenze",
+    "ja": "この場所を開く · フィレンツェ・ヴェッキオ橋",
+    "ko": "이 위치 열기 · 피렌체 베키오 다리",
+    "pt": "Abrir local · Ponte Vecchio, Florença",
+    "zh": "打开此地点 · 老桥"
   },
   "textCreateYourFirstDiorama": {
     "en": "Create your first Diorama",
@@ -1474,5 +1462,17 @@
     "ko": "블록 스타일의 2D 지도 아트",
     "pt": "Arte de mapa 2D em blocos",
     "zh": "方块像素风的二维地图画"
+  },
+  "textEarlierSample": {
+    "en": "Earlier sample · New builds cover 256 × 256 m.",
+    "ar": "مثال سابق · مساحة النماذج الجديدة 256 × 256 م.",
+    "de": "Früheres Beispiel · Neue Modelle umfassen 256 × 256 m.",
+    "es": "Ejemplo anterior · Los modelos nuevos cubren 256 × 256 m.",
+    "fr": "Ancien exemple · Les nouveaux modèles couvrent 256 × 256 m.",
+    "it": "Esempio precedente · I nuovi modelli coprono 256 × 256 m.",
+    "ja": "以前の作例 · 新規作成は 256 × 256 m です。",
+    "ko": "이전 예시 · 새 모델은 256 × 256 m입니다.",
+    "pt": "Exemplo anterior · Novos modelos cobrem 256 × 256 m.",
+    "zh": "早期样例 · 新建模型范围为 256 × 256 米。"
   }
 }

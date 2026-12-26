@@ -579,13 +579,13 @@
     "zh": "打开 /dash/chats，在消息中附上 GPX 或 FIT 文件，并描述想制作的海报。"
   },
   "textPickAStyleThatFits": {
-    "en": "Pick a style that fits the stage — a sprint, a mountain summit, a time trial, the city finale. Review the proposed style, aspect ratio, resolution, and credit cost, then confirm generation. Processing time varies.",
-    "ar": "اختر نمطًا يناسب المرحلة — تسارع، قمة جبلية، تجربة زمنية، أو ختام المدينة. راجع النمط ونسبة الأبعاد والدقة وتكلفة الأرصدة المقترحة ثم أكّد التوليد. يختلف وقت المعالجة حسب الظروف.",
-    "fr": "Choisissez un style adapté à l'étape — un sprint, un sommet de montagne, un contre-la-montre, le final en ville. Vérifiez le style, le format, la résolution et le coût en crédits proposés, puis confirmez la génération. Le temps de traitement varie.",
-    "ja": "ステージに合うスタイルを選びます（スプリント、山頂、タイムトライアル、市街地フィニッシュなど）。 提案されたスタイル、縦横比、解像度、必要クレジットを確認してから生成を確定します。処理時間は状況によって異なります。",
-    "ko": "스테이지에 어울리는 스타일을 선택하세요 (스프린트, 산 정상, 타임트라이얼, 도심 피날레 등). 제안된 스타일, 화면 비율, 해상도와 크레딧 비용을 검토한 후 생성을 확인하세요. 처리 시간은 상황에 따라 달라집니다.",
-    "pt": "Escolha um estilo que combine com a etapa (por exemplo, um sprint, um topo de montanha, um contrarrelógio, o final na cidade). Revise o estilo, a proporção, a resolução e o custo em créditos propostos, depois confirme a geração. O tempo de processamento varia.",
-    "zh": "选择契合赛段的风格——冲刺、高山之巅、计时赛、城市收官。 检查推荐风格、画幅比例、分辨率和积分报价，再确认生成。处理时间会有变化。"
+    "en": "Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.",
+    "ar": "اختر النمط والدقة في Artwork وراجع التكلفة على Generate. قد تختلف الأسماء والمباني عن الخريطة.",
+    "fr": "Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.",
+    "ja": "Artwork でスタイルと解像度を選び、Generate の料金を確認します。地名や建物は元の地図と異なる場合があります。",
+    "ko": "Artwork에서 스타일과 해상도를 선택하고 Generate의 비용을 확인하세요. 지명과 건물은 원본 지도와 다를 수 있습니다.",
+    "pt": "Em Artwork, escolha estilo e resolução. Confira o custo em Generate. Rótulos e edifícios podem diferir do mapa.",
+    "zh": "在 Artwork 选择风格和分辨率，核对 Generate 按钮上的积分。图片细节可能与地图不同，尤其是标注和建筑。"
   },
   "textOpenTheLinkedRouteEditor": {
     "en": "Open the linked Route editor for fine adjustments to framing and route presentation; regenerate after changes when needed.",
@@ -705,13 +705,13 @@
     "zh": "我可以售卖路线海报的印刷品吗？"
   },
   "textYesAnyPaidPlanCredit": {
-    "en": "Yes. Any paid plan (Credit Pack, Plus, Pro) includes full commercial rights for finisher prints, club merch, and print-on-demand products. Note that race names and logos are trademarks of their organizers — sell the route art, not the branding.",
-    "ar": "نعم. أي خطة مدفوعة (حزمة الأرصدة، Plus، Pro) تشمل حقوقًا تجارية كاملة لمطبوعات المنهين وبضائع النادي ومنتجات الطباعة عند الطلب. لاحظ أن أسماء السباقات وشعاراتها علامات تجارية لمنظميها — بِع فن المسار، لا العلامة.",
-    "fr": "Oui. N'importe quelle formule payante (Credit Pack, Plus, Pro) inclut les droits commerciaux complets pour les impressions de finisher, les produits dérivés de club et les produits d'impression à la demande. Notez que les noms et logos des courses sont des marques déposées de leurs organisateurs — vendez l'illustration de l'itinéraire, pas la marque.",
-    "ja": "はい。いずれの有料プラン（クレジットパック、Plus、Pro）でも、完走記念プリント、クラブグッズ、およびオンデマンド印刷製品の完全な商用利用権が含まれています。ただし、レース名やロゴは主催者の商標であるため、ブランド名ではなく、ルートのアート作品として販売するようご注意ください。",
-    "ko": "네. 모든 유료 요금제(크레딧 팩, Plus, Pro)에는 완주 기념 프린트, 클럽 굿즈 및 주문형 인쇄 상품에 대한 상업적 이용 권한이 제공됩니다. 단, 대회 명칭과 로고는 주최측의 상표이므로 브랜딩이 아닌 경로 아트 자체를 판매해야 한다는 점에 유의해 주세요.",
-    "pt": "Sim. Qualquer plano pago (Credit Pack, Plus, Pro) inclui direitos comerciais completos para impressões de finisher, merch de clube e produtos sob demanda. Observe que nomes e logotipos de provas são marcas registradas de seus organizadores — venda a arte da rota, não a marca.",
-    "zh": "可以。任何付费套餐（Credit Pack、Plus、Pro）均包含完整的商业使用权，支持印制完赛纪念品、车队周边和按需印刷商品。请注意，各大赛事名称和 Logo 归主办方所有，建议销售“运动路线艺术画”，而非包含未授权品牌商标的产品。"
+    "en": "See the terms and any applicable third-party rights before publishing or selling your work.",
+    "ar": "تحقق من الشروط وحقوق الأطراف الأخرى قبل النشر أو البيع.",
+    "fr": "Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.",
+    "ja": "公開や販売の前に利用規約と第三者の権利を確認してください。",
+    "ko": "게시나 판매 전에 약관과 제3자의 권리를 확인하세요.",
+    "pt": "Confira os termos e direitos de terceiros antes de publicar ou vender sua obra.",
+    "zh": "发布或销售作品前，请查阅服务条款，并核对适用的第三方权利。"
   },
   "textWhatSizeShouldIGenerate": {
     "en": "What size should I generate for a poster?",

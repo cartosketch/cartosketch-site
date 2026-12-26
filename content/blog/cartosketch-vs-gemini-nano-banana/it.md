@@ -5,7 +5,7 @@ description: Cartosketch riunisce ricerca dei luoghi, inquadratura della mappa e
   strumenti propri.
 category: Confronto
 date: '2026-05-12'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 3 min di lettura
 ctaHref: "/dash/chats"
@@ -23,7 +23,7 @@ Descrivi un luogo o allega un GPX/FIT nella chat. Controlla luogo, inquadratura,
 
 Per Route, il modello crea una base artistica pulita. Il software sovrappone poi in modo deterministico la traccia proiettata, la direzione e gli estremi. L’IA non ridisegna il percorso. La geometria fornita viene preservata nella composizione, senza rendere lo sfondo topograficamente esatto o correggere le misure GPS originali.
 
-Puoi chiedere modifiche visive a Map/Route nella stessa chat, esaminare la proposta e confermare una nuova generazione. Le modifiche Route usano la base pulita e riapplicano la traccia. Le vecchie versioni prive di questa base richiedono prima una nuova generazione.
+Scegli una versione, descrivi una modifica in Edit selected version e controlla il costo su Edit. Make current ripristina una versione precedente.
 
 ## Modelli, risoluzioni e crediti
 

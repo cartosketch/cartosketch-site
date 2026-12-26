@@ -7,6 +7,7 @@ date: '2026-06-11'
 author: Jack Pan
 readingTime: 5 min de leitura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -15,8 +16,7 @@ A pintura em nanquim é a forma mais serena de colocar um lugar na parede. Em ve
 
 :::summary title="O que você vai precisar"
 - Um lugar que você ama — um rio, uma cordilheira, um litoral ou um centro histórico.
-- Uma conta gratuita no Cartosketch — um crédito faz sua primeira impressão.
-- Cerca de três minutos.
+- Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 :::
 
 ## Uma breve história do nanquim
@@ -27,18 +27,14 @@ A pintura em tinta — shui-mo em chinês — surgiu nas dinastias Tang e Song. 
 
 Um mapa é denso de informação; o nanquim é a arte de retirar. É justamente essa tensão que funciona. As cristas viram poucos traços afilados, os rios pálidas fitas de papel não pintado, e a névoa engole a confusão das bordas até restarem só as formas essenciais. Uma paleta monocromática — do preto carvão ao cinza prata — fica calma e atemporal na parede. Combina sobretudo com relevos dramáticos: picos cársticos, vales de rios, litorais enevoados e cidades antigas com montanhas ao fundo.
 
-A geografia continua exata. A curva do rio, a linha das cristas, o traçado das ruas — tudo preservado de dados reais do Mapbox e então repintado pela IA em tinta e névoa. Você não gera uma paisagem fictícia; estiliza o lugar real que escolheu.
-
 :::compare before="/examples/map/styles/ink-wash-guilin-input.png" after="/examples/map/styles/ink-wash-guilin-sketch.jpg" alt="Guilin e o rio Li, China, em estilo nanquim" caption="Guilin e o rio Li, China — os picos cársticos e o rio sinuoso dissolvidos em suaves aguadas cinza e papel aberto." beforeLabel="Mapbox"
 :::
 
 ## Como criar o seu
 
-1. Abra o Cartosketch → Novo mapa, busque o lugar ou arraste o mapa para enquadrar.
-2. Escolha Standard ou Satellite; ajuste zoom, orientação e inclinação até a composição ficar boa.
-3. Escolha o estilo Ink Wash.
-4. Gere — em segundos você tem uma obra pronta com a geografia real preservada.
-5. Baixe em até 2K para imprimir ou emoldurar. O uso comercial está incluído em todos os planos.
+1. Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada.
+2. Escolha o estilo Ink Wash.
+3. Em Artwork, escolha estilo e resolução. A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 :::callout title="Escolha montanhas, água e espaço para respirar"
 O nanquim brilha onde há relevo a sugerir e espaço a deixar vazio — vales, cordilheiras, margens de lago e litorais enevoados ficam lindos. Adicione um pouco de inclinação para cristas e picos captarem a luz, e não dê zoom demais: as áreas abertas, não pintadas, fazem metade do trabalho.
@@ -46,24 +42,22 @@ O nanquim brilha onde há relevo a sugerir e espaço a deixar vazio — vales, c
 
 ## Tamanhos de impressão e resolução
 
-| Plano | Resolução máx. | Proporção | Ideal para |
-| --- | --- | --- | --- |
-| Grátis | 1K | As dez proporções padrão | Redes sociais, teste rápido |
-| Pago | Até 2K | Qualquer (retrato/paisagem) | Arte de parede emoldurada, grande formato |
-Caption: Dica: o nanquim adora um rolo vertical. Para uma peça emoldurada, escolha um plano pago e uma proporção retrato antes de gerar.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
+
+Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 
 ## Perguntas frequentes
 
 :::faq
 ### Isto é IA?
-Sim. O Cartosketch reestiliza geografia real do Mapbox com um modelo de IA — o traçado é real e preservado; o visual em nanquim é gerado.
+Sim. A IA interpreta o mapa no estilo escolhido. Compare os detalhes com o original antes de imprimir.
 
 ### É o lugar real ou uma ilustração genérica?
-O lugar real. É construído a partir da vista de mapa que você enquadra, então rios, cristas e pontos de referência correspondem à realidade.
+A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 ### Posso imprimir e vender?
-Imprima em qualquer tamanho até a resolução do seu plano; o uso comercial está incluído em todos os planos. Só não reutilize um nome ou logo oficial como marca.
+Confira os termos e direitos de terceiros antes de publicar ou vender sua obra.
 
 ### Quanto custa?
-Contas novas ganham um crédito grátis. Planos pagos adicionam resolução maior (até 2K), downloads sem marca d'água e mais créditos.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
 :::

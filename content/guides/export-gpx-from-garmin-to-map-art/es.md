@@ -3,10 +3,10 @@ title: Cómo exportar un GPX de Garmin y convertirlo en arte de mapa
 description: Exporta una carrera, salida, caminata o ruta desde Garmin Connect y convierte el track GPX exacto en arte de ruta imprimible con Cartosketch.
 category: Guía de rutas
 date: '2026-06-29'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 6 min de lectura
-ctaHref: "/dash/chats"
+ctaHref: "/dash/routes/new"
 ---
 
 :::lead
@@ -16,7 +16,7 @@ Garmin ya tiene la ruta que quieres recordar: el maratón que terminaste, la sub
 :::summary title="Flujo rápido"
 - Abre la actividad en Garmin Connect desde la web.
 - Exporta la actividad o el trayecto como archivo GPX.
-- Describe la obra en el [chat de Cartosketch](/dash/chats), sube el GPX y revisa la propuesta. Ajusta los detalles en el editor, confirma la generación y descarga.
+- [Route](/dash/routes/new) · GPX / FIT
 :::
 
 ## 1. Exporta el GPX desde Garmin Connect
@@ -33,10 +33,12 @@ Para pósters de regalo, la mejor fuente suele ser el GPX oficial de la carrera 
 
 ## 3. Súbelo a Cartosketch
 
-1. Abre el [chat de Cartosketch](/dash/chats), describe tu póster y adjunta el archivo GPX o FIT. El trazado procede del archivo; un nombre de lugar o una descripción no aportan la ruta por sí solos.
-2. Revisa la vista previa, el estilo, la proporción, la resolución y el coste en créditos. Usa «Edit all settings» para ajustar la propuesta. Watercolor y Vintage Map funcionan como recuerdos; Comic y Blueprint ofrecen un acabado más atrevido.
-3. Abre el editor de rutas enlazado para afinar el encuadre, el estilo del mapa, la iluminación y las etiquetas, y revisar las estadísticas importadas. El tiempo y el desnivel dependen de los datos del archivo. Después, confirma la generación en el chat o genera desde el editor.
-4. Revisa el resultado y descárgalo desde el editor. También puedes pedir un cambio visual en el chat y confirmar su tarjeta de modificación antes de generar una nueva versión.
+1. Importa un GPX o FIT de hasta 25 MB en Route. Guarda el proyecto y revisa el recorrido en Adjust map. La línea sigue las coordenadas. Añade las estadísticas de carrera aparte.
+2. En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.
+3. Elige una versión, describe un cambio en Edit selected version y revisa el precio en Edit. Make current recupera una versión anterior.
+
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::
 
 Cartosketch dibuja la ruta a partir de las coordenadas GPX o FIT como una capa separada y determinista sobre el mapa artístico generado por IA. La IA no redibuja ni inventa la línea. Los errores GPS del archivo siguen siendo relevantes; las calles, el terreno y la costa del fondo artístico pueden diferir de la realidad. No es un mapa de navegación.
 

@@ -7,6 +7,7 @@ date: '2026-06-11'
 author: Jack Pan
 readingTime: 5 Min. Lesezeit
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -15,8 +16,7 @@ Tuschemalerei ist die ruhigste Art, einen Ort an die Wand zu bringen. Statt jede
 
 :::summary title="Was du brauchst"
 - Einen Ort, den du liebst — einen Fluss, ein Gebirge, eine Küste oder eine alte Stadt.
-- Ein kostenloses Cartosketch-Konto — ein Credit reicht für deinen ersten Druck.
-- Etwa drei Minuten.
+- Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 :::
 
 ## Eine kurze Geschichte der Tuschemalerei
@@ -27,18 +27,14 @@ Die Tuschemalerei — auf Chinesisch shui-mo — entstand in den Tang- und Song-
 
 Eine Karte ist dicht an Information; Tuschemalerei ist die Kunst des Weglassens. Genau diese Spannung wirkt. Bergkämme werden zu wenigen auslaufenden Strichen, Flüsse zu blassen Bändern aus unbemaltem Papier, und Nebel verschluckt das Gewirr am Rand, sodass nur die wesentlichen Formen bleiben. Eine monochrome Palette — von Kohlschwarz bis Silbergrau — wirkt an der Wand ruhig und zeitlos. Am besten passt sie zu dramatischem Naturgelände: Karstgipfel, Flusstäler, neblige Küsten und alte Städte mit Bergen im Rücken.
 
-Die Geografie bleibt exakt. Die Biegung des Flusses, die Linie der Kämme, der Verlauf der Straßen — alles aus echten Mapbox-Daten erhalten und dann von der KI in Tusche und Nebel neu gemalt. Du erzeugst keine erfundene Landschaft, sondern stilisierst den realen Ort, den du gewählt hast.
-
 :::compare before="/examples/map/styles/ink-wash-guilin-input.png" after="/examples/map/styles/ink-wash-guilin-sketch.jpg" alt="Guilin und der Li-Fluss, China, im Tuschemalerei-Stil" caption="Guilin & der Li-Fluss, China — die Karstgipfel und der gewundene Fluss lösen sich in weiche graue Lavierungen und offenes Papier auf." beforeLabel="Mapbox"
 :::
 
 ## So machst du dein eigenes
 
-1. Öffne Cartosketch → Neue Karte, suche den Ort oder ziehe die Karte zurecht.
-2. Wähle Standard oder Satellite; stelle Zoom, Ausrichtung und Neigung passend zur Komposition ein.
-3. Wähle den Stil Ink Wash.
-4. Generiere — in Sekunden erhältst du ein fertiges Werk mit erhaltener echter Geografie.
-5. Lade bis zu 2K herunter und drucke oder rahme es. Kommerzielle Nutzung ist in jedem Plan enthalten.
+1. Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt.
+2. Wähle den Stil Ink Wash.
+3. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 :::callout title="Wähle Berge, Wasser und Raum zum Atmen"
 Tuschemalerei glänzt dort, wo es Gelände anzudeuten und Raum freizulassen gibt — Flusstäler, Gebirge, Seeufer und neblige Küsten wirken wunderschön. Füge etwas Neigung hinzu, damit Kämme und Gipfel Licht fangen, und zoome nicht zu nah heran: Die offenen, unbemalten Flächen erledigen die halbe Arbeit.
@@ -46,24 +42,22 @@ Tuschemalerei glänzt dort, wo es Gelände anzudeuten und Raum freizulassen gibt
 
 ## Druckgrößen & Auflösung
 
-| Plan | Max. Auflösung | Seitenverhältnis | Geeignet für |
-| --- | --- | --- | --- |
-| Kostenlos | 1K | Alle zehn Standardformate | Social Posts, ein schneller Testdruck |
-| Bezahlt | Bis zu 2K | Beliebig (inkl. Hoch-/Querformat) | Gerahmte Wandkunst, Großformatdrucke |
-Caption: Tipp: Tuschemalerei liebt ein hohes Rollbild. Wähle für ein gerahmtes Stück vor dem Generieren einen bezahlten Plan und ein Hochformat.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
+
+Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 
 ## Häufige Fragen
 
 :::faq
 ### Ist das KI?
-Ja. Cartosketch stilisiert echte Mapbox-Geografie mit einem KI-Modell — das Layout ist real und bleibt erhalten; der Tusche-Look wird generiert.
+Ja. Die KI interpretiert deine Karte im gewählten Stil. Prüfe vor dem Druck kleine Details am Original.
 
 ### Ist es der echte Ort oder eine generische Illustration?
-Der echte Ort. Es entsteht aus der tatsächlichen Kartenansicht, die du wählst, sodass Flüsse, Bergkämme und Wahrzeichen der Realität entsprechen.
+Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 ### Darf ich es drucken und verkaufen?
-Drucke in jeder Größe bis zur Auflösung deines Plans; kommerzielle Nutzung ist in jedem Plan enthalten. Verwende nur keinen offiziellen Namen oder kein Logo als Marke.
+Prüfe vor Veröffentlichung oder Verkauf die Nutzungsbedingungen und Rechte Dritter.
 
 ### Was kostet das?
-Neue Konten erhalten einen kostenlosen Credit. Bezahlte Pläne bieten höhere Auflösung (bis zu 2K), Downloads ohne Wasserzeichen und mehr Credits.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
 :::

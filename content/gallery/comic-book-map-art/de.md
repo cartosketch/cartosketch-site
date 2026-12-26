@@ -8,6 +8,7 @@ date: '2026-06-15'
 author: Jack Pan
 readingTime: 5 Min. Lesezeit
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -16,8 +17,7 @@ Comic-Stil verwandelt eine Karte in ein Poster, wie es an der Wand eines Teenage
 
 :::summary title="Was du brauchst"
 - Einen Ort, den du liebst — eine Stadt, eine Innenstadt, ein Viertel oder eine Uferzone.
-- Ein kostenloses Cartosketch-Konto — ein Credit reicht für dein erstes Bild.
-- Etwa drei Minuten.
+- Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 :::
 
 ## Eine kurze Geschichte der Comic-Kunst
@@ -35,11 +35,9 @@ Die Geografie bleibt exakt. Das Raster des Loop, die Gabelung des Chicago River,
 
 ## So erstellst du dein eigenes Bild
 
-1. Öffne Cartosketch → Neue Karte, suche den Ort oder ziehe die Karte in den gewünschten Ausschnitt.
-2. Wähle Standard oder Satellite und stelle Zoom, Ausrichtung und Neigung ein, bis die Komposition stimmt.
-3. Wähle den Stil Comic.
-4. Generiere das Bild — in Sekunden erhältst du ein fertiges Werk mit erhaltener echter Geografie.
-5. Lade es bis zu 2K herunter und drucke oder rahme es. Kommerzielle Nutzung ist in jedem Plan enthalten.
+1. Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt.
+2. Wähle den Stil Comic.
+3. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 :::callout title="Wähle einen Ort mit kräftigem Raster"
 Comic-Stil glänzt dort, wo es starke Formen zum Umranden gibt — ein Innenstadtraster, eine Flussgabelung, einen Hafen oder eine Skyline-Kante. Rahme einen klaren Anker wie den Loop oder eine Uferzone ein und zoome nah genug heran, damit die Straßen als klare schwarze Linien lesbar werden und nicht als feines Netz.
@@ -47,24 +45,22 @@ Comic-Stil glänzt dort, wo es starke Formen zum Umranden gibt — ein Innenstad
 
 ## Druckgrößen & Auflösung
 
-| Plan | Max. Auflösung | Seitenverhältnis | Geeignet für |
-| --- | --- | --- | --- |
-| Kostenlos | 1K | Alle zehn Standardformate | Social Posts, ein schneller Testdruck |
-| Bezahlt | Bis zu 2K | Beliebig (inkl. Hoch-/Querformat) | Gerahmte Wandkunst, Großformatdrucke |
-Caption: Tipp: Klare Konturen und Halbtonpunkte profitieren von hoher Auflösung. Wähle für einen gerahmten Druck einen bezahlten Plan und generiere direkt im endgültigen Seitenverhältnis.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
+
+Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 
 ## Häufig gestellte Fragen
 
 :::faq
 ### Ist das KI?
-Ja. Cartosketch gestaltet echte Mapbox-Geografie mit einem KI-Modell neu — das Layout ist real und bleibt erhalten; die Comic-Konturen, die flache Farbe und die Ben-Day-Punkte werden generiert.
+Ja. Die KI interpretiert deine Karte im gewählten Stil. Prüfe vor dem Druck kleine Details am Original.
 
 ### Ist es der echte Ort oder eine generische Illustration?
-Der echte Ort. Das Bild entsteht aus der tatsächlichen Kartenansicht, die du einrahmst, sodass Straßen, Flüsse, Küsten und Wahrzeichen dem Ort entsprechen.
+Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 ### Darf ich es drucken und verkaufen?
-Drucke in jeder Größe bis zur Auflösung deines Plans; kommerzielle Nutzung ist in jedem Plan enthalten. Verwende nur keinen offiziellen Namen oder kein Logo als Marke.
+Prüfe vor Veröffentlichung oder Verkauf die Nutzungsbedingungen und Rechte Dritter.
 
 ### Was kostet das?
-Neue Konten erhalten einen kostenlosen Credit. Bezahlte Pläne bieten höhere Auflösung bis zu 2K, Downloads ohne Wasserzeichen und mehr Credits.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
 :::

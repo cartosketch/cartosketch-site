@@ -1,7 +1,7 @@
 {
   "/": {
     "title": "Cartosketch — 写真をアートに",
-    "description": "写真を選び、構図を整えて、6種類の画風をお試しください。地図やGPSルートからも作品を作れます。",
+    "description": "街並みを 3D 模型にしたり、地図や GPS 軌跡、写真を 26 種類のスタイルでイラストにしたりできます。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
     "canonical": "https://cartosketch.com/ja",
@@ -14,7 +14,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "ja",
-        "description": "写真を選び、構図を整えて、6種類の画風をお試しください。地図やGPSルートからも作品を作れます。",
+        "description": "街並みを 3D 模型にしたり、地図や GPS 軌跡、写真を 26 種類のスタイルでイラストにしたりできます。",
         "featureList": [
           "組み込みAIアートスタイル",
           "水彩スタイル",
@@ -44,14 +44,14 @@
           "アズレージョスタイル",
           "バウハウススタイル",
           "実在のMapbox地理データ",
-          "GPXルートの地図スタイリング",
-          "ルート統計カードのオーバーレイ（距離と獲得標高）",
-          "カスタムプロンプトのサポート",
-          "部分的な微調整のためのAIインペインティング",
+          "GPX / FIT · 25 MB",
+          "バージョンを編集",
+          "GeoJSON · 1 MB",
+          "1K / 2K",
           "より1K/2Kで1/2クレジット",
           "無料ダウンロードは透かし付きJPEGです。Plus/Pro、パック残高、またはバージョンごとの永続的なダウンロード権がある場合は、透かしなしPNGを利用できます。そのバージョンの権利は残高を使い切った後も維持されます。",
-          "Diorama 3D",
-          "写真を選び、構図を整えて、6種類の画風をお試しください。地図やGPSルートからも作品を作れます。"
+          "地図を動かして構図を決めます。表示中の 256 × 256 m 全体が模型になります。Get quote は無料です。5 クレジットの見積もりを承認すると作成が始まり、納品時に課金されます。",
+          "街並みを 3D 模型にしたり、地図や GPS 軌跡、写真を 26 種類のスタイルでイラストにしたりできます。"
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/og/cartosketch.jpg",
@@ -160,7 +160,7 @@
             "name": "Cartosketch はどんな地図スタイルをサポートしている？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch には多彩な AI アートスタイルが組み込まれています：カートゥーン、水彩、水墨、ヴィンテージ地図、ピクセルアート、油絵、ブループリント、サイバーパンク。それぞれが Mapbox の地理データを独自の美学に——柔らかな水彩から、時を経た羊皮紙の地図、ネオンが輝くサイバーパンクまで——変換します。どんなスタイルでも実在のあらゆる場所に適用でき、AI インペインティングで局所的に微調整も可能です。"
+              "text": "Cartosketch には多彩な AI アートスタイルが組み込まれています：カートゥーン、水彩、水墨、ヴィンテージ地図、ピクセルアート、油絵、ブループリント、サイバーパンク。 バージョンを選び、Edit selected version に変更点を入力して Edit の料金を確認します。以前の版に戻すには Make current を使います。"
             }
           },
           {
@@ -208,7 +208,7 @@
             "name": "Cartosketch を使うのにデザインスキルは必要？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "チャットで提案された設定を確認し、生成を確定します。生成済みの地図・ルート画像では変更内容を説明し、編集案を確認してから新しい生成を開始できます。"
+              "text": "デザイン経験は不要です。場所を指定するか GPX または FIT を読み込み、スタイルを選びます。変更点を文章で伝えて編集できます。"
             }
           },
           {
@@ -579,7 +579,7 @@
   "/use-cases/travel-photo-illustration": {
     "title": "A travel illustration that keeps the little details",
     "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge.",
-    "image": "https://cartosketch.com/content-examples/2026-12/photo-frame.png",
+    "image": "https://cartosketch.com/content-examples/2026-12/studio/square.png",
     "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
     "canonical": "https://cartosketch.com/ja/use-cases/travel-photo-illustration",
     "alternates": true,
@@ -919,7 +919,7 @@
   },
   "/gpx-route-art-generator": {
     "title": "GPX ルートアートジェネレーター | Cartosketch",
-    "description": "GPX または FIT ファイルをアップロードし、距離・時間・標高情報付きの正確なルートを印刷用 AI アートに変換します。",
+    "description": "Route に 25 MB 以下の GPX または FIT を読み込み、保存して Adjust map で経路を確認します。線は座標に沿って描かれます。レースの記録は別途追加してください。",
     "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg",
     "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
     "canonical": "https://cartosketch.com/gpx-route-art-generator",
@@ -929,7 +929,7 @@
         "@context": "https://schema.org",
         "@type": "WebApplication",
         "name": "GPX ルートアートジェネレーター | Cartosketch",
-        "description": "GPX または FIT ファイルをアップロードし、距離・時間・標高情報付きの正確なルートを印刷用 AI アートに変換します。",
+        "description": "Route に 25 MB 以下の GPX または FIT を読み込み、保存して Adjust map で経路を確認します。線は座標に沿って描かれます。レースの記録は別途追加してください。",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "url": "https://cartosketch.com/gpx-route-art-generator",
@@ -957,7 +957,7 @@
             "name": "Which file formats are supported?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can upload GPX and FIT files. The browser reads the route coordinates and available distance, duration and elevation data."
+              "text": "Route に 25 MB 以下の GPX または FIT を読み込み、保存して Adjust map で経路を確認します。線は座標に沿って描かれます。レースの記録は別途追加してください。"
             }
           },
           {

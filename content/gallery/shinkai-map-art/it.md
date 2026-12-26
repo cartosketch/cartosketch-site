@@ -6,6 +6,7 @@ date: '2026-06-18'
 author: Jack Pan
 readingTime: 4 min di lettura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Lo stile Shinkai trasforma la geografia di una mappa standard in una scena mozza
 
 :::summary title="Cosa ti servirà"
 - Un luogo con una silhouette marcata o un orizzonte ampio: lo skyline di una città, un porto, una costa o un ponte iconico.
-- Un account Cartosketch gratuito: un credito è sufficiente per la tua prima stampa.
-- Circa tre minuti.
+- I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 :::
 
 ## Una breve storia dello stile Shinkai
@@ -26,18 +26,14 @@ Makoto Shinkai è un animatore, regista e scrittore giapponese, noto soprattutto
 
 Una mappa tradizionale documenta percorsi e confini, ma una mappa in stile Shinkai documenta l'atmosfera e la luce. Bagna strade e edifici in un caldo tramonto dorato o in uno spettacolare bagliore crepuscolare. I corpi idrici catturano i riflessi vividi di sfumature di cielo dettagliate e le aree aperte sono infuse di una luminosità morbida e onirica. È l'estetica perfetta per luoghi che custodiscono ricordi personali, nostalgia o significato romantico: lo skyline della città in cui vi siete incontrati, una destinazione costiera preferita o tortuose strade urbane.
 
-La geografia rimane ancorata alla vista reale di Mapbox che inquadri. La forma della costa, il tracciato sinuoso delle strade e le posizioni degli edifici chiave sono tutti preservati dai dati cartografici effettivi. L'IA ridipinge poi questa struttura utilizzando la luce cinematografica, l'atmosfera e le tavolozze di colori di Shinkai; non inventa un mondo fantastico di finzione.
-
 :::compare before="/examples/map/styles/shinkai-shinjuku-input.png" after="/examples/map/styles/shinkai-shinjuku-sketch.jpg" alt="Mappa di Shinjuku in stile Shinkai" caption="Shinjuku, Tokyo — l'iconica griglia urbana e i grattacieli resi con un cielo drammatico simile a quello di un film e un'illuminazione d'atmosfera." beforeLabel="Mapbox"
 :::
 
 ## Come creare la tua mappa
 
-1. Apri Cartosketch → Nuova mappa, cerca il luogo o trascina la mappa per inquadrarlo.
-2. Scegli Standard o Satellite; imposta lo zoom, l'orientamento e l'inclinazione per catturare la composizione.
-3. Scegli lo stile Shinkai.
-4. Genera: in pochi secondi otterrai un'opera finita che conserva la geografia reale.
-5. Scarica fino a 2K e stampala o incorniciala. L'uso commerciale è incluso in tutti i piani.
+1. Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista.
+2. Scegli lo stile Shinkai.
+3. In Artwork scegli stile e risoluzione. Si parte dalla vista reale della mappa. Strade, edifici ed etichette possono cambiare.
 
 :::callout title="Cerca skyline e orizzonti aperti"
 Lo stile Shinkai si concentra interamente sul cielo e sulla luce drammatica. Funziona al meglio in luoghi con silhouette distintive (come skyline urbani, ponti o torri) o aree aperte e vaste (como coste, laghi e porti) che lasciano molto spazio a splendide sfumature di cielo e formazioni nuvolose. Prova a utilizzare una prospettiva inclinata per enfatizzare l'orizzonte e dare al cielo maggiore presenza nella tua composizione.
@@ -45,27 +41,25 @@ Lo stile Shinkai si concentra interamente sul cielo e sulla luce drammatica. Fun
 
 ## Formati di stampa e risoluzione
 
-| Piano | Risoluzione max | Rapporto d'aspetto | Ideale per |
-| --- | --- | --- | --- |
-| Gratuito | 1K | Tutte le dieci proporzioni standard | Post sui social media, una stampa di prova rapida |
-| A pagamento | Fino a 2K | Qualsiasi (incl. verticale/orizzontale) | Decorazione murale incorniciata, stampe di grande formato |
-Caption: Suggerimento: Lo stile Shinkai rende magnificamente su carta da poster semilucida o di alta qualità per catturare i colori ricchi e le sottili transizioni di luce.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna.
+
+I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 
 ## Domande frequenti
 
 :::faq
 ### Questa è un'intelligenza artificiale?
-Sì. Cartosketch ri-stilizza la geografia reale di Mapbox con un modello di intelligenza artificiale: il layout è reale e preservato; l'illuminazione cinematografica ispirata a Shinkai e il cielo pittorico sono generati.
+Sì. L’IA interpreta la mappa nello stile scelto. Confronta i dettagli con l’originale prima di stampare.
 
 ### È il luogo reale o un'illustrazione generica?
-Il luogo reale. È costruito sulla base della vista di mappa effettiva che inquadri, quindi strade, coste e punti di riferimento corrispondono alla realtà.
+Si parte dalla vista reale della mappa. Strade, edifici ed etichette possono cambiare.
 
 ### In che cosa lo stile Shinkai differisce dallo stile Ghibli?
 Sebbene entrambi appartengano alla categoria anime, lo stile Ghibli si concentra su paesaggi naturali fiabeschi dipinti a mano con una ricca vegetazione e morbidi lavaggi ad acquerello. Lo stile Shinkai è più cinematografico, moderno e iperrealistico, caratterizzato da cieli drammatici, riflessi d'obiettivo e un'illuminazione emotiva, ideale soprattutto per paesaggi urbani.
 
 ### Posso stamparlo e venderlo?
-Puoi stamparlo a qualsiasi dimensione fino alla risoluzione massima del tuo piano; l'uso commerciale is incluso in tutti i piani. Evita solo di utilizzare un nome o un logo ufficiale come marchio personale.
+Verifica condizioni e diritti di terzi prima di pubblicare o vendere il lavoro.
 
 ### Quanto costa?
-I nuovi account ricevono un credito gratuito. I piani a pagamento offrono una risoluzione superiore (fino a 2K), rapporti d'aspetto personalizzati e crediti aggiuntivi.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna.
 :::

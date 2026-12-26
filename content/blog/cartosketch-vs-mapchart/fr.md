@@ -9,10 +9,11 @@ date: '2026-04-17'
 author: Jack Pan
 readingTime: 8 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
-Cartosketch est un outil de stylisation de cartes par IA qui transforme les données géographiques réelles de Mapbox en ressources artistiques (aquarelle, lavis d'encre, croquis) en moins de 60 secondes. Cartosketch et MapChart gravitent tous deux dans l'univers de la « personnalisation de cartes », mais fournissent des visuels et remplissent des tâches totalement différents. MapChart permet de colorer des pays, provinces ou régions pour dresser des cartes thématiques et politiques — idéal pour les infographies et la visualisation de données. Cartosketch prend un vrai lieu et le réinterprète sous forme artistique (aquarelle, lavis ou dessin). Ce guide détaille quand privilégier l'un ou l'autre.
+Cartosketch et MapChart gravitent tous deux dans l'univers de la « personnalisation de cartes », mais fournissent des visuels et remplissent des tâches totalement différents. MapChart permet de colorer des pays, provinces ou régions pour dresser des cartes thématiques et politiques — idéal pour les infographies et la visualisation de données. Cartosketch prend un vrai lieu et le réinterprète sous forme artistique (aquarelle, lavis ou dessin). Ce guide détaille quand privilégier l'un ou l'autre.
 :::
 
 :::summary title="Points clés"
@@ -30,7 +31,7 @@ C'est un incontournable des infographistes, enseignants et journalistes de donn�
 
 ## Qu'est-ce que Cartosketch ?
 
-Cartosketch est une application web alimentée par IA qui récupère une tuile satellite ou plan de rues Mapbox de n'importe quel lieu réel et la confie à un modèle d'image Google Gemini pour en proposer une interprétation artistique. Vous cherchez un lieu, cadrez la vue, optez pour un style (aquarelle, lavis, croquis, cyberpunk, vintage, etc.) et téléchargez un PNG en moins de deux minutes.
+Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
 
 Contrairement à l'approche par coloriage de MapChart, Cartosketch fonctionne à l'échelle des rues : il capture le tracé des voies, la géométrie des rivages, l'emprise des bâtiments et le relief d'un lieu donné pour métamorphoser son apparence, sans modifier la géographie sous-jacente.
 
@@ -66,7 +67,7 @@ Cartosketch est l'outil adapté lorsque vous souhaitez représenter esthétiquem
 - Vous menez une campagne de TTRPG et voulez un plan dessiné à la main immersif basé sur un lieu réel.
 - Vous concevez des ressources graphiques de jeux, des illustrations d'articles ou des posts de réseaux sociaux nécessitant un cachet visuel singulier.
 - Vous voulez tester plusieurs rendus pour un même lieu — alterner entre aquarelle, lavis d'encre et dessin.
-- Vous voulez retoucher des parties de la carte avec inpainting sans altérer le reste de l'image.
+- Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.
 - La carte est l'élément esthétique central, pas un graphique de données.
 
 :::callout title="La distinction fondamentale"
@@ -122,7 +123,7 @@ MapChart convient mieux pour aborder la géographie politique, les frontières e
 
 MapChart et Cartosketch partagent des termes de recherche mais s'adressent à des besoins distincts. MapChart est la méthode la plus rapide pour traduire des données territoriales en une carte thématique ou politique sobre — gratuit, sans inscription, il fournit de la qualité vectorielle en quelques minutes. C'est l'outil rêvé pour exposer des données.
 
-Cartosketch est le moyen le plus rapide de métamorphoser n'importe quel vrai lieu terrestre en œuvre d'art soignée — il exploite le tracé exact de Mapbox, lui applique des styles graphiques par IA et fournit un PNG haute résolution en moins de deux minutes. C'est l'outil de référence pour les projets créatifs et visuels où la carte constitue l'œuvre graphique elle-même, et non un support à statistiques.
+Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 Utilisez MapChart pour situer des données géographiques. Utilisez Cartosketch pour transformer un lieu en œuvre d'art.
 

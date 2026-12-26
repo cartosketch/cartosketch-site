@@ -6,15 +6,16 @@ date: '2026-04-17'
 author: Jack Pan
 readingTime: 约 8 分钟阅读
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
-Cartosketch 是一款 AI 驱动的地图风格化工具，它把来自 Mapbox 的真实地理数据在 60 秒内变成艺术化视觉素材——水彩画、水墨插画、卡通手绘。Snazzy Maps 和 Cartosketch 都处在「自定义地图风格」这个关键词空间里，但它们解决的是完全不同的问题。Snazzy Maps 是一个开发者资源：它给你一份 JSON 配色配置，粘进 Google Maps JavaScript API，让你网页里嵌入的地图配色匹配站点品牌色。Cartosketch 是一个创作工具：它把任意真实地点渲染成手绘艺术——水彩、水墨、卡通手绘——供你下载并当作视觉素材使用。如果你搜的是「snazzy maps 替代品」或「地图风格生成器」，读完这篇能帮你避免选错工具。
+Snazzy Maps 和 Cartosketch 都处在「自定义地图风格」这个关键词空间里，但它们解决的是完全不同的问题。Snazzy Maps 是一个开发者资源：它给你一份 JSON 配色配置，粘进 Google Maps JavaScript API，让你网页里嵌入的地图配色匹配站点品牌色。Cartosketch 是一个创作工具：它把任意真实地点渲染成手绘艺术——水彩、水墨、卡通手绘——供你下载并当作视觉素材使用。如果你搜的是「snazzy maps 替代品」或「地图风格生成器」，读完这篇能帮你避免选错工具。
 :::
 
 :::summary title="TL;DR"
 - Snazzy Maps：面向想给网页里嵌入的实时 Google Maps 换配色主题的开发者。产出是一份 JSON 风格数组——不是图片。
-- Cartosketch：面向想要某个真实地点的可下载艺术图像的创作者。产出是一张高分辨率 PNG——不是可嵌入的地图。
+- Cartosketch：面向想要某个真实地点的可下载艺术图像的创作者。产出是一张高分辨率 JPEG / PNG——不是可嵌入的地图。
 - 如果你的地图需要可交互、嵌在网页里，用 Snazzy Maps。如果你的地图需要是一份视觉素材（海报、演示、游戏美术），用 Cartosketch。
 - 它们共享搜索关键词，却服务于完全不同的受众，功能上没有重叠。
 :::
@@ -27,9 +28,9 @@ Snazzy Maps 是一个由社区驱动的 Google Maps JavaScript API 自定义风�
 
 ## 什么是 Cartosketch？
 
-Cartosketch 是一个浏览器端创作工具，它抓取任意真实地点的 Mapbox 卫星或街道地图瓦片，送入 Google Gemini 的图像模型，生成艺术化渲染。你搜一个地点、选一种艺术风格（或自己写提示词），两分钟内下载一张高分辨率 PNG。产出是一张静态图像，不是实时地图。
+在 Map 搜索地点并保存项目。平移地图、调整视角并检查四边，生成范围就是整张可见地图。 在 Artwork 选择风格和分辨率，核对 Generate 按钮上的积分。图片细节可能与地图不同，尤其是标注和建筑。
 
-由于每次生成都从真实 Mapbox 数据出发，地理是准确的——街道、海岸线、地标都与真实地点吻合，只是以你选的艺术风格呈现。通过 Modify 和 Inpainting 做迭代编辑，可以只精修特定区域，而不必重新生成整张图。
+选中一个版本，在 Edit selected version 中描述一处修改，核对 Edit 按钮上的费用。要恢复旧版，选中后点 Make current。
 
 ## 并排对比
 
@@ -40,7 +41,7 @@ Cartosketch 是一个浏览器端创作工具，它抓取任意真实地点的 M
 - 地理准确度 | yes | yes
 - 导出为图像 | yes | no
 - 免费档 | limited | yes
-- Inpainting / 局部编辑 | yes | no
+- 编辑作品版本 | yes | no
 - 商用 | yes | limited
 :::
 
@@ -56,7 +57,7 @@ Cartosketch 是一个浏览器端创作工具，它抓取任意真实地点的 M
 
 ## 何时用 Cartosketch
 
-当你需要把地图作为视觉素材——是用来看的，而不是供人交互的——时，Cartosketch 是对的选择。它产出可下载的 PNG 图像，适合海报、演示、游戏美术、书籍封面和社媒内容。
+当你需要把地图作为视觉素材——是用来看的，而不是供人交互的——时，Cartosketch 是对的选择。它产出可下载的 JPEG / PNG 图像，适合海报、演示、游戏美术、书籍封面和社媒内容。
 
 - 你需要一张风格化的地图图片，用在幻灯片、海报或社媒贴文里。
 - 你是游戏设计师，需要把一个真实地点渲染成手绘或奇幻风格。
@@ -109,10 +110,10 @@ Snazzy Maps 改变一张实时、可用地图的配色主题。Cartosketch 把�
 
 :::faq
 ### Cartosketch 是 Snazzy Maps 的替代品吗？
-只在「都与自定义地图风格相关」这个意义上是——但两者用途完全不同。Snazzy Maps 产出 JSON 配置代码，用于在网站里嵌入风格化的 Google Maps。Cartosketch 产出真实地点的可下载 PNG 艺术图像。如果你要一张带自定义配色、可嵌入的可交互地图，看 Snazzy Maps 或 Mapbox Studio。如果你要一张漂亮的静态地图图片，Cartosketch 才是那个工具。
+只在「都与自定义地图风格相关」这个意义上是——但两者用途完全不同。Snazzy Maps 产出 JSON 配置代码，用于在网站里嵌入风格化的 Google Maps。Cartosketch 产出真实地点的可下载 JPEG / PNG 艺术图像。如果你要一张带自定义配色、可嵌入的可交互地图，看 Snazzy Maps 或 Mapbox Studio。如果你要一张漂亮的静态地图图片，Cartosketch 才是那个工具。
 
 ### Cartosketch 能输出一份我能用在 Google Maps API 上的风格吗？
-不能。Cartosketch 输出的是栅格 PNG 图像，不是 Google Maps API 的风格 JSON。两种输出格式本质不同，无法互换。
+不能。Cartosketch 输出的是栅格 JPEG / PNG 图像，不是 Google Maps API 的风格 JSON。两种输出格式本质不同，无法互换。
 
 ### Snazzy Maps 能做出水彩或手绘地图吗？
 不能。Snazzy Maps 可以改变 Google 地图的配色——做成深色、柔和、单色或高对比——但它无法施加水彩、水墨或手绘这类艺术化渲染。那些需要 AI 图像模型，也正是 Cartosketch 在用的。
@@ -124,7 +125,7 @@ Snazzy Maps 是一个已存在多年的社区资源。风格贡献由社区驱�
 Cartosketch，差距很大。Snazzy Maps 需要把 JSON 配置接入 Google Maps API 代码——它没有可视化设计界面，没有开发者搭建就产不出可用的东西。Cartosketch 是点选式界面：搜地点、选风格、下载图片。无需写代码。
 
 ### 我能把 Cartosketch 的产出用在网站上吗？
-可以——Cartosketch 导出 PNG 图像，你可以像普通图片元素（<img> 或 CSS 背景）一样嵌进任何网页。这张图不可交互（用户无法平移或缩放），但作为静态的地点视觉，它能用在任何普通图片能用的地方。
+可以——Cartosketch 导出 JPEG / PNG 图像，你可以像普通图片元素（<img> 或 CSS 背景）一样嵌进任何网页。这张图不可交互（用户无法平移或缩放），但作为静态的地点视觉，它能用在任何普通图片能用的地方。
 
 ### Snazzy Maps 最接近的真正替代品是什么？
 就 Google Maps API 风格定制而言，Mapbox Studio 是能力最强的替代品——它为基于 Mapbox 的可交互地图提供完整的可视化风格编辑。若专门针对嵌入式 Google Maps，Google 自家的云端 Maps Styling 功能可提供类似能力，且无需第三方依赖。

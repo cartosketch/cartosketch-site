@@ -6,10 +6,11 @@ date: '2026-10-24'
 author: Jack Pan
 readingTime: 5 min read
 ctaHref: "/dash/chats"
+updated: '2026-12-26'
 ---
 
 :::lead
-Start with the thing you want to make: a picture of a meaningful place, artwork from an activity, or a small world to explore in a game. Cartosketch's creation chat helps choose the product and settings. You review the proposal before starting generation.
+Start a map with a place, a route with your recorded track or a world with a landmark. Check the view in the editor before spending credits.
 :::
 
 ## Choose the result
@@ -24,14 +25,12 @@ A Minecraft-style picture is Map artwork. World V3 creates a playable save for M
 
 ## Start a creation chat
 
-1. Open [New chat](/dash/chats), also labelled **+ New** in the dashboard.
-2. Describe what you want. For example: “Make watercolor map art of the Eiffel Tower in Paris, France, for a portrait gift.” For a route, attach the GPX/FIT file and describe the activity artwork. For a playable world, choose **World** and enter a place such as “Eiffel Tower, Paris, France.”
-3. Answer any questions. If several locations match, check the city and the map preview before choosing. A place name alone cannot supply a recorded GPS route.
-4. For Map or Route, open **Edit all settings** to inspect the style, ratio and resolution. For World, select **Review world** to open the map.
-5. For World, choose a size, name your world and check the quote before selecting **Create world**. For artwork, check the quote and select **Confirm and generate**. Discussing an idea or adjusting the proposal does not start a paid generation.
-6. Open the finished result in its editor to inspect it and download. You can return to the saved chat later.
+1. Open [New](/dash/chats). Choose **Map** and enter a landmark and city, or **Route** and import your GPX or FIT file (up to 25 MB).
+2. Send your request. Check the project in the editor. Adjust the view and check the map edges, style and resolution.
+3. Check the price on **Generate**. For **World**, use **Review world**, name the world and check the size before selecting **Create world**.
 
-These prompts are starting points, not examples of completed generations. Use your own place or activity and check the proposed location.
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX" size="compact" caption="Sample GPX. Check the line before saving."
+:::
 
 ## What to check before confirming
 
@@ -43,13 +42,13 @@ New accounts receive 1 credit. Review the displayed quote and balance for your p
 
 ## When to open the editor
 
-The chat is useful for choosing an idea and reviewing settings. Open the linked editor for precise map framing, route presentation or World size. Upload Map GeoJSON layers in the Map editor. Check the preview again after changing the framing, then generate from the editor or return to the chat.
+To add a GeoJSON layer, open [Map](/dash/maps/new) directly and use **Import GeoJSON** with a file up to 1 MB.
 
-After a Map or Route has an image, you can [request a visual edit in chat](/guides/edit-map-art-with-ai-chat). Changing a location, framing or other source settings calls for a fresh generation instead. World saves do not support this image-editing flow.
+[Edit a Map or Route illustration](/guides/edit-map-art-with-ai-chat) · Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.
 
 ## Waiting and downloading
 
-Keep the page open while the input is being prepared and submitted. Once the image task is accepted and the status says it can continue in the background, you may leave and return. Use the stop control in the chat composer to cancel an active image task. If an image is ready but waiting for credits, add credits and select **Continue** before it expires; the saved result is held for up to 24 hours.
+Check progress in the project. If delivery is waiting for credits, top up within 24 hours and select **Settle**.
 
 Free image downloads are watermarked JPEGs. Paid access or an existing clean-download entitlement provides the original PNG.
 
@@ -59,9 +58,9 @@ When your world is ready, preview the surface in 3D and select **Download ZIP**.
 
 World V3 creates Java Edition saves only. If you have an older Bedrock `.mcworld` file or Luanti ZIP, open the [import guide](/guides/minecraft-world-java-vs-bedrock#bedrock-luanti) for instructions for your game.
 
-## A real proposal before generation
+## Check the price on Generate
 
-:::image src="/content-examples/2026-10/map-watercolor-plan.jpg" alt="Actual Lake Como proposal: Watercolor, 3:4, 1K, quoted at 1 credit. This is the source map and settings, not a generated watercolor image." caption="Actual Lake Como proposal: Watercolor, 3:4, 1K, quoted at 1 credit. This is the source map and settings, not a generated watercolor image."
+:::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Example balance"
 :::
 
 ## Route artwork: an existing example

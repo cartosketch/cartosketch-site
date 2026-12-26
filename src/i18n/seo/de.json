@@ -1,7 +1,7 @@
 {
   "/": {
     "title": "Cartosketch — Kunst aus deinen Fotos",
-    "description": "Wähle dein Foto, den Ausschnitt und einen von sechs Stilen. Auch Karten und GPS-Tracks werden zu Kunst.",
+    "description": "Erstelle ein 3D-Stadtmodell oder verwandle Karten, GPS-Tracks und Fotos in Kunst in 26 Stilen.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
     "canonical": "https://cartosketch.com/de",
@@ -14,7 +14,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "de",
-        "description": "Wähle dein Foto, den Ausschnitt und einen von sechs Stilen. Auch Karten und GPS-Tracks werden zu Kunst.",
+        "description": "Erstelle ein 3D-Stadtmodell oder verwandle Karten, GPS-Tracks und Fotos in Kunst in 26 Stilen.",
         "featureList": [
           "Integrierte KI-Kunststile",
           "Aquarell-Stil",
@@ -44,14 +44,14 @@
           "Azulejo-Stil",
           "Bauhaus-Stil",
           "Echte geografische Daten von Mapbox",
-          "Styling von GPX-Routenkarten",
-          "Statistikkarte als Routen-Overlay (Distanz & Höhenmeter)",
-          "Unterstützung für benutzerdefinierte Prompts",
-          "KI-Inpainting für gezielte Verfeinerungen",
+          "GPX / FIT · 25 MB",
+          "Version bearbeiten",
+          "GeoJSON · 1 MB",
+          "1K / 2K",
           "1K/2K für 1/2 Credits",
           "Kostenlose Downloads sind JPEGs mit Wasserzeichen. Plus/Pro, verbleibende Pack-Credits oder dauerhafte Downloadrechte für eine Version ermöglichen PNGs ohne Wasserzeichen. Diese Versionsrechte bleiben auch nach Verbrauch des Guthabens erhalten.",
-          "Mit Diorama ein 3D-Modell erstellen",
-          "Wähle dein Foto, den Ausschnitt und einen von sechs Stilen. Auch Karten und GPS-Tracks werden zu Kunst."
+          "Verschiebe die Karte. Die gesamte sichtbare Fläche von 256 × 256 m wird zum Modell. Get quote ist kostenlos. Bestätige 5 Credits für den Bau. Die Abbuchung erfolgt bei Lieferung.",
+          "Erstelle ein 3D-Stadtmodell oder verwandle Karten, GPS-Tracks und Fotos in Kunst in 26 Stilen."
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/og/cartosketch.jpg",
@@ -160,7 +160,7 @@
             "name": "Welche Kartenstile bietet Cartosketch?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch bietet zahlreiche integrierte KI-Kunststile: Aquarell, Tuschezeichnung, Ölgemälde, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Bauplan, Minecraft, Historische Karte, Cyberpunk, Ukiyo-e, Mecha, Australischer Impressionismus, Buntglas, Bleistiftskizze, LEGO, Synthwave, Topografisch, Islamische Geometrie, Mexikanische Volkskunst, Azulejo und Bauhaus. Jeder Stil verwandelt echte Mapbox-Geodaten in eine eigene Ästhetik — von sanften Aquarell-Lavierungen über gealterte Pergament-Kartografie bis zum Cyberpunk-Neonglühen. Du kannst jeden Stil auf jeden echten Ort anwenden und mit KI-Inpainting bestimmte Bereiche verfeinern."
+              "text": "Cartosketch bietet zahlreiche integrierte KI-Kunststile: Aquarell, Tuschezeichnung, Ölgemälde, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Bauplan, Minecraft, Historische Karte, Cyberpunk, Ukiyo-e, Mecha, Australischer Impressionismus, Buntglas, Bleistiftskizze, LEGO, Synthwave, Topografisch, Islamische Geometrie, Mexikanische Volkskunst, Azulejo und Bauhaus. Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück."
             }
           },
           {
@@ -208,7 +208,7 @@
             "name": "Brauche ich Designkenntnisse, um Cartosketch zu nutzen?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Starte im Chat, prüfe die vorgeschlagenen Einstellungen und bestätige die Generierung. Beschreibe für ein fertiges Karten- oder Routenbild eine Änderung und bestätige den Vorschlag vor der erneuten Generierung."
+              "text": "Du brauchst keine Designkenntnisse. Gib einen Ort an oder importiere GPX oder FIT. Wähle einen Stil und beschreibe später gewünschte Änderungen."
             }
           },
           {
@@ -579,7 +579,7 @@
   "/use-cases/travel-photo-illustration": {
     "title": "A travel illustration that keeps the little details",
     "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge.",
-    "image": "https://cartosketch.com/content-examples/2026-12/photo-frame.png",
+    "image": "https://cartosketch.com/content-examples/2026-12/studio/square.png",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
     "canonical": "https://cartosketch.com/de/use-cases/travel-photo-illustration",
     "alternates": true,
@@ -919,7 +919,7 @@
   },
   "/gpx-route-art-generator": {
     "title": "GPX-Routenkunst-Generator | Cartosketch",
-    "description": "Lade eine GPX- oder FIT-Datei hoch und verwandle die exakte Route mit Distanz-, Zeit- und Höhenmetrik in druckfertige KI-Kunst.",
+    "description": "Importiere in Route eine GPX- oder FIT-Datei bis 25 MB. Speichere das Projekt und prüfe die Strecke in Adjust map. Die Linie folgt den Koordinaten. Ergänze Wettkampfdaten separat.",
     "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
     "canonical": "https://cartosketch.com/gpx-route-art-generator",
@@ -929,7 +929,7 @@
         "@context": "https://schema.org",
         "@type": "WebApplication",
         "name": "GPX-Routenkunst-Generator | Cartosketch",
-        "description": "Lade eine GPX- oder FIT-Datei hoch und verwandle die exakte Route mit Distanz-, Zeit- und Höhenmetrik in druckfertige KI-Kunst.",
+        "description": "Importiere in Route eine GPX- oder FIT-Datei bis 25 MB. Speichere das Projekt und prüfe die Strecke in Adjust map. Die Linie folgt den Koordinaten. Ergänze Wettkampfdaten separat.",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "url": "https://cartosketch.com/gpx-route-art-generator",
@@ -957,7 +957,7 @@
             "name": "Which file formats are supported?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can upload GPX and FIT files. The browser reads the route coordinates and available distance, duration and elevation data."
+              "text": "Importiere in Route eine GPX- oder FIT-Datei bis 25 MB. Speichere das Projekt und prüfe die Strecke in Adjust map. Die Linie folgt den Koordinaten. Ergänze Wettkampfdaten separat."
             }
           },
           {

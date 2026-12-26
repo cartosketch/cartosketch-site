@@ -5,11 +5,8 @@ category: Guia de estilo
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
-:::lead
-A aquarela é uma forma suave de colocar um lugar na parede. Lavagens e bordas difusas deixam até uma malha urbana densa mais calma e acolhedora. Este guia mostra como transformar qualquer lugar real em um mapa para emoldurar.
-:::
 
 A aquarela começou como ferramenta de naturalistas e agrimensores. Na Grã-Bretanha dos séculos XVIII e XIX, Turner e Thomas Girtin transformaram suas camadas luminosas em tradição de paisagem; a pintura a tinta do Leste Asiático já explorava água, pigmento e vazio havia séculos. Essa união de topografia e atmosfera combina naturalmente com mapas.
 
@@ -37,18 +34,18 @@ Compare a visibilidade da linha, o entorno e o espaço ao redor da rota. Os exem
 
 Veja o [guia de maratona](/guides/turn-your-marathon-gpx-into-wall-art), a [exportação Garmin](/guides/export-gpx-from-garmin-to-map-art) e os [tamanhos de impressão](/guides/choose-map-art-resolution-for-printing).
 
-## Uma proposta real antes de gerar
+## Watercolor · 1K
 
-:::image src="/content-examples/2026-10/map-watercolor-plan.jpg" alt="Proposta real do Lago de Como: Watercolor, 3:4, 1K, 1 crédito. São mapa de origem e ajustes, não uma aquarela pronta." caption="Proposta real do Lago de Como: Watercolor, 3:4, 1K, 1 crédito. São mapa de origem e ajustes, não uma aquarela pronta."
+:::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Saldo de exemplo"
 :::
 
 ## Criar e refinar
 
 Para um presente em aquarela, escolha um lugar especial e cores suaves. Depois peça uma mudança por vez, como tons mais quentes. Confira o cartão e o resultado; pedir para manter a composição não garante detalhes idênticos.
 
-Cartosketch parte de uma vista de mapa ou GPX/FIT. Confira local, estilo, proporção, resolução e preço no chat. Use o editor para enquadramento e camadas. A rota é desenhada separadamente pelas coordenadas após a estilização IA; o fundo artístico pode mudar.
+Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada. Em Artwork, escolha estilo e resolução. Confira o custo em Generate. Rótulos e edifícios podem diferir do mapa.
 
-Em uma Map ou Route existente, peça uma alteração visual e confirme o cartão. Para mudar lugar, enquadramento ou proporção, use o editor e gere novamente. As versões são mantidas. Edição de imagens não se aplica a Worlds jogáveis.
+Escolha uma versão, descreva uma alteração em Edit selected version e confira o custo em Edit. Make current recupera uma versão anterior.
 
 ## Baixar e imprimir
 

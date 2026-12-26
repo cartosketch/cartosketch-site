@@ -5,11 +5,8 @@ category: Style Guide
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-12-18'
+updated: '2026-12-26'
 ---
-:::lead
-Watercolor is the most forgiving way to put a place on your wall. Its soft washes and bleeding edges turn even a dense street grid into something calm and warm — a keepsake rather than a diagram. This guide shows how to take any real location and restyle it into a watercolor map worth framing.
-:::
 
 Watercolor began as a working tool, not a fine-art flourish — the portable, fast-drying medium that naturalists and surveyors used to record plants, coastlines, and terrain in the field. It came into its own in 18th- and 19th-century Britain, where painters like J.M.W. Turner and Thomas Girtin pushed its luminous, layered washes into a serious landscape tradition. Half a world away, the ink-and-wash painting of East Asia had been exploring the same idea for centuries: pigment and water, left to bleed and breathe on paper. That double heritage — topographic record and atmospheric art — is exactly why watercolor sits so naturally on a map.
 
@@ -41,18 +38,18 @@ Compare the line’s visibility, the surrounding geography and the space around 
 
 Follow the [marathon guide](/guides/turn-your-marathon-gpx-into-wall-art) or [Garmin export guide](/guides/export-gpx-from-garmin-to-map-art), then check [print sizing](/guides/choose-map-art-resolution-for-printing).
 
-## A real proposal before generation
+## Watercolor · 1K
 
-:::image src="/content-examples/2026-10/map-watercolor-plan.jpg" alt="Actual Lake Como proposal: Watercolor, 3:4, 1K, quoted at 1 credit. This is the source map and settings, not a generated watercolor image." caption="Actual Lake Como proposal: Watercolor, 3:4, 1K, quoted at 1 credit. This is the source map and settings, not a generated watercolor image."
+:::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Example balance"
 :::
 
 ## Create and refine your artwork
 
 For a watercolor gift, begin with a place and a gentle palette. After generation, ask for one visual adjustment at a time, such as warmer colors or a softer sky. Review the edit card and compare the result; a request to preserve the layout is not a guarantee that every detail stays unchanged.
 
-Cartosketch starts with a selected map view or an uploaded GPX/FIT route. In creation chat, choose the correct place, review the style, ratio, resolution and price, then confirm. Use the editor for exact framing and overlay settings. Route coordinates define a separate overlay drawn after AI styling; the artistic basemap may still change.
+In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
 
-For an existing Map or Route, describe a focused visual change in its chat and review the edit card before applying it. Changing location, framing or aspect ratio belongs in the editor and a new generation. Cartosketch stores generated versions; image editing does not apply to playable Worlds.
+Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.
 
 ## Download and print
 

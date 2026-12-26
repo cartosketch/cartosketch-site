@@ -8,9 +8,9 @@
       {
         "tag": "feature",
         "items": [
-          "Diorama uses the whole square map. Check the area for free, then confirm 5 credits for 256 m or 8 credits for 512 m. Delivery includes the model, preview and ZIP.",
-          "Try eight views of London, Chicago or Florence and open the same area in the editor.",
-          "Photo lets you crop a picture locally, choose from six styles and return to a previous version.",
+          "Diorama introduced square map framing. Today, Get quote is free and a 256 × 256 m model costs 5 credits on delivery. The ZIP includes the GLB and preview.",
+          "London, Chicago and Florence have eight sample views each. Open a location to frame your own 256 m model.",
+          "Photo introduced cropping and version history. Today it offers the same 26 styles as Map and Route.",
           "Overview now fills the screen with your map, route and Diorama projects.",
           "World creation was paused in this release. Existing saves remained downloadable. World V3 has since reopened creation."
         ]
@@ -32,10 +32,8 @@
       {
         "tag": "feature",
         "items": [
-          "New AI creation chat: describe a place and an idea in any language, and Cartosketch AI picks the right product and asks only for what's missing.",
-          "Places are found on Google Maps; if a name matches several places, you choose the right one.",
-          "Every plan shows a map preview with recommended settings you can adjust before generating.",
-          "Credits are only spent when you confirm, and the cost is shown up front.",
+          "Chat introduced a way to start a project from a place or a GPS file.",
+          "The editor shows the credit cost before you start. Credits are charged on delivery.",
           "Chats are saved, and each map, route, or world links back to its chat.",
           "Buying a credit pack from a download keeps that artwork's clean, watermark-free version unlocked.",
           "Short on credits for a Minecraft world? Top up and return straight to the same area."
@@ -121,7 +119,7 @@
       {
         "tag": "bug_fixed",
         "items": [
-          "Simplified resolution tiers to 1K/2K/4K by retiring the legacy 0.5K tier.",
+          "This release changed the available image sizes. New images and edits now support 1K and 2K.",
           "Image comparison sliders now handle touch drags reliably.",
           "Updated vulnerable transitive Ruby gems."
         ]
@@ -248,7 +246,7 @@
           "Map sketches — capture any satellite or street location and reimagine it as hand-drawn art.",
           "Route sketches — import a GPX file or coordinates and render the journey as a stylized path.",
           "A growing set of built-in art styles, including cartoon, watercolor, ink wash, vintage map, cyberpunk, Pixar, and Ligne Claire.",
-          "Resolution tiers up to 4K with custom aspect ratios on paid plans.",
+          "This release changed the available image sizes. New images and edits now support 1K and 2K.",
           "Sketch history — every generation and edit is kept as an immutable record you can revert to.",
           "Sign in with Google or GitHub.",
           "Credit-based generation with Free, Plus, Pro, and credit-pack plans.",

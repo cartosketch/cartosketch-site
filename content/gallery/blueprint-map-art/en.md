@@ -5,11 +5,8 @@ category: Style Guide
 date: '2026-06-25'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
-:::lead
-Blueprint style turns a map into an architect's plan. Crisp white lines on deep Prussian blue, fine grids, and the cool precision of a draughting table make any place look like it was drawn up in an engineering studio. It is clean, technical, and quietly confident — a striking choice for designers, architects, engineers, and anyone who loves a well-ordered diagram on the wall. This guide shows how to turn any real location into a blueprint map.
-:::
 
 The blueprint owes its look to the cyanotype, a photographic printing process invented by the astronomer Sir John Herschel in 1842. Because it was cheap and reliable, it became the standard way to copy architectural and engineering drawings for more than a century: the original linework reproduced as crisp white lines on a deep Prussian-blue ground. The process was so tied to design and construction that the word "blueprint" eventually came to mean the plan itself — a detailed scheme for how something will be built. That association with precision, planning, and making is exactly what gives a blueprint map its quiet authority.
 
@@ -35,9 +32,9 @@ Follow the [marathon guide](/guides/turn-your-marathon-gpx-into-wall-art) or [Ga
 
 Blueprint is an illustration style, not a survey or engineering drawing. For GPS art, upload a GPX/FIT track: the route is a separate coordinate-based overlay applied after the basemap is styled. Edit the clean basemap, then redraw the same overlay; check its alignment with roads because the artistic background may shift.
 
-Cartosketch starts with a selected map view or an uploaded GPX/FIT route. In creation chat, choose the correct place, review the style, ratio, resolution and price, then confirm. Use the editor for exact framing and overlay settings. Route coordinates define a separate overlay drawn after AI styling; the artistic basemap may still change.
+In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
 
-For an existing Map or Route, describe a focused visual change in its chat and review the edit card before applying it. Changing location, framing or aspect ratio belongs in the editor and a new generation. Cartosketch stores generated versions; image editing does not apply to playable Worlds.
+Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.
 
 ## Download and print
 

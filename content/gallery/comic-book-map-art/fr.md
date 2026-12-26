@@ -8,6 +8,7 @@ date: '2026-06-15'
 author: Jack Pan
 readingTime: 5 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -16,8 +17,7 @@ Le style comic transforme une carte en affiche, comme celle accrochée au mur d'
 
 :::summary title="Ce qu'il vous faut"
 - Un lieu que vous aimez — une ville, un centre-ville, un quartier ou un front de mer.
-- Un compte Cartosketch gratuit — un crédit suffit pour votre premier tirage.
-- Environ trois minutes.
+- Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 :::
 
 ## Petite histoire de l'art du comic
@@ -35,11 +35,9 @@ La géographie reste exacte. Le quadrillage du Loop, la fourche de la Chicago Ri
 
 ## Comment créer la vôtre
 
-1. Ouvrez Cartosketch → Nouvelle carte, cherchez le lieu ou faites glisser la carte pour cadrer.
-2. Choisissez Standard ou Satellite ; réglez le zoom, l'orientation et l'inclinaison jusqu'à ce que la composition vous plaise.
-3. Choisissez le style Comic.
-4. Générez — en quelques secondes vous obtenez une œuvre finie qui préserve la géographie réelle.
-5. Téléchargez jusqu'en 2K et imprimez ou encadrez. L'usage commercial est inclus dans toutes les formules.
+1. Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.
+2. Choisissez le style Comic.
+3. Dans Artwork, choisissez le style et la résolution. La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 :::callout title="Choisissez un lieu au quadrillage marqué"
 Le style comic brille là où il y a des formes fortes à contourner — un quadrillage de centre-ville, une fourche de rivière, un port ou une ligne d'horizon. Cadrez un repère clair comme le Loop ou un front de mer, et zoomez assez près pour que les rues se lisent comme des traits noirs nets plutôt qu'un fin maillage.
@@ -47,24 +45,22 @@ Le style comic brille là où il y a des formes fortes à contourner — un quad
 
 ## Formats d'impression et résolution
 
-| Formule | Résolution max. | Format | Idéal pour |
-| --- | --- | --- | --- |
-| Gratuit | 1K | Les dix formats standard | Publications sociales, un test d'impression rapide |
-| Payant | Jusqu'à 2K | Au choix (portrait/paysage inclus) | Art mural encadré, tirages grand format |
-Caption: Astuce : des contours nets et des points tramés profitent de la résolution. Pour un tirage encadré, choisissez une formule payante et générez directement au format final.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
+
+Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 ## Questions fréquentes
 
 :::faq
 ### Est-ce de l'IA ?
-Oui. Cartosketch redessine une vraie géographie Mapbox avec un modèle d'IA — la disposition est réelle et préservée ; les contours comic, les aplats de couleur et les points Ben-Day sont générés.
+Oui. L’IA interprète la carte selon le style choisi. Comparez les détails à l’original avant impression.
 
 ### Est-ce le vrai lieu ou une illustration générique ?
-Le vrai lieu. L'image est construite à partir de la vue cartographique que vous cadrez, donc les rues, rivières, littoraux et monuments correspondent au lieu.
+La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 ### Puis-je l'imprimer et le vendre ?
-Imprimez à n'importe quelle taille jusqu'à la résolution de votre formule ; l'usage commercial est inclus dans toutes les formules. Évitez simplement d'utiliser un nom ou un logo officiel comme marque.
+Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.
 
 ### Combien ça coûte ?
-Les nouveaux comptes reçoivent un crédit gratuit. Les formules payantes ajoutent une résolution plus élevée (jusqu'à 2K), des téléchargements sans filigrane et plus de crédits.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
 :::

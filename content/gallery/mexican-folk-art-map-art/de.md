@@ -6,6 +6,7 @@ date: '2026-07-03'
 author: Jack Pan
 readingTime: 4 Min. Lesezeit
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Mexikanische Volkskunst verwandelt eine Karte in einen Ausbruch von Farbe und Mu
 
 :::summary title="Was du brauchst"
 - Einen Ort, den du liebst — eine Stadt, eine Plaza, ein Viertel oder ein Wahrzeichen.
-- Ein kostenloses Cartosketch-Konto — ein Guthaben reicht für deinen ersten Druck.
-- Etwa drei Minuten.
+- Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 :::
 
 ## Eine kurze Geschichte der mexikanischen Volkskunst
@@ -26,18 +26,14 @@ Mexikanische Volkskunst — *arte popular* — ist eine lebendige Handwerkstradi
 
 Ein Straßenlayout gibt der Volkskunst eine natürliche Leinwand aus Formen zum Füllen und Verzieren. Blocks werden zu Feldern gesättigter Farbe, Kanten erblühen mit gemalten Blumen und gewellten Bordüren, und Plätze und Parks verwandeln sich in ornamentale Motive. Eine kräftige, kontrastreiche Palette und klare, handgemachte Konturen machen aus einem gewöhnlichen Grundriss etwas Festliches. Es funktioniert für fast jeden Ort mit Charakter — historische Zentren, Plazas, bunte Viertel und begehbare Altstädte übersetzen sich alle wunderbar in Muster und Farbe.
 
-Die Geografie bleibt exakt. Der Verlauf der Straßen, die Form der Plaza, die Linien jedes Blocks — alles aus echten Mapbox-Daten bewahrt und dann von der KI im Volkskunst-Muster neu eingefärbt. Du erzeugst keine generische Illustration; du stilisierst den echten Ort, den du gewählt hast.
-
 :::compare before="/examples/map/styles/mexican-folk-paseo-juarez-input.png" after="/examples/map/styles/mexican-folk-paseo-juarez-sketch.jpg" alt="Paseo Juárez El Llano, Oaxaca im Stil mexikanischer Volkskunst" caption="Paseo Juárez El Llano, Oaxaca — die Plaza und ihre Straßen neu eingefärbt in festlichem Muster, leuchtenden Tönen und gemalten Blumenbordüren." beforeLabel="Mapbox"
 :::
 
 ## So erstellst du dein eigenes
 
-1. Öffne Cartosketch → Neue Karte, suche den Ort oder ziehe die Karte zurecht.
-2. Wähle Standard oder Satellit; stelle Zoom, Ausrichtung und Neigung ein, bis die Komposition stimmt.
-3. Wähle den Stil Mexikanische Volkskunst.
-4. Generieren — in Sekunden erhältst du ein fertiges Werk mit erhaltener echter Geografie.
-5. Lade bis 2K herunter und drucke oder rahme es. Kommerzielle Nutzung ist in jedem Tarif enthalten.
+1. Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt.
+2. Wähle den Stil Mexikanische Volkskunst.
+3. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 :::callout title="Wähle einen Ort mit Charakter"
 Mexikanische Volkskunst liebt Farbe und Muster, daher gibt ein lebendiges historisches Zentrum, eine zentrale Plaza oder ein buntes Viertel ihr am meisten zu tun. Wähle den Ausschnitt eher eng, damit Blocks zu dekorativen Feldern statt zu feinem Geflecht werden, und lass die leuchtende Palette sprechen.
@@ -45,24 +41,22 @@ Mexikanische Volkskunst liebt Farbe und Muster, daher gibt ein lebendiges histor
 
 ## Druckgrößen & Auflösung
 
-| Tarif | Max. Auflösung | Seitenverhältnis | Gut für |
-| --- | --- | --- | --- |
-| Free | 1K | Alle zehn Standardformate | Social-Media-Posts, ein schneller Testdruck |
-| Paid | Bis 2K | Beliebig (inkl. Hoch-/Querformat) | Gerahmte Wandkunst, großformatige Drucke |
-Caption: Tipp: Feines Blumendetail und klare Farbe profitieren von Auflösung. Für einen Druck, bei dem jede Blume scharf bleibt, wähle einen kostenpflichtigen Tarif und generiere in 2K.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
+
+Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 
 ## Häufig gestellte Fragen
 
 :::faq
 ### Ist das KI?
-Ja. Cartosketch stilisiert echte Mapbox-Geografie mit einem KI-Modell neu — das Layout ist echt und bleibt erhalten; Farbe, Muster und Blumendetail werden generiert.
+Ja. Die KI interpretiert deine Karte im gewählten Stil. Prüfe vor dem Druck kleine Details am Original.
 
 ### Ist es der echte Ort oder eine generische Illustration?
-Der echte Ort. Es entsteht aus der tatsächlichen Kartenansicht, die du wählst, sodass Straßen, Plazas und Wahrzeichen der Realität entsprechen.
+Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 ### Darf ich es drucken und verkaufen?
-Drucke in jeder Größe bis zur Auflösung deines Tarifs; kommerzielle Nutzung ist in jedem Tarif enthalten. Verwende nur keinen offiziellen Namen oder kein Logo als Marke.
+Prüfe vor Veröffentlichung oder Verkauf die Nutzungsbedingungen und Rechte Dritter.
 
 ### Was kostet das?
-Neue Konten erhalten einen kostenlosen Credit. Kostenpflichtige Tarife bieten höhere Auflösung (bis 2K), Downloads ohne Wasserzeichen und mehr Guthaben.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
 :::

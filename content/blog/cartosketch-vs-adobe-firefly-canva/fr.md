@@ -9,6 +9,7 @@ date: '2026-05-19'
 author: Jack Pan
 readingTime: 7 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -18,7 +19,7 @@ Si vous vendez des posters de carte sur Etsy, décorez une petite entreprise ou 
 :::summary title="En bref"
 - Adobe Firefly est sûr pour l'entreprise et proprement licencié, mais il génère à partir de prompts — il ne connaît pas votre ville ni votre itinéraire.
 - Canva a de superbes modèles de carte avec typographie et cadres intégrés, mais les cartes sont elles-mêmes des modèles — pas votre vrai quartier ni votre vrai parcours.
-- Cartosketch part d'une vraie capture Mapbox ou de votre GPX, la restyle et inclut l'usage commercial sur chaque formule payante.
+- Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.
 :::
 
 ## Là où Firefly brille
@@ -31,14 +32,14 @@ Canva est l'outil le plus facile de ce groupe pour finir un poster. La catégori
 
 ## Là où Cartosketch s'inscrit
 
-Cartosketch est ce vers quoi on se tourne quand le vrai lieu compte et qu'on veut l'imprimer. La géométrie est capturée depuis Mapbox au moment où vous cadrez — les canaux voulus sont les canaux obtenus — et 22 styles soignés couvrent la palette visuelle, de l'aquarelle et l'encre de Chine à la BD, au blueprint et à la carte vintage. Chaque formule payante inclut l'usage commercial, avec pour seule réserve de ne pas réutiliser un nom ou logo officiel comme marque.
+Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
 
 :::compare before="/examples/map/styles/watercolor-venice-input.png" after="/examples/map/styles/watercolor-venice-sketch.jpg" alt="Venise, Italie, en style aquarelle" caption="Venise — les vraies formes des îles et la trame des canaux, restylées à l'aquarelle. Un modèle Canva donne une Venise stylisée ; Cartosketch donne la vôtre." beforeLabel="Mapbox"
 :::
 
 ## Les itinéraires creusent l'écart
 
-Firefly et Canva sont essentiellement aveugles aux itinéraires GPS. Firefly n'ingère pas un GPX comme géométrie ; vous pouvez décrire l'itinéraire dans un prompt et accepter le résultat halluciné. Canva a des outils de tracé, donc un designer expérimenté peut tracer manuellement un itinéraire sur un fond — mais c'est des heures de travail par pièce. Cartosketch lit le GPX directement et rend la vraie polyligne, avec la carte de stats déjà branchée.
+Importez un GPX ou FIT de 25 Mo maximum dans Route. Enregistrez et vérifiez le tracé dans Adjust map. La ligne suit les coordonnées. Ajoutez les statistiques de course séparément.
 
 :::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="Marathon de Paris en peinture à l'huile" caption="Marathon de Paris — le parcours exact rendu sur Mapbox, restylé en peinture à l'huile. Pas de tracé, pas de modèle." beforeLabel="GPX on Mapbox"
 :::
@@ -50,9 +51,8 @@ Firefly et Canva sont essentiellement aveugles aux itinéraires GPS. Firefly n'i
 | Entrée | Prompt texte + images de référence | Modèles + glisser-déposer | Vue Mapbox, ou GPX / FIT |
 | Précision géographique réelle | Hallucinée | En modèle, pas votre cadrage exact | Préservée depuis Mapbox |
 | Ingestion d'itinéraires GPS | Aucune | Tracé manuel | Native |
-| Palette de styles pour les cartes | Ouverte via prompts | Modèles prêts | 22 styles soignés |
+| Palette de styles pour les cartes | Ouverte via prompts | Modèles prêts | 26 styles soignés |
 | Résolution d'impression | Jusqu'à 2K | Dépend du modèle | Jusqu'à 2K |
-| Usage commercial | Autorisé selon les conditions Adobe | Autorisé en formule Pro | Inclus sur chaque formule payante |
 | Temps jusqu'au premier imprimable | Quelques minutes (prompt à fini) | Quelques minutes (retouche de modèle) | Environ trois minutes |
 
 ## Quand utiliser lequel
@@ -63,20 +63,16 @@ Prenez Firefly pour des actifs de marque licenciés qui n'ont pas besoin d'être
 
 ## Comment Cartosketch gère le côté commercial
 
-1. L'usage commercial est inclus sur chaque formule payante ; vous pouvez vendre des tirages, poster sur Etsy ou utiliser l'image en travail client.
-2. La seule restriction est évidente : ne pas réutiliser un nom de marque ou logo tiers comme votre propre branding.
-3. Les formules payantes sortent jusqu'en 2K dans des téléchargements sans filigrane — parfait pour l'impression grand format.
-4. La variante filigranée est l'aperçu public ; le PNG d'origine est livré sans filigrane pour le téléchargement.
-5. Pour un cadeau ponctuel, le crédit gratuit permet de tester le workflow avant de payer.
+Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création. Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 ## Questions fréquentes
 
 :::faq
 ### La sortie Cartosketch est-elle sûre à vendre sur Etsy ?
-Oui. L'usage commercial est inclus sur chaque formule payante ; le workflow Etsy typique des posters-cartes — générer, indiquer le lieu, imprimer à la demande — est exactement ce que la licence couvre.
+Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.
 
 ### Puis-je utiliser la sortie Cartosketch en travail client ?
-Oui. La licence permet l'usage commercial sur chaque formule payante, y compris les livrables client. Ne réutilisez pas un nom ou logo officiel comme marque.
+Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.
 
 ### Est-ce que je perds les métadonnées de provenance à la Adobe ?
 Les Content Credentials d'Adobe ne sont pas intégrés automatiquement. Si vous avez besoin d'une chaîne de traçabilité pour un client entreprise, Firefly est le bon outil pour cette partie ; vous pouvez quand même puiser l'art cartographique sous-jacent dans Cartosketch.

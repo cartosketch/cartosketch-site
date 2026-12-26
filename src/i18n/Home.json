@@ -12,16 +12,16 @@
     "zh": "把熟悉的地方做成微缩景观或插画"
   },
   "textExploreACityBlockIn": {
-    "en": "Explore a city block in 3D, turn a map or GPS track into a poster, or try six illustration styles on a photo you took.",
-    "ar": "اختر صورة واضبط إطارها وجرّب ستة أنماط فنية. يمكنك أيضًا البدء بخريطة أو مسار GPS.",
-    "de": "Wähle dein Foto, den Ausschnitt und einen von sechs Stilen. Auch Karten und GPS-Tracks werden zu Kunst.",
-    "es": "Elige una foto, ajusta el encuadre y prueba seis estilos. También puedes crear arte con mapas y rutas GPS.",
-    "fr": "Choisissez une photo, ajustez le cadrage et essayez six styles. Vous pouvez aussi utiliser une carte ou une trace GPS.",
-    "it": "Scegli una foto, regola il ritaglio e prova sei stili. Puoi anche usare mappe e tracce GPS.",
-    "ja": "写真を選び、構図を整えて、6種類の画風をお試しください。地図やGPSルートからも作品を作れます。",
-    "ko": "사진을 고르고 구도를 조정한 다음 여섯 가지 화풍을 시도해 보세요. 지도나 GPS 경로로도 만들 수 있어요.",
-    "pt": "Escolha uma foto, ajuste o enquadramento e experimente seis estilos. Também pode usar um mapa ou uma rota GPS.",
-    "zh": "在 3D 模型里转一转熟悉的街区，把地图或 GPS 轨迹做成海报，也可以为自己拍的照片试试六种插画风格。"
+    "en": "Build a 3D city block or turn a map, GPS track or photo into artwork in 26 styles.",
+    "ar": "أنشئ مجسمًا ثلاثي الأبعاد للحي أو حوّل الخرائط ومسارات GPS والصور إلى رسوم باستخدام 26 نمطًا.",
+    "de": "Erstelle ein 3D-Stadtmodell oder verwandle Karten, GPS-Tracks und Fotos in Kunst in 26 Stilen.",
+    "es": "Crea una maqueta urbana 3D o transforma mapas, rutas GPS y fotos en ilustraciones con 26 estilos.",
+    "fr": "Créez une maquette urbaine 3D ou illustrez vos cartes, tracés GPS et photos dans 26 styles.",
+    "it": "Crea un plastico urbano 3D o trasforma mappe, tracce GPS e foto in illustrazioni con 26 stili.",
+    "ja": "街並みを 3D 模型にしたり、地図や GPS 軌跡、写真を 26 種類のスタイルでイラストにしたりできます。",
+    "ko": "거리의 3D 모형을 만들거나 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요.",
+    "pt": "Crie uma maquete urbana 3D ou transforme mapas, trajetos GPS e fotos em ilustrações com 26 estilos.",
+    "zh": "把街区做成 3D 模型，或用 26 种风格将地图、GPS 轨迹和照片变成插画。"
   },
   "textCreateA3DMiniatureWith": {
     "en": "Create a 3D miniature with Diorama →",
@@ -192,16 +192,16 @@
     "zh": "从八个角度看城市街区"
   },
   "textTurnTheModelToSee": {
-    "en": "Turn the model to see what’s behind the first row of buildings. Open the same area to check the map for free.",
-    "ar": "غيّر زاوية الرؤية لتكتشف الشوارع خلف المباني. يمكنك التحقق من بيانات المنطقة نفسها مجانًا.",
-    "de": "Wechsle die Ansicht und entdecke die Straßen hinter den Häusern. Prüfe die Kartendaten für denselben Ausschnitt kostenlos.",
-    "es": "Cambia el ángulo para ver las calles detrás de los edificios. Comprueba gratis los datos de la misma zona.",
-    "fr": "Changez d’angle pour voir les rues derrière les façades. Vérifiez gratuitement les données de la même zone.",
-    "it": "Cambia angolazione per vedere le strade dietro gli edifici. Verifica gratis i dati della stessa zona.",
-    "ja": "角度を変えて建物の裏の通りを探してみましょう。同じ範囲の地図データを無料で確認できます。",
-    "ko": "시점을 바꿔 건물 뒤의 거리를 찾아보세요. 같은 구역의 지도 데이터를 무료로 확인할 수 있습니다.",
-    "pt": "Mude o ângulo para ver as ruas atrás dos edifícios. Confira os dados da mesma área gratuitamente.",
-    "zh": "切换视角，看看前排建筑背后的街道。也可以用同一选区免费预检地图数据。"
+    "en": "Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.",
+    "ar": "حرّك الخريطة. يتحول المشهد المرئي كاملًا بحجم 256 × 256 م إلى مجسم. Get quote مجاني. أكّد تكلفة 5 أرصدة لبدء البناء ويُخصم المبلغ عند التسليم.",
+    "de": "Verschiebe die Karte. Die gesamte sichtbare Fläche von 256 × 256 m wird zum Modell. Get quote ist kostenlos. Bestätige 5 Credits für den Bau. Die Abbuchung erfolgt bei Lieferung.",
+    "es": "Desplaza el mapa. Toda la vista de 256 × 256 m se convierte en el modelo. Get quote es gratis. Confirma 5 créditos para iniciar la creación. Se cobran al entregar el modelo.",
+    "fr": "Déplacez la carte. Toute la vue de 256 × 256 m devient le modèle. Get quote est gratuit. Confirmez les 5 crédits pour lancer la création. Ils sont débités à la livraison.",
+    "it": "Sposta la mappa. L’intera vista di 256 × 256 m diventa il modello. Get quote è gratuito. Conferma 5 crediti per iniziare. L’addebito avviene alla consegna.",
+    "ja": "地図を動かして構図を決めます。表示中の 256 × 256 m 全体が模型になります。Get quote は無料です。5 クレジットの見積もりを承認すると作成が始まり、納品時に課金されます。",
+    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 256 × 256 m 전체가 모델이 됩니다. Get quote는 무료입니다. 5크레딧 견적을 확인하면 제작을 시작하고 전달 시 차감합니다.",
+    "pt": "Mova o mapa. Toda a vista de 256 × 256 m vira o modelo. Get quote é gratuito. Confirme 5 créditos para iniciar. A cobrança ocorre na entrega.",
+    "zh": "平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。"
   },
   "dataguidessearchtextDiorama3DLondonNottingHill": {
     "en": "Diorama 3D london Notting Hill, London Follow the terraces around the bend. 256",
@@ -312,40 +312,40 @@
     "zh": "256 × 256 米 · 5 积分"
   },
   "arialabelUseThisAreaNottingHill": {
-    "en": "Use this area · Notting Hill, London",
-    "ar": "استخدم هذه المنطقة · نوتينغ هيل، لندن",
-    "de": "Ausschnitt nutzen · Notting Hill, London",
-    "es": "Usar esta zona · Notting Hill, Londres",
-    "fr": "Utiliser cette zone · Notting Hill, Londres",
-    "it": "Usa questa zona · Notting Hill, Londra",
-    "ja": "この範囲を使う · ロンドン・ノッティングヒル",
-    "ko": "이 구역 사용 · 런던 노팅힐",
-    "pt": "Usar esta área · Notting Hill, Londres",
-    "zh": "使用此选区 · 伦敦 · 诺丁山"
+    "en": "Open this location · Notting Hill, London",
+    "ar": "افتح الموقع · نوتينغ هيل، لندن",
+    "de": "Ort öffnen · Notting Hill, London",
+    "es": "Abrir ubicación · Notting Hill, Londres",
+    "fr": "Ouvrir ce lieu · Notting Hill, Londres",
+    "it": "Apri il luogo · Notting Hill, Londra",
+    "ja": "この場所を開く · ロンドン・ノッティングヒル",
+    "ko": "이 위치 열기 · 런던 노팅힐",
+    "pt": "Abrir local · Notting Hill, Londres",
+    "zh": "打开此地点 · 诺丁山"
   },
   "textUseThisArea": {
-    "en": "Use this area →",
-    "ar": "استخدم هذه المنطقة →",
-    "de": "Ausschnitt nutzen →",
-    "es": "Usar esta zona →",
-    "fr": "Utiliser cette zone →",
-    "it": "Usa questa zona →",
-    "ja": "この範囲を使う →",
-    "ko": "이 구역 사용 →",
-    "pt": "Usar esta área →",
-    "zh": "使用此选区 →"
+    "en": "Open this location",
+    "ar": "افتح الموقع",
+    "de": "Ort öffnen",
+    "es": "Abrir ubicación",
+    "fr": "Ouvrir ce lieu",
+    "it": "Apri il luogo",
+    "ja": "この場所を開く",
+    "ko": "이 위치 열기",
+    "pt": "Abrir local",
+    "zh": "打开此地点"
   },
   "dataguidessearchtextDiorama3DChicagoTheLoop": {
-    "en": "Diorama 3D chicago The Loop, Chicago Find the street hidden behind the towers. 512",
-    "ar": "Diorama 3D chicago ذا لوب، شيكاغو ابحث عن الشارع خلف الأبراج. 512",
-    "de": "Diorama 3D chicago The Loop, Chicago Finde die Straße hinter den Hochhäusern. 512",
-    "es": "Diorama 3D chicago The Loop, Chicago Encuentra la calle oculta por las torres. 512",
-    "fr": "Diorama 3D chicago The Loop, Chicago Repérez la rue cachée derrière les tours. 512",
-    "it": "Diorama 3D chicago The Loop, Chicago Trova la strada nascosta dalle torri. 512",
-    "ja": "Diorama 3D chicago シカゴ・ループ 高層ビルに隠れた通りを探してみましょう。 512",
-    "ko": "Diorama 3D chicago 시카고 루프 빌딩 뒤에 가려진 거리를 찾아보세요. 512",
-    "pt": "Diorama 3D chicago The Loop, Chicago Encontre a rua escondida pelas torres. 512",
-    "zh": "Diorama 3D chicago 芝加哥 · 卢普区 转个方向，看看高楼挡住了哪条街。 512"
+    "en": "Diorama 3D chicago The Loop, Chicago Find the street hidden behind the towers. 256",
+    "ar": "Diorama 3D chicago ذا لوب، شيكاغو ابحث عن الشارع خلف الأبراج. 256",
+    "de": "Diorama 3D chicago The Loop, Chicago Finde die Straße hinter den Hochhäusern. 256",
+    "es": "Diorama 3D chicago The Loop, Chicago Encuentra la calle oculta por las torres. 256",
+    "fr": "Diorama 3D chicago The Loop, Chicago Repérez la rue cachée derrière les tours. 256",
+    "it": "Diorama 3D chicago The Loop, Chicago Trova la strada nascosta dalle torri. 256",
+    "ja": "Diorama 3D chicago シカゴ・ループ 高層ビルに隠れた通りを探してみましょう。 256",
+    "ko": "Diorama 3D chicago 시카고 루프 빌딩 뒤에 가려진 거리를 찾아보세요. 256",
+    "pt": "Diorama 3D chicago The Loop, Chicago Encontre a rua escondida pelas torres. 256",
+    "zh": "Diorama 3D chicago 芝加哥 · 卢普区 转个方向，看看高楼挡住了哪条街。 256"
   },
   "dataaltTheLoopChicago": {
     "en": "The Loop, Chicago",
@@ -419,41 +419,29 @@
     "pt": "Próxima vista · The Loop, Chicago",
     "zh": "下一个视角 · 芝加哥 · 卢普区"
   },
-  "text512512M8Credits": {
-    "en": "512 × 512 m · 8 credits",
-    "ar": "512 × 512 م · 8 نقاط",
-    "de": "512 × 512 m · 8 Credits",
-    "es": "512 × 512 m · 8 créditos",
-    "fr": "512 × 512 m · 8 crédits",
-    "it": "512 × 512 m · 8 crediti",
-    "ja": "512 × 512 m · 8 クレジット",
-    "ko": "512 × 512m · 8크레딧",
-    "pt": "512 × 512 m · 8 créditos",
-    "zh": "512 × 512 米 · 8 积分"
-  },
   "arialabelUseThisAreaTheLoop": {
-    "en": "Use this area · The Loop, Chicago",
-    "ar": "استخدم هذه المنطقة · ذا لوب، شيكاغو",
-    "de": "Ausschnitt nutzen · The Loop, Chicago",
-    "es": "Usar esta zona · The Loop, Chicago",
-    "fr": "Utiliser cette zone · The Loop, Chicago",
-    "it": "Usa questa zona · The Loop, Chicago",
-    "ja": "この範囲を使う · シカゴ・ループ",
-    "ko": "이 구역 사용 · 시카고 루프",
-    "pt": "Usar esta área · The Loop, Chicago",
-    "zh": "使用此选区 · 芝加哥 · 卢普区"
+    "en": "Open this location · The Loop, Chicago",
+    "ar": "افتح الموقع · ذا لوب، شيكاغو",
+    "de": "Ort öffnen · The Loop, Chicago",
+    "es": "Abrir ubicación · The Loop, Chicago",
+    "fr": "Ouvrir ce lieu · The Loop, Chicago",
+    "it": "Apri il luogo · The Loop, Chicago",
+    "ja": "この場所を開く · シカゴ・ループ",
+    "ko": "이 위치 열기 · 시카고 루프",
+    "pt": "Abrir local · The Loop, Chicago",
+    "zh": "打开此地点 · 卢普区"
   },
   "dataguidessearchtextDiorama3DFlorencePonteVecchio": {
-    "en": "Diorama 3D florence Ponte Vecchio, Florence Trace the shops across the river. 512",
-    "ar": "Diorama 3D florence بونتي فيكيو، فلورنسا تتبّع المتاجر من ضفة إلى أخرى. 512",
-    "de": "Diorama 3D florence Ponte Vecchio, Florenz Folge den Läden über den Fluss. 512",
-    "es": "Diorama 3D florence Ponte Vecchio, Florencia Sigue las tiendas de una orilla a otra. 512",
-    "fr": "Diorama 3D florence Ponte Vecchio, Florence Suivez les boutiques d’une rive à l’autre. 512",
-    "it": "Diorama 3D florence Ponte Vecchio, Firenze Segui le botteghe da una riva all’altra. 512",
-    "ja": "Diorama 3D florence フィレンツェ・ヴェッキオ橋 対岸まで続く橋の上の店をたどってみましょう。 512",
-    "ko": "Diorama 3D florence 피렌체 베키오 다리 강 건너편까지 늘어선 상점을 따라가 보세요. 512",
-    "pt": "Diorama 3D florence Ponte Vecchio, Florença Siga as lojas de uma margem à outra. 512",
-    "zh": "Diorama 3D florence 佛罗伦萨 · 老桥 顺着桥上的商铺，从河岸走到对岸。 512"
+    "en": "Diorama 3D florence Ponte Vecchio, Florence Trace the shops across the river. 256",
+    "ar": "Diorama 3D florence بونتي فيكيو، فلورنسا تتبّع المتاجر من ضفة إلى أخرى. 256",
+    "de": "Diorama 3D florence Ponte Vecchio, Florenz Folge den Läden über den Fluss. 256",
+    "es": "Diorama 3D florence Ponte Vecchio, Florencia Sigue las tiendas de una orilla a otra. 256",
+    "fr": "Diorama 3D florence Ponte Vecchio, Florence Suivez les boutiques d’une rive à l’autre. 256",
+    "it": "Diorama 3D florence Ponte Vecchio, Firenze Segui le botteghe da una riva all’altra. 256",
+    "ja": "Diorama 3D florence フィレンツェ・ヴェッキオ橋 対岸まで続く橋の上の店をたどってみましょう。 256",
+    "ko": "Diorama 3D florence 피렌체 베키오 다리 강 건너편까지 늘어선 상점을 따라가 보세요. 256",
+    "pt": "Diorama 3D florence Ponte Vecchio, Florença Siga as lojas de uma margem à outra. 256",
+    "zh": "Diorama 3D florence 佛罗伦萨 · 老桥 顺着桥上的商铺，从河岸走到对岸。 256"
   },
   "dataaltPonteVecchioFlorence": {
     "en": "Ponte Vecchio, Florence",
@@ -528,16 +516,16 @@
     "zh": "下一个视角 · 佛罗伦萨 · 老桥"
   },
   "arialabelUseThisAreaPonteVecchio": {
-    "en": "Use this area · Ponte Vecchio, Florence",
-    "ar": "استخدم هذه المنطقة · بونتي فيكيو، فلورنسا",
-    "de": "Ausschnitt nutzen · Ponte Vecchio, Florenz",
-    "es": "Usar esta zona · Ponte Vecchio, Florencia",
-    "fr": "Utiliser cette zone · Ponte Vecchio, Florence",
-    "it": "Usa questa zona · Ponte Vecchio, Firenze",
-    "ja": "この範囲を使う · フィレンツェ・ヴェッキオ橋",
-    "ko": "이 구역 사용 · 피렌체 베키오 다리",
-    "pt": "Usar esta área · Ponte Vecchio, Florença",
-    "zh": "使用此选区 · 佛罗伦萨 · 老桥"
+    "en": "Open this location · Ponte Vecchio, Florence",
+    "ar": "افتح الموقع · بونتي فيكيو، فلورنسا",
+    "de": "Ort öffnen · Ponte Vecchio, Florenz",
+    "es": "Abrir ubicación · Ponte Vecchio, Florencia",
+    "fr": "Ouvrir ce lieu · Ponte Vecchio, Florence",
+    "it": "Apri il luogo · Ponte Vecchio, Firenze",
+    "ja": "この場所を開く · フィレンツェ・ヴェッキオ橋",
+    "ko": "이 위치 열기 · 피렌체 베키오 다리",
+    "pt": "Abrir local · Ponte Vecchio, Florença",
+    "zh": "打开此地点 · 老桥"
   },
   "textCreateYourFirstDiorama": {
     "en": "Create your first Diorama",
@@ -888,16 +876,16 @@
     "zh": "选择风格"
   },
   "textReviewTheSuggestedStyleFraming": {
-    "en": "Review the suggested style, framing and resolution, adjust them if needed, and confirm the displayed credit cost to generate. Watercolor, Ink Wash, Oil Painting, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Blueprint, Minecraft, Vintage Map, Cyberpunk, Ukiyo-e, Mecha, Aussie Impressionism, Stained Glass, Pencil Sketch, LEGO, Synthwave, Topographic, Islamic Geometric, Mexican Folk Art, Azulejo and Bauhaus.",
-    "ar": "راجع النمط والتأطير والدقة المقترحة وعدّلها عند الحاجة، ثم أكّد تكلفة الأرصدة المعروضة لبدء التوليد. ألوان مائية, حبر صيني, لوحة زيتية, كوميك, بيكسار, الخط الواضح, جيبلي, شينكاي, فان جوخ, دافنشي, مخطط أزرق, ماين كرافت, خريطة عتيقة, سايبربانك, أوكييو-إي, ميكا, الانطباعية الأسترالية, زجاج ملوّن, رسم بالقلم, LEGO, Synthwave, طبوغرافي, هندسة إسلامية, فن شعبي مكسيكي, Azulejo و Bauhaus.",
-    "de": "Prüfe Stil, Bildausschnitt und Auflösung, passe sie bei Bedarf an und bestätige die angezeigten Credit-Kosten zur Generierung. Aquarell, Tuschezeichnung, Ölgemälde, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Bauplan, Minecraft, Historische Karte, Cyberpunk, Ukiyo-e, Mecha, Australischer Impressionismus, Buntglas, Bleistiftskizze, LEGO, Synthwave, Topografisch, Islamische Geometrie, Mexikanische Volkskunst, Azulejo und Bauhaus.",
-    "es": "Revisa el estilo, el encuadre y la resolución, ajústalos si lo necesitas y confirma el coste en créditos indicado para generar. Acuarela, Tinta, Pintura al óleo, Cómic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Plano técnico, Minecraft, Mapa vintage, Ciberpunk, Ukiyo-e, Mecha, Impresionismo australiano, Vidriera, Boceto a lápiz, LEGO, Synthwave, Topográfico, Geometría islámica, Arte popular mexicano, Azulejo y Bauhaus.",
-    "fr": "Vérifiez le style, le cadrage et la résolution, ajustez-les si nécessaire et confirmez le coût en crédits affiché pour générer. Aquarelle, Lavis d'encre, Peinture à l'huile, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Plan technique, Minecraft, Carte vintage, Cyberpunk, Ukiyo-e, Mecha, Impressionnisme australien, Vitrail, Croquis au crayon, LEGO, Synthwave, Topographique, Géométrie islamique, Art populaire mexicain, Azulejo et Bauhaus.",
-    "it": "Controlla stile, inquadratura e risoluzione, modificali se necessario e conferma il costo in crediti mostrato per generare. Acquerello, Disegno a inchiostro, Pittura a olio, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Cianografia, Minecraft, Mappa storica, Cyberpunk, Ukiyo-e, Mecha, Impressionismo australiano, Vetrata, Schizzo a matita, LEGO, Synthwave, Topografico, Geometria islamica, Arte popolare messicana, Azulejo and Bauhaus.",
-    "ja": "提案されたスタイル、構図、解像度を確認し、必要に応じて調整して、表示されたクレジット数を確認して生成します。 水彩、水墨、油絵、コミック、ピクサー、リーニュ・クレール、ジブリ、新海、ゴッホ、ダ・ヴィンチ、ブループリント、マインクラフト、ヴィンテージ地図、サイバーパンク、浮世絵、メカ、オーストラリア印象派、ステンドグラス、鉛筆スケッチ、LEGO、シンセウェーブ、地形図、イスラム幾何学、メキシコ民俗芸術、アズレージョ、バウハウス.",
-    "ko": "제안된 스타일, 구도, 해상도를 검토하고 필요하면 조정한 뒤 표시된 크레딧 비용을 확인해 생성하세요. 수채화·수묵화·유화·코믹·픽사·리뉴 클레르·지브리·신카이·반 고흐·다 빈치·블루프린트·마인크래프트·빈티지 지도·사이버펑크·우키요에·메카·호주 인상주의·스테인드글라스·연필 스케치·LEGO·신스웨이브·지형도·이슬람 기하·멕시코 민속 예술·아줄레주·바우하우스.",
-    "pt": "Confira o estilo, o enquadramento e a resolução, ajuste se necessário e confirme o custo em créditos exibido para gerar. Aquarela, Nanquim, Pintura a óleo, Quadrinhos, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Planta técnica, Minecraft, Mapa vintage, Cyberpunk, Ukiyo-e, Mecha, Impressionismo australiano, Vitral, Esboço a lápis, LEGO, Synthwave, Topográfico, Geometria islâmica, Arte popular mexicana, Azulejo e Bauhaus.",
-    "zh": "检查推荐的风格、取景和分辨率，按需调整，再确认所示积分费用并生成。 水彩、水墨、油画、漫画、皮克斯、清线漫画、吉卜力、新海诚、梵高、达芬奇、蓝图、我的世界、复古地图、赛博朋克、浮世绘、机甲、澳大利亚印象派、彩色玻璃、铅笔素描、乐高、蒸汽波、等高线地形图、伊斯兰几何、墨西哥民间艺术、青花瓷砖、包豪斯."
+    "en": "Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.",
+    "ar": "اختر النمط والدقة في Artwork وراجع التكلفة على Generate. قد تختلف الأسماء والمباني عن الخريطة.",
+    "de": "Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.",
+    "es": "En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.",
+    "fr": "Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.",
+    "it": "In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.",
+    "ja": "Artwork でスタイルと解像度を選び、Generate の料金を確認します。地名や建物は元の地図と異なる場合があります。",
+    "ko": "Artwork에서 스타일과 해상도를 선택하고 Generate의 비용을 확인하세요. 지명과 건물은 원본 지도와 다를 수 있습니다.",
+    "pt": "Em Artwork, escolha estilo e resolução. Confira o custo em Generate. Rótulos e edifícios podem diferir do mapa.",
+    "zh": "在 Artwork 选择风格和分辨率，核对 Generate 按钮上的积分。图片细节可能与地图不同，尤其是标注和建筑。"
   },
   "textDownloadYourArt": {
     "en": "Download Your Art",
@@ -960,16 +948,16 @@
     "zh": "2D · 1K 每张 1 积分，2K 每张 2 积分。"
   },
   "textDiorama256256M5": {
-    "en": "Diorama · 256 × 256 m · 5 credits / 512 × 512 m · 8 credits",
-    "ar": "Diorama · 256 × 256 م · 5 نقاط / 512 × 512 م · 8 نقاط",
-    "de": "Diorama · 256 × 256 m · 5 Credits / 512 × 512 m · 8 Credits",
-    "es": "Diorama · 256 × 256 m · 5 créditos / 512 × 512 m · 8 créditos",
-    "fr": "Diorama · 256 × 256 m · 5 crédits / 512 × 512 m · 8 crédits",
-    "it": "Diorama · 256 × 256 m · 5 crediti / 512 × 512 m · 8 crediti",
-    "ja": "Diorama · 256 × 256 m · 5 クレジット / 512 × 512 m · 8 クレジット",
-    "ko": "Diorama · 256 × 256m · 5크레딧 / 512 × 512m · 8크레딧",
-    "pt": "Diorama · 256 × 256 m · 5 créditos / 512 × 512 m · 8 créditos",
-    "zh": "Diorama · 256 × 256 米 · 5 积分 / 512 × 512 米 · 8 积分"
+    "en": "Diorama · 256 × 256 m · 5 credits",
+    "ar": "Diorama · 256 × 256 م · 5 نقاط",
+    "de": "Diorama · 256 × 256 m · 5 Credits",
+    "es": "Diorama · 256 × 256 m · 5 créditos",
+    "fr": "Diorama · 256 × 256 m · 5 crédits",
+    "it": "Diorama · 256 × 256 m · 5 crediti",
+    "ja": "Diorama · 256 × 256 m · 5 クレジット",
+    "ko": "Diorama · 256 × 256m · 5크레딧",
+    "pt": "Diorama · 256 × 256 m · 5 créditos",
+    "zh": "Diorama · 256 × 256 米 · 5 积分"
   },
   "textStartFreeEveryNewAccount": {
     "en": "Start free — every new account gets",
@@ -1416,16 +1404,16 @@
     "zh": "Cartosketch 支持哪些地图风格？"
   },
   "textCartosketchOffersBuiltInAI": {
-    "en": "Cartosketch offers built-in AI art styles: Watercolor, Ink Wash, Oil Painting, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Blueprint, Minecraft, Vintage Map, Cyberpunk, Ukiyo-e, Mecha, Aussie Impressionism, Stained Glass, Pencil Sketch, LEGO, Synthwave, Topographic, Islamic Geometric, Mexican Folk Art, Azulejo and Bauhaus. Each style transforms real Mapbox geographic data into a distinct aesthetic — from soft watercolor washes to aged parchment cartography to neon cyberpunk glow. You can apply any style to any real-world location and use AI inpainting to refine specific areas.",
-    "ar": "يوفّر Cartosketch أنماطًا فنية مدمجة بالذكاء الاصطناعي: ألوان مائية, حبر صيني, لوحة زيتية, كوميك, بيكسار, الخط الواضح, جيبلي, شينكاي, فان جوخ, دافنشي, مخطط أزرق, ماين كرافت, خريطة عتيقة, سايبربانك, أوكييو-إي, ميكا, الانطباعية الأسترالية, زجاج ملوّن, رسم بالقلم, LEGO, Synthwave, طبوغرافي, هندسة إسلامية, فن شعبي مكسيكي, Azulejo و Bauhaus. يحوّل كل نمط بيانات Mapbox الجغرافية الحقيقية إلى جمالية متميزة — من غسلات الألوان المائية الناعمة إلى رسم الخرائط على رق قديم إلى توهج السايبربانك النيون. يمكنك تطبيق أي نمط على أي موقع واقعي واستخدام التنقيح الموضعي بالذكاء الاصطناعي لتحسين مناطق محددة.",
-    "de": "Cartosketch bietet zahlreiche integrierte KI-Kunststile: Aquarell, Tuschezeichnung, Ölgemälde, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Bauplan, Minecraft, Historische Karte, Cyberpunk, Ukiyo-e, Mecha, Australischer Impressionismus, Buntglas, Bleistiftskizze, LEGO, Synthwave, Topografisch, Islamische Geometrie, Mexikanische Volkskunst, Azulejo und Bauhaus. Jeder Stil verwandelt echte Mapbox-Geodaten in eine eigene Ästhetik — von sanften Aquarell-Lavierungen über gealterte Pergament-Kartografie bis zum Cyberpunk-Neonglühen. Du kannst jeden Stil auf jeden echten Ort anwenden und mit KI-Inpainting bestimmte Bereiche verfeinern.",
-    "es": "Cartosketch ofrece varios estilos artísticos con IA: Acuarela, Tinta, Pintura al óleo, Cómic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Plano técnico, Minecraft, Mapa vintage, Ciberpunk, Ukiyo-e, Mecha, Impresionismo australiano, Vidriera, Boceto a lápiz, LEGO, Synthwave, Topográfico, Geometría islámica, Arte popular mexicano, Azulejo y Bauhaus. Cada estilo transforma datos geográficos reales de Mapbox en una estética distinta — desde suaves veladuras de acuarela hasta cartografía sobre pergamino envejecido o el brillo de neón ciberpunk. Puedes aplicar cualquier estilo a cualquier ubicación real y usar el inpainting con IA para refinar zonas específicas.",
-    "fr": "Cartosketch propose de nombreux styles artistiques par IA intégrés : Aquarelle, Lavis d'encre, Peinture à l'huile, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Plan technique, Minecraft, Carte vintage, Cyberpunk, Ukiyo-e, Mecha, Impressionnisme australien, Vitrail, Croquis au crayon, LEGO, Synthwave, Topographique, Géométrie islamique, Art populaire mexicain, Azulejo et Bauhaus. Chaque style transforme de vraies données géographiques Mapbox en une esthétique distincte — des lavis doux d'aquarelle à la cartographie sur parchemin vieilli en passant par la lueur néon cyberpunk. Vous pouvez appliquer n'importe quel style à n'importe quel lieu réel et utiliser l'inpainting par IA pour affiner certaines zones.",
-    "it": "Cartosketch offre numerosi stili artistici con IA integrati: cartoon, acquerello, disegno a inchiostro, mappa vintage, pixel art, pittura a olio, cianografia e cyberpunk. Ogni stile trasforma dati geografici reali di Mapbox in un'estetica propria — dalle delicate velature ad acquerello alla cartografia su pergamena invecchiata fino al bagliore al neon del cyberpunk. Puoi applicare ogni stile a qualsiasi luogo reale e perfezionare aree specifiche con l'inpainting basato sull'IA.",
-    "ja": "Cartosketch には多彩な AI アートスタイルが組み込まれています：カートゥーン、水彩、水墨、ヴィンテージ地図、ピクセルアート、油絵、ブループリント、サイバーパンク。それぞれが Mapbox の地理データを独自の美学に——柔らかな水彩から、時を経た羊皮紙の地図、ネオンが輝くサイバーパンクまで——変換します。どんなスタイルでも実在のあらゆる場所に適用でき、AI インペインティングで局所的に微調整も可能です。",
-    "ko": "Cartosketch는 22가지 내장 AI 아트 스타일을 제공합니다: 카툰·수채화·수묵·빈티지 지도·픽셀 아트·유화·블루프린트·사이버펑크. 각 스타일은 Mapbox 지리 데이터를 부드러운 수채부터 세월이 묻은 양피지 지도, 네온이 빛나는 사이버펑크까지 고유한 미학으로 변환합니다. 어떤 스타일도 지구상 어느 위치에든 적용할 수 있으며, AI 인페인팅으로 특정 영역을 세밀하게 다듬을 수 있습니다.",
-    "pt": "O Cartosketch oferece vários estilos artísticos de IA integrados: Aquarela, Nanquim, Pintura a óleo, Quadrinhos, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Planta técnica, Minecraft, Mapa vintage, Cyberpunk, Ukiyo-e, Mecha, Impressionismo australiano, Vitral, Esboço a lápis, LEGO, Synthwave, Topográfico, Geometria islâmica, Arte popular mexicana, Azulejo e Bauhaus. Cada estilo transforma dados geográficos reais do Mapbox em uma estética distinta — de suaves veladuras de aquarela à cartografia em pergaminho envelhecido ou ao brilho neon cyberpunk. Você pode aplicar qualquer estilo a qualquer lugar real e usar o inpainting da IA para refinar áreas específicas.",
-    "zh": "Cartosketch 提供多种内置 AI 艺术风格：水彩、水墨、油画、漫画、皮克斯、清线漫画、吉卜力、新海诚、梵高、达芬奇、蓝图、我的世界、复古地图、赛博朋克、浮世绘、机甲、澳大利亚印象派、彩色玻璃、铅笔素描、乐高、蒸汽波、等高线地形图、伊斯兰几何、墨西哥民间艺术、青花瓷砖、包豪斯。每种风格都把真实 Mapbox 地理数据转换成独特的美学——从柔和的水彩到泛黄的羊皮纸古地图，到霓虹闪烁的赛博朋克。你可以把任何风格套用到地球上任何地点，还能用 AI Inpainting 精修局部区域。"
+    "en": "Cartosketch offers built-in AI art styles: Watercolor, Ink Wash, Oil Painting, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Blueprint, Minecraft, Vintage Map, Cyberpunk, Ukiyo-e, Mecha, Aussie Impressionism, Stained Glass, Pencil Sketch, LEGO, Synthwave, Topographic, Islamic Geometric, Mexican Folk Art, Azulejo and Bauhaus. Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.",
+    "ar": "يوفّر Cartosketch أنماطًا فنية مدمجة بالذكاء الاصطناعي: ألوان مائية, حبر صيني, لوحة زيتية, كوميك, بيكسار, الخط الواضح, جيبلي, شينكاي, فان جوخ, دافنشي, مخطط أزرق, ماين كرافت, خريطة عتيقة, سايبربانك, أوكييو-إي, ميكا, الانطباعية الأسترالية, زجاج ملوّن, رسم بالقلم, LEGO, Synthwave, طبوغرافي, هندسة إسلامية, فن شعبي مكسيكي, Azulejo و Bauhaus. اختر نسخة وصف تغييرًا في Edit selected version وراجع التكلفة على Edit. استخدم Make current لاسترجاع نسخة سابقة.",
+    "de": "Cartosketch bietet zahlreiche integrierte KI-Kunststile: Aquarell, Tuschezeichnung, Ölgemälde, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Bauplan, Minecraft, Historische Karte, Cyberpunk, Ukiyo-e, Mecha, Australischer Impressionismus, Buntglas, Bleistiftskizze, LEGO, Synthwave, Topografisch, Islamische Geometrie, Mexikanische Volkskunst, Azulejo und Bauhaus. Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.",
+    "es": "Cartosketch ofrece varios estilos artísticos con IA: Acuarela, Tinta, Pintura al óleo, Cómic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Plano técnico, Minecraft, Mapa vintage, Ciberpunk, Ukiyo-e, Mecha, Impresionismo australiano, Vidriera, Boceto a lápiz, LEGO, Synthwave, Topográfico, Geometría islámica, Arte popular mexicano, Azulejo y Bauhaus. Elige una versión, describe un cambio en Edit selected version y revisa el precio en Edit. Make current recupera una versión anterior.",
+    "fr": "Cartosketch propose de nombreux styles artistiques par IA intégrés : Aquarelle, Lavis d'encre, Peinture à l'huile, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Plan technique, Minecraft, Carte vintage, Cyberpunk, Ukiyo-e, Mecha, Impressionnisme australien, Vitrail, Croquis au crayon, LEGO, Synthwave, Topographique, Géométrie islamique, Art populaire mexicain, Azulejo et Bauhaus. Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.",
+    "it": "Cartosketch offre numerosi stili artistici con IA integrati: cartoon, acquerello, disegno a inchiostro, mappa vintage, pixel art, pittura a olio, cianografia e cyberpunk. Scegli una versione, descrivi una modifica in Edit selected version e controlla il costo su Edit. Make current ripristina una versione precedente.",
+    "ja": "Cartosketch には多彩な AI アートスタイルが組み込まれています：カートゥーン、水彩、水墨、ヴィンテージ地図、ピクセルアート、油絵、ブループリント、サイバーパンク。 バージョンを選び、Edit selected version に変更点を入力して Edit の料金を確認します。以前の版に戻すには Make current を使います。",
+    "ko": "Cartosketch는 22가지 내장 AI 아트 스타일을 제공합니다: 카툰·수채화·수묵·빈티지 지도·픽셀 아트·유화·블루프린트·사이버펑크. 버전을 고르고 Edit selected version에 변경할 내용을 입력한 뒤 Edit의 비용을 확인하세요. 이전 버전은 Make current로 복원하세요.",
+    "pt": "O Cartosketch oferece vários estilos artísticos de IA integrados: Aquarela, Nanquim, Pintura a óleo, Quadrinhos, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Planta técnica, Minecraft, Mapa vintage, Cyberpunk, Ukiyo-e, Mecha, Impressionismo australiano, Vitral, Esboço a lápis, LEGO, Synthwave, Topográfico, Geometria islâmica, Arte popular mexicana, Azulejo e Bauhaus. Escolha uma versão, descreva uma alteração em Edit selected version e confira o custo em Edit. Make current recupera uma versão anterior.",
+    "zh": "Cartosketch 提供多种内置 AI 艺术风格：水彩、水墨、油画、漫画、皮克斯、清线漫画、吉卜力、新海诚、梵高、达芬奇、蓝图、我的世界、复古地图、赛博朋克、浮世绘、机甲、澳大利亚印象派、彩色玻璃、铅笔素描、乐高、蒸汽波、等高线地形图、伊斯兰几何、墨西哥民间艺术、青花瓷砖、包豪斯。 选中一个版本，在 Edit selected version 中描述一处修改，核对 Edit 按钮上的费用。要恢复旧版，选中后点 Make current。"
   },
   "textCanIUseCartosketchMaps": {
     "en": "Can I use Cartosketch maps commercially?",
@@ -1560,16 +1548,16 @@
     "zh": "用 Cartosketch 需要设计技能吗？"
   },
   "textStartInChatReviewThe": {
-    "en": "Start in chat, review the proposed settings and confirm generation. For a generated map or route image, describe a change and confirm the edit proposal before a new generation starts.",
-    "ar": "ابدأ في الدردشة وراجع الإعدادات المقترحة وأكّد التوليد. لصورة خريطة أو مسار تم توليدها، صِف التغيير وأكّد مقترح التعديل قبل بدء توليد جديد.",
-    "de": "Starte im Chat, prüfe die vorgeschlagenen Einstellungen und bestätige die Generierung. Beschreibe für ein fertiges Karten- oder Routenbild eine Änderung und bestätige den Vorschlag vor der erneuten Generierung.",
-    "es": "Empieza en el chat, revisa los ajustes propuestos y confirma la generación. Para una imagen de mapa o ruta ya generada, describe un cambio y confirma la propuesta antes de iniciar una nueva generación.",
-    "fr": "Commencez dans le chat, vérifiez les réglages proposés et confirmez la génération. Pour une carte ou un itinéraire déjà généré, décrivez une modification et confirmez la proposition avant de lancer une nouvelle génération.",
-    "it": "Inizia nella chat, controlla le impostazioni proposte e conferma la generazione. Per un’immagine di mappa o percorso già generata, descrivi una modifica e conferma la proposta prima di avviare una nuova generazione.",
-    "ja": "チャットで提案された設定を確認し、生成を確定します。生成済みの地図・ルート画像では変更内容を説明し、編集案を確認してから新しい生成を開始できます。",
-    "ko": "채팅에서 제안된 설정을 검토하고 생성을 확인하세요. 이미 생성된 지도나 경로 이미지에는 원하는 변경 사항을 설명하고 수정 제안을 확인한 뒤 새 생성을 시작할 수 있습니다.",
-    "pt": "Comece no chat, confira as configurações propostas e confirme a geração. Para uma imagem de mapa ou rota já gerada, descreva uma alteração e confirme a proposta antes de iniciar uma nova geração.",
-    "zh": "从对话开始，检查推荐设置并确认生成。对于已生成的地图或路线图片，可描述想做的改动，确认修改方案后再启动新生成。"
+    "en": "No design experience is needed. Start with a place or a GPX or FIT file and choose a style. You can edit the result by describing a change.",
+    "ar": "لا تحتاج إلى خبرة في التصميم. ابدأ بمكان أو ملف GPX أو FIT واختر نمطًا. يمكنك وصف التغيير لتعديل النتيجة.",
+    "de": "Du brauchst keine Designkenntnisse. Gib einen Ort an oder importiere GPX oder FIT. Wähle einen Stil und beschreibe später gewünschte Änderungen.",
+    "es": "No necesitas experiencia. Empieza con un lugar o un archivo GPX o FIT y elige un estilo. Puedes editar la imagen describiendo el cambio.",
+    "fr": "Aucune expérience requise. Indiquez un lieu ou importez un GPX ou FIT et choisissez un style. Décrivez ensuite les modifications souhaitées.",
+    "it": "Non serve esperienza. Parti da un luogo o da un file GPX o FIT e scegli uno stile. Puoi poi descrivere le modifiche desiderate.",
+    "ja": "デザイン経験は不要です。場所を指定するか GPX または FIT を読み込み、スタイルを選びます。変更点を文章で伝えて編集できます。",
+    "ko": "디자인 경험이 없어도 됩니다. 장소를 검색하거나 GPX 또는 FIT 파일을 불러온 후 스타일을 고르세요. 변경 사항을 글로 입력해 수정할 수 있습니다.",
+    "pt": "Não precisa de experiência. Comece com um lugar ou arquivo GPX ou FIT e escolha um estilo. Descreva as mudanças para editar o resultado.",
+    "zh": "无需设计经验。输入地点或导入 GPX、FIT 文件，选择风格。生成后可以用文字描述修改。"
   },
   "textIsCartosketchFreeToTry": {
     "en": "Is Cartosketch free to try?",
@@ -1596,16 +1584,16 @@
     "zh": "可以。每个新账号注册即送 1 积分——无需信用卡。足够你体验一个风格和取景再决定要不要升级。需要更多积分时，Credit Pack 价格为 $5 / 5积分，或者以 $10–$20/月订阅，每月获得30–100积分。"
   },
   "textDescribeAPlaceAndWhat": {
-    "en": "Describe a place and what you want to create in chat, or upload a GPX/FIT file for route art. Review the suggested style, framing and resolution, then confirm generation. You can also request edits to a generated map or route image and confirm the proposed changes.",
-    "ar": "صِف المكان وما تريد إنشاءه في الدردشة، أو ارفع ملف GPX/FIT لإنشاء فن المسارات. راجع النمط والتأطير والدقة المقترحة ثم أكّد التوليد. يمكنك أيضًا طلب تعديلات على صورة خريطة أو مسار تم توليدها وتأكيد المقترح قبل تنفيذه.",
-    "de": "Beschreibe im Chat einen Ort und dein Vorhaben oder lade eine GPX-/FIT-Datei für Routenkunst hoch. Prüfe Stil, Bildausschnitt und Auflösung und bestätige die Generierung. Für fertige Karten- oder Routenbilder kannst du Änderungen im Chat vorschlagen und vor der Ausführung bestätigen.",
-    "es": "Describe un lugar y lo que quieres crear en el chat, o sube un archivo GPX/FIT para crear arte de rutas. Revisa el estilo, el encuadre y la resolución propuestos y confirma la generación. También puedes pedir cambios en una imagen de mapa o ruta ya generada y confirmar la propuesta.",
-    "fr": "Décrivez un lieu et votre projet dans le chat, ou importez un fichier GPX/FIT pour créer une illustration d’itinéraire. Vérifiez le style, le cadrage et la résolution proposés, puis confirmez la génération. Vous pouvez aussi demander des retouches sur une carte ou un itinéraire déjà généré et confirmer la proposition.",
-    "it": "Descrivi un luogo e cosa vuoi creare nella chat, oppure carica un file GPX/FIT per un’illustrazione del percorso. Controlla stile, inquadratura e risoluzione proposti, poi conferma la generazione. Puoi anche chiedere modifiche a un’immagine di mappa o percorso già generata e confermare la proposta.",
-    "ja": "チャットで場所と作りたいものを説明するか、ルート作品用のGPX/FITファイルをアップロードします。提案されたスタイル、構図、解像度を確認して生成を確定します。生成済みの地図・ルート画像も、チャットで変更を依頼し、提案を確認してから編集できます。",
-    "ko": "채팅에서 장소와 만들고 싶은 것을 설명하거나, 경로 작품을 위해 GPX/FIT 파일을 업로드하세요. 제안된 스타일, 구도, 해상도를 검토한 뒤 생성을 확인하세요. 이미 생성된 지도나 경로 이미지도 채팅에서 수정을 요청하고 제안을 확인한 후 변경할 수 있습니다.",
-    "pt": "Descreva um lugar e o que deseja criar no chat, ou envie um arquivo GPX/FIT para criar arte de rotas. Confira o estilo, o enquadramento e a resolução sugeridos e confirme a geração. Você também pode pedir alterações em uma imagem de mapa ou rota já gerada e confirmar a proposta.",
-    "zh": "在对话中描述地点和想创作的内容，或上传 GPX/FIT 文件制作路线作品。检查推荐的风格、取景和分辨率，再确认生成。已生成的地图或路线图片也可在对话中提出修改，确认方案后再执行。"
+    "en": "Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings. Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.",
+    "ar": "اختر النمط والدقة في Artwork وراجع التكلفة على Generate. قد تختلف الأسماء والمباني عن الخريطة. اختر نسخة وصف تغييرًا في Edit selected version وراجع التكلفة على Edit. استخدم Make current لاسترجاع نسخة سابقة.",
+    "de": "Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen. Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.",
+    "es": "En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa. Elige una versión, describe un cambio en Edit selected version y revisa el precio en Edit. Make current recupera una versión anterior.",
+    "fr": "Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte. Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.",
+    "it": "In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa. Scegli una versione, descrivi una modifica in Edit selected version e controlla il costo su Edit. Make current ripristina una versione precedente.",
+    "ja": "Artwork でスタイルと解像度を選び、Generate の料金を確認します。地名や建物は元の地図と異なる場合があります。 バージョンを選び、Edit selected version に変更点を入力して Edit の料金を確認します。以前の版に戻すには Make current を使います。",
+    "ko": "Artwork에서 스타일과 해상도를 선택하고 Generate의 비용을 확인하세요. 지명과 건물은 원본 지도와 다를 수 있습니다. 버전을 고르고 Edit selected version에 변경할 내용을 입력한 뒤 Edit의 비용을 확인하세요. 이전 버전은 Make current로 복원하세요.",
+    "pt": "Em Artwork, escolha estilo e resolução. Confira o custo em Generate. Rótulos e edifícios podem diferir do mapa. Escolha uma versão, descreva uma alteração em Edit selected version e confira o custo em Edit. Make current recupera uma versão anterior.",
+    "zh": "在 Artwork 选择风格和分辨率，核对 Generate 按钮上的积分。图片细节可能与地图不同，尤其是标注和建筑。 选中一个版本，在 Edit selected version 中描述一处修改，核对 Edit 按钮上的费用。要恢复旧版，选中后点 Make current。"
   },
   "textHowDoesCartosketchCompareTo": {
     "en": "How does Cartosketch compare to AI fantasy map generators?",
@@ -1800,16 +1788,16 @@
     "zh": "什么是 Cartosketch？"
   },
   "textDescribeAPlaceAndWhat2": {
-    "en": "Describe a place and what you want to create in chat, or upload a GPX/FIT file for route art. Review the suggested style, framing and resolution, then confirm generation. You can also request edits to a generated map or route image and confirm the proposed changes. Watercolor, Ink Wash, Oil Painting, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Blueprint, Minecraft, Vintage Map, Cyberpunk, Ukiyo-e, Mecha, Aussie Impressionism, Stained Glass, Pencil Sketch, LEGO, Synthwave, Topographic, Islamic Geometric, Mexican Folk Art, Azulejo and Bauhaus.",
-    "ar": "صِف المكان وما تريد إنشاءه في الدردشة، أو ارفع ملف GPX/FIT لإنشاء فن المسارات. راجع النمط والتأطير والدقة المقترحة ثم أكّد التوليد. يمكنك أيضًا طلب تعديلات على صورة خريطة أو مسار تم توليدها وتأكيد المقترح قبل تنفيذه. ألوان مائية, حبر صيني, لوحة زيتية, كوميك, بيكسار, الخط الواضح, جيبلي, شينكاي, فان جوخ, دافنشي, مخطط أزرق, ماين كرافت, خريطة عتيقة, سايبربانك, أوكييو-إي, ميكا, الانطباعية الأسترالية, زجاج ملوّن, رسم بالقلم, LEGO, Synthwave, طبوغرافي, هندسة إسلامية, فن شعبي مكسيكي, Azulejo و Bauhaus.",
-    "de": "Beschreibe im Chat einen Ort und dein Vorhaben oder lade eine GPX-/FIT-Datei für Routenkunst hoch. Prüfe Stil, Bildausschnitt und Auflösung und bestätige die Generierung. Für fertige Karten- oder Routenbilder kannst du Änderungen im Chat vorschlagen und vor der Ausführung bestätigen.",
-    "es": "Describe un lugar y lo que quieres crear en el chat, o sube un archivo GPX/FIT para crear arte de rutas. Revisa el estilo, el encuadre y la resolución propuestos y confirma la generación. También puedes pedir cambios en una imagen de mapa o ruta ya generada y confirmar la propuesta.",
-    "fr": "Décrivez un lieu et votre projet dans le chat, ou importez un fichier GPX/FIT pour créer une illustration d’itinéraire. Vérifiez le style, le cadrage et la résolution proposés, puis confirmez la génération. Vous pouvez aussi demander des retouches sur une carte ou un itinéraire déjà généré et confirmer la proposition.",
-    "it": "Descrivi un luogo e cosa vuoi creare nella chat, oppure carica un file GPX/FIT per un’illustrazione del percorso. Controlla stile, inquadratura e risoluzione proposti, poi conferma la generazione. Puoi anche chiedere modifiche a un’immagine di mappa o percorso già generata e confermare la proposta.",
-    "ja": "チャットで場所と作りたいものを説明するか、ルート作品用のGPX/FITファイルをアップロードします。提案されたスタイル、構図、解像度を確認して生成を確定します。生成済みの地図・ルート画像も、チャットで変更を依頼し、提案を確認してから編集できます。",
-    "ko": "채팅에서 장소와 만들고 싶은 것을 설명하거나, 경로 작품을 위해 GPX/FIT 파일을 업로드하세요. 제안된 스타일, 구도, 해상도를 검토한 뒤 생성을 확인하세요. 이미 생성된 지도나 경로 이미지도 채팅에서 수정을 요청하고 제안을 확인한 후 변경할 수 있습니다.",
-    "pt": "Descreva um lugar e o que deseja criar no chat, ou envie um arquivo GPX/FIT para criar arte de rotas. Confira o estilo, o enquadramento e a resolução sugeridos e confirme a geração. Você também pode pedir alterações em uma imagem de mapa ou rota já gerada e confirmar a proposta. Aquarela, Nanquim, Pintura a óleo, Quadrinhos, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Planta técnica, Minecraft, Mapa vintage, Cyberpunk, Ukiyo-e, Mecha, Impressionismo australiano, Vitral, Esboço a lápis, LEGO, Synthwave, Topográfico, Geometria islâmica, Arte popular mexicana, Azulejo e Bauhaus.",
-    "zh": "在对话中描述地点和想创作的内容，或上传 GPX/FIT 文件制作路线作品。检查推荐的风格、取景和分辨率，再确认生成。已生成的地图或路线图片也可在对话中提出修改，确认方案后再执行。"
+    "en": "In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.",
+    "ar": "ابحث عن مكان في Map واحفظ المشروع. حرّك الخريطة واضبط زاوية العرض وراجع الحواف الأربع. يُستخدم المشهد كاملًا. اختر النمط والدقة في Artwork وراجع التكلفة على Generate. قد تختلف الأسماء والمباني عن الخريطة.",
+    "de": "Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.",
+    "es": "Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista. En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.",
+    "fr": "Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.",
+    "it": "Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista. In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.",
+    "ja": "Map で場所を検索し、プロジェクトを保存します。地図を動かし、視点を調整して四辺を確認します。表示範囲全体が使われます。 Artwork でスタイルと解像度を選び、Generate の料金を確認します。地名や建物は元の地図と異なる場合があります。",
+    "ko": "Map에서 장소를 검색하고 프로젝트를 저장하세요. 지도를 움직이고 시점을 조정해 네 가장자리를 확인하세요. 보이는 화면 전체가 사용됩니다. Artwork에서 스타일과 해상도를 선택하고 Generate의 비용을 확인하세요. 지명과 건물은 원본 지도와 다를 수 있습니다.",
+    "pt": "Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada. Em Artwork, escolha estilo e resolução. Confira o custo em Generate. Rótulos e edifícios podem diferir do mapa.",
+    "zh": "在 Map 搜索地点并保存项目。平移地图、调整视角并检查四边，生成范围就是整张可见地图。 在 Artwork 选择风格和分辨率，核对 Generate 按钮上的积分。图片细节可能与地图不同，尤其是标注和建筑。"
   },
   "textReadyToTurnAReal": {
     "en": "Ready to Turn a Real Place into Art?",
@@ -1858,5 +1846,17 @@
     "ko": "가입 시 무료 크레딧 1개, 카드 등록 불필요",
     "pt": "1 crédito grátis no cadastro — sem cartão de crédito",
     "zh": "注册即送 1 积分，无需信用卡"
+  },
+  "textEarlierSample": {
+    "en": "Earlier sample · New builds cover 256 × 256 m.",
+    "ar": "مثال سابق · مساحة النماذج الجديدة 256 × 256 م.",
+    "de": "Früheres Beispiel · Neue Modelle umfassen 256 × 256 m.",
+    "es": "Ejemplo anterior · Los modelos nuevos cubren 256 × 256 m.",
+    "fr": "Ancien exemple · Les nouveaux modèles couvrent 256 × 256 m.",
+    "it": "Esempio precedente · I nuovi modelli coprono 256 × 256 m.",
+    "ja": "以前の作例 · 新規作成は 256 × 256 m です。",
+    "ko": "이전 예시 · 새 모델은 256 × 256 m입니다.",
+    "pt": "Exemplo anterior · Novos modelos cobrem 256 × 256 m.",
+    "zh": "早期样例 · 新建模型范围为 256 × 256 米。"
   }
 }

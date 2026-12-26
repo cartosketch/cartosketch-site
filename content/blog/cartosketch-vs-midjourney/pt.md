@@ -8,6 +8,7 @@ date: '2026-05-05'
 author: Jack Pan
 readingTime: 7 min de leitura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -50,7 +51,6 @@ As duas ferramentas vencem em eixos diferentes — o Cartosketch na geografia re
 ## Geografia real
 - Traçado real de ruas e costas preservado | yes | no
 - Importação de rota GPS (GPX / FIT) | yes | no
-- Estatísticas de rota em sobreposição (distância, elevação, tempo) | yes | no
 ## Qualidade de imagem e criatividade
 - Amplitude criativa aberta | limited | yes
 - Fotorrealismo e textura pictórica | limited | yes
@@ -70,11 +70,7 @@ Se a imagem precisa ser de um lugar real — sua cidade, sua rota, um local de c
 
 ## Como o Cartosketch faz
 
-1. Para um lugar: abra Novo mapa, busque o local e enquadre em Standard ou Satellite.
-2. Para uma rota: abra Nova rota e arraste um arquivo GPX ou FIT (Strava, Garmin ou o arquivo oficial da prova).
-3. Escolha um dos estilos curados — aquarela, quadrinhos, nanquim, ligne claire, blueprint e outros.
-4. Gere. A geografia real fica travada pela captura do canvas; a IA restiliza o que já está lá.
-5. Baixe em até 2K e imprima. O uso comercial está incluído em todos os planos pagos.
+Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada. Em Artwork, escolha estilo e resolução. Confira o custo em Generate. Rótulos e edifícios podem diferir do mapa. Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 
 ## Perguntas frequentes
 
@@ -89,5 +85,5 @@ Não. O Midjourney aceita prompts de texto e referências de imagem; ele não te
 Depende do que você quer na parede. Um lugar real — seu bairro, sua prova, um litoral de lua de mel — é para isso que existe o Cartosketch. Uma cena puramente imaginada é para isso que existe o Midjourney.
 
 ### O Cartosketch está mesmo rodando o próprio modelo?
-O Cartosketch roda em cima do Gemini por baixo dos panos, mas o valor está no pipeline em volta dele: captura do Mapbox, renderização do GPX, biblioteca de estilos curada, marca d'água e saída em 2K pronta para impressão. Acesso direto ao modelo, sozinho, não te dá nada disso.
+Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada. Em Artwork, escolha estilo e resolução. Confira o custo em Generate. Rótulos e edifícios podem diferir do mapa.
 :::

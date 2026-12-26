@@ -1,13 +1,13 @@
 ---
 title: Convierte el GPX de tu maratón en arte de pared — Guía paso a paso
-description: "Convierte el GPX de tu maratón en arte personal con Cartosketch. Sube el trazado, revisa la propuesta, genera la obra y elige el tamaño de impresión según los píxeles del archivo descargado."
+description: "Importa un GPX o FIT de hasta 25 MB en Route. Guarda el proyecto y revisa el recorrido en Adjust map. La línea sigue las coordenadas. Añade las estadísticas de carrera aparte."
 category: Guía de rutas
 date: '2026-06-05'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 6 min de lectura
 useCaseSlug: marathon-posters
-ctaHref: "/dash/chats"
+ctaHref: "/dash/routes/new"
 ---
 
 :::lead
@@ -34,11 +34,12 @@ Cartosketch dibuja la ruta a partir de las coordenadas GPX o FIT como una capa s
 
 ## Cómo hacerlo tú mismo
 
-1. Exporta el GPX de tu carrera desde Strava, Garmin Connect o el sitio del evento (cualquier .gpx estándar funciona).
-2. Abre el [chat de Cartosketch](/dash/chats), describe tu póster y adjunta el archivo GPX o FIT. El trazado procede del archivo; un nombre de lugar o una descripción no aportan la ruta por sí solos.
-3. Revisa la vista previa, el estilo, la proporción, la resolución y el coste en créditos. Usa «Edit all settings» para ajustar la propuesta. Watercolor y Vintage Map funcionan como recuerdos; Comic y Blueprint ofrecen un acabado más atrevido.
-4. Abre el editor de rutas enlazado para afinar el encuadre, el estilo del mapa, la iluminación y las etiquetas, y revisar las estadísticas importadas. El tiempo y el desnivel dependen de los datos del archivo. Después, confirma la generación en el chat o genera desde el editor.
-5. Revisa el resultado y descárgalo desde el editor. También puedes pedir un cambio visual en el chat y confirmar su tarjeta de modificación antes de generar una nueva versión.
+1. Importa un GPX o FIT de hasta 25 MB en Route. Guarda el proyecto y revisa el recorrido en Adjust map. La línea sigue las coordenadas. Añade las estadísticas de carrera aparte.
+2. En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.
+3. Elige una versión, describe un cambio en Edit selected version y revisa el precio en Edit. Make current recupera una versión anterior.
+
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::
 
 :::callout title="Idea de regalo para finishers"
 ¿Haces uno para la carrera de otra persona? Elige un estilo que combine con su hogar, añade el nombre del evento en el pie de foto y enmárcalo junto a un espacio para su medalla. Supera a cualquier colgador de medallas.
@@ -65,5 +66,5 @@ La línea sigue las coordenadas del archivo, incluidos posibles errores GPS. Com
 Elige un tamaño de impresión acorde con los píxeles reales y los PPI deseados. El uso comercial está incluido en todos los planes; no uses nombres o logotipos oficiales como marca propia.
 
 ### ¿Cuánto cuesta?
-1K cuesta 1 crédito y está disponible para cuentas gratuitas. Con una suscripción Plus/Pro activa o saldo positivo de créditos pack también puedes elegir 2K por 2 créditos. Las proporciones habituales están disponibles para todos.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar.
 :::

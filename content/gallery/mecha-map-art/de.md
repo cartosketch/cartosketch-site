@@ -6,6 +6,7 @@ date: '2026-06-21'
 author: Jack Pan
 readingTime: 4 Min. Lesedauer
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Der Mecha-Stil interpretiert die klassische Kartografie als hochtechnologische P
 
 :::summary title="Was Sie benötigen"
 - Einen Ort mit einem dichten, komplexen Straßennetz oder berühmten modernen Wahrzeichen.
-- Ein kostenloses Cartosketch-Konto — ein Guthaben reicht für Ihren ersten Druck.
-- Ungefähr drei Minuten Zeit.
+- Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 :::
 
 ## Eine kurze Geschichte des Mecha-Stils
@@ -26,18 +26,14 @@ Das Mecha-Genre hat seinen Ursprung in japanischen Mangas und Animes der Mitte d
 
 Eine Karte ist von Natur aus ein Netzwerk aus Linien und Formen, was sie zur perfekten Leinwand für einen Mecha-Stil macht. Häuserblocks werden in gepanzerte Segmentplatten umgewandelt, während Straßen und Schienen als leuchtende Energieleitungen, Glasfaserspuren oder mechanische Rillen dargestellt werden. Wichtige Wahrzeichen und Gebäude werden zu gepanzerten Komponenten, und Küstenlinien erhalten ein scharfkantiges, befestigtes industrielles Aussehen. Mit einer dunklen, kontrastreichen Farbpalette, die durch neonrote oder leuchtend blaue Linien akzentuiert wird, bringt dieser Stil eine beeindruckende Sci-Fi-Atmosphäre an Ihre Wand.
 
-Entscheidend ist, dass die Geografie dabei präzise bleibt. Die Straßen von Tokio, die Küstenlinie des Hafens und die Position der Wahrzeichen werden aus echten Mapbox-Daten übernommen. Die KI gestaltet diese Pfade dann als mechanische Rillen und Paneele, um sicherzustellen, dass die Geografie authentisch ist, während sie gleichzeitig eine hochtechnologische Ästhetik liefert.
-
 :::compare before="/examples/map/styles/mecha-tokyo-tower-input.png" after="/examples/map/styles/mecha-tokyo-tower-sketch.jpg" alt="Tokyo Tower Karte im Mecha-Stil" caption="Tokyo Tower, Japan — das ikonische Wahrzeichen und das umliegende Stadtgitter, verwandelt in eine hochtechnologische gepanzerte Mecha-Platte mit leuchtenden Pfaden." beforeLabel="Mapbox"
 :::
 
 ## So erstellen Sie Ihre eigene Karte
 
-1. Öffnen Sie Cartosketch → New Map, suchen Sie nach dem Ort oder ziehen Sie die Karte, um den Ausschnitt festzulegen.
-2. Wählen Sie Standard oder Satellite; passen Sie Zoom, Ausrichtung und Neigung an, um die Komposition festzulegen.
-3. Wählen Sie den Mecha-Stil.
-4. Generieren Sie — in Sekundenschnelle erhalten Sie ein fertiges Kunstwerk, bei dem die reale Geografie erhalten bleibt.
-5. Laden Sie die Datei in einer Auflösung von bis zu 2K herunter, um sie zu drucken oder einzurahmen. Die gewerbliche Nutzung ist in jedem Plan enthalten.
+1. Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt.
+2. Wählen Sie den Mecha-Stil.
+3. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 :::callout title="Suchen Sie nach dichten, geometrischen Straßennetzen"
 Der Mecha-Stil wirkt am beeindruckendsten in dichten, komplexen Städten mit ausgeprägten Rastern oder Ringstraßen wie Tokio, New York, London oder Paris. Die filigranen Linien der Straßen lassen sich hervorragend in mechanische Trennlinien und Schaltkreispfade übersetzen. Das Hineinzoomen auf Wahrzeichen wie Türme, Stadien oder Brücken schafft zudem hervorragende visuelle Ankerpunkte.
@@ -45,24 +41,22 @@ Der Mecha-Stil wirkt am beeindruckendsten in dichten, komplexen Städten mit aus
 
 ## Druckgrößen & Auflösung
 
-| Plan | Maximale Auflösung | Seitenverhältnis | Geeignet für |
-| --- | --- | --- | --- |
-| Free | 1K | Alle zehn Standardformate | Social-Media-Posts, einen schnellen Testdruck |
-| Paid | Bis zu 2K | Beliebig (inkl. Hoch-/Querformat) | Gerahmte Wandkunst, großformatige Drucke |
-| Caption: Tipp: Die feinen Trennlinien und technischen Details des Mecha-Stils kommen in hoher Auflösung am besten zur Geltung. Ein 2K-Druck hebt jede Mikrorille und jeden leuchtenden Pfad hervor.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
+
+Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 
 ## Häufig gestellte Fragen
 
 :::faq
 ### Ist das KI?
-Ja. Cartosketch gestaltet reale Mapbox-Geografien mit einem KI-Modell um — das Layout ist real und bleibt erhalten; die hochtechnologische Mecha-Panzelung und die Neonleitungen werden generiert.
+Ja. Die KI interpretiert deine Karte im gewählten Stil. Prüfe vor dem Druck kleine Details am Original.
 
 ### Ist es der reale Ort oder eine allgemeine Illustration?
-Der reale Ort. Die Karte basiert auf dem tatsächlichen Kartenausschnitt, den Sie festlegen, sodass der Verlauf von Straßen, Küstenlinien und Wahrzeichen der Realität entspricht.
+Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 ### Kann ich das Bild drucken und verkaufen?
-Sie können das Bild in jeder Größe bis zur maximalen Auflösung Ihres Tarifs drucken; die gewerbliche Nutzung ist in jedem Tarif enthalten. Verwenden Sie lediglich keinen offiziellen Namen oder ein Logo als Branding.
+Prüfe vor Veröffentlichung oder Verkauf die Nutzungsbedingungen und Rechte Dritter.
 
 ### Wie viel kostet es?
-Neue Konten erhalten einen kostenlosen Credit. Kostenpflichtige Pläne bieten eine höhere Auflösung (bis zu 2K), benutzerdefinierte Seitenverhältnisse und mehr Guthaben.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
 :::

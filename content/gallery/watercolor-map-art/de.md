@@ -6,11 +6,8 @@ category: Stil-Guide
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
-:::lead
-Aquarell bringt einen Ort besonders sanft an die Wand. Weiche Lasuren und verlaufende Kanten machen selbst dichte Straßennetze ruhig und warm. Dieser Guide zeigt, wie du jeden realen Ort in eine rahmenswerte Aquarellkarte verwandelst.
-:::
 
 Aquarell begann als praktisches Medium für Naturforscher und Landvermesser. Im britischen 18. und 19. Jahrhundert machten Turner und Thomas Girtin seine leuchtenden Lasuren zur großen Landschaftskunst; ostasiatische Tuschemalerei erforschte Wasser, Pigment und Leerraum schon seit Jahrhunderten. Diese Verbindung aus Topografie und Atmosphäre passt ideal zur Karte.
 
@@ -38,18 +35,18 @@ Vergleiche Sichtbarkeit der Linie, Umgebung und Freiraum um die Route. Diese Bei
 
 Siehe die [Marathon-Anleitung](/guides/turn-your-marathon-gpx-into-wall-art), den [Garmin-Export](/guides/export-gpx-from-garmin-to-map-art) und die [Druckgrößen](/guides/choose-map-art-resolution-for-printing).
 
-## Ein echter Vorschlag vor der Generierung
+## Watercolor · 1K
 
-:::image src="/content-examples/2026-10/map-watercolor-plan.jpg" alt="Echter Vorschlag für den Comer See: Watercolor, 3:4, 1K, 1 Credit. Gezeigt werden Quellkarte und Einstellungen, kein fertiges Aquarell." caption="Echter Vorschlag für den Comer See: Watercolor, 3:4, 1K, 1 Credit. Gezeigt werden Quellkarte und Einstellungen, kein fertiges Aquarell."
+:::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Beispielguthaben"
 :::
 
 ## Erstellen und verfeinern
 
 Wähle für ein Aquarellgeschenk einen bedeutungsvollen Ort und sanfte Farben. Bitte nach der Generierung um eine einzelne Änderung, etwa wärmere Farben. Prüfe Karte und Ergebnis; die Bitte um unveränderten Aufbau garantiert keine identischen Details.
 
-Cartosketch beginnt mit einer Kartenansicht oder GPX/FIT-Datei. Wähle im Chat den richtigen Ort und prüfe Stil, Format, Auflösung und Preis. Ausschnitt und Overlays stellst du im Editor ein. Die Route wird anhand ihrer Koordinaten nach der KI-Gestaltung separat gezeichnet; die künstlerische Basiskarte kann abweichen.
+Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 
-Änderungen an bestehenden Map- oder Route-Bildern werden im jeweiligen Chat vorgeschlagen und über eine Karte bestätigt. Ort, Ausschnitt oder Format erfordern eine neue Generierung im Editor. Bildversionen bleiben erhalten. Diese Bildbearbeitung gilt nicht für spielbare Worlds.
+Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.
 
 ## Download und Druck
 

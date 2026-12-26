@@ -8,11 +8,14 @@ readingTime: "3 分钟"
 ctaHref: "/dash/dioramas/new"
 coverImage: "/content-examples/2026-12/diorama/budapest-side.webp"
 aiDisclosure: "画面来自 Cartosketch 早期实验，屋顶、船只和花毯含 AI 辅助绘制的细节。每组对照使用同一个 3D 模型。"
+updated: '2026-12-26'
 ---
 
 :::lead
 明信片上只能放一张图，你会选广场的图案，还是广场上方的天际线？先把两组滑块分别拖到左右两端，再做决定。
 :::
+
+以下早期渲染图用于讲解模型细节。当前新建模型固定为 256 × 256 米。
 
 ## 布达佩斯，沿着屋脊找圆心
 

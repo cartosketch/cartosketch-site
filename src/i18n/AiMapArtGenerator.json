@@ -24,16 +24,16 @@
     "zh": "将任意真实地点变成地图艺术"
   },
   "textDescribeAPlaceAndAn": {
-    "en": "Describe a place and an art style in chat, then review the map view and settings before confirming. AI uses the real map as a reference; individual details may change.",
-    "ar": "صِف المكان والأسلوب الفني في المحادثة ثم راجع عرض الخريطة والإعدادات قبل التأكيد. يستخدم الذكاء الاصطناعي الخريطة الحقيقية مرجعاً وقد تتغير بعض التفاصيل.",
-    "de": "Beschreibe im Chat einen Ort und einen Kunststil, prüfe dann Kartenansicht und Einstellungen. Die KI nutzt die reale Karte als Vorlage; einzelne Details können sich ändern.",
-    "es": "Describe un lugar y un estilo artístico en el chat y revisa la vista del mapa y los ajustes antes de confirmar. La IA usa el mapa real como referencia; algunos detalles pueden cambiar.",
-    "fr": "Décrivez un lieu et un style dans le chat, puis vérifiez le cadrage et les réglages avant de confirmer. L’IA utilise la carte réelle comme référence ; certains détails peuvent changer.",
-    "it": "Descrivi un luogo e uno stile artistico in chat, poi controlla la vista della mappa e le impostazioni prima di confermare. L’IA usa la mappa reale come riferimento; alcuni dettagli possono cambiare.",
-    "ja": "チャットで場所とアートスタイルを説明し、地図の構図と設定を確認して生成します。AI は実際の地図を参考にするため、一部の細部が変わる場合があります。",
-    "ko": "채팅에서 장소와 아트 스타일을 설명하고 지도 구도와 설정을 확인한 뒤 생성하세요. AI는 실제 지도를 참고하며 일부 세부 사항은 달라질 수 있습니다.",
-    "pt": "Descreva um lugar e um estilo artístico no chat e confira a vista do mapa e as configurações antes de confirmar. A IA usa o mapa real como referência; alguns detalhes podem mudar.",
-    "zh": "在对话中描述地点和艺术风格，检查地图取景与设置后确认生成。AI 以真实地图为参考，个别细节可能发生变化。"
+    "en": "In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.",
+    "ar": "ابحث عن مكان في Map واحفظ المشروع. حرّك الخريطة واضبط زاوية العرض وراجع الحواف الأربع. يُستخدم المشهد كاملًا.",
+    "de": "Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt.",
+    "es": "Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista.",
+    "fr": "Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.",
+    "it": "Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista.",
+    "ja": "Map で場所を検索し、プロジェクトを保存します。地図を動かし、視点を調整して四辺を確認します。表示範囲全体が使われます。",
+    "ko": "Map에서 장소를 검색하고 프로젝트를 저장하세요. 지도를 움직이고 시점을 조정해 네 가장자리를 확인하세요. 보이는 화면 전체가 사용됩니다.",
+    "pt": "Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada.",
+    "zh": "在 Map 搜索地点并保存项目。平移地图、调整视角并检查四边，生成范围就是整张可见地图。"
   },
   "textChooseAPlace": {
     "en": "Choose a place",

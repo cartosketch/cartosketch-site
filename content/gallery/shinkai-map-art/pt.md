@@ -6,6 +6,7 @@ date: '2026-06-18'
 author: Jack Pan
 readingTime: 4 min de leitura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ O estilo Shinkai transforma a geografia padrão de um mapa em uma cena deslumbra
 
 :::summary title="O que você precisará"
 - Um lugar com uma silueta marcante ou horizonte amplo — o horizonte de uma cidade, um porto, uma costa ou uma ponte icônica.
-- Uma conta gratuita do Cartosketch — um crédito é suficiente para a sua primeira impressão.
-- Cerca de três minutos.
+- Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 :::
 
 ## Uma breve história do estilo Shinkai
@@ -26,18 +26,14 @@ Makoto Shinkai é um animador, cineasta e autor japonês, mais conhecido por dir
 
 Um mapa tradicional documenta caminhos e limites, mas um mapa ao estilo Shinkai documenta a atmosfera e a luz. Ele banha ruas e edifícios em um pôr do sol dourado e quente ou em um brilho crepuscular dramático. Os corpos d'água capturam os reflexos vívidos de gradientes celestes detalhados, e as áreas abertas são infundidas com uma luminosidade suave e onírica. É a estética perfeita para lugares que guardam memórias pessoais, nostalgia ou significado romântico – o horizonte da cidade onde vocês se conheceram, um destino costeiro favorito ou ruas urbanas sinuosas.
 
-A geografia permanece fiel à vista real do Mapbox que você enquadrar. A forma da costa, o caminho sinuoso das ruas e a localização dos edifícios principais são todos preservados a partir de dados reais do mapa. A IA então pinta essa estrutura novamente usando a luz cinematográfica, a atmosfera e as paletas de cores de Shinkai; ela não inventa um mundo de fantasia fictício.
-
 :::compare before="/examples/map/styles/shinkai-shinjuku-input.png" after="/examples/map/styles/shinkai-shinjuku-sketch.jpg" alt="Mapa de Shinjuku no estilo Shinkai" caption="Shinjuku, Tóquio — a icônica malha urbana e os arranha-céus renderizados com um céu dramático de filme e iluminação atmosférica." beforeLabel="Mapbox"
 :::
 
 ## Como fazer o seu
 
-1. Abra o Cartosketch → Novo mapa, procure o lugar ou arraste o mapa para enquadrá-lo.
-2. Escolha Padrão ou Satélite; ajuste o zoom, a orientação e a inclinação para capturar a composição.
-3. Escolha o estilo Shinkai.
-4. Gerar — em segundos você obtém uma peça finalizada com a geografia real preservada.
-5. Baixe em até 2K e imprima ou emoldure. O uso comercial está incluído em todos os planos.
+1. Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada.
+2. Escolha o estilo Shinkai.
+3. Em Artwork, escolha estilo e resolução. A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 :::callout title="Procure por horizontes e siluetas marcantes"
 O estilo Shinkai é centrado no céu e na luz dramática. Funciona melhor em locais com siluetas distintas (como horizontes urbanos, pontes ou torres) ou vastas áreas abertas (como costas, lagos e portos) que deixam muito espaço para belos gradientes celestes e formações de nuvens. Experimente usar uma perspectiva inclinada para enfatizar o horizonte e dar ao céu mais presença em sua composição.
@@ -45,27 +41,25 @@ O estilo Shinkai é centrado no céu e na luz dramática. Funciona melhor em loc
 
 ## Tamanhos de impressão e resolução
 
-| Plano | Resolução máxima | Proporção de tela | Ideal para |
-| --- | --- | --- | --- |
-| Grátis | 1K | As dez proporções padrão | Publicações em redes sociais, uma impressão de teste rápida |
-| Pago | Até 2K | Qualquer (incl. retrato/paisagem) | Arte de parede emoldurada, impressões de grande formato |
-Caption: Dica: O estilo Shinkai fica espetacular em papel de pôster semibrilhante ou de alta qualidade para capturar as cores ricas e as transições sutis de luz.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
+
+Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 
 ## Perguntas frequentes
 
 :::faq
 ### Isso é IA?
-Sim. Cartosketch redesenha a geografia real do Mapbox com um modelo de IA – o layout é real e preservado; a iluminação cinematográfica inspirada em Shinkai e o céu pictórico são gerados.
+Sim. A IA interpreta o mapa no estilo escolhido. Compare os detalhes com o original antes de imprimir.
 
 ### É o lugar real ou uma ilustração genérica?
-The real place. É construído com base na vista de mapa real que você enquadrar, de modo que ruas, costas e pontos de referência coincidem com a realidade.
+A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 ### Qual a diferença entre o estilo Shinkai e o estilo Ghibli?
 Embora ambos pertençam à categoria de anime, o estilo Ghibli foca em paisagens naturais caprichosas, pintadas à mão, com vegetação exuberante e lavagens suaves de aquarela. O estilo Shinkai é mais cinematográfico, moderno e hiper-realista, apresentando céus dramáticos, reflexos de lente e iluminação emocional, ideal especialmente para paisagens urbanas.
 
 ### Posso imprimir e vender?
-Você pode imprimir em qualquer tamanho até a resolução máxima do seu plano; o uso comercial está incluído em todos os planos. Apenas evite usar um nome ou logotipo oficial como marca própria.
+Confira os termos e direitos de terceiros antes de publicar ou vender sua obra.
 
 ### Quanto custa?
-Contas novas recebem um crédito gratuito. Planos pagos adicionam maior resolução (até 2K), proporções de tela personalizadas e mais créditos.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
 :::

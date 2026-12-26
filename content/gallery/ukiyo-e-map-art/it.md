@@ -6,6 +6,7 @@ date: '2026-06-23'
 author: Jack Pan
 readingTime: 4 min di lettura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ L'Ukiyo-e trasforma una mappa in una stampa xilografica giapponese. Contorni dec
 
 :::summary title="Cosa ti serve"
 - Un luogo che ami — una costa, una montagna, un centro storico o un porto.
-- Un account Cartosketch gratuito — un credito basta per la prima stampa.
-- Circa tre minuti.
+- I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 :::
 
 ## Breve storia dell'Ukiyo-e
@@ -26,18 +26,14 @@ L'Ukiyo-e — letteralmente "immagini del mondo fluttuante" — è l'arte della 
 
 Una mappa si legge già come forme piatte e bordi netti, proprio ciò che il linguaggio xilografico ama. Le coste diventano eleganti curve incise, l'acqua si trasforma in fasce di azzurro sfumato, e parchi e colline si posano in sereni piani di verde e ocra. Una palette limitata e armoniosa e una venatura del legno visibile conferiscono all'insieme una serenità decorativa, mentre un contorno deciso mantiene leggibile ogni quartiere. Funziona particolarmente bene con coste, montagne, città portuali e ogni veduta con un orizzonte chiaro o un'unica vetta iconica.
 
-La geografia resta esatta. La forma della costa, la posizione della vetta, il tracciato delle strade — tutto è conservato dai dati reali di Mapbox e poi ristampato dall'IA nella tradizione xilografica. Non stai generando una scena immaginaria; stai stilizzando il luogo reale che hai inquadrato.
-
 :::compare before="/examples/map/styles/ukiyo-e-mount-fuji-input.png" after="/examples/map/styles/ukiyo-e-mount-fuji-sketch.jpg" alt="Monte Fuji, Giappone in stile Ukiyo-e" caption="Monte Fuji, Giappone — la vetta iconica e le terre circostanti riproposte in contorni incisi, colore piatto e cieli xilografici sfumati." beforeLabel="Mapbox"
 :::
 
 ## Come crearne una tua
 
-1. Apri Cartosketch → Nuova mappa, cerca il luogo o trascina la mappa per inquadrarlo.
-2. Scegli Standard o Satellite; imposta zoom, orientamento e inclinazione finché la composizione ti convince.
-3. Scegli lo stile Ukiyo-e.
-4. Genera — in pochi secondi ottieni un'opera finita con la geografia reale preservata.
-5. Scarica fino al 2K e stampa o incornicia. L'uso commerciale è incluso in ogni piano.
+1. Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista.
+2. Scegli lo stile Ukiyo-e.
+3. In Artwork scegli stile e risoluzione. Si parte dalla vista reale della mappa. Strade, edifici ed etichette possono cambiare.
 
 :::callout title="Inquadra una costa o un'unica vetta"
 L'Ukiyo-e dà il meglio quando c'è acqua da sfumare e una silhouette netta a fare da àncora alla stampa — una costa, un porto o una montagna iconica. Lascia spazio attorno alla forma principale perché i piani di colore piatto e i contorni incisi possano respirare.
@@ -45,24 +41,22 @@ L'Ukiyo-e dà il meglio quando c'è acqua da sfumare e una silhouette netta a fa
 
 ## Formati di stampa e risoluzione
 
-| Piano | Risoluzione max | Proporzioni | Ideale per |
-| --- | --- | --- | --- |
-| Free | 1K | Tutte le dieci proporzioni standard | Post sui social, una stampa di prova |
-| Paid | Fino a 2K | Qualsiasi (incl. verticale/orizzontale) | Arte da parete incorniciata, stampe di grande formato |
-Caption: Suggerimento: il colore piatto e la venatura fine rendono al meglio con la risoluzione. Per una stampa incorniciata, scegli un piano a pagamento e genera in 2K.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna.
+
+I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 
 ## Domande frequenti
 
 :::faq
 ### Si tratta di IA?
-Sì. Cartosketch ridisegna la geografia reale di Mapbox con un modello di IA — l'impianto è reale e preservato; i contorni incisi e il colore piatto sono generati.
+Sì. L’IA interpreta la mappa nello stile scelto. Confronta i dettagli con l’originale prima di stampare.
 
 ### È il luogo reale o un'illustrazione generica?
-Il luogo reale. È costruito dall'effettiva vista di mappa che inquadri, quindi coste, strade e monumenti corrispondono alla realtà.
+Si parte dalla vista reale della mappa. Strade, edifici ed etichette possono cambiare.
 
 ### Posso stamparlo e venderlo?
-Stampa in qualsiasi dimensione fino alla risoluzione del tuo piano; l'uso commerciale è incluso in ogni piano. Basta non riutilizzare un nome o un logo ufficiale come marchio.
+Verifica condizioni e diritti di terzi prima di pubblicare o vendere il lavoro.
 
 ### Quanto costa?
-I nuovi account ricevono un credito gratuito. I piani a pagamento aggiungono risoluzione più alta (fino al 2K), download senza filigrana e più crediti.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna.
 :::

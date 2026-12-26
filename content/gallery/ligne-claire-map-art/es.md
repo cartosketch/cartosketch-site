@@ -6,6 +6,7 @@ date: '2026-06-16'
 author: Jack Pan
 readingTime: 5 min de lectura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Ligne Claire aporta a un mapa la claridad de un cómic europeo cuidadosamente di
 
 :::summary title="Qué necesitarás"
 - Un lugar con una silueta marcada: un monumento, una plaza, un paseo marítimo o un barrio histórico.
-- Una cuenta gratuita de Cartosketch; un crédito basta para crear tu primera obra.
-- Unos tres minutos.
+- Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 :::
 
 ## Breve historia de Ligne Claire
@@ -26,18 +26,14 @@ Ligne Claire significa «línea clara». El estilo está estrechamente ligado al
 
 Un mapa ya depende de bordes claros. Las calles separan manzanas, los ríos trazan límites fluidos y los monumentos se reconocen por su silueta. Ligne Claire refuerza esas mismas señales. Las líneas uniformes separan cada forma, el color plano facilita la lectura de edificios y espacios abiertos, y el detalle contenido evita que una ciudad densa se vuelva confusa. Funciona especialmente bien con monumentos, cascos históricos europeos, plazas, puentes y frentes de agua con un punto focal inequívoco.
 
-La geografía permanece vinculada a la vista real de Mapbox que encuadras. La huella del monumento, las calles cercanas, el río y las manzanas vecinas proceden del lugar real. La IA redibuja esa estructura con contornos claros y color plano; no parte de una ciudad de cómic genérica.
-
 :::compare before="/examples/map/landmarks/input/ligne-claire-eiffel-tower-input.png" after="/examples/map/landmarks/sketch/ligne-claire-eiffel-tower-sketch.jpg" alt="La Torre Eiffel y su entorno en París con estilo Ligne Claire" caption="Torre Eiffel, París — la torre, el Campo de Marte, el Sena y las calles cercanas redibujados con líneas uniformes y colores planos." beforeLabel="Mapbox"
 :::
 
 ## Cómo crear el tuyo
 
-1. Abre Cartosketch → New Map, busca el lugar o arrastra el mapa para encuadrarlo.
-2. Elige Standard o Satellite y ajusta el zoom, la orientación y la inclinación hasta que la silueta del monumento sea clara.
-3. Elige el estilo Ligne Claire.
-4. Genera la imagen; en segundos obtendrás una obra terminada que conserva la geografía real.
-5. Descárgala con una resolución de hasta 2K para imprimirla o enmarcarla. Todos los planes incluyen uso comercial.
+1. Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista.
+2. Elige el estilo Ligne Claire.
+3. En Artwork elige el estilo y la resolución. Se parte de tu vista real del mapa. Las calles, los edificios y los rótulos pueden cambiar.
 
 :::callout title="Da a las líneas un protagonista claro"
 Ligne Claire funciona mejor cuando se reconoce de inmediato una forma principal: una torre, una catedral, un puente, una plaza o un casco antiguo compacto. Acerca el encuadre y añade algo de inclinación para un monumento, pero conserva suficientes calles, agua o zonas verdes para mostrar su contexto.
@@ -49,27 +45,25 @@ Ambos estilos emplean contornos y color plano, pero transmiten sensaciones disti
 
 ## Tamaños de impresión y resolución
 
-| Plan | Resolución máxima | Relación de aspecto | Recomendado para |
-| --- | --- | --- | --- |
-| Gratis | 1K | Las diez proporciones estándar | Redes sociales, prueba de impresión rápida |
-| De pago | Hasta 2K | Cualquiera, vertical u horizontal | Arte mural enmarcado, impresiones de gran formato |
-Caption: Consejo: las líneas limpias revelan los pequeños detalles. Para una impresión enmarcada, elige un plan de pago y genera la imagen con la relación de aspecto final.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar.
+
+Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 
 ## Preguntas frecuentes
 
 :::faq
 ### ¿Esto es IA?
-Sí. Cartosketch rediseña geografía real de Mapbox mediante un modelo de IA. La distribución real se conserva; las líneas y los colores planos de Ligne Claire se generan.
+Sí. La IA interpreta el mapa con el estilo elegido. Compara los detalles con el original antes de imprimir.
 
 ### ¿Es el lugar real o una ilustración genérica?
-Es el lugar real. Se construye a partir de la vista de mapa que encuadras, por lo que las calles, el agua, las huellas de los edificios y los monumentos coinciden con la ubicación.
+Se parte de tu vista real del mapa. Las calles, los edificios y los rótulos pueden cambiar.
 
 ### ¿En qué se diferencia Ligne Claire del estilo cómic?
 Ligne Claire emplea contornos uniformes, color plano y sombreado mínimo para lograr un acabado limpio y preciso. El estilo cómic es más atrevido y dramático, con tinta más gruesa, colores saturados y textura de semitono.
 
 ### ¿Puedo imprimirlo y venderlo?
-Puedes imprimirlo hasta la resolución permitida por tu plan. Todos los planes incluyen uso comercial; evita utilizar nombres oficiales o logotipos como marca propia.
+Revisa las condiciones y los derechos de terceros antes de publicar o vender la obra.
 
 ### ¿Cuánto cuesta?
-Las cuentas nuevas reciben un crédito gratuito. Los planes de pago añaden mayor resolución, hasta 2K, descargas sin marca de agua y más créditos.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar.
 :::

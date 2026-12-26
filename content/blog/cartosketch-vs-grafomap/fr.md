@@ -9,6 +9,7 @@ date: '2026-04-17'
 author: Jack Pan
 readingTime: 8 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -30,9 +31,9 @@ La force de Grafomap réside dans sa commodité pour la décoration d'intérieur
 
 ## Qu'est-ce que Cartosketch ?
 
-Cartosketch est une application web par IA qui récupère une tuile réelle Mapbox de n'importe quel lieu et la confie au modèle d'image Google Gemini pour en proposer un rendu artistique. Vous sélectionnez un style — aquarelle, lavis d'encre, croquis fait main, cyberpunk, cartographie ancienne, etc. —, pouvez ajouter un prompt et téléchargez le PNG en moins de deux minutes. Des fonctions de retouches (Modify et Inpainting) vous permettent d'ajuster des secteurs précis sans avoir à relancer tout le processus.
+Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
 
-Cartosketch fournit des fichiers numériques, pas d'affiches papier finies. Si vous voulez imprimer l'image, vous confiez le PNG téléchargé à un imprimeur local ou un service de tirage en ligne. Cette étape supplémentaire offre une grande souplesse : un seul fichier peut ainsi devenir une affiche, une couverture de livre, un décor de jeu ou un support de présentation selon vos besoins.
+Cartosketch fournit des fichiers numériques, pas d'affiches papier finies. Si vous voulez imprimer l'image, vous confiez le JPEG / PNG téléchargé à un imprimeur local ou un service de tirage en ligne. Cette étape supplémentaire offre une grande souplesse : un seul fichier peut ainsi devenir une affiche, une couverture de livre, un décor de jeu ou un support de présentation selon vos besoins.
 
 ## Comparatif côte à côte
 
@@ -72,7 +73,7 @@ Souhaitez-vous que la carte s'accorde discrètement à votre mur ou qu'elle ress
 - Il vous faut un fichier numérique immédiatement — pour une présentation, un jeu, une édition ou un post.
 - Vous voulez de la variété artistique : aquarelle pour un carnet de voyage, parchemin pour un projet historique, cyberpunk pour un graphisme de jeu.
 - Vous avez en tête une signature visuelle affirmée qui n'est pas le simple plan de ville épuré.
-- Vous voulez faire des essais — tenter l'aquarelle, puis le lavis, puis retoucher un secteur précis avec Inpainting.
+- Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.
 - Vous êtes game designer, maître de jeu de TTRPG, romancier ou créateur de contenus ayant besoin d'art cartographique comme ressource créative.
 - Le budget compte — les crédits de départ gratuits vous permettent de générer une carte en 1K sans aucun frais.
 - Vous souhaitez passer par votre propre imprimeur ou exploiter le fichier pour plusieurs supports.
@@ -85,14 +86,14 @@ Souhaitez-vous que la carte s'accorde discrètement à votre mur ou qu'elle ress
 | Trois cartes | Pack de crédits à 5 $ (5 crédits, sans expiration) | 150 à plus de 210 $ pour trois affiches |
 | 30 cartes dans le mois | Formule Plus à 10 $/mois | Non applicable — tarification à l'affiche |
 | 100 crédits par mois (jusqu'en 2K) | Formule Pro à 20 $/mois | Non applicable — tarification à l'affiche |
-| Affiche papier déco finie | Non inclus — impression autonome à partir du PNG | Prise en charge intégrale : tirage, encadrement, livraison |
+| Affiche papier déco finie | Non inclus — impression autonome à partir du JPEG / PNG | Prise en charge intégrale : tirage, encadrement, livraison |
 Caption: Comparatif des coûts
 
 Pour un usage numérique, Cartosketch est incomparablement plus abordable. Pour de la décoration d'intérieur papier prête à suspendre, le prix global de Grafomap est raisonnable au vu du confort et de la qualité du tirage.
 
 ## Peut-on utiliser Cartosketch comme alternative à Grafomap pour l'impression ?
 
-Oui — avec une étape intermédiaire. Cartosketch exporte des PNG allant jusqu'en 2K (2048×2048 px) qui se prêtent parfaitement à un tirage au format A3 ou 11×14 pouces. Vous pouvez envoyer ce fichier chez n'importe quel imprimeur à la demande — Printful, Printify, Canva Print ou une boutique locale — pour commander le tirage papier. Le coût final est souvent inférieur à celui de Grafomap, avec un contrôle bien plus grand sur la signature graphique.
+Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 La contrepartie : cela demande deux étapes au lieu d'une seule. Grafomap s'occupe de toute la chaîne. Si ce confort vous importe et que vous aimez le style minimaliste, le surcoût de Grafomap se justifie. Si vous souhaitez un rendu aquarelle ou lavis par IA indisponible chez Grafomap, l'association Cartosketch + impression autonome est le seul chemin possible.
 
@@ -108,7 +109,7 @@ Cartosketch, sans hésiter. Il vous faut un fichier numérique au style coordonn
 
 ### Blogueur de voyage voulant illustrer ses étapes
 
-Cartosketch. Générez un rendu aquarelle ou croquis du quartier visité, téléchargez-le et insérez-le en bannière d'article ou post en ligne — gratuit à l'inscription. Si vous souhaitez en plus une affiche papier pour votre bureau, confiez le PNG téléchargé à un imprimeur.
+Cartosketch. Générez un rendu aquarelle ou croquis du quartier visité, téléchargez-le et insérez-le en bannière d'article ou post en ligne — gratuit à l'inscription. Si vous souhaitez en plus une affiche papier pour votre bureau, confiez le JPEG / PNG téléchargé à un imprimeur.
 
 ### Architecte d'intérieur cherchant un tableau pour un client
 
@@ -118,19 +119,19 @@ Grafomap si le client souhaite une œuvre épurée contemporaine qui s'accorde a
 
 :::faq
 ### Cartosketch constitue-t-il une bonne alternative à Grafomap ?
-Pour un usage numérique, oui — et il est beaucoup moins cher. Pour des affiches physiques prêtes à suspendre, Cartosketch exige une étape supplémentaire (tirage autonome à partir du PNG téléchargé). Si vous souhaitez un produit fini sans efforts, Grafomap reste le choix le plus simple. Si vous souhaitez des styles d'art par IA (aquarelle, lavis) indisponibles chez Grafomap, Cartosketch est le seul chemin possible.
+Pour un usage numérique, oui — et il est beaucoup moins cher. Pour des affiches physiques prêtes à suspendre, Cartosketch exige une étape supplémentaire (tirage autonome à partir du JPEG / PNG téléchargé). Si vous souhaitez un produit fini sans efforts, Grafomap reste le choix le plus simple. Si vous souhaitez des styles d'art par IA (aquarelle, lavis) indisponibles chez Grafomap, Cartosketch est le seul chemin possible.
 
 ### Puis-je réaliser une affiche cartographique minimaliste avec Cartosketch ?
 Oui. Cartosketch propose notamment un style Vintage Map créant un effet parchemin ancien, plus proche d'un atlas maritime du XVIIIe siècle que du tracé scandinave minimaliste de Grafomap. Vous pouvez aussi rédiger des prompts personnalisés pour caler la palette et les traits précis. Le résultat est un fichier numérique à imprimer vous-même.
 
 ### Cartosketch livre-t-il des tirages physiques ?
-Non. Cartosketch fournit exclusivement des fichiers numériques PNG à télécharger. Pour obtenir un tirage papier, téléchargez votre carte puis confiez-la à un service d'impression en ligne (Printful, Canva Print, etc.) ou à un professionnel local. Le format 2K convient très bien aux tirages jusqu'à l'A3 ou 11×14 pouces.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison. Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 ### Quelle est la différence de prix entre Cartosketch et Grafomap ?
 Une affiche commandée sur Grafomap coûte généralement entre 50 $ et plus de 100 $ livraison comprise. Cartosketch offre un premier rendu à l'inscription, et son Pack de crédits coûte actuellement 5 $ pour 5 crédits. Même en passant par un service d'impression tiers, le total reste souvent inférieur à Grafomap, malgré l'étape intermédiaire.
 
 ### Puis-je utiliser les cartes Cartosketch à des fins commerciales ?
-Oui — l'usage commercial est autorisé dans toutes les formules payantes de Cartosketch (Pack de crédits, Plus et Pro). Il se prête donc très bien à l'édition, aux goodies ou aux projets clients. Pour Grafomap, les conditions d'usage commercial doivent être consultées directement auprès de leur service.
+Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.
 
 ### Quel outil est le plus adapté pour faire un cadeau ?
 Grafomap est préférable pour offrir un tirage physique prêt à encadrer — il s'occupe de tout et le colis arrive prêt à offrir. Cartosketch est idéal si vous voulez donner un fichier numérique d'art (pour quelqu'un ayant déjà ses habitudes d'impression) ou si vous préférez un style d'art par IA chaleureux plutôt qu'une affiche sobre.
@@ -143,7 +144,7 @@ Oui. Les nouveaux comptes profitent de un crédit gratuit à l'inscription — s
 
 Grafomap est un produit soigné et très bien conçu sur le marché des affiches cartographiques. Son esthétique épurée est magnifique, le processus d'achat fluide et le produit final est un bel objet concret à toucher et suspendre. C'est un excellent choix pour la déco d'intérieur ou les cadeaux.
 
-Cartosketch remplit une fonction différente. C'est un outil de création destiné aux personnes cherchant de l'art cartographique dans un style précis, rapidement, sous forme de fichier numérique réexploitable. L'IA génère des rendus inédits (aquarelles douces, traits d'encre expressifs, grilles cyberpunk de néon) et les outils Modify et Inpainting vous permettent d'ajuster le résultat sans tout reprendre. Le crédit gratuit à l'inscription permet de l'essayer sans aucun engagement.
+Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.
 
 Si vous voulez une affiche sobre prête à poser livrée chez vous, Grafomap est le produit idéal. Si vous souhaitez concevoir de l'art cartographique par IA en quelques minutes sous forme de fichier numérique, Cartosketch est l'outil qu'il vous faut. Découvrez nos styles sur /gallery ou nos formules sur /pricing.
 

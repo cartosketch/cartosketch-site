@@ -8,6 +8,7 @@ date: '2026-05-22'
 author: Jack Pan
 readingTime: 6 min di lettura
 ctaHref: "/dash/routes/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -30,7 +31,7 @@ Relive trasforma il percorso in una storia. I suoi video flyover — la camera c
 
 ## Dove si inserisce Cartosketch
 
-Né Strava né Relive sono costruiti per stampare. Le immagini cartografiche esportabili sono in formato feed e lo stile è quello della piattaforma, non il tuo. Cartosketch prende lo stesso GPX che è già su Strava o Garmin e ne fa, in 22 stili artistici — acquerello, comic, Ghibli, blueprint, inchiostro e altri — un pezzo pronto da incorniciare fino a 2K. La linea alla parete è la linea che hai corso.
+Né Strava né Relive sono costruiti per stampare. Le immagini cartografiche esportabili sono in formato feed e lo stile è quello della piattaforma, non il tuo. Cartosketch prende lo stesso GPX che è già su Strava o Garmin e ne fa, in 26 stili artistici — acquerello, comic, Ghibli, blueprint, inchiostro e altri — un pezzo pronto da incorniciare fino a 2K. La linea alla parete è la linea che hai corso.
 
 :::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="Jungfrau-Marathon-Route im Ghibli-Stil" caption="Maratona della Jungfrau — il tracciato alpino esatto, reso in una pastorale Ghibli. Strava può mostrarlo, Relive può sorvolarlo, Cartosketch lo rende incorniciabile." beforeLabel="GPX on Mapbox"
 :::
@@ -49,10 +50,8 @@ Strava e Relive sono strumenti puramente di percorso. Non sono davvero strumenti
 | Output primario | Immagine da feed / heatmap annuale | Video flyover | Arte stampabile (immagine fissa) |
 | Supporto percorsi GPS | Nativo (la fonte) | Nativo | Nativo (GPX / FIT) |
 | Solo luogo (senza percorso) | No | No | Sì (flusso Nuova mappa) |
-| Ampiezza di stili | Branding Strava | Stile flyover Relive | 22 stili artistici curati |
+| Ampiezza di stili | Branding Strava | Stile flyover Relive | 26 stili artistici curati |
 | Risoluzione di stampa | Formato telefono | Frame video | Fino a 2K |
-| Overlay statistiche | Nativo nel feed | Nativo nel video | Scheda statistiche integrata sulla stampa |
-| Uso commerciale | Privato / social | Privato / social | Incluso in ogni piano a pagamento |
 
 ## Quando usare quale strumento
 
@@ -62,17 +61,14 @@ Strava registra la corsa, Relive fa il flyover, Cartosketch fa il ricordo alla p
 
 ## Come Cartosketch elabora un percorso
 
-1. Esporta il GPX da Strava (Attività → ⋯ → Esporta GPX) o Garmin Connect, oppure usa il file ufficiale del percorso.
-2. Apri Cartosketch → Nuovo percorso e trascina dentro il file. La polilinea esatta viene renderizzata su una tela Mapbox con distanza e dislivello analizzati.
-3. Scegli uno stile — Ghibli, acquerello e inchiostro hanno il sapore dei ricordi; comic, blueprint e cyberpunk risultano moderni e audaci.
-4. Genera. La forma del percorso viene preservata dalla cattura della tela; cambia solo l'aspetto.
-5. Scarica fino a 2K e incornicialo o stampalo. L'uso commerciale è incluso in ogni piano a pagamento.
+1. Importa in Route un GPX o FIT fino a 25 MB. Salva il progetto e verifica il tracciato in Adjust map. La linea segue le coordinate. Aggiungi le statistiche di gara separatamente.
+2. In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.
 
 ## Domande frequenti
 
 :::faq
 ### Non posso semplicemente esportare l'immagine di Strava e stamparla?
-Puoi, ma l'esportazione è in formato feed — va bene sul telefono, sfocata nella cornice. Cartosketch genera in risoluzione di stampa e ristilizza il percorso in uno dei 22 stili artistici.
+Puoi, ma l'esportazione è in formato feed — va bene sul telefono, sfocata nella cornice. Cartosketch genera in risoluzione di stampa e ristilizza il percorso in uno dei 26 stili artistici.
 
 ### Cartosketch anima il percorso come Relive?
 No — Cartosketch è uno strumento di immagini fisse. I due si completano: Relive per il highlight reel, Cartosketch per il pezzo incorniciato.

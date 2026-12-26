@@ -8,6 +8,7 @@ date: '2026-05-15'
 author: Jack Pan
 readingTime: 8 Min. Lesezeit
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -35,9 +36,9 @@ Cartosketch versteckt das alles. Du rahmst einen Ort, wählst einen Stil, das Sy
 
 ## Routen legen die Latte höher
 
-Routen verdoppeln die DIY-Leiter. Du brauchst GPX-/FIT-Parser, einen Projektionsschritt, einen Polylinien-Renderer auf einer Mapbox-artigen (oder eigenen) Grundkarte, einen Statistikkarten-Composer (Distanz, Höhe, Zeit) und erst dann einen ControlNet-konditionierten Durchlauf. Jeder Schritt ist ein wartbares Python-Skript. Zusammen ergeben sie ein kleines Produkt.
 
-Cartosketch liefert die gesamte Routenpipeline. Du lädst eine GPX hoch, der Browser parst sie und zeichnet sie auf eine Mapbox-Leinwand, das Modell restyled, und ein Statistik-Overlay wird für die druckfähige Variante eingebrannt.
+
+Importiere in Route eine GPX- oder FIT-Datei bis 25 MB. Speichere das Projekt und prüfe die Strecke in Adjust map. Die Linie folgt den Koordinaten. Ergänze Wettkampfdaten separat.
 
 :::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="NYC-Marathon-Route im Blueprint-Stil" caption="NYC-Marathon — die exakte GPX-Spur auf Mapbox gerendert, dann restyled. Mit Flux + ControlNet end-to-end machbar, aber Tage Arbeit." beforeLabel="GPX on Mapbox"
 :::
@@ -49,7 +50,6 @@ Cartosketch liefert die gesamte Routenpipeline. Du lädst eine GPX hoch, der Bro
 - Mapbox-Kachel-Erfassung | yes | no
 - GPX-/FIT-Routenpipeline | yes | no
 - Stilbibliothek | yes | limited
-- Statistikkarten-Overlay (Routen) | yes | no
 - Auflösung & Wasserzeichen | yes | limited
 - Ausgaberechte | yes | yes
 :::
@@ -62,11 +62,8 @@ Magst du es, Bildpipelines zu bauen, und willst volle Modellkontrolle, dann ist 
 
 ## Wie Cartosketch ohne ControlNet die Geometrie hält
 
-1. Der Browser erfasst die Live-Mapbox-Leinwand (Standard oder Satellit) im Rahmen, den der User gewählt hat.
-2. Bei Routen wird die GPX/FIT-Spur geparst und mit Distanz- und Höhen-Stats auf dieselbe Leinwand gezeichnet.
-3. Diese Leinwand wird als Modell-Input hochgeladen — kein Prompt über den Ort, sondern die tatsächlich gerenderte Kachel.
-4. Ein stilspezifischer Prompt aus Sketches::Styles sagt dem Modell, wie es restylen soll, ohne das Layout zu verändern.
-5. MiniMagick skaliert das Ergebnis auf die Stufe des Plans und brennt ein Cartosketch-Wasserzeichen in die Variante ein.
+1. Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt.
+2. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 
 ## Häufige Fragen
 
@@ -81,5 +78,5 @@ Nur, wenn du die GPU schon besitzt und deine Zeit ignorierst. Pro Generierung is
 Nein, Cartosketch öffnet kein Modelltraining. Sind eigene LoRAs zentral für dich, ist der DIY-Stack das richtige Werkzeug. Cartosketchs kuratierte Stilbibliothek liefert eine kleine Auswahl konsistenter Looks, keine unbegrenzte Anpassung.
 
 ### Bekomme ich das PNG in voller Auflösung?
-Ja — bezahlte Pläne erhalten das wasserzeichenfreie Original-PNG bis 2K, plus die wasserzeichenversehene JPEG-Variante. Kommerzielle Nutzung ist in jedem bezahlten Plan enthalten.
+Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 :::

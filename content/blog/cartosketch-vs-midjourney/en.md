@@ -8,6 +8,7 @@ date: '2026-05-05'
 author: Jack Pan
 readingTime: 7 min read
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -50,7 +51,6 @@ The two tools win on different axes — Cartosketch on real geography and workfl
 ## Real geography
 - Real street & coastline layout preserved | yes | no
 - GPS route import (GPX / FIT) | yes | no
-- Route stats overlay (distance, elevation, time) | yes | no
 ## Image quality & creativity
 - Open-ended creative range | limited | yes
 - Painterly photorealism & texture | limited | yes
@@ -70,11 +70,7 @@ If the picture needs to be of a real place — your city, your route, a wedding 
 
 ## How Cartosketch does it
 
-1. For a place: open New Map, search the location, and frame it on Standard or Satellite.
-2. For a route: open New Route and drop in a GPX or FIT file (Strava, Garmin, or the official course file).
-3. Pick one of the curated styles — watercolor, comic, ink wash, ligne claire, blueprint, and more.
-4. Generate. The real geography is locked in by the canvas capture; the AI restyles what is already there.
-5. Download up to 2K and print. Commercial use is included on every paid plan.
+In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings. Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 
 ## Frequently asked questions
 
@@ -89,5 +85,5 @@ No. Midjourney accepts text prompts and image references; it has no concept of a
 It depends on what you want on the wall. A real place — your neighbourhood, your race, a honeymoon coastline — is what Cartosketch is for. A purely imagined scene is what Midjourney is for.
 
 ### Is Cartosketch really running its own model?
-Cartosketch runs on Gemini under the hood, but the value is the pipeline around it: Mapbox capture, GPX rendering, a curated style library, watermarking, and a 2K print-ready output. Direct model access alone does not give you any of that.
+In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
 :::

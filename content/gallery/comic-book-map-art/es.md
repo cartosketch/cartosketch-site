@@ -8,6 +8,7 @@ date: '2026-06-15'
 author: Jack Pan
 readingTime: 5 min de lectura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -16,8 +17,7 @@ El estilo cómic convierte un mapa en un póster, como el que cuelga en la pared
 
 :::summary title="Lo que necesitas"
 - Un lugar que te guste — una ciudad, un centro urbano, un barrio o una zona costera.
-- Una cuenta gratuita de Cartosketch — un crédito basta para tu primera impresión.
-- Unos tres minutos.
+- Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 :::
 
 ## Breve historia del arte del cómic
@@ -35,11 +35,9 @@ La geografía sigue siendo exacta. La cuadrícula del Loop, la bifurcación del 
 
 ## Cómo crear el tuyo
 
-1. Abre Cartosketch → Nuevo mapa, busca el lugar o arrastra el mapa para encuadrarlo.
-2. Elige Standard o Satellite; ajusta el zoom, la orientación y la inclinación hasta que la composición te convenza.
-3. Elige el estilo Comic.
-4. Genera — en segundos obtienes una obra terminada que conserva la geografía real.
-5. Descarga hasta 2K e imprime o enmarca. El uso comercial está incluido en todos los planes.
+1. Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista.
+2. Elige el estilo Comic.
+3. En Artwork elige el estilo y la resolución. Se parte de tu vista real del mapa. Las calles, los edificios y los rótulos pueden cambiar.
 
 :::callout title="Elige un lugar con cuadrícula marcada"
 El estilo cómic brilla donde hay formas fuertes que contornear — una cuadrícula del centro, una bifurcación de río, un puerto o un borde del horizonte. Encuadra un ancla clara como el Loop o una zona costera, y acerca el zoom lo suficiente para que las calles se lean como líneas negras nítidas y no como una malla fina.
@@ -47,24 +45,22 @@ El estilo cómic brilla donde hay formas fuertes que contornear — una cuadríc
 
 ## Tamaños de impresión y resolución
 
-| Plan | Resolución máx. | Relación de aspecto | Ideal para |
-| --- | --- | --- | --- |
-| Gratis | 1K | Las diez proporciones estándar | Publicaciones en redes, una prueba rápida |
-| De pago | Hasta 2K | Cualquiera (incl. vertical/horizontal) | Arte mural enmarcado, impresiones de gran formato |
-Caption: Consejo: los contornos nítidos y los puntos de semitono se benefician de la resolución. Para una impresión enmarcada, elige un plan de pago y genera directamente en la relación de aspecto final.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar.
+
+Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 
 ## Preguntas frecuentes
 
 :::faq
 ### ¿Esto es IA?
-Sí. Cartosketch reinterpreta geografía real de Mapbox con un modelo de IA — el trazado es real y se conserva; los contornos del cómic, el color plano y los puntos Ben-Day se generan.
+Sí. La IA interpreta el mapa con el estilo elegido. Compara los detalles con el original antes de imprimir.
 
 ### ¿Es el lugar real o una ilustración genérica?
-El lugar real. Se construye a partir de la vista de mapa que encuadras, así que calles, ríos, costas y monumentos coinciden con el lugar.
+Se parte de tu vista real del mapa. Las calles, los edificios y los rótulos pueden cambiar.
 
 ### ¿Puedo imprimirlo y venderlo?
-Imprime en cualquier tamaño hasta la resolución de tu plan; el uso comercial está incluido en todos los planes. Solo no uses un nombre o logotipo oficial como marca.
+Revisa las condiciones y los derechos de terceros antes de publicar o vender la obra.
 
 ### ¿Cuánto cuesta?
-Las cuentas nuevas reciben un crédito gratis. Los planes de pago añaden mayor resolución (hasta 2K), descargas sin marca de agua y más créditos.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar.
 :::

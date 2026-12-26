@@ -4,10 +4,10 @@ description: 'Vom Eiffelturm bis zum Sydney Opera House: Verwandle jedes Wahrzei
   mit wenigen Klicks in druckfertige Kartenkunst. Mit echten Vorher-Nachher-Beispielen.'
 category: Karten-Guide
 date: '2026-06-09'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 5 Min. Lesezeit
-ctaHref: "/dash/chats"
+ctaHref: "/dash/maps/new"
 ---
 
 :::lead
@@ -43,10 +43,12 @@ Cartosketch nutzt deinen gewählten realen Mapbox-Ausschnitt als Vorlage für KI
 
 ## So erstellst du dein eigenes Bild
 
-1. Öffne den [Cartosketch-Chat](/dash/chats) und beschreibe Wahrzeichen, Stadt und gewünschtes Bild. Prüfe den gefundenen Ort und präzisiere ihn bei Bedarf. Für ein Wahrzeichen ist kein GPX-Upload nötig.
-2. Prüfe Vorschlag und Credit-Kosten. Wähle unter „Edit all settings“ Stil, Seitenverhältnis und Auflösung.
-3. Öffne den verlinkten Karteneditor für den genauen Ausschnitt. Wähle Standard oder Satellite und passe Zoom, Ausrichtung, Neigung und Beschriftungen an. Bestätige danach im Chat oder generiere im Editor.
-4. Prüfe das Ergebnis und lade es im Editor herunter. Für visuelle Änderungen beschreibe deinen Wunsch im Chat, prüfe Änderungskarte und Kosten und bestätige die neue Version.
+1. Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt.
+2. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
+3. Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.
+
+:::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Beispielguthaben"
+:::
 
 :::callout title="Wähle einen Stil, der zum Ort passt"
 Aquarell oder Öl passen zu historischen Orten, Ligne Claire zu europäischen Monumenten und Comic oder Blaupause zu modernen Skylines. Vergleiche die erzeugten Details vor dem Druck mit der Vorlage.
@@ -73,5 +75,5 @@ Ausgangspunkt ist dein gewähltes reales Wahrzeichen, aber erzeugte Details kön
 Wähle die Druckgröße nach tatsächlichen Pixelmaßen und Ziel-PPI. Kommerzielle Nutzung ist in jedem Plan enthalten; nutze offizielle Namen oder Logos nicht als eigene Marke.
 
 ### Was kostet das?
-1K kostet 1 Credit und ist kostenlos registrierten Konten zugänglich. Mit aktivem Plus-/Pro-Abo oder positivem Pack-Credit-Guthaben sind auch 2K für 2 Credits verfügbar. Reguläre Seitenverhältnisse stehen allen offen.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
 :::

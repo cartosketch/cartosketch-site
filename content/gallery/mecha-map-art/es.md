@@ -6,6 +6,7 @@ date: '2026-06-21'
 author: Jack Pan
 readingTime: 4 min de lectura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ El estilo Mecha reinventa la cartografía clásica como la placa de blindaje de 
 
 :::summary title="Lo que necesitarás"
 - Un lugar con un trazado de calles denso y complejo o monumentos modernos famosos.
-- Una cuenta gratuita de Cartosketch: un crédito es suficiente para tu primera impresión.
-- Aproximadamente tres minutos.
+- Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 :::
 
 ## Una breve historia del estilo Mecha
@@ -26,18 +26,14 @@ El género Mecha se originó en el manga y el anime japoneses a mediados del sig
 
 Un mapa es, por naturaleza, una red de líneas y formas, lo que lo convierte en el lienzo perfecto para el estilo Mecha. Los bloques de la ciudad se transforman en placas segmentadas blindadas, mientras que las calles y vías del tren se vuelven a dibujar como conductos de energía brillantes, vías de fibra óptica o surcos mecánicos. Los monumentos y edificios principales se convierten en componentes blindados, y las líneas costeras adquieren un aspecto industrial afilado y fortificado. Con una paleta de colores oscuros y de alto contraste, acentuada por líneas brillantes de color rojo neón o azul, aporta una atmósfera de ciencia ficción impresionante a tu pared.
 
-Crucialmente, la geografía sigue siendo precisa. Las calles de Tokio, la costa del puerto y la posición de los monumentos se conservan a partir de los datos reales de Mapbox. Luego, la IA diseña estos caminos como surcos y paneles mecánicos, lo que garantiza que la geografía sea auténtica mientras ofrece una estética de alta tecnología.
-
 :::compare before="/examples/map/styles/mecha-tokyo-tower-input.png" after="/examples/map/styles/mecha-tokyo-tower-sketch.jpg" alt="Mapa de la Torre de Tokio al estilo Mecha" caption="La Torre de Tokio, Japón — el icónico punto de referencia y la cuadrícula urbana circundante transformados en una placa de blindaje mecha de alta tecnología con conductos de energía brillantes." beforeLabel="Mapbox"
 :::
 
 ## Cómo hacer el tuyo
 
-1. Abre Cartosketch → New Map, busca el lugar o arrastra el mapa para encuadrarlo.
-2. Elige Standard o Satellite; ajusta el zoom, la orientación y la inclinación para la composición.
-3. Elige el estilo Mecha.
-4. Genera: en segundos obtendrás una obra de arte terminada que conserva la geografía real.
-5. Descarga hasta resolución 2K, luego imprímela o enmárcala. El uso comercial está incluido en todos los planes.
+1. Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista.
+2. Elige el estilo Mecha.
+3. En Artwork elige el estilo y la resolución. Se parte de tu vista real del mapa. Las calles, los edificios y los rótulos pueden cambiar.
 
 :::callout title="Busca redes de carreteras densas y geométricas"
 El estilo Mecha se ve más impresionante en ciudades densas y complejas con cuadrículas fuertes o carreteras de circunvalación, como Tokio, Nueva York, Londres o París. Las intrincadas líneas de las calles se traducen maravillosamente en líneas de panel mecánicas y rutas de circuitos electrónicos. Hacer zoom en hitos como torres, estadios o puentes también crea excelentes puntos focales.
@@ -45,24 +41,22 @@ El estilo Mecha se ve más impresionante en ciudades densas y complejas con cuad
 
 ## Tamaños de impresión y resolución
 
-| Plan | Resolución máxima | Relación de aspecto | Ideal para |
-| --- | --- | --- | --- |
-| Gratis | 1K | Las diez proporciones estándar | Publicaciones en redes sociales, una impresión de prueba rápida |
-| De pago | Hasta 2K | Cualquiera (incl. vertical/horizontal) | Cuadros para colgar, impresiones de gran formato |
-| Caption: Consejo: Las finas líneas de panel y los detalles técnicos del estilo Mecha se aprecian mejor en alta resolución. Una impresión en 2K resalta cada microsurco y conducto de energía brillante.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar.
+
+Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 
 ## Preguntas frecuentes
 
 :::faq
 ### ¿Esto es IA?
-Sí. Cartosketch rediseña la geografía real de Mapbox con un modelo de IA: el diseño es real y se conserva; el panelado mecha de alta tecnología y los conductos de neón se generan mediante IA.
+Sí. La IA interpreta el mapa con el estilo elegido. Compara los detalles con el original antes de imprimir.
 
 ### ¿Es el lugar real o una ilustración genérica?
-El lugar real. Se construye a partir de la vista de mapa real que encuadres, por lo que las calles, costas y puntos de referencia coinciden con la realidad.
+Se parte de tu vista real del mapa. Las calles, los edificios y los rótulos pueden cambiar.
 
 ### ¿Puedo imprimirlo y venderlo?
-Puedes imprimirlo en cualquier tamaño hasta el límite de resolución de tu plan; el uso comercial está incluido en todos los planes. Solo asegúrate de no utilizar marcas o logotipos oficiales como marca comercial.
+Revisa las condiciones y los derechos de terceros antes de publicar o vender la obra.
 
 ### ¿Cuánto cuesta?
-Las cuentas nuevas reciben un crédito gratuito. Los planes de pago ofrecen una resolución más alta (hasta 2K), descargas sin marca de agua y más créditos.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar.
 :::

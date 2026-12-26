@@ -156,16 +156,16 @@
     "zh": "把转角完整留在画面里"
   },
   "textTryTheLondonExampleBelow": {
-    "en": "Try the London example below. The whole square becomes the model. Fit both ends of the bend inside 256 m, then switch to 512 m if you need the next junction. Check how many building heights are estimated before confirming.",
-    "ar": "Try the London example below. The whole square becomes the model. Fit both ends of the bend inside 256 m, then switch to 512 m if you need the next junction. Check how many building heights are estimated before confirming.",
-    "de": "Try the London example below. The whole square becomes the model. Fit both ends of the bend inside 256 m, then switch to 512 m if you need the next junction. Check how many building heights are estimated before confirming.",
-    "es": "Try the London example below. The whole square becomes the model. Fit both ends of the bend inside 256 m, then switch to 512 m if you need the next junction. Check how many building heights are estimated before confirming.",
-    "fr": "Try the London example below. The whole square becomes the model. Fit both ends of the bend inside 256 m, then switch to 512 m if you need the next junction. Check how many building heights are estimated before confirming.",
-    "it": "Try the London example below. The whole square becomes the model. Fit both ends of the bend inside 256 m, then switch to 512 m if you need the next junction. Check how many building heights are estimated before confirming.",
-    "ja": "Try the London example below. The whole square becomes the model. Fit both ends of the bend inside 256 m, then switch to 512 m if you need the next junction. Check how many building heights are estimated before confirming.",
-    "ko": "Try the London example below. The whole square becomes the model. Fit both ends of the bend inside 256 m, then switch to 512 m if you need the next junction. Check how many building heights are estimated before confirming.",
-    "pt": "Try the London example below. The whole square becomes the model. Fit both ends of the bend inside 256 m, then switch to 512 m if you need the next junction. Check how many building heights are estimated before confirming.",
-    "zh": "打开下方的伦敦示例，整个方形地图都会成为模型。先用 256 米选区容纳弯道两端，想把下一个路口也放进来时，再换到 512 米。确认前，先预检有多少栋建筑使用了估算高度。"
+    "en": "Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.",
+    "ar": "حرّك الخريطة. يتحول المشهد المرئي كاملًا بحجم 256 × 256 م إلى مجسم. Get quote مجاني. أكّد تكلفة 5 أرصدة لبدء البناء ويُخصم المبلغ عند التسليم.",
+    "de": "Verschiebe die Karte. Die gesamte sichtbare Fläche von 256 × 256 m wird zum Modell. Get quote ist kostenlos. Bestätige 5 Credits für den Bau. Die Abbuchung erfolgt bei Lieferung.",
+    "es": "Desplaza el mapa. Toda la vista de 256 × 256 m se convierte en el modelo. Get quote es gratis. Confirma 5 créditos para iniciar la creación. Se cobran al entregar el modelo.",
+    "fr": "Déplacez la carte. Toute la vue de 256 × 256 m devient le modèle. Get quote est gratuit. Confirmez les 5 crédits pour lancer la création. Ils sont débités à la livraison.",
+    "it": "Sposta la mappa. L’intera vista di 256 × 256 m diventa il modello. Get quote è gratuito. Conferma 5 crediti per iniziare. L’addebito avviene alla consegna.",
+    "ja": "地図を動かして構図を決めます。表示中の 256 × 256 m 全体が模型になります。Get quote は無料です。5 クレジットの見積もりを承認すると作成が始まり、納品時に課金されます。",
+    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 256 × 256 m 전체가 모델이 됩니다. Get quote는 무료입니다. 5크레딧 견적을 확인하면 제작을 시작하고 전달 시 차감합니다.",
+    "pt": "Mova o mapa. Toda a vista de 256 × 256 m vira o modelo. Get quote é gratuito. Confirme 5 créditos para iniciar. A cobrança ocorre na entrega.",
+    "zh": "平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。"
   },
   "textWhenTheModelIsReady": {
     "en": "When the model is ready, try to find your turn from the other side. Send the preview with a note about the walk. Save the ZIP with the model and attribution.",

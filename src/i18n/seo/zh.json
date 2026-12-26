@@ -1,7 +1,7 @@
 {
   "/": {
     "title": "Cartosketch — 把熟悉的地方做成微缩景观或插画",
-    "description": "在 3D 模型里转一转熟悉的街区，把地图或 GPS 轨迹做成海报，也可以为自己拍的照片试试六种插画风格。",
+    "description": "把街区做成 3D 模型，或用 26 种风格将地图、GPS 轨迹和照片变成插画。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI 驱动的真实地图与 GPX 路线艺术生成器",
     "canonical": "https://cartosketch.com/zh",
@@ -14,7 +14,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "zh",
-        "description": "在 3D 模型里转一转熟悉的街区，把地图或 GPS 轨迹做成海报，也可以为自己拍的照片试试六种插画风格。",
+        "description": "把街区做成 3D 模型，或用 26 种风格将地图、GPS 轨迹和照片变成插画。",
         "featureList": [
           "多种内置 AI 艺术风格",
           "水彩风格",
@@ -44,14 +44,14 @@
           "青花瓷砖风格",
           "包豪斯风格",
           "真实 Mapbox 地理数据",
-          "GPX 路线地图风格化",
-          "路线数据卡叠加（距离与爬升）",
-          "支持自定义提示词",
-          "AI 局部重绘精修",
+          "GPX / FIT · 25 MB",
+          "编辑作品版本",
+          "GeoJSON · 1 MB",
+          "1K / 2K",
           "1K/2K 对应 1/2 credits",
           "免费下载为带水印 JPEG。Plus/Pro、剩余积分包余额或已获永久下载权益的作品版本可下载无水印 PNG。该版本的永久权益在余额用完后仍保留。",
-          "用 Diorama 创建 3D 微缩景观",
-          "在 3D 模型里转一转熟悉的街区，把地图或 GPS 轨迹做成海报，也可以为自己拍的照片试试六种插画风格。"
+          "平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。",
+          "把街区做成 3D 模型，或用 26 种风格将地图、GPS 轨迹和照片变成插画。"
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/og/cartosketch.jpg",
@@ -160,7 +160,7 @@
             "name": "Cartosketch 支持哪些地图风格？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch 提供多种内置 AI 艺术风格：水彩、水墨、油画、漫画、皮克斯、清线漫画、吉卜力、新海诚、梵高、达芬奇、蓝图、我的世界、复古地图、赛博朋克、浮世绘、机甲、澳大利亚印象派、彩色玻璃、铅笔素描、乐高、蒸汽波、等高线地形图、伊斯兰几何、墨西哥民间艺术、青花瓷砖、包豪斯。每种风格都把真实 Mapbox 地理数据转换成独特的美学——从柔和的水彩到泛黄的羊皮纸古地图，到霓虹闪烁的赛博朋克。你可以把任何风格套用到地球上任何地点，还能用 AI Inpainting 精修局部区域。"
+              "text": "Cartosketch 提供多种内置 AI 艺术风格：水彩、水墨、油画、漫画、皮克斯、清线漫画、吉卜力、新海诚、梵高、达芬奇、蓝图、我的世界、复古地图、赛博朋克、浮世绘、机甲、澳大利亚印象派、彩色玻璃、铅笔素描、乐高、蒸汽波、等高线地形图、伊斯兰几何、墨西哥民间艺术、青花瓷砖、包豪斯。 选中一个版本，在 Edit selected version 中描述一处修改，核对 Edit 按钮上的费用。要恢复旧版，选中后点 Make current。"
             }
           },
           {
@@ -208,7 +208,7 @@
             "name": "用 Cartosketch 需要设计技能吗？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "从对话开始，检查推荐设置并确认生成。对于已生成的地图或路线图片，可描述想做的改动，确认修改方案后再启动新生成。"
+              "text": "无需设计经验。输入地点或导入 GPX、FIT 文件，选择风格。生成后可以用文字描述修改。"
             }
           },
           {
@@ -579,7 +579,7 @@
   "/use-cases/travel-photo-illustration": {
     "title": "把旅行照片里的小细节留在插画中",
     "description": "从自己拍的照片出发，给记忆里最特别的细节留出空间，比如桥边的一条小船。",
-    "image": "https://cartosketch.com/content-examples/2026-12/photo-frame.png",
+    "image": "https://cartosketch.com/content-examples/2026-12/studio/square.png",
     "alt": "Cartosketch — AI 驱动的真实地图与 GPX 路线艺术生成器",
     "canonical": "https://cartosketch.com/zh/use-cases/travel-photo-illustration",
     "alternates": true,
@@ -919,7 +919,7 @@
   },
   "/gpx-route-art-generator": {
     "title": "GPX 路线艺术生成器 | Cartosketch",
-    "description": "上传 GPX 或 FIT 文件，将真实路线与距离、时长和海拔数据转化为可打印的 AI 艺术作品。",
+    "description": "在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。",
     "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg",
     "alt": "Cartosketch — AI 驱动的真实地图与 GPX 路线艺术生成器",
     "canonical": "https://cartosketch.com/gpx-route-art-generator",
@@ -929,7 +929,7 @@
         "@context": "https://schema.org",
         "@type": "WebApplication",
         "name": "GPX 路线艺术生成器 | Cartosketch",
-        "description": "上传 GPX 或 FIT 文件，将真实路线与距离、时长和海拔数据转化为可打印的 AI 艺术作品。",
+        "description": "在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "url": "https://cartosketch.com/gpx-route-art-generator",
@@ -957,7 +957,7 @@
             "name": "Which file formats are supported?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can upload GPX and FIT files. The browser reads the route coordinates and available distance, duration and elevation data."
+              "text": "在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。"
             }
           },
           {

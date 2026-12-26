@@ -6,6 +6,7 @@ date: '2026-06-26'
 author: Jack Pan
 readingTime: 4 min di lettura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Lo stile cyberpunk trasforma una mappa in una visione del futuro lucida di piogg
 
 :::summary title="Cosa ti serve"
 - Un luogo che ami — una città densa, un quartiere vivace o uno skyline drammatico.
-- Un account Cartosketch gratuito — un credito basta per la prima stampa.
-- Circa tre minuti.
+- I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 :::
 
 ## Breve storia del cyberpunk
@@ -26,18 +26,14 @@ Il cyberpunk nacque come movimento letterario nella fantascienza degli anni '80,
 
 Una pianta di città di notte è già puro materiale cyberpunk. Le strade diventano fiumi di luce, gli isolati brillano di bordi al neon, e i quartieri densi si leggono come un circuito stampato di insegne e traffico. Una palette scura e ad alto contrasto attraversata da magenta, ciano e arancio elettrici trasforma una trama ordinaria in una scena carica e atmosferica. Lo stile funziona meglio con nuclei urbani densi, quartieri della vita notturna vivaci, porti e skyline dalla forte drammaticità verticale.
 
-La geografia resta esatta. Il groviglio delle strade, la linea del porto, la posizione di ogni isolato — tutto è conservato dai dati reali di Mapbox e poi acceso dall'IA al neon. Non stai generando una città immaginaria; stai stilizzando il luogo reale che hai inquadrato.
-
 :::compare before="/examples/map/styles/cyberpunk-mong-kok-input.png" after="/examples/map/styles/cyberpunk-mong-kok-sketch.jpg" alt="Mong Kok, Hong Kong in stile cyberpunk" caption="Mong Kok, Hong Kong — uno dei quartieri più densi del mondo riproposto come una trama intrisa di neon fatta di strade e insegne luminose." beforeLabel="Mapbox"
 :::
 
 ## Come crearne una tua
 
-1. Apri Cartosketch → Nuova mappa, cerca il luogo o trascina la mappa per inquadrarlo.
-2. Scegli Standard o Satellite; imposta zoom, orientamento e inclinazione finché la composizione ti convince.
-3. Scegli lo stile Cyberpunk.
-4. Genera — in pochi secondi ottieni un'opera finita con la geografia reale preservata.
-5. Scarica fino al 2K e stampa o incornicia. L'uso commerciale è incluso in ogni piano.
+1. Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista.
+2. Scegli lo stile Cyberpunk.
+3. In Artwork scegli stile e risoluzione. Si parte dalla vista reale della mappa. Strade, edifici ed etichette possono cambiare.
 
 :::callout title="Punta su città dense ed elettriche"
 Lo stile cyberpunk è più d'impatto sulle trame urbane dense e nei quartieri della vita notturna — Hong Kong, Tokyo, New York o Shanghai. Più le strade sono fitte e animate, più neon c'è da accendere. Aggiungere un po' di inclinazione per un'angolazione bassa e drammatica fa svettare lo skyline.
@@ -45,24 +41,22 @@ Lo stile cyberpunk è più d'impatto sulle trame urbane dense e nei quartieri de
 
 ## Formati di stampa e risoluzione
 
-| Piano | Risoluzione max | Proporzioni | Ideale per |
-| --- | --- | --- | --- |
-| Free | 1K | Tutte le dieci proporzioni standard | Post sui social, una stampa di prova |
-| Paid | Fino a 2K | Qualsiasi (incl. verticale/orizzontale) | Arte da parete incorniciata, stampe di grande formato |
-Caption: Suggerimento: le ombre profonde e i fini dettagli al neon rendono al meglio con la risoluzione. Per una stampa incorniciata che brilli davvero, scegli un piano a pagamento e genera in 2K.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna.
+
+I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 
 ## Domande frequenti
 
 :::faq
 ### Si tratta di IA?
-Sì. Cartosketch ridisegna la geografia reale di Mapbox con un modello di IA — l'impianto è reale e preservato; il bagliore al neon, le ombre e l'atmosfera high-tech sono generati.
+Sì. L’IA interpreta la mappa nello stile scelto. Confronta i dettagli con l’originale prima di stampare.
 
 ### È il luogo reale o un'illustrazione generica?
-Il luogo reale. È costruito dall'effettiva vista di mappa che inquadri, quindi strade, porti e monumenti corrispondono alla realtà.
+Si parte dalla vista reale della mappa. Strade, edifici ed etichette possono cambiare.
 
 ### Posso stamparlo e venderlo?
-Stampa in qualsiasi dimensione fino alla risoluzione del tuo piano; l'uso commerciale è incluso in ogni piano. Basta non riutilizzare un nome o un logo ufficiale come marchio.
+Verifica condizioni e diritti di terzi prima di pubblicare o vendere il lavoro.
 
 ### Quanto costa?
-I nuovi account ricevono un credito gratuito. I piani a pagamento aggiungono risoluzione più alta (fino al 2K), download senza filigrana e più crediti.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna.
 :::

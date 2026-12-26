@@ -3,7 +3,7 @@ title: "Arte de mapas em arte popular mexicana: transforme qualquer lugar num pa
 description: "Transforme um lugar real — a sua cidade, uma praça, um bairro — em arte de mapas de arte popular mexicana com cor viva e padrão floral. Geografia real do Mapbox, visual festivo feito à mão, pronto para impressão até 2K."
 category: Guia de estilos
 date: '2026-07-03'
-updated: '2026-09-27'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 4 min de leitura
 ctaHref: "/dash/maps/new"
@@ -15,8 +15,7 @@ A arte popular mexicana transforma um mapa numa explosão de cor e padrão. As r
 
 :::summary title="O que vai precisar"
 - Um lugar que ame — uma cidade, uma praça, um bairro ou um marco.
-- Uma conta Cartosketch gratuita — um crédito faz a sua primeira impressão.
-- Cerca de três minutos.
+- Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 :::
 
 ## Uma breve história da arte popular mexicana
@@ -27,18 +26,14 @@ A arte popular mexicana — *arte popular* — é uma tradição viva de artesan
 
 Um traçado de ruas dá à arte popular uma tela natural de formas para preencher e decorar. Os quarteirões viram painéis de cor saturada, as bordas florescem com flores pintadas e orlas recortadas, e praças e parques transformam-se em motivos ornamentais. Uma paleta ousada e de alto contraste e contornos nítidos, feitos à mão, transformam uma planta comum em algo festivo. Funciona para quase qualquer lugar com carácter — centros históricos, praças, bairros coloridos e centros históricos pedonais traduzem-se todos lindamente em padrão e cor.
 
-A geografia permanece exata. O traçado das ruas, a forma da praça, as linhas de cada quarteirão — tudo preservado de dados reais do Mapbox e depois recolorido pela IA no padrão da arte popular. Não está a gerar uma ilustração genérica; está a estilizar o lugar real que enquadrou.
-
 :::compare before="/examples/map/styles/mexican-folk-paseo-juarez-input.png" after="/examples/map/styles/mexican-folk-paseo-juarez-sketch.jpg" alt="Paseo Juárez El Llano, Oaxaca, em estilo arte popular mexicana" caption="Paseo Juárez El Llano, Oaxaca — a praça e as suas ruas recoloridas em padrão festivo, tons vivos e orlas florais pintadas." beforeLabel="Mapbox"
 :::
 
 ## Como criar o seu
 
-1. Abra o Cartosketch → Novo mapa, procure o lugar ou arraste o mapa para enquadrá-lo.
-2. Escolha Padrão ou Satélite; ajuste zoom, orientação e inclinação até a composição agradar.
-3. Escolha o estilo Arte popular mexicana.
-4. Gere — em segundos obtém uma peça finalizada com a geografia real preservada.
-5. Baixe até 2K e imprima ou emoldure. O uso comercial está incluído em todos os planos.
+1. Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada.
+2. Escolha o estilo Arte popular mexicana.
+3. Em Artwork, escolha estilo e resolução. A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 :::callout title="Escolha um lugar com carácter"
 A arte popular mexicana adora cor e padrão, por isso um centro histórico animado, uma praça central ou um bairro colorido dá-lhe mais com que trabalhar. Enquadre bastante apertado para que os quarteirões virem painéis decorativos em vez de uma malha fina, e deixe a paleta viva falar.
@@ -46,20 +41,18 @@ A arte popular mexicana adora cor e padrão, por isso um centro histórico anima
 
 ## Tamanhos de impressão e resolução
 
-| Plano | Resolução máx. | Proporção | Bom para |
-| --- | --- | --- | --- |
-| Free | 1K | Proporções à escolha | Publicações sociais, uma impressão de teste rápida |
-| Paid | Até 2K | Qualquer (incl. retrato/paisagem) | Arte de parede emoldurada, impressões de grande formato |
-Caption: Dica: o detalhe floral fino e a cor nítida beneficiam da resolução. Para uma impressão em que cada flor se mantenha nítida, escolha um plano pago e gere em 2K.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
+
+Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 
 ## Perguntas frequentes
 
 :::faq
 ### Isto é IA?
-Sim. O Cartosketch reestiliza geografia real do Mapbox com um modelo de IA — o traçado é real e preservado; a cor, o padrão e o detalhe floral são gerados.
+Sim. A IA interpreta o mapa no estilo escolhido. Compare os detalhes com o original antes de imprimir.
 
 ### É o lugar real ou uma ilustração genérica?
-O lugar real. É construído a partir da vista de mapa que enquadra, por isso ruas, praças e marcos correspondem à realidade.
+A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 ### Posso imprimir e vender?
 Imprima em qualquer tamanho até à resolução do seu plano; o uso comercial está incluído em todos os planos. Apenas não reutilize um nome ou logótipo oficial como marca.

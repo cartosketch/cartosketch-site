@@ -5,7 +5,7 @@ description: Turn a real city, neighbourhood, or downtown into comic book map ar
   Mapbox geography, print-ready up to 2K.
 category: Style Guide
 date: '2026-06-15'
-updated: '2026-12-18'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 5 min read
 ctaHref: "/dash/maps/new"
@@ -17,8 +17,7 @@ Comic book style turns a map into a poster you'd see on a teenager's wall. Thick
 
 :::summary title="What you'll need"
 - A place you love — a city, downtown, neighbourhood, or waterfront.
-- A free Cartosketch account — one credit makes your first print.
-- About three minutes.
+- Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 :::
 
 ## A short history of comic book art
@@ -38,20 +37,20 @@ Chicago’s street grid and river fork give you two shapes to look for when the 
 
 Pick an intersection in the comic and count the blocks to the river. Now look between the towers below. Which stretches of street disappear behind the nearest buildings?
 
+Earlier sample · New builds cover 256 × 256 m.
+
 :::image src="/content-examples/2026-12/diorama/chicago/0.webp" alt="An oblique view of Chicago with streets disappearing behind the nearest towers" caption="Same city, different frames. This miniature spans 512 m. [Change angles to look between the towers](/guides#diorama-examples)."
 :::
 
-[Make a flat map](/dash/maps/new) to follow a street across the page, or [check the Chicago square](/dash/dioramas/new?sample=chicago) to study its skyline. [Compare the two formats and downloads](/blog/map-art-diorama-comparison).
+[Map](/dash/maps/new) · [Diorama](/dash/dioramas/new?lat=41.8816&lng=-87.6318) · Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.
 
 Miniature map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). [Mapzen terrain credits](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
 
 ## How to make your own
 
-1. [Open a new map](/dash/maps/new). Search for a place or drag the map to frame it.
-2. Pick Standard or Satellite; set zoom, bearing, and pitch until the composition feels right.
-3. Choose the Comic style.
-4. Review the frame, resolution and credit cost. Confirm generation, then compare a familiar intersection with the original.
-5. Download the artwork and check the lines at your intended print size.
+1. In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.
+2. Choose the Comic style.
+3. Choose a style and resolution in Artwork. The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 :::callout title="Pick a place with a bold grid"
 Comic style sings where there are strong shapes to outline — a downtown grid, a river fork, a harbour, or a skyline edge. Frame one clear anchor like the Loop or a waterfront, and keep the zoom tight enough that the streets read as crisp black lines rather than a fine mesh.
@@ -59,24 +58,22 @@ Comic style sings where there are strong shapes to outline — a downtown grid, 
 
 ## Print sizes & resolution
 
-| Plan | Max resolution | Aspect ratio | Good for |
-| --- | --- | --- | --- |
-| Free | 1K | All ten standard ratios | Social posts, a quick test print |
-| Paid | Up to 2K | Any (incl. portrait/landscape) | Framed wall art, large-format prints |
-Caption: Tip: crisp outlines and halftone dots reward resolution. For a framed print, choose a paid plan and generate at the final aspect ratio.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
+
+Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 
 ## Frequently asked questions
 
 :::faq
 ### Is this AI?
-Yes. AI draws the artwork from the Mapbox view you select.
+Yes. AI interprets your map using the style you choose. Compare small details with the original before printing.
 
 ### Is it the real place, or a generic illustration?
-The source shows a real place. Streets, landmarks and lettering can change in the drawing, so compare the result with the source before printing.
+The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 ### Can I print and sell it?
-Print at any size up to your plan's resolution; commercial use is included on every plan. Just don't reuse an official name or logo as branding.
+See the terms and any applicable third-party rights before publishing or selling your work.
 
 ### How much does it cost?
-A 1K map costs 1 credit. Plus, Pro and accounts with a positive pack balance can also choose 2K for 2 credits.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
 :::

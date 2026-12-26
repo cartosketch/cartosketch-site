@@ -6,6 +6,7 @@ date: '2026-07-05'
 author: Jack Pan
 readingTime: 4 min de leitura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ O estilo Bauhaus transforma um mapa numa peça de design modernista. Os quarteir
 
 :::summary title="O que vai precisar"
 - Um lugar que ame — uma cidade, um bairro, uma grelha ou uma frente de água.
-- Uma conta Cartosketch gratuita — um crédito faz a sua primeira impressão.
-- Cerca de três minutos.
+- Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 :::
 
 ## Uma breve história da Bauhaus
@@ -26,18 +26,14 @@ A Bauhaus foi uma escola de design fundada por Walter Gropius em Weimar em 1919,
 
 Uma planta de cidade está cheia da matéria-prima que a Bauhaus ama: linhas, grelhas e quarteirões à espera de serem abstraídos. As ruas viram traços nítidos, os quarteirões resolvem-se em retângulos, círculos e triângulos, e todo o traçado compõe-se como um cartaz em cor primária plana. Uma paleta contida e uma forte ordem geométrica transformam um mapa comum numa peça de design segura. Funciona melhor com cidades em grelha, bairros modernos e frentes de água — qualquer lugar de estrutura forte e simples que premeie a redução à pura forma.
 
-A geografia permanece exata. O traçado das ruas, a forma dos quarteirões, a linha da água — tudo preservado de dados reais do Mapbox e depois recomposto pela IA como geometria plana. Não está a gerar um padrão abstrato do nada; está a estilizar o lugar real que enquadrou.
-
 :::compare before="/examples/map/styles/bauhaus-dessau-input.png" after="/examples/map/styles/bauhaus-dessau-sketch.jpg" alt="Dessau em estilo Bauhaus" caption="Dessau — berço do edifício da Bauhaus, as suas ruas e quarteirões compostos numa geometria limpa de cores primárias." beforeLabel="Mapbox"
 :::
 
 ## Como criar o seu
 
-1. Abra o Cartosketch → Novo mapa, procure o lugar ou arraste o mapa para enquadrá-lo.
-2. Escolha Padrão ou Satélite; ajuste zoom, orientação e inclinação até a composição agradar.
-3. Escolha o estilo Bauhaus.
-4. Gere — em segundos obtém uma peça finalizada com a geografia real preservada.
-5. Baixe até 2K e imprima ou emoldure. O uso comercial está incluído em todos os planos.
+1. Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada.
+2. Escolha o estilo Bauhaus.
+3. Em Artwork, escolha estilo e resolução. A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 :::callout title="Escolha uma estrutura forte e simples"
 A Bauhaus prospera na geometria clara, por isso uma cidade em grelha, um bairro moderno ou uma frente de água de formas ousadas dá-lhe mais para compor. Enquadre de modo que algumas linhas fortes — uma avenida principal, um rio, uma linha férrea — ancorem o traçado, e deixe a paleta primária e as formas limpas fazer o resto.
@@ -45,24 +41,22 @@ A Bauhaus prospera na geometria clara, por isso uma cidade em grelha, um bairro 
 
 ## Tamanhos de impressão e resolução
 
-| Plano | Resolução máx. | Proporção | Bom para |
-| --- | --- | --- | --- |
-| Free | 1K | As dez proporções padrão | Publicações sociais, uma impressão de teste rápida |
-| Paid | Até 2K | Qualquer (incl. retrato/paisagem) | Arte de parede emoldurada, impressões de grande formato |
-Caption: Dica: a cor plana e as arestas nítidas ficam soberbas em grandes tamanhos. Para uma impressão tipo cartaz, escolha um plano pago e gere em 2K — uma proporção retrato combina com o ar modernista.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
+
+Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 
 ## Perguntas frequentes
 
 :::faq
 ### Isto é IA?
-Sim. O Cartosketch reestiliza geografia real do Mapbox com um modelo de IA — o traçado é real e preservado; a geometria, a cor primária e a composição de cartaz são geradas.
+Sim. A IA interpreta o mapa no estilo escolhido. Compare os detalhes com o original antes de imprimir.
 
 ### É o lugar real ou uma ilustração genérica?
-O lugar real. É construído a partir da vista de mapa que enquadra, por isso ruas, quarteirões e marcos correspondem à realidade.
+A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 ### Posso imprimir e vender?
-Imprima em qualquer tamanho até à resolução do seu plano; o uso comercial está incluído em todos os planos. Apenas não reutilize um nome ou logótipo oficial como marca.
+Confira os termos e direitos de terceiros antes de publicar ou vender sua obra.
 
 ### Quanto custa?
-Contas novas recebem um crédito grátis. Os planos pagos acrescentam maior resolução (até 2K), downloads sem marca d'água e mais créditos.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
 :::

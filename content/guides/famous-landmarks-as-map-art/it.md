@@ -4,10 +4,10 @@ description: 'Dalla Torre Eiffel all''Opera House di Sydney: trasforma qualsiasi
   in arte cartografica pronta per la stampa con pochi clic. Con veri esempi prima-dopo.'
 category: Guida alle mappe
 date: '2026-06-09'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 5 min di lettura
-ctaHref: "/dash/chats"
+ctaHref: "/dash/maps/new"
 ---
 
 :::lead
@@ -43,10 +43,12 @@ Cartosketch usa la vista reale di Mapbox che inquadri come riferimento per l’a
 
 ## Come creare la tua immagine
 
-1. Apri la [chat di Cartosketch](/dash/chats) e descrivi monumento, città e opera desiderata. Verifica il luogo trovato e precisalo se necessario; per un monumento non serve caricare un GPX.
-2. Verifica proposta e costo in crediti. Usa «Edit all settings» per scegliere stile, proporzioni e risoluzione.
-3. Apri l’editor della mappa collegato per inquadrare con precisione il monumento. Scegli Standard o Satellite e regola zoom, orientamento, inclinazione ed etichette. Conferma nella chat o genera dall’editor.
-4. Controlla l’immagine e scaricala dall’editor. Per una modifica visiva, descrivila nella chat, controlla la scheda e il costo, poi conferma la nuova versione.
+1. Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista.
+2. In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.
+3. Scegli una versione, descrivi una modifica in Edit selected version e controlla il costo su Edit. Make current ripristina una versione precedente.
+
+:::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Saldo di esempio"
+:::
 
 :::callout title="Scegli uno stile che si intoni al luogo"
 Acquerello od olio si addicono ai luoghi storici, Ligne Claire ai monumenti europei e comic o blueprint agli skyline moderni. Confronta i dettagli generati con il riferimento prima di stampare.
@@ -73,5 +75,5 @@ Parte dal monumento reale scelto, ma i dettagli generati possono differire. Conf
 Scegli il formato di stampa in base ai pixel reali e ai PPI desiderati. L’uso commerciale è incluso in ogni piano; non usare nomi o loghi ufficiali come marchio proprio.
 
 ### Quanto costa?
-1K costa 1 credito ed è disponibile per gli account gratuiti. Con un abbonamento Plus/Pro attivo o un saldo positivo di crediti pack puoi scegliere anche 2K per 2 crediti. Le proporzioni standard sono disponibili per tutti.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna.
 :::

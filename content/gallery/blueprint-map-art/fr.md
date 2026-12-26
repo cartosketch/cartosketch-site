@@ -5,11 +5,8 @@ category: Guide des styles
 date: '2026-06-25'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
-:::lead
-Le style blueprint transforme une carte en plan d'architecte. Des lignes blanches nettes sur un bleu de Prusse profond, de fines grilles et la précision froide d'une table à dessin font ressembler n'importe quel lieu à un projet sorti d'un bureau d'ingénierie. C'est net, technique et discrètement assuré — un choix saisissant pour les designers, architectes, ingénieurs et quiconque aime un diagramme bien ordonné au mur. Ce guide montre comment transformer n'importe quel lieu réel en carte blueprint.
-:::
 
 Le blueprint doit son allure au cyanotype, un procédé d'impression photographique inventé par l'astronome Sir John Herschel en 1842. Bon marché et fiable, il devint pendant plus d'un siècle la méthode standard pour copier les dessins d'architecture et d'ingénierie : le tracé d'origine reproduit en lignes blanches nettes sur un fond bleu de Prusse profond. Le procédé était si lié à la conception et à la construction que le mot « blueprint » finit par désigner le plan lui-même — un schéma détaillé de la façon dont une chose sera bâtie. C'est précisément cette association de précision, de planification et de fabrication qui donne à une carte blueprint son autorité tranquille.
 
@@ -35,9 +32,9 @@ Consultez le [guide marathon](/guides/turn-your-marathon-gpx-into-wall-art), l�
 
 Blueprint est un style illustratif, pas un relevé ni un plan technique. Importez un GPX/FIT pour le parcours : son tracé issu des coordonnées est ajouté après le traitement du fond. Après retouche du fond propre, le tracé est redessiné ; vérifiez son alignement avec les rues artistiques.
 
-Cartosketch utilise une vue cartographique ou un GPX/FIT. Dans le chat, vérifiez lieu, style, format, résolution et prix. Ajustez cadrage et calques dans l’éditeur. Les coordonnées définissent un tracé ajouté séparément après le traitement IA ; le fond artistique peut varier.
+Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
 
-Pour une Map ou Route existante, demandez une retouche et confirmez la carte de modification. Changer lieu, cadrage ou format nécessite l’éditeur et une nouvelle génération. Les versions sont conservées. Les Worlds jouables ne sont pas concernés par les retouches d’images.
+Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.
 
 ## Télécharger et imprimer
 

@@ -6,6 +6,7 @@ date: '2026-06-19'
 author: Jack Pan
 readingTime: 4 min read
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Pixar style transforms standard map geography into a whimsical, miniature-like 3
 
 :::summary title="What you'll need"
 - A place with dense structures or vibrant colors — a historic town, a harbor, a winding canal, or a bustling neighborhood.
-- A free Cartosketch account — one credit makes your first print.
-- About three minutes.
+- Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 :::
 
 ## A short history of Pixar style
@@ -26,18 +26,14 @@ Pixar Animation Studios, founded in 1986 in California, revolutionized the film 
 
 A traditional flat map tells you where roads go, but a Pixar-style map invites you to play. It reimagines real-world buildings as smooth, toy-like blocks with rounded corners and clay-like finishes. City grids are transformed into colorful toy sets, coastal shorelines become smooth sandy banks, and waterways reflect a bright, glossy glow. This cheerful, warm aesthetic is perfect for places associated with joy, nostalgia, or adventure—a childhood neighborhood, a favorite vacation town, a university campus, or a historic city filled with colorful architecture.
 
-The geography stays grounded in the real Mapbox view you frame. The layout of the streets, the curve of the coastline, and the positions of key landmarks are all preserved from actual data. The AI then re-images these elements into tactile 3D blocks with Pixar-style clay textures and volumetric lighting, retaining the true layout while turning it into a beautiful toy-world illustration.
-
 :::compare before="/examples/map/styles/pixar-burano-input.png" after="/examples/map/styles/pixar-burano-sketch.jpg" alt="Burano map in Pixar style" caption="Burano, Italy — the colorful island and its canals rendered as a warm, toy-like 3D playground." beforeLabel="Mapbox"
 :::
 
 ## How to make your own
 
-1. Open Cartosketch → New Map, search the place or drag the map to frame it.
-2. Pick Standard or Satellite; set zoom, bearing, and pitch to capture the composition.
-3. Choose the Pixar style.
-4. Generate — in seconds you get a finished piece with the real geography preserved.
-5. Download up to 2K and print or frame it. Commercial use is included on every plan.
+1. In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.
+2. Choose the Pixar style.
+3. Choose a style and resolution in Artwork. The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 :::callout title="Look for colorful, dense locations"
 Pixar style thrives on density, contrast, and color. It works best on places that have a naturally vibrant character—like Burano with its brightly painted houses, coastal towns with clustered buildings, amusement parks, or dense historic districts. Try zooming in enough so that the individual toy-like blocks of the buildings and streets stand out clearly in the final composition.
@@ -45,27 +41,25 @@ Pixar style thrives on density, contrast, and color. It works best on places tha
 
 ## Print sizes & resolution
 
-| Plan | Max resolution | Aspect ratio | Good for |
-| --- | --- | --- | --- |
-| Free | 1K | All ten standard ratios | Social posts, a quick test print |
-| Paid | Up to 2K | Any (incl. portrait/landscape) | Framed wall art, large-format prints |
-Caption: Tip: Pixar style maps look spectacular when printed on smooth matte or high-quality fine-art paper, which enhances the clay-like textures and soft lighting transitions.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
+
+Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 
 ## Frequently asked questions
 
 :::faq
 ### Is this AI?
-Yes. Cartosketch re-styles real Mapbox geography with an AI model — the layout is real and preserved; the Pixar-inspired 3D toy look is generated.
+Yes. AI interprets your map using the style you choose. Compare small details with the original before printing.
 
 ### Is it the real place, or a generic illustration?
-The real place. It is built from the actual map view you frame, so streets, coastlines, and landmarks match reality.
+The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 ### How is Pixar style different from Minecraft style?
 While both belong to the 3D & Game category, Minecraft style turns the map into sharp-edged, low-resolution voxel blocks resembling the popular sandbox game. Pixar style focuses on smooth, rounded shapes, clay-like textures, and high-quality global illumination that feels like a professional 3D animated film scene.
 
 ### Can I print and sell it?
-Print at any size up to your plan's resolution; commercial use is included on every plan. Just don't reuse an official name or logo as branding.
+See the terms and any applicable third-party rights before publishing or selling your work.
 
 ### How much does it cost?
-New accounts get one free credit. Paid plans add higher resolution (up to 2K), watermark-free downloads, and more credits.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
 :::

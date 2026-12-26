@@ -9,6 +9,7 @@ date: '2026-06-14'
 author: Jack Pan
 readingTime: 5 min de lectura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -17,8 +18,7 @@ Van Gogh convierte un mapa en pura energía. Las espesas pinceladas giratorias, 
 
 :::summary title="Qué necesitas"
 - Un lugar que ames: una ciudad, un río, una costa o un paisaje abierto.
-- Una cuenta gratuita de Cartosketch: un crédito basta para crear tu primera obra.
-- Unos tres minutos.
+- Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 :::
 
 ## Breve historia del estilo de Van Gogh
@@ -29,18 +29,14 @@ Vincent van Gogh pintó apenas una década, pero su estilo posimpresionista de f
 
 Un mapa le da al pincel de Van Gogh algo a lo que seguir. Los ríos y las costas se convierten en amplias cintas de impasto, los campos y parques se transforman en toques de verde y oro vibrantes, y un cielo abierto puede girar en halos estrellados sobre el terreno. La paleta de gran contraste —cobalto, ultramar, amarillo cromo— hace que toda la escena resplandezca en la pared. Encaja con lugares que tienen espacio para respirar: curvas de ríos, puertos, viñedos y paisajes urbanos nocturnos donde la luz y la oscuridad juegan entre sí.
 
-La geografía se mantiene exacta. La curva del Rhône, el trazado del casco antiguo, la línea de las calles: todo se conserva de la vista real de Mapbox que encuadras. La IA cambia la pintura, el color y el movimiento; no sustituye Arles por una escena pintada genérica.
-
 :::compare before="/examples/map/styles/van-gogh-arles-input.png" after="/examples/map/styles/van-gogh-arles-sketch.jpg" alt="Arles, Francia en estilo Van Gogh" caption="Arles, Francia: la ciudad y la curva del Rhône reinterpretadas con impasto giratorio, amarillo dorado sobre un profundo azul estrellado." beforeLabel="Mapbox"
 :::
 
 ## Cómo crear el tuyo
 
-1. Abre Cartosketch → Nuevo mapa, busca el lugar o arrastra el mapa para encuadrarlo.
-2. Elige Standard o Satellite; ajusta zoom, orientación e inclinación hasta que la composición se sienta bien.
-3. Elige el estilo Van Gogh.
-4. Genera la imagen: en segundos obtendrás una obra terminada que conserva la geografía real.
-5. Descarga hasta 2K para imprimir o enmarcar. El uso comercial está incluido en todos los planes.
+1. Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista.
+2. Elige el estilo Van Gogh.
+3. En Artwork elige el estilo y la resolución. Se parte de tu vista real del mapa. Las calles, los edificios y los rótulos pueden cambiar.
 
 :::callout title="Da espacio al cielo y al agua para girar"
 Van Gogh brilla donde hay espacio abierto para el movimiento: un río, un puerto, una costa o un trozo de cielo que llenar de remolinos estrellados. Encuadra un ancla clara, como un puente o un casco antiguo, y luego deja suficiente agua o terreno abierto alrededor para que las pinceladas tengan espacio para girar.
@@ -48,24 +44,22 @@ Van Gogh brilla donde hay espacio abierto para el movimiento: un río, un puerto
 
 ## Tamaños de impresión y resolución
 
-| Plan | Resolución máxima | Proporción | Ideal para |
-| --- | --- | --- | --- |
-| Gratis | 1K | Las diez proporciones estándar | Redes sociales, prueba rápida |
-| De pago | Hasta 2K | Cualquiera (vertical u horizontal) | Arte enmarcado, impresión en gran formato |
-Caption: Consejo: la espesa textura del impasto se aprecia mejor con más resolución. Para una obra enmarcada, elige un plan de pago y genera directamente en la proporción final.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar.
+
+Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 
 ## Preguntas frecuentes
 
 :::faq
 ### ¿Esto es IA?
-Sí. Cartosketch reinterpreta geografía real de Mapbox con un modelo de IA. El trazado es real y se conserva; el color, el impasto y las pinceladas giratorias de Van Gogh se generan.
+Sí. La IA interpreta el mapa con el estilo elegido. Compara los detalles con el original antes de imprimir.
 
 ### ¿Es el lugar real o una ilustración genérica?
-Es el lugar real. La obra se construye a partir de la vista cartográfica que encuadras, por lo que calles, ríos, costas y monumentos coinciden con la realidad.
+Se parte de tu vista real del mapa. Las calles, los edificios y los rótulos pueden cambiar.
 
 ### ¿Puedo imprimirlo y venderlo?
-Imprime a cualquier tamaño hasta la resolución de tu plan; el uso comercial está incluido en todos los planes. No reutilices un nombre o logotipo oficial como marca.
+Revisa las condiciones y los derechos de terceros antes de publicar o vender la obra.
 
 ### ¿Cuánto cuesta?
-Las cuentas nuevas reciben un crédito gratis. Los planes de pago añaden mayor resolución hasta 2K, proporciones personalizadas y más créditos.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar.
 :::

@@ -6,6 +6,7 @@ date: '2026-06-27'
 author: Jack Pan
 readingTime: 4 min de leitura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ O vitral transforma um mapa numa janela luminosa. Ruas e rios viram chumbo escur
 
 :::summary title="O que vai precisar"
 - Um lugar que ame — uma cidade, um centro histórico, uma costa ou um marco.
-- Uma conta Cartosketch gratuita — um crédito faz a sua primeira impressão.
-- Cerca de três minutos.
+- Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 :::
 
 ## Uma breve história do vitral
@@ -26,18 +26,14 @@ O vitral é uma das grandes artes decorativas do mundo medieval, aperfeiçoada n
 
 Uma planta de ruas já é uma rede de linhas que divide o espaço em formas — que é exatamente o que é um vitral. Ruas e rios viram o chumbo escuro; os quarteirões, parques e ilhas que envolvem viram vidros luminosos. Uma paleta saturada, em tons de joia, iluminada como por trás, transforma uma planta comum numa janela radiante. Funciona lindamente em centros históricos de traçado irregular, ilhas densas e em qualquer lugar onde um rio ou uma costa possa traçar uma linha forte na composição.
 
-A geografia permanece exata. O traçado das ruas, a curva do rio, o contorno de cada quarteirão — tudo preservado de dados reais do Mapbox e depois reiluminado pela IA como vidro chumbado. Não está a gerar uma janela imaginária; está a estilizar o lugar real que enquadrou.
-
 :::compare before="/examples/map/styles/stained-glass-sainte-chapelle-input.png" after="/examples/map/styles/stained-glass-sainte-chapelle-sketch.jpg" alt="A Sainte-Chapelle e a Île de la Cité, Paris, em estilo vitral" caption="A Île de la Cité, Paris — o Sena e as suas pontes viram chumbo escuro em torno dos vidros luminosos da cidade velha." beforeLabel="Mapbox"
 :::
 
 ## Como criar o seu
 
-1. Abra o Cartosketch → Novo mapa, procure o lugar ou arraste o mapa para enquadrá-lo.
-2. Escolha Padrão ou Satélite; ajuste zoom, orientação e inclinação até a composição agradar.
-3. Escolha o estilo Vitral.
-4. Gere — em segundos obtém uma peça finalizada com a geografia real preservada.
-5. Baixe até 2K e imprima ou emoldure. O uso comercial está incluído em todos os planos.
+1. Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada.
+2. Escolha o estilo Vitral.
+3. Em Artwork, escolha estilo e resolução. A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 :::callout title="Deixe um rio fazer o trabalho"
 O vitral lê-se melhor quando linhas fortes dividem o quadro em vidros nítidos. Um rio, uma costa ou um emaranhado de ruas de centro histórico dão ao chumbo um traçado a seguir. Aproxime o suficiente para que cada quarteirão seja um vidro legível, e não uma malha fina — quanto mais ousadas as divisões, mais a cor brilha.
@@ -45,24 +41,22 @@ O vitral lê-se melhor quando linhas fortes dividem o quadro em vidros nítidos.
 
 ## Tamanhos de impressão e resolução
 
-| Plano | Resolução máx. | Proporção | Bom para |
-| --- | --- | --- | --- |
-| Free | 1K | As dez proporções padrão | Publicações sociais, uma impressão de teste rápida |
-| Paid | Até 2K | Qualquer (incl. retrato/paisagem) | Arte de parede emoldurada, impressões de grande formato |
-Caption: Dica: cor profunda e chumbo fino beneficiam da resolução. Para uma impressão emoldurada que realmente brilhe, escolha um plano pago e gere em 2K.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
+
+Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 
 ## Perguntas frequentes
 
 :::faq
 ### Isto é IA?
-Sim. O Cartosketch reestiliza geografia real do Mapbox com um modelo de IA — o traçado é real e preservado; o vidro chumbado, a cor e a luz são gerados.
+Sim. A IA interpreta o mapa no estilo escolhido. Compare os detalhes com o original antes de imprimir.
 
 ### É o lugar real ou uma ilustração genérica?
-O lugar real. É construído a partir da vista de mapa que enquadra, por isso ruas, rios e marcos correspondem à realidade.
+A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 ### Posso imprimir e vender?
-Imprima em qualquer tamanho até à resolução do seu plano; o uso comercial está incluído em todos os planos. Apenas não reutilize um nome ou logótipo oficial como marca.
+Confira os termos e direitos de terceiros antes de publicar ou vender sua obra.
 
 ### Quanto custa?
-Contas novas recebem um crédito grátis. Os planos pagos acrescentam maior resolução (até 2K), downloads sem marca d'água e mais créditos.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
 :::

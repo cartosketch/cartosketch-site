@@ -6,6 +6,7 @@ date: '2026-07-01'
 author: Jack Pan
 readingTime: 4 Min. Lesezeit
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Der topografische Stil verwandelt eine Landschaft in die stille Sprache der Höh
 
 :::summary title="Was du brauchst"
 - Einen Ort mit echtem Relief — einen Berg, eine Schlucht, einen Vulkan oder eine schroffe Küste.
-- Ein kostenloses Cartosketch-Konto — ein Guthaben reicht für deinen ersten Druck.
-- Etwa drei Minuten.
+- Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 :::
 
 ## Eine kurze Geschichte der topografischen Kartierung
@@ -26,18 +26,14 @@ Die topografische Kartierung entstand aus dem praktischen Bedürfnis, die dritte
 
 Dies ist der eine Stil, bei dem es *um* Höhe geht, daher belohnt er Orte mit echtem Relief statt flacher Stadtraster. Grate und Täler lösen sich in geschachtelte Höhenlinienringe auf; Gipfel werden zu engen Zielscheiben gestapelter Linien; weiche Schummerung und abgestufte Töne geben der ganzen Szene Tiefe und ein Gefühl von Höhe. Er ist für Berge, Schluchten, Vulkane, Alpentäler und schroffe Küsten gemacht — überall dort, wo das Land dramatisch steigt und fällt. In flachem Gelände gibt es für die Linien wenig zu beschreiben, also wähle ein Motiv mit Form.
 
-Die Geografie bleibt exakt. Die Form des Grats, die Tiefe des Tals, die Linie der Küste — alles aus echter Mapbox-Höhe bewahrt und dann von der KI als Höhenlinie und Relief gezeichnet. Du erzeugst keine erfundene Landschaft; du stilisierst das echte Gelände, das du gewählt hast.
-
 :::compare before="/examples/map/styles/topographic-matterhorn-input.png" after="/examples/map/styles/topographic-matterhorn-sketch.jpg" alt="Das Matterhorn bei Zermatt im topografischen Stil" caption="Das Matterhorn — der Pyramidengipfel und seine Täler aufgelöst in enge Höhenlinienringe und weiche Schummerung." beforeLabel="Mapbox"
 :::
 
 ## So erstellst du dein eigenes
 
-1. Öffne Cartosketch → Neue Karte, suche den Ort oder ziehe die Karte zurecht.
-2. Wähle Standard oder Satellit; stelle Zoom, Ausrichtung und Neigung ein, bis die Komposition stimmt.
-3. Wähle den Stil Topografisch.
-4. Generieren — in Sekunden erhältst du ein fertiges Werk mit erhaltener echter Geografie.
-5. Lade bis 2K herunter und drucke oder rahme es. Kommerzielle Nutzung ist in jedem Tarif enthalten.
+1. Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt.
+2. Wähle den Stil Topografisch.
+3. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 :::callout title="Wähle Gelände mit echter Höhe"
 Der topografische Stil braucht etwas zu vermessen. Ein Berg, ein Schluchtrand, ein Vulkan oder eine steile Küste gibt den Linien ihre Dramatik — je größer der Höhenunterschied, desto markanter die Ringe. Für flache Städte dient dir fast jeder andere Stil besser; spar dir diesen für die Landschaften, die steigen und fallen.
@@ -45,24 +41,22 @@ Der topografische Stil braucht etwas zu vermessen. Ein Berg, ein Schluchtrand, e
 
 ## Druckgrößen & Auflösung
 
-| Tarif | Max. Auflösung | Seitenverhältnis | Gut für |
-| --- | --- | --- | --- |
-| Free | 1K | Alle zehn Standardformate | Social-Media-Posts, ein schneller Testdruck |
-| Paid | Bis 2K | Beliebig (inkl. Hoch-/Querformat) | Gerahmte Wandkunst, großformatige Drucke |
-Caption: Tipp: Feine Höhenlinien profitieren von Auflösung. Für einen Druck, bei dem jeder Ring scharf bleibt, wähle einen kostenpflichtigen Tarif und generiere in 2K.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
+
+Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 
 ## Häufig gestellte Fragen
 
 :::faq
 ### Ist das KI?
-Ja. Cartosketch stilisiert echte Mapbox-Geografie mit einem KI-Modell neu — Layout und Gelände sind echt und bleiben erhalten; Höhenlinien, Schummerung und Farbtöne werden generiert.
+Ja. Die KI interpretiert deine Karte im gewählten Stil. Prüfe vor dem Druck kleine Details am Original.
 
 ### Ist es der echte Ort oder eine generische Illustration?
-Der echte Ort. Es entsteht aus der tatsächlichen Kartenansicht, die du wählst, sodass Grate, Täler und Küsten der Realität entsprechen.
+Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 ### Darf ich es drucken und verkaufen?
-Drucke in jeder Größe bis zur Auflösung deines Tarifs; kommerzielle Nutzung ist in jedem Tarif enthalten. Verwende nur keinen offiziellen Namen oder kein Logo als Marke.
+Prüfe vor Veröffentlichung oder Verkauf die Nutzungsbedingungen und Rechte Dritter.
 
 ### Was kostet das?
-Neue Konten erhalten einen kostenlosen Credit. Kostenpflichtige Tarife bieten höhere Auflösung (bis 2K), Downloads ohne Wasserzeichen und mehr Guthaben.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
 :::

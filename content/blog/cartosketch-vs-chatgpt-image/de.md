@@ -6,12 +6,8 @@ category: Vergleich
 date: '2026-05-08'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
- [ChatGPT](https://learn.chatgpt.com/docs/image-generation)
-:::lead
-ChatGPT unterstützt Referenzbilder und Bildbearbeitung im Dialog. Entscheidend sind die Vorbereitung der Karte, die Erhaltung der Route und die Ausgabe. Ein Ortsname allein garantiert bei keinem Tool geografische Genauigkeit.
-:::
 
 Offizielle Angaben geprüft am 24.10.2026. Autor Jack Pan ist der Gründer von Cartosketch. Kein kontrollierter Bildqualitätstest, Ranking oder Vergleich aktueller Konkurrenzpreise.
 
@@ -21,9 +17,9 @@ ChatGPT passt zur freien Ideenentwicklung mit eigenen Referenzen und selbst gepr
 
 ## Cartosketch
 
-Cartosketch beginnt mit einer Kartenansicht oder GPX/FIT-Datei. Wähle im Chat den richtigen Ort und prüfe Stil, Format, Auflösung und Preis. Ausschnitt und Overlays stellst du im Editor ein. Die Route wird anhand ihrer Koordinaten nach der KI-Gestaltung separat gezeichnet; die künstlerische Basiskarte kann abweichen.
+Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 
-Änderungen an bestehenden Map- oder Route-Bildern werden im jeweiligen Chat vorgeschlagen und über eine Karte bestätigt. Ort, Ausschnitt oder Format erfordern eine neue Generierung im Editor. Bildversionen bleiben erhalten. Diese Bildbearbeitung gilt nicht für spielbare Worlds.
+Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.
 
 Kostenlose Generierung: 1K. Plus, Pro oder Pack-Guthaben erlauben 2K. Die Stufen kosten 1/2 Credits. Kostenlose Downloads sind JPEGs mit Wasserzeichen; berechtigte Versionen bieten saubere PNGs. Berechne die Druckgröße aus tatsächlichen Pixeln und Ziel-PPI.
 

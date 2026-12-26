@@ -5,7 +5,7 @@ description: Cartosketch verbindet Ortssuche, Kartenausschnitt und GPS-Routenkun
   Werkzeuge.
 category: Vergleich
 date: '2026-05-12'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 3 Min. Lesezeit
 ctaHref: "/dash/chats"
@@ -23,7 +23,7 @@ Nenne einen Ort im Chat oder lade eine GPX/FIT-Datei hoch. Prüfe Ort, Ausschnit
 
 Bei Route erzeugt das Modell eine saubere künstlerische Grundkarte. Anschließend zeichnet Software den projizierten Track samt Richtung sowie Start und Ziel deterministisch darüber. Die KI zeichnet die Route nicht nach. So bleibt die eingegebene Track-Geometrie in der Komposition erhalten; weder die Grundkarte noch ursprüngliche GPS-Messungen werden dadurch vermessungsgenau.
 
-Änderungen an fertigen Map-/Route-Bildern lassen sich im selben Chat vorschlagen und nach Prüfung als neue Generierung bestätigen. Route-Änderungen bearbeiten die Grundkarte und legen den Track erneut darüber. Alte Versionen ohne saubere Grundkarte müssen zuerst neu erzeugt werden.
+Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.
 
 ## Modelle und Credits
 

@@ -1,13 +1,13 @@
 ---
 title: 마라톤 GPX를 벽걸이 아트로 — 단계별 가이드
-description: "Cartosketch로 마라톤 GPX를 나만의 경로 아트로 만드세요. 트랙을 업로드하고 제안을 확인한 뒤 작품을 생성하세요. 인쇄 크기는 다운로드한 파일의 실제 픽셀 수로 정하세요."
+description: "Route에서 최대 25MB의 GPX 또는 FIT를 가져오세요. 저장 후 Adjust map에서 경로를 확인하세요. 선은 좌표를 따릅니다. 경기 기록은 별도로 추가하세요."
 category: 경로 가이드
 date: '2026-06-05'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 6분 분량
 useCaseSlug: marathon-posters
-ctaHref: "/dash/chats"
+ctaHref: "/dash/routes/new"
 ---
 
 :::lead
@@ -34,11 +34,12 @@ Cartosketch는 GPX 또는 FIT 좌표에서 경로를 별도의 결정적 레이�
 
 ## 직접 만드는 방법
 
-1. Strava, Garmin Connect 또는 대회 사이트에서 경기 GPX를 내보내세요(표준 .gpx면 무엇이든 가능).
-2. [Cartosketch 채팅](/dash/chats)을 열고 원하는 경로 포스터를 설명한 뒤 GPX 또는 FIT 파일을 첨부하세요. 경로는 업로드한 파일에서 가져옵니다. 지명이나 설명만으로 트랙이 만들어지지는 않습니다.
-3. 경로 미리보기, 스타일, 비율, 해상도와 크레딧 비용을 확인하세요. “Edit all settings”에서 제안을 수정할 수 있습니다. Watercolor와 Vintage Map은 기념품에, Comic과 Blueprint는 강렬한 표현에 어울립니다.
-4. 연결된 경로 편집기에서 구도, 지도 스타일, 조명과 라벨을 세밀하게 조정하고 가져온 통계를 확인하세요. 시간과 고도 정보는 원본 파일의 데이터에 따라 달라집니다. 준비되면 채팅에서 생성을 확정하거나 편집기에서 생성하세요.
-5. 완성 이미지를 확인하고 편집기에서 다운로드하세요. 채팅으로 시각적 변경을 요청할 수도 있으며, 수정 카드를 확인하고 확정한 뒤 새 버전이 생성됩니다.
+1. Route에서 최대 25MB의 GPX 또는 FIT를 가져오세요. 저장 후 Adjust map에서 경로를 확인하세요. 선은 좌표를 따릅니다. 경기 기록은 별도로 추가하세요.
+2. Artwork에서 스타일과 해상도를 선택하고 Generate의 비용을 확인하세요. 지명과 건물은 원본 지도와 다를 수 있습니다.
+3. 버전을 고르고 Edit selected version에 변경할 내용을 입력한 뒤 Edit의 비용을 확인하세요. 이전 버전은 Make current로 복원하세요.
+
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::
 
 :::callout title="완주자 선물 아이디어"
 다른 사람의 경기를 위해 만드시나요? 그 사람의 공간에 어울리는 스타일을 고르고, 캡션에 대회 이름을 넣은 뒤, 메달을 둘 공간 옆에 함께 액자에 넣으세요. 또 하나의 메달 걸이보다 낫습니다.
@@ -65,5 +66,5 @@ Cartosketch는 GPX 또는 FIT 좌표에서 경로를 별도의 결정적 레이�
 실제 픽셀 수와 목표 PPI에 맞는 인쇄 크기를 선택하세요. 모든 요금제에 상업적 이용이 포함되지만 공식 이름이나 로고를 자신의 브랜드로 사용하지 마세요.
 
 ### 비용은 얼마인가요?
-1K는 1크레딧이며 무료 계정도 이용할 수 있습니다. 활성 Plus/Pro 구독 또는 양수의 pack 크레딧 잔액이 있으면 2크레딧으로 2K도 선택할 수 있습니다. 일반 비율은 모두에게 제공됩니다.
+Map, Route, Photo에는 26가지 스타일이 있습니다. 1K는 1크레딧, 2K는 2크레딧이며 전달 시 차감됩니다. 2K에는 Plus, Pro 또는 팩 잔액이 필요합니다.
 :::

@@ -6,6 +6,7 @@ date: '2026-04-20'
 author: Jack Pan
 readingTime: 7분 분량
 ctaHref: "/dash/routes/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -92,5 +93,5 @@ Caption: Sportymaps는 스포츠 인쇄 제품입니다. Cartosketch는 경로 �
 완성된 스포츠 포스터 형식이 필요하면 Sportymaps를 쓰세요. 마라톤 경로 자체를 AI 스타일 지도 아트로 만들고 싶다면 Cartosketch를 쓰세요.
 
 ### Cartosketch에서 레이스 통계를 추가할 수 있나요?
-Cartosketch는 경로 맥락을 포함할 수 있고 경로 중심 생성을 지원합니다. 복잡한 타이포그래피가 필요하다면 먼저 경로 아트를 생성한 뒤 디자인 도구에서 레이아웃을 마무리하세요.
+Route에서 최대 25MB의 GPX 또는 FIT를 가져오세요. 저장 후 Adjust map에서 경로를 확인하세요. 선은 좌표를 따릅니다. 경기 기록은 별도로 추가하세요.
 :::

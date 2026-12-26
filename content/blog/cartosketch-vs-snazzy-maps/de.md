@@ -10,15 +10,16 @@ date: '2026-04-17'
 author: Jack Pan
 readingTime: 8 Min. Lesezeit
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
-Cartosketch ist ein KI-gestütztes Werkzeug zur Kartengestaltung, das echte geografische Daten von Mapbox in weniger als 60 Sekunden in künstlerische Bildmedien verwandelt — Aquarelle, Tuscheillustrationen und Cartoon-Skizzen. Snazzy Maps und Cartosketch tauchen beide im Suchraum rund um „individuelle Kartenstile“ auf, lösen aber völlig unterschiedliche Probleme. Snazzy Maps ist eine Ressource für Entwickler: Du erhältst JSON-Farbkonfigurationen für die Google Maps JavaScript API, damit eine eingebettete Karte zur Farbwelt deiner Website passt. Cartosketch ist ein Kreativwerkzeug: Es rendert jeden realen Ort als handgezeichnete Kunst, die du herunterladen und als Bildmedium verwenden kannst. Wenn du nach einer „Snazzy Maps Alternative“ oder einem „Styled Map Generator“ gesucht hast, bewahrt dich dieser Vergleich vor dem falschen Werkzeug.
+Snazzy Maps und Cartosketch tauchen beide im Suchraum rund um „individuelle Kartenstile“ auf, lösen aber völlig unterschiedliche Probleme. Snazzy Maps ist eine Ressource für Entwickler: Du erhältst JSON-Farbkonfigurationen für die Google Maps JavaScript API, damit eine eingebettete Karte zur Farbwelt deiner Website passt. Cartosketch ist ein Kreativwerkzeug: Es rendert jeden realen Ort als handgezeichnete Kunst, die du herunterladen und als Bildmedium verwenden kannst. Wenn du nach einer „Snazzy Maps Alternative“ oder einem „Styled Map Generator“ gesucht hast, bewahrt dich dieser Vergleich vor dem falschen Werkzeug.
 :::
 
 :::summary title="Kurzfassung"
 - Snazzy Maps: für Entwickler, die das Farbschema einer live eingebetteten Google Map in einer Webanwendung ändern möchten. Das Ergebnis ist ein JSON-Stilarray — kein Bild.
-- Cartosketch: für Kreative, die ein herunterladbares künstlerisches Bild eines realen Ortes möchten. Das Ergebnis ist eine hochauflösende PNG-Datei — keine einbettbare Karte.
+- Cartosketch: für Kreative, die ein herunterladbares künstlerisches Bild eines realen Ortes möchten. Das Ergebnis ist eine hochauflösende JPEG / PNG-Datei — keine einbettbare Karte.
 - Muss die Karte interaktiv in einer Webseite funktionieren, nutze Snazzy Maps. Soll sie ein Bildmedium für Poster, Präsentationen oder Spielgrafik sein, nutze Cartosketch.
 - Beide teilen Suchbegriffe, bedienen aber völlig unterschiedliche Zielgruppen und überschneiden sich funktional nicht.
 :::
@@ -31,9 +32,9 @@ Der Dienst ist kostenlos, erfordert kein Konto und die Stile stammen aus der Nut
 
 ## Was ist Cartosketch?
 
-Cartosketch ist ein browserbasiertes Kreativwerkzeug, das eine Satelliten- oder Straßenkartenansicht jedes realen Ortes von Mapbox abruft und mit dem Bildmodell von Google Gemini künstlerisch rendert. Du suchst einen Ort, wählst einen Kunststil oder schreibst einen eigenen Prompt und lädst in weniger als zwei Minuten eine hochauflösende PNG-Datei herunter. Das Ergebnis ist ein statisches Bild, keine Live-Karte.
+Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 
-Da jede Generierung mit echten Mapbox-Daten beginnt, bleibt die Geografie korrekt: Straßen, Küsten und Wahrzeichen entsprechen dem tatsächlichen Ort, nur im gewählten Kunststil. Mit Modify und Inpainting kannst du einzelne Bereiche verfeinern, ohne das gesamte Bild neu zu generieren.
+Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.
 
 ## Direktvergleich
 
@@ -44,7 +45,7 @@ Da jede Generierung mit echten Mapbox-Daten beginnt, bleibt die Geografie korrek
 - Geografische Genauigkeit | yes | yes
 - Bilddownload | yes | no
 - Kostenlose Stufe | limited | yes
-- Inpainting / regionale Bearbeitung | yes | no
+- Version bearbeiten | yes | no
 - Kommerzielle Nutzung | yes | limited
 :::
 
@@ -60,7 +61,7 @@ Snazzy Maps ist die richtige Wahl, wenn du als Entwickler eine live und interakt
 
 ## Wann Cartosketch sinnvoll ist
 
-Cartosketch ist die richtige Wahl, wenn du eine Karte als Bildmedium brauchst — etwas zum Anschauen, nicht zur Interaktion. Die herunterladbaren PNG-Bilder eignen sich für Poster, Präsentationen, Spielgrafik, Buchcover und Social-Media-Inhalte.
+Cartosketch ist die richtige Wahl, wenn du eine Karte als Bildmedium brauchst — etwas zum Anschauen, nicht zur Interaktion. Die herunterladbaren JPEG / PNG-Bilder eignen sich für Poster, Präsentationen, Spielgrafik, Buchcover und Social-Media-Inhalte.
 
 - Du brauchst ein stilisiertes Kartenbild für Folien, ein Poster oder einen Social Post.
 - Du entwickelst ein Spiel und brauchst einen realen Ort im handgezeichneten oder fantastischen Stil.
@@ -113,10 +114,10 @@ Suchst du eine „Snazzy Maps Alternative“ für mehr Kartenstile oder eine nic
 
 :::faq
 ### Ist Cartosketch eine Alternative zu Snazzy Maps?
-Nur insofern, als sich beide mit individueller Kartengestaltung befassen. Snazzy Maps erzeugt JSON-Konfigurationscode für gestaltete Google Maps auf Websites. Cartosketch erzeugt herunterladbare PNG-Bilder realer Orte in Kunststilen. Für eine interaktive Karte mit eigenem Farbschema sind Snazzy Maps oder Mapbox Studio richtig; für ein schönes statisches Kartenbild Cartosketch.
+Nur insofern, als sich beide mit individueller Kartengestaltung befassen. Snazzy Maps erzeugt JSON-Konfigurationscode für gestaltete Google Maps auf Websites. Cartosketch erzeugt herunterladbare JPEG / PNG-Bilder realer Orte in Kunststilen. Für eine interaktive Karte mit eigenem Farbschema sind Snazzy Maps oder Mapbox Studio richtig; für ein schönes statisches Kartenbild Cartosketch.
 
 ### Kann Cartosketch einen Stil für die Google Maps API ausgeben?
-Nein. Cartosketch gibt Rasterbilder im PNG-Format aus, kein Stil-JSON für die Google Maps API. Die beiden Ausgabeformate sind grundverschieden und nicht austauschbar.
+Nein. Cartosketch gibt Rasterbilder im JPEG / PNG-Format aus, kein Stil-JSON für die Google Maps API. Die beiden Ausgabeformate sind grundverschieden und nicht austauschbar.
 
 ### Kann Snazzy Maps Aquarell- oder handgezeichnete Karten erzeugen?
 Nein. Snazzy Maps kann die Farbpalette einer Google Map dunkel, gedämpft, monochrom oder kontrastreich gestalten, aber keine künstlerischen Renderings wie Aquarell, Tusche oder Skizzen anwenden. Dafür ist ein KI-Bildmodell nötig, wie Cartosketch es verwendet.
@@ -128,7 +129,7 @@ Snazzy Maps ist eine seit vielen Jahren verfügbare Community-Ressource. Stilbei
 Mit großem Abstand Cartosketch. Snazzy Maps erfordert die Integration von JSON in Code der Google Maps API, besitzt keine visuelle Designoberfläche und liefert ohne Entwicklungsumgebung kein nutzbares Ergebnis. Bei Cartosketch suchst du einen Ort, wählst einen Stil und lädst das Bild herunter. Kein Code nötig.
 
 ### Kann ich Cartosketch-Bilder auf einer Website verwenden?
-Ja. Cartosketch exportiert PNG-Bilder, die du als normales Bildelement (<img> oder CSS-Hintergrund) in jede Webseite einbetten kannst. Das Bild ist nicht interaktiv, funktioniert als statische Ortsdarstellung aber überall, wo ein gewöhnliches Bild funktioniert.
+Ja. Cartosketch exportiert JPEG / PNG-Bilder, die du als normales Bildelement (<img> oder CSS-Hintergrund) in jede Webseite einbetten kannst. Das Bild ist nicht interaktiv, funktioniert als statische Ortsdarstellung aber überall, wo ein gewöhnliches Bild funktioniert.
 
 ### Was ist die nächstliegende echte Alternative zu Snazzy Maps?
 Für die Stilanpassung von Karten-APIs ist Mapbox Studio die leistungsfähigste Alternative und bietet einen vollständigen visuellen Stileditor für interaktive Mapbox-Karten. Speziell für eingebettete Google Maps bietet Googles eigene cloudbasierte Maps-Styling-Funktion ähnliche Möglichkeiten ohne Drittanbieterabhängigkeit.

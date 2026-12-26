@@ -6,6 +6,7 @@ date: '2026-06-16'
 author: Jack Pan
 readingTime: 5 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Le style Ligne Claire donne à une carte la lisibilité d’une bande dessinée 
 
 :::summary title="Ce qu’il vous faut"
 - Un lieu à la silhouette forte : monument, place, front de mer ou quartier historique.
-- Un compte Cartosketch gratuit ; un crédit suffit pour créer votre première œuvre.
-- Environ trois minutes.
+- Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 :::
 
 ## Petite histoire de la Ligne Claire
@@ -26,18 +26,14 @@ Ligne Claire signifie littéralement « ligne claire ». Le style est étroiteme
 
 Une carte repose déjà sur des limites nettes. Les rues séparent les îlots, les rivières tracent des contours fluides et les monuments se reconnaissent à leur silhouette. La Ligne Claire renforce ces mêmes signaux. Des traits réguliers séparent les formes, les aplats rendent bâtiments et espaces ouverts faciles à lire, et le niveau de détail maîtrisé évite qu’une ville dense devienne confuse. Le style convient particulièrement aux monuments, aux vieilles villes européennes, aux places, aux ponts et aux fronts de mer dotés d’un point focal évident.
 
-La géographie reste ancrée dans la vue Mapbox réelle que vous cadrez. L’emprise du monument, les rues voisines, la rivière et les îlots environnants viennent tous du lieu réel. L’IA redessine cette structure avec des contours nets et des aplats ; elle ne part pas d’une ville de bande dessinée générique.
-
 :::compare before="/examples/map/landmarks/input/ligne-claire-eiffel-tower-input.png" after="/examples/map/landmarks/sketch/ligne-claire-eiffel-tower-sketch.jpg" alt="La tour Eiffel et les environs de Paris en style Ligne Claire" caption="Tour Eiffel, Paris — la tour, le Champ-de-Mars, la Seine et les rues voisines redessinés avec des traits réguliers et des aplats propres." beforeLabel="Mapbox"
 :::
 
 ## Comment créer votre propre œuvre
 
-1. Ouvrez Cartosketch → New Map, recherchez le lieu ou déplacez la carte pour le cadrer.
-2. Choisissez Standard ou Satellite, puis réglez le zoom, l’orientation et l’inclinaison jusqu’à obtenir une silhouette lisible.
-3. Choisissez le style Ligne Claire.
-4. Lancez la génération ; en quelques secondes, vous obtenez une œuvre terminée qui conserve la géographie réelle.
-5. Téléchargez-la jusqu’en 2K pour l’imprimer ou l’encadrer. L’usage commercial est inclus dans tous les forfaits.
+1. Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.
+2. Choisissez le style Ligne Claire.
+3. Dans Artwork, choisissez le style et la résolution. La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 :::callout title="Donnez aux traits un sujet principal"
 La Ligne Claire est plus forte lorsqu’une forme principale est immédiatement reconnaissable : tour, cathédrale, pont, place ou vieille ville compacte. Resserrez le cadre et ajoutez un peu d’inclinaison pour un monument, tout en conservant assez de rues, d’eau ou de parc pour montrer son contexte.
@@ -49,27 +45,25 @@ Les deux styles utilisent des contours et des aplats, mais leur ambiance diffèr
 
 ## Formats d’impression et résolution
 
-| Forfait | Résolution maximale | Format | Idéal pour |
-| --- | --- | --- | --- |
-| Gratuit | 1K | Les dix formats standard | Réseaux sociaux, essai d’impression rapide |
-| Payant | Jusqu’à 2K | Tous formats, portrait ou paysage | Art mural encadré, impressions grand format |
-Caption: Conseil : les traits nets révèlent les petits détails. Pour une impression encadrée, choisissez un forfait payant et générez directement au format final.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
+
+Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 ## Questions fréquentes
 
 :::faq
 ### Est-ce de l’IA ?
-Oui. Cartosketch restylise une géographie Mapbox réelle avec un modèle d’IA. La disposition réelle est conservée ; les traits et aplats Ligne Claire sont générés.
+Oui. L’IA interprète la carte selon le style choisi. Comparez les détails à l’original avant impression.
 
 ### Est-ce le vrai lieu ou une illustration générique ?
-Le vrai lieu. L’œuvre est construite à partir de la vue cartographique que vous cadrez ; les rues, l’eau, l’emprise des bâtiments et les monuments correspondent donc au site.
+La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 ### Quelle différence entre Ligne Claire et style bande dessinée ?
 La Ligne Claire utilise des contours réguliers, des aplats et très peu d’ombres pour un résultat propre et précis. Le style Comic est plus audacieux et dramatique, avec une encre plus épaisse, des couleurs saturées et une texture en demi-teinte.
 
 ### Puis-je l’imprimer et la vendre ?
-Vous pouvez l’imprimer jusqu’à la résolution autorisée par votre forfait. L’usage commercial est inclus dans tous les forfaits ; n’utilisez simplement pas un nom officiel ou un logo comme votre propre marque.
+Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.
 
 ### Combien cela coûte-t-il ?
-Les nouveaux comptes reçoivent un crédit gratuit. Les forfaits payants ajoutent une résolution supérieure jusqu’à 2K, des téléchargements sans filigrane et davantage de crédits.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
 :::

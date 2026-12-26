@@ -9,6 +9,7 @@ date: '2026-05-22'
 author: Jack Pan
 readingTime: 6 min de lectura
 ctaHref: "/dash/routes/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -31,7 +32,7 @@ Relive convirtió la ruta en una historia. Sus vídeos de vuelo —la cámara re
 
 ## Dónde encaja Cartosketch
 
-Ni Strava ni Relive están pensados para imprimir. Las imágenes de mapa que puedes exportar tienen tamaño de feed, y el estilo es el de la plataforma, no el tuyo. Cartosketch coge el mismo GPX que ya tienes en Strava o Garmin y lo convierte en una pieza lista para enmarcar en uno de 22 estilos artísticos —acuarela, cómic, ghibli, blueprint, tinta y más— hasta 2K. La línea que cuelgas en la pared es la línea que corriste.
+Ni Strava ni Relive están pensados para imprimir. Las imágenes de mapa que puedes exportar tienen tamaño de feed, y el estilo es el de la plataforma, no el tuyo. Cartosketch coge el mismo GPX que ya tienes en Strava o Garmin y lo convierte en una pieza lista para enmarcar en uno de 26 estilos artísticos —acuarela, cómic, ghibli, blueprint, tinta y más— hasta 2K. La línea que cuelgas en la pared es la línea que corriste.
 
 :::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="Trazado del Maratón del Jungfrau en estilo Ghibli" caption="Maratón del Jungfrau — el recorrido alpino exacto, reestilizado en pastoral Ghibli. Strava puede enseñarlo, Relive puede sobrevolarlo, Cartosketch te deja enmarcarlo." beforeLabel="GPX on Mapbox"
 :::
@@ -50,10 +51,8 @@ Strava y Relive son solo rutas. No son realmente herramientas de arte cartográf
 | Salida principal | Imagen en el feed / mapa de calor anual | Vídeo de vuelo | Arte imprimible (imagen fija) |
 | Soporte de rutas GPS | Nativo (es la fuente) | Nativo | Nativo (subida de GPX/FIT) |
 | Solo lugar (sin ruta) | No | No | Sí (flujo de Nuevo mapa) |
-| Rango de estilos | Estilo de marca de Strava | Estilo de vuelo de Relive | 22 estilos artísticos comisariados |
+| Rango de estilos | Estilo de marca de Strava | Estilo de vuelo de Relive | 26 estilos artísticos comisariados |
 | Resolución para impresión | Tamaño móvil | Fotogramas de vídeo | Hasta 2K |
-| Superposición de estadísticas | Nativa en el feed | Nativa en el vídeo | Tarjeta de estadísticas integrada en la impresión |
-| Uso comercial | Uso personal/social | Uso personal/social | Incluido en todos los planes de pago |
 
 ## Cuándo usar cada uno
 
@@ -63,17 +62,14 @@ Strava captura la carrera, Relive monta el vuelo, Cartosketch hace el recuerdo e
 
 ## Cómo trata Cartosketch una ruta
 
-1. Exporta el GPX desde Strava (Actividad → ⋯ → Exportar GPX) o desde Garmin Connect, o usa el archivo oficial del recorrido.
-2. Abre Cartosketch → Nueva ruta y suelta el archivo. La polilínea exacta se renderiza sobre un lienzo de Mapbox con distancia y desnivel ya analizados.
-3. Elige un estilo: Ghibli, acuarela y tinta se leen como recuerdos; cómic, blueprint y cyberpunk resultan rotundos y modernos.
-4. Genera. La forma de la ruta queda fijada por la captura del lienzo; solo cambia el aspecto.
-5. Descarga hasta 2K y enmárcalo o imprímelo. El uso comercial está incluido en todos los planes de pago.
+1. Importa un GPX o FIT de hasta 25 MB en Route. Guarda el proyecto y revisa el recorrido en Adjust map. La línea sigue las coordenadas. Añade las estadísticas de carrera aparte.
+2. En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.
 
 ## Preguntas frecuentes
 
 :::faq
 ### ¿No basta con exportar la imagen de Strava e imprimirla?
-Puedes, pero la exportación tiene tamaño de feed: bien en el móvil, blanda en un marco. Cartosketch genera a resolución de impresión y reestiliza la ruta en uno de 22 estilos artísticos.
+Puedes, pero la exportación tiene tamaño de feed: bien en el móvil, blanda en un marco. Cartosketch genera a resolución de impresión y reestiliza la ruta en uno de 26 estilos artísticos.
 
 ### ¿Cartosketch anima la ruta como Relive?
 No: Cartosketch es una herramienta de imagen fija. Las dos son complementarias: Relive para el resumen, Cartosketch para la pieza enmarcada.

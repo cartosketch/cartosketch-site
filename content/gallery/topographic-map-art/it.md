@@ -6,6 +6,7 @@ date: '2026-07-01'
 author: Jack Pan
 readingTime: 4 min di lettura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Lo stile topografico trasforma un paesaggio nella lingua quieta delle curve di l
 
 :::summary title="Cosa ti serve"
 - Un luogo dal rilievo reale — una montagna, un canyon, un vulcano o una costa frastagliata.
-- Un account Cartosketch gratuito — un credito basta per la tua prima stampa.
-- Circa tre minuti.
+- I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 :::
 
 ## Breve storia della cartografia topografica
@@ -26,18 +26,14 @@ La cartografia topografica nacque dall'esigenza pratica di portare la terza dime
 
 Questo è l'unico stile che parla *di* altitudine, perciò premia i luoghi dal rilievo reale anziché le griglie urbane piatte. Creste e valli si risolvono in anelli di curve annidati; le vette diventano bersagli serrati di linee accatastate; una morbida ombreggiatura e tinte stratificate danno all'intera scena profondità e senso di altezza. È fatto per montagne, canyon, vulcani, valli alpine e coste frastagliate — ovunque il terreno salga e scenda in modo drammatico. Su terreno piatto le curve hanno poco da descrivere, perciò scegli un soggetto con forma.
 
-La geografia resta esatta. La forma della cresta, la profondità della valle, la linea della costa — tutto conservato dall'altitudine reale di Mapbox, poi disegnato dall'IA come curva e rilievo. Non stai generando un paesaggio inventato; stai stilizzando il terreno reale che hai inquadrato.
-
 :::compare before="/examples/map/styles/topographic-matterhorn-input.png" after="/examples/map/styles/topographic-matterhorn-sketch.jpg" alt="Il Cervino vicino a Zermatt in stile topografico" caption="Il Cervino — la vetta piramidale e le sue valli risolte in anelli di curve serrati e rilievo dolcemente ombreggiato." beforeLabel="Mapbox"
 :::
 
 ## Come crearne una tua
 
-1. Apri Cartosketch → Nuova mappa, cerca il luogo o trascina la mappa per inquadrarlo.
-2. Scegli Standard o Satellite; imposta zoom, orientamento e inclinazione finché la composizione ti convince.
-3. Scegli lo stile Topografico.
-4. Genera — in pochi secondi ottieni un'opera finita con la geografia reale conservata.
-5. Scarica fino a 2K e stampa o incornicia. L'uso commerciale è incluso in ogni piano.
+1. Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista.
+2. Scegli lo stile Topografico.
+3. In Artwork scegli stile e risoluzione. Si parte dalla vista reale della mappa. Strade, edifici ed etichette possono cambiare.
 
 :::callout title="Scegli un terreno con altezza reale"
 Lo stile topografico ha bisogno di qualcosa da misurare. Una montagna, il bordo di un canyon, un vulcano o una costa ripida dà alle curve il loro dramma — più grande il dislivello, più incisivi gli anelli. Per le città piatte, quasi ogni altro stile ti servirà meglio; tieni questo per i paesaggi che salgono e scendono.
@@ -45,24 +41,22 @@ Lo stile topografico ha bisogno di qualcosa da misurare. Una montagna, il bordo 
 
 ## Dimensioni di stampa e risoluzione
 
-| Piano | Risoluzione max | Proporzioni | Ideale per |
-| --- | --- | --- | --- |
-| Free | 1K | Tutte le dieci proporzioni standard | Post social, una stampa di prova veloce |
-| Paid | Fino a 2K | Qualsiasi (incl. verticale/orizzontale) | Arte da parete incorniciata, stampe di grande formato |
-Caption: Suggerimento: le curve fini traggono vantaggio dalla risoluzione. Per una stampa in cui ogni anello resti nitido, scegli un piano a pagamento e genera in 2K.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna.
+
+I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 
 ## Domande frequenti
 
 :::faq
 ### È IA?
-Sì. Cartosketch ri-stilizza geografia reale di Mapbox con un modello di IA — l'impianto e il terreno sono reali e conservati; le curve di livello, l'ombreggiatura e le tinte sono generati.
+Sì. L’IA interpreta la mappa nello stile scelto. Confronta i dettagli con l’originale prima di stampare.
 
 ### È il luogo reale o un'illustrazione generica?
-Il luogo reale. È costruito dalla vista di mappa che inquadri, quindi creste, valli e coste corrispondono alla realtà.
+Si parte dalla vista reale della mappa. Strade, edifici ed etichette possono cambiare.
 
 ### Posso stamparlo e venderlo?
-Stampa in qualsiasi dimensione fino alla risoluzione del tuo piano; l'uso commerciale è incluso in ogni piano. Solo non riutilizzare un nome o un logo ufficiale come marchio.
+Verifica condizioni e diritti di terzi prima di pubblicare o vendere il lavoro.
 
 ### Quanto costa?
-I nuovi account ricevono un credito gratuito. I piani a pagamento aggiungono risoluzione più alta (fino a 2K), download senza filigrana e più crediti.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna.
 :::

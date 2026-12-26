@@ -8,6 +8,7 @@ date: '2026-04-17'
 author: Jack Pan
 readingTime: 8 Min. Lesezeit
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -29,9 +30,9 @@ Grafomaps Stärke ist der Komfort bei der Wohnraumgestaltung: Wähle einen bedeu
 
 ## Was ist Cartosketch?
 
-Cartosketch ruft im Browser eine echte Mapbox-Kachel eines beliebigen Ortes ab und lässt sie vom Bildmodell Google Gemini künstlerisch rendern. Du wählst einen Stil wie Aquarell, Tusche, Handskizze, Cyberpunk oder historische Kartografie, ergänzt optional einen eigenen Prompt und lädst in weniger als zwei Minuten eine PNG-Datei herunter. Mit Modify und Inpainting verfeinerst du einzelne Bereiche, ohne das ganze Bild neu zu erzeugen.
+Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 
-Cartosketch liefert digitale Dateien, keine physischen Drucke. Zum Drucken bringst du die PNG-Datei zu einer lokalen Druckerei oder einem Online-Print-on-Demand-Dienst. Dieser zusätzliche Schritt bietet zusätzliche Flexibilität: Dieselbe Datei kann je nach Projekt Poster, Buchcover, Spielgrafik oder Präsentationsmotiv werden.
+Cartosketch liefert digitale Dateien, keine physischen Drucke. Zum Drucken bringst du die JPEG / PNG-Datei zu einer lokalen Druckerei oder einem Online-Print-on-Demand-Dienst. Dieser zusätzliche Schritt bietet zusätzliche Flexibilität: Dieselbe Datei kann je nach Projekt Poster, Buchcover, Spielgrafik oder Präsentationsmotiv werden.
 
 ## Direktvergleich
 
@@ -71,7 +72,7 @@ Soll sich die Karte in deine Wand einfügen oder als Kunstwerk hervorstechen? Gr
 - Du brauchst sofort eine digitale Datei für Präsentation, Spiel, Publikation oder Social Post.
 - Du möchtest künstlerische Vielfalt: Aquarell für einen Reiseblog, Vintage für Geschichte, Cyberpunk für Spielgrafik.
 - Du hast einen konkreten Stil im Kopf, der keine klare minimalistische Straßenkarte ist.
-- Du möchtest iterieren — erst Aquarell, dann Tusche und anschließend einen Bereich per Inpainting anpassen.
+- Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.
 - Du entwickelst Spiele, leitest TTRPGs, schreibst oder erstellst Inhalte und brauchst Kartenkunst als Kreativmaterial.
 - Das Budget zählt — mit den kostenlosen Start-Credits erzeugst du ohne Zahlung eine Karte in 1K.
 - Du möchtest über einen eigenen Dienst drucken oder die Datei mehrfach verwenden.
@@ -84,14 +85,14 @@ Soll sich die Karte in deine Wand einfügen oder als Kunstwerk hervorstechen? Gr
 | Drei Karten | 5 $ Credit Pack (5 Credits, verfallen nie) | 150–210 $+ für drei Drucke |
 | 30 Karten in einem Monat | Plus-Plan 10 $/Monat | Nicht anwendbar — Preis pro Druck |
 | 100 Credits pro Monat bis 2K | Pro-Plan 20 $/Monat | Nicht anwendbar — Preis pro Druck |
-| Physisches Poster für die Wohnung | Nicht enthalten — selbst von PNG drucken | Komplettservice: Druck, Verarbeitung, Versand |
+| Physisches Poster für die Wohnung | Nicht enthalten — selbst von JPEG / PNG drucken | Komplettservice: Druck, Verarbeitung, Versand |
 Caption: Kostenvergleich
 
 Für digitale Nutzung ist Cartosketch erheblich günstiger. Für physische Wohnaccessoires, die ohne weitere Schritte fertig zum Aufhängen sein sollen, ist Grafomaps Gesamtpreis angesichts Druckqualität und Komfort angemessen.
 
 ## Kann Cartosketch Grafomap beim Drucken ersetzen?
 
-Ja, mit einem zusätzlichen Schritt. Cartosketch exportiert PNG-Dateien bis 2K (2048×2048 Pixel), die sich sauber bis A3 oder 11×14 Zoll drucken lassen. Lade die Datei bei Printful, Printify, Canva Print oder einer lokalen Druckerei hoch und bestelle einen physischen Druck. Die Gesamtkosten liegen häufig unter einer Grafomap-Bestellung, und du kontrollierst den visuellen Stil deutlich stärker.
+Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 
 Der Nachteil: zwei Schritte statt einem. Grafomap übernimmt die gesamte Kette. Wenn dir dieser Komfort und die minimalistische Ästhetik wichtig sind, lohnt sich der Aufpreis. Möchtest du einen KI-generierten Aquarell- oder Tuschestil, den Grafomap nicht anbietet, führt der Weg über Cartosketch plus Druckdienst.
 
@@ -107,7 +108,7 @@ Eindeutig Cartosketch. Du brauchst eine digitale Datei im visuellen Stil des Spi
 
 ### Reiseblogger möchte eine stilisierte Karte der letzten Reise
 
-Cartosketch. Erzeuge ein Aquarell oder eine Handskizze des besuchten Viertels, lade es herunter und nutze es als Artikelkopf oder Social-Media-Grafik — bei Registrierung kostenlos. Für einen Bürodruck bringst du die PNG-Datei anschließend zur Druckerei.
+Cartosketch. Erzeuge ein Aquarell oder eine Handskizze des besuchten Viertels, lade es herunter und nutze es als Artikelkopf oder Social-Media-Grafik — bei Registrierung kostenlos. Für einen Bürodruck bringst du die JPEG / PNG-Datei anschließend zur Druckerei.
 
 ### Innenarchitekt sucht Wandkunst für einen Kunden
 
@@ -117,13 +118,13 @@ Grafomap, wenn ein einheitlicher modern-minimalistischer Look mit dem Raum versc
 
 :::faq
 ### Ist Cartosketch eine gute Grafomap-Alternative?
-Für digitale Nutzung ja, und deutlich günstiger. Für fertige physische Drucke braucht Cartosketch einen zusätzlichen Schritt: Du druckst die heruntergeladene PNG-Datei selbst. Ohne Zusatzaufwand bleibt Grafomap einfacher. Für KI-Kunststile wie Aquarell oder Tusche, die Grafomap nicht anbietet, ist Cartosketch die passende Lösung.
+Für digitale Nutzung ja, und deutlich günstiger. Für fertige physische Drucke braucht Cartosketch einen zusätzlichen Schritt: Du druckst die heruntergeladene JPEG / PNG-Datei selbst. Ohne Zusatzaufwand bleibt Grafomap einfacher. Für KI-Kunststile wie Aquarell oder Tusche, die Grafomap nicht anbietet, ist Cartosketch die passende Lösung.
 
 ### Kann ich mit Cartosketch ein minimalistisches Kartenposter erstellen?
 Ja. Der Stil Vintage Map erzeugt eine historische Kartografie auf gealtertem Pergament und besitzt einen anderen Charakter als Grafomaps moderner Minimalismus — eher Seeatlas des 18. Jahrhunderts als skandinavische Liniengrafik. Mit eigenen Prompts steuerst du Palette und Linienstärke. Die digitale Datei druckst du anschließend selbst.
 
 ### Versendet Cartosketch physische Drucke?
-Nein. Cartosketch liefert ausschließlich digitale PNG-Downloads. Für einen physischen Druck lädst du die Karte bei einem Print-on-Demand-Dienst hoch oder bringst sie zu einer lokalen Druckerei. 2K reicht für Poster bis A3 oder 11×14 Zoll.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung. Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 
 ### Wie groß ist der Preisunterschied zwischen Cartosketch und Grafomap?
 Ein Grafomap-Druck kostet einschließlich Versand meist 50–100 $ oder mehr. Cartosketch schenkt dir bei der Registrierung eine Karte; das Credit Pack kostet aktuell 5 $ für 5 Credits. Selbst mit einem Drittanbieter-Druck ist die Gesamtsumme meist niedriger, erfordert aber einen zusätzlichen Schritt.
@@ -142,7 +143,7 @@ Ja. Neue Konten erhalten einen kostenlosen Credit — genug für eine Karte, etw
 
 Grafomap ist ein ausgereiftes, gut umgesetztes Produkt im Markt für Kartenposter. Die minimalistische Ästhetik ist schön, die Bestellung bequem und das Ergebnis ein physisches Objekt zum Aufhängen und Anfassen. Für Wohnraumgestaltung und Geschenke ist der Preis gerechtfertigt.
 
-Cartosketch erfüllt eine andere Aufgabe. Es richtet sich an Menschen, die schnell Kartenkunst in einem bestimmten Stil als digitale, projektübergreifend nutzbare Datei brauchen. Die KI erzeugt Stile, die kein Posterdienst anbietet — Aquarellverläufe, gestische Tuschelinien, leuchtende Cyberpunk-Raster — und Modify sowie Inpainting verfeinern das Ergebnis ohne Neustart. Mit dem kostenlosen Start-Credit kannst du es unverbindlich testen.
+Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.
 
 Möchtest du ein minimalistisches Poster fertig zum Aufhängen nach Hause geliefert bekommen, ist Grafomap richtig. Möchtest du in Minuten KI-generierte Kartenkunst in einem beliebigen Stil als digitale Datei, ist Cartosketch das Werkzeug. Entdecke Stile unter /gallery oder finde unter /pricing den passenden Plan.
 

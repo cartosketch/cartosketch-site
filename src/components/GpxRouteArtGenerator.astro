@@ -13,7 +13,7 @@ const { lang } = Astro.props
         <h1 class="mx-auto max-w-4xl font-heading text-4xl font-bold leading-tight text-foreground md:text-6xl">{copy.textTurnYourRealRouteInto[lang]}</h1>
         <p class="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-muted-foreground md:text-xl">{copy.textUploadAGPXOrFIT[lang]}</p>
         <div class="mt-8 flex flex-col items-center gap-3">
-          <a href="/dash/chats" class="inline-flex h-14 items-center justify-center rounded-full bg-primary px-8 text-base font-semibold text-primary-foreground transition-colors hover:bg-primary/90">{copy.textUploadARoute[lang]}</a>
+          <a href="/dash/routes/new" class="inline-flex h-14 items-center justify-center rounded-full bg-primary px-8 text-base font-semibold text-primary-foreground transition-colors hover:bg-primary/90">{copy.textUploadARoute[lang]}</a>
           <p class="text-sm text-muted-foreground">{copy.text1FreeCreditOnSignup[lang]}</p>
         </div>
       </div>
@@ -52,18 +52,18 @@ const { lang } = Astro.props
         <div class="mt-10 grid gap-8 md:grid-cols-3">
           <div class="border-t border-border pt-5">
             <p class="text-sm font-semibold text-primary">01</p>
-            <h3 class="mt-3 font-heading text-xl font-bold text-foreground">Upload in chat</h3>
-            <p class="mt-2 leading-relaxed text-muted-foreground">Open + New and attach your GPX or FIT file. Describe the artwork you want; the route comes from your file.</p>
+            <h3 class="mt-3 font-heading text-xl font-bold text-foreground">Import</h3>
+            <p class="mt-2 leading-relaxed text-muted-foreground">Open Route and import a GPX or FIT file up to 25 MB. Check that the preview includes your whole activity.</p>
           </div>
           <div class="border-t border-border pt-5">
             <p class="text-sm font-semibold text-primary">02</p>
-            <h3 class="mt-3 font-heading text-xl font-bold text-foreground">Review</h3>
-            <p class="mt-2 leading-relaxed text-muted-foreground">Check the suggested style, ratio, resolution and credit cost. Open the editor for precise framing and overlay settings.</p>
+            <h3 class="mt-3 font-heading text-xl font-bold text-foreground">Adjust map</h3>
+            <p class="mt-2 leading-relaxed text-muted-foreground">Save the project and open Adjust map. Check the track endpoints, lighting and labels. Review the style and resolution under Artwork.</p>
           </div>
           <div class="border-t border-border pt-5">
             <p class="text-sm font-semibold text-primary">03</p>
             <h3 class="mt-3 font-heading text-xl font-bold text-foreground">Generate and download</h3>
-            <p class="mt-2 leading-relaxed text-muted-foreground">Confirm generation, then open the result to download. Free downloads are watermarked JPEGs; eligible artworks have clean PNG downloads.</p>
+            <p class="mt-2 leading-relaxed text-muted-foreground">1K costs 1 credit. 2K costs 2 credits with Plus, Pro or a positive pack balance. Check the price on Generate. Download current saves the current version.</p>
           </div>
         </div>
       </div>
@@ -116,7 +116,7 @@ const { lang } = Astro.props
           </div>
           <div class="py-6">
             <dt class="font-heading text-lg font-bold text-foreground">Which file formats are supported?</dt>
-            <dd class="mt-2 leading-relaxed text-muted-foreground">You can upload GPX and FIT files. The browser reads the route coordinates and available distance, duration and elevation data.</dd>
+            <dd class="mt-2 leading-relaxed text-muted-foreground">{copy.textUploadAGPXOrFIT[lang]}</dd>
           </div>
           <div class="py-6">
             <dt class="font-heading text-lg font-bold text-foreground">Can I use a route exported from Strava or Garmin?</dt>
@@ -128,7 +128,7 @@ const { lang } = Astro.props
           </div>
         </dl>
         <div class="mt-10 text-center">
-          <a href="/dash/chats" class="inline-flex h-14 items-center justify-center rounded-full bg-primary px-8 text-base font-semibold text-primary-foreground transition-colors hover:bg-primary/90">{copy.textUploadARoute[lang]}</a>
+          <a href="/dash/routes/new" class="inline-flex h-14 items-center justify-center rounded-full bg-primary px-8 text-base font-semibold text-primary-foreground transition-colors hover:bg-primary/90">{copy.textUploadARoute[lang]}</a>
         </div>
       </div>
     </section>

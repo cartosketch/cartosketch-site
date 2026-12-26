@@ -9,6 +9,7 @@ date: '2026-05-21'
 author: Jack Pan
 readingTime: 6 min di lettura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -59,9 +60,7 @@ Usa Ideogram quando la composizione dipende dalla tipografia. Usa Cartosketch qu
 
 ## Come Cartosketch tratta i design ricchi di testo
 
-1. Mappa o percorso vengono renderizzati per primi, così etichette e statistiche del percorso poggiano su una geometria reale.
-2. Gli stili sono calibrati su poster ben leggibili, non su arte liberamente sperimentale.
-3. Il risultato è pensato per la stampa, così dopo il download puoi rifinirlo in un'app di design.
-4. L'uso commerciale è incluso in ogni piano a pagamento.
+1. Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista.
+2. In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.
 
 ## Domande frequenti

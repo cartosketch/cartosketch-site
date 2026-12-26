@@ -1,23 +1,16 @@
 ---
-title: 用 AI 对话修改地图与路线作品
-description: 针对已有 Cartosketch 图片提出修改，检查指令和积分报价，在保留历史版本的同时完善作品。
+title: "修改 Map 或 Route 插画"
+description: "选中一个版本，在 Edit selected version 中描述一处修改，核对 Edit 按钮上的费用。要恢复旧版，选中后点 Make current。"
 category: 地图指南
 date: '2026-10-24'
 author: Jack Pan
-readingTime: 4 分钟阅读
-ctaHref: "/dash/chats"
+ctaHref: "/dash/maps"
+updated: '2026-12-26'
 ---
-
-:::lead
-Map 或 Route 已经生成图片后，可以在关联对话中提出视觉修改。修改卡片会显示指令和积分价格，点击 Apply edit 后才执行，完成后保存为新版本。
-:::
 
 ## 已验证案例：给巴黎地图画添加轻微降雪
 
 这组图片来自 2026 年 10 月 24 日完成的 Cartosketch Map 生成与后续对话修改。用户输入为 **“Add a light snowfall to this image, keep everything else the same”**，即添加轻微降雪，其余保持不变。原版本与修改版均为 **1792×2400 像素（2K、3:4）**，两次操作各消耗 **2 credits**。
-
-:::image src="/content-examples/2026-10/chat-edit-applied.jpg" alt="真实对话中的 Applied 修改卡；这是已应用状态，不是确认前的报价卡。" caption="真实对话中的 Applied 修改卡；这是已应用状态，不是确认前的报价卡。"
-:::
 
 :::compare before="/content-examples/2026-10/eiffel-comic-before.jpg" after="/content-examples/2026-10/eiffel-comic-snow.jpg" alt="埃菲尔铁塔漫画地图添加轻微降雪前后对比" caption="真实完成的 Map 版本。此处展示带水印 JPEG，原始下载为 1792×2400 PNG。" beforeLabel="修改前"
 :::
@@ -38,11 +31,10 @@ Map 或 Route 已经生成图片后，可以在关联对话中提出视觉修改
 
 ## 应用一次修改
 
-1. 打开目标 Map 或 Route 关联的对话。在编辑器中可使用 **Open chat**。
-2. 等当前生成结束，再描述视觉修改；作品必须已经有图片。
-3. 阅读 **Image edit** 卡片，核对指令和报价后点 **Apply edit**。方案不符合预期时，先补充说明。
-4. 查看任务状态。图片任务运行时，输入框显示停止按钮；取消的任务不会交付和扣费。
-5. 打开结果编辑器，在作品历史中对比旧版本后下载。一次修改会新增版本，不会抹掉原图。
+在 **Maps** 或 **Routes** 打开项目，先核对 **Version**，再在 **Edit selected version** 输入修改。需要重新构图或更换风格时，点 **Generate again**。
+
+:::image src="/content-examples/2026-12/studio/edit.png" alt="Edit selected version" caption="示例余额"
+:::
 
 ## 两种可以尝试的请求
 
@@ -54,18 +46,10 @@ Map 或 Route 已经生成图片后，可以在关联对话中提出视觉修改
 
 ## 分辨率与费用
 
-图片生成和修改的 1K/2K 输出分别消耗 1/2 个积分。当前权限允许时，修改沿用源版本分辨率。如果已经没有付费权限，修改旧的 2K 版本会得到新的 1K 版本，原版本仍保留在历史中。确认前以方案报价为准。
+修改时会沿用当前权限支持的原图分辨率。没有 2K 权限时，修改 2K 版本会得到新的 1K 版本，旧图仍保留。历史 4K 文件不支持继续修改。
 
-有效 Plus/Pro 订阅或剩余积分包余额可解锁付费图片功能。免费权限下载为带水印 JPEG，已有无水印权益的具体版本除外。准备打印时，先看[分辨率与打印指南](/zh/guides/choose-map-art-resolution-for-printing)。
+Map、Route 和 Photo 均有 26 种风格。1K 每张 1 积分，2K 每张 2 积分。2K 需要 Plus、Pro 或积分包仍有余额，成功交付时扣点。
 
-## 遇到不能继续的情况
-
-| 页面提示 | 如何处理 |
-| --- | --- |
-| Out of date | 原作品或修改方案已变更，针对当前版本重新提出请求。 |
-| 路线需要重新生成 | 先重新生成 Route，建立可供修改的干净底图。 |
-| Waiting for credits | 充值后对现有图片任务点 Continue，不要重复提交同一次修改；已保存结果在 24 小时后到期。 |
-| Failed | 本次图片任务未扣费，阅读错误提示后再重试。 |
-| 暂不可修改 | 按页面说明处理；历史极长比例可能需要重新取景并生成。 |
+免费下载为带水印的 JPEG。Plus、Pro、积分包仍有余额或该版本已解锁时，可下载无水印 PNG。打印前核对实际像素。
 
 首次创建步骤见[对话创作入门](/zh/guides/create-with-ai-chat)。成品用途可看[个性地图礼物](/zh/use-cases/custom-map-gifts)或[马拉松海报](/zh/use-cases/marathon-posters)。

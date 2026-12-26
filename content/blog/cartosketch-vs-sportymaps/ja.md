@@ -6,6 +6,7 @@ date: '2026-04-20'
 author: Jack Pan
 readingTime: 7分で読めます
 ctaHref: "/dash/routes/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -92,5 +93,5 @@ Caption: Sportymaps はスポーツ印刷製品です。Cartosketch はルート
 完成したスポーツポスター形式が欲しいなら Sportymaps。マラソンルートそのものを AI スタイルの地図アートにしたいなら Cartosketch です。
 
 ### Cartosketch でレース統計を追加できますか？
-Cartosketch はルート文脈を含められ、ルート中心の生成に対応しています。重いタイポグラフィデザインが必要なら、まずルートアートを生成し、その後デザインツールで仕上げてください。
+Route に 25 MB 以下の GPX または FIT を読み込み、保存して Adjust map で経路を確認します。線は座標に沿って描かれます。レースの記録は別途追加してください。
 :::

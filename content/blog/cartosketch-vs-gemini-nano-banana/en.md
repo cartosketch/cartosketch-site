@@ -5,7 +5,7 @@ description: Cartosketch brings location search, map framing and GPS route artwo
   and build their own tools.
 category: Comparison
 date: '2026-05-12'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 3 min read
 ctaHref: "/dash/chats"
@@ -23,7 +23,7 @@ Start a chat with a place or attach a GPX/FIT track. Review the location, framin
 
 For Route artwork, the model creates a clean artistic basemap. Software then overlays the projected track deterministically, including its direction and endpoints. The model is not asked to redraw the route. This preserves the supplied track geometry in the composition; it does not make the artistic background survey-accurate or improve the original GPS measurements.
 
-You can request visual changes to a generated Map or Route in the same chat, review the proposal and confirm a new generation. Route edits use the clean basemap and reapply the track; older versions without that basemap need fresh generation first.
+Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.
 
 ## Models, resolution and credits
 

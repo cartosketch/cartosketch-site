@@ -10,6 +10,7 @@ date: '2026-04-16'
 author: Jack Pan
 readingTime: 9 min di lettura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -18,7 +19,7 @@ Cartosketch è uno strumento web basato sull'IA che stilizza la geografia reale 
 
 :::summary title="In sintesi"
 - Wonderdraft eccelle nella creazione approfondita di mondi fantasy: modelli ogni costa, posizioni ogni montagna e possiedi il software per sempre con un acquisto unico di 29,99 $.
-- Cartosketch eccelle nel trasformare qualsiasi luogo reale della Terra in una raffinata opera d'arte cartografica in meno di due minuti, senza richiedere abilità di disegno.
+- Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista.
 - I due strumenti sono complementari: usa Wonderdraft per continenti immaginari, Cartosketch per ambientazioni ispirate al mondo reale o per creare risorse grafiche da presentazione.
 - Se la tua mappa deve raffigurare un luogo reale riconoscibile, Cartosketch is l'unica opzione. Se hai bisogno di un mondo fantastico senza alcun vincolo geografico, Wonderdraft è la scelta migliore.
 :::
@@ -31,7 +32,7 @@ Costa 29,99 $ come acquisto una tantum senza abbonamento. Il software funziona s
 
 ## Cos'è Cartosketch?
 
-Cartosketch è uno strumento basato su browser che acquisisce una vista satellitare o stradale da Mapbox di qualsiasi luogo reale e la elabora tramite il modello d'immagine Google Gemini per produrre una resa artistica. Selezioni un luogo, scegli uno stile (schizzo, acquerello, cyberpunk, vintage e altri), scrivi opzionalmente un prompt personalizzato e scarichi l'immagine PNG in meno di due minuti. Le funzioni Modify e Inpainting consentono modifiche successive mirate senza dover rigenerare l'intera mappa.
+Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista. In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.
 
 Poiché la sorgente è sempre una mappa Mapbox reale, la precisione geografica viene conservata automaticamente. Le strade di Tokyo rimarranno al loro posto esatto anche se visualizzate in uno stile a china.
 
@@ -68,7 +69,7 @@ Cartosketch è la scelta ideale quando la mappa deve raffigurare un luogo reale 
 - Vuoi il risultato finale in pochi minuti anziché ore.
 - Vuoi confrontare diversi stili dello stesso luogo (acquerello vs vintage vs cyberpunk) senza dover ridisegnare tutto.
 - Prevedi di usare la mappa in presentazioni, social media o stampe che il pubblico deve riconoscere.
-- Desideri modificare un'area specifica dell'immagine con l'Inpainting senza toccare il resto.
+- Scegli una versione, descrivi una modifica in Edit selected version e controlla il costo su Edit. Make current ripristina una versione precedente.
 
 ## Utilizzare i due strumenti insieme
 
@@ -106,7 +107,7 @@ Not from scratch. Cartosketch si appoggia sempre a dati reali di Mapbox. Può ap
 Per chi crea mondi in modo regolare o per i game master che hanno bisogno di produrre molteplici mappe fantasy dettagliate, sì: il costo unico e l'uso illimitato offrono un eccellente rapporto qualità-prezzo. For qualcuno che necessita solo di una o due mappe rapide di un luogo per una presentazione o una sessione, il pacchetto crediti di Cartosketch risulta più economico e veloce.
 
 ### Quale strumento produce immagini a risoluzione maggiore?
-Wonderdraft può esportare immagini fino a 8192×8192 pixel, una risoluzione superiore al massimo di 2K (2048×2048) di Cartosketch. Tuttavia, l'output 2K di Cartosketch è ampiamente sufficiente per la maggior parte delle stampe fino al formato A3, e la ricchezza di dettagli dell'IA fa sì che l'immagine mantenga un'ottima definizione visiva.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna. I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 
 ### Posso usare entrambi gli strumenti per una campagna di giochi di ruolo?
 Assolutamente — questo è uno dei flussi di lavoro ibridi più comuni. Usa Wonderdraft per creare la mappa del continente e le mappe delle regioni principali, poi usa Cartosketch per produrre mappe stilizzate delle singole città reali in cui si svolgono le avventure. Le due rese visive si completano a vicenda.

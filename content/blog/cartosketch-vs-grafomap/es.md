@@ -10,6 +10,7 @@ date: '2026-04-17'
 author: Jack Pan
 readingTime: 8 min de lectura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -31,9 +32,9 @@ La fortaleza de Grafomap es la comodidad para la decoración del hogar: elige un
 
 ## ¿Qué es Cartosketch?
 
-Cartosketch es una herramienta de IA basada en navegador que obtiene un mosaico real de Mapbox de cualquier ubicación y lo pasa a través de un modelo de imagen de Google Gemini para producir una representación artística estilizada. Eliges un estilo (acuarela, tinta china, boceto dibujado a mano, cyberpunk, cartografía vintage y más), opcionalmente escribes un prompt personalizado y descargas un PNG en menos de dos minutos. Las herramientas iterativas (Modify e Inpainting) te permiten perfeccionar áreas específicas sin regenerar toda la imagen.
+Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista. En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.
 
-Cartosketch entrega archivos digitales, no impresiones físicas. Si deseas imprimir el resultado, llevas el PNG descargado a una imprenta local o a un servicio de impresión bajo demanda en línea. Ese paso adicional es también flexibilidad adicional: un archivo puede convertirse en un póster, la portada de un libro, un recurso para juegos o un elemento visual de presentación según el proyecto.
+Cartosketch entrega archivos digitales, no impresiones físicas. Si deseas imprimir el resultado, llevas el JPEG / PNG descargado a una imprenta local o a un servicio de impresión bajo demanda en línea. Ese paso adicional es también flexibilidad adicional: un archivo puede convertirse en un póster, la portada de un libro, un recurso para juegos o un elemento visual de presentación según el proyecto.
 
 ## Comparación frente a frente
 
@@ -73,7 +74,7 @@ El resultado de Cartosketch varía drásticamente según el estilo. Una represen
 - Necesitas un archivo digital de inmediato: para una presentación, juego, publicación o publicación social.
 - Deseas variedad artística: acuarela para un blog de viajes, vintage para un proyecto histórico, cyberpunk para un recurso de juego.
 - Tienes en mente un estilo visual específico que no sea un 'mapa de calles minimalista y limpio'.
-- Deseas iterar: probar acuarela, luego tinta china y luego ajustar un área específica con Inpainting.
+- Elige una versión, describe un cambio en Edit selected version y revisa el precio en Edit. Make current recupera una versión anterior.
 - Eres un diseñador de juegos, director de juego de TTRPG, autor o creador de contenido que necesita arte cartográfico como recurso creativo.
 - El presupuesto es una consideración: los créditos gratuitos al registrarse te permiten generar un mapa en el nivel gratuito de 1K sin necesidad de pago.
 - Deseas imprimir a través de tu propio servicio o necesitas el archivo para múltiples usos.
@@ -84,16 +85,16 @@ El resultado de Cartosketch varía drásticamente según el estilo. Una represen
 | --- | --- | --- |
 | Primer mapa, sin compromiso | Gratis (1 crédito al registrarse, 1K con la proporción que elijas) | $50–$70 por una impresión estándar |
 | Tres mapas | Paquete de créditos de $5 (5 créditos, nunca caducan) | $150–$210+ por tres impresiones |
-| 30 mapas en un mes | Plan Plus de $10/mes | No aplica: precio por impresión |
+| 30 × 1K / 15 × 2K | Plan Plus de $10/mes | No aplica: precio por impresión |
 | 100 créditos al mes (hasta 2K) | Plan Pro de $20/mes | No aplica: precio por impresión |
-| Póster físico de decoración del hogar | No incluido: imprime el tuyo propio a partir del PNG | Totalmente gestionado: impresión, acabado, envío |
+| Póster físico de decoración del hogar | No incluido: imprime el tuyo propio a partir del JPEG / PNG | Totalmente gestionado: impresión, acabado, envío |
 Caption: Comparación de costos
 
 Para uso digital, Cartosketch es drásticamente más barato. Para la decoración física del hogar donde deseas un producto listo para colgar sin pasos adicionales, el precio total de Grafomap es razonable dada la calidad de impresión y la conveniencia.
 
 ## ¿Puedes usar Cartosketch como una alternativa a Grafomap para impresiones?
 
-Sí, con un paso adicional. Cartosketch exporta archivos PNG de hasta 2K (2048×2048 px) que se escalan limpiamente a impresiones A3 o de 11×14 pulgadas. Puedes cargar ese archivo en cualquier servicio de impresión bajo demanda (Printful, Printify, Canva Print o una imprenta local) y pedir una impresión física. El costo total suele ser menor que el de un pedido de Grafomap y tienes mucho más control sobre el estilo visual.
+Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 
 El compromiso: son dos pasos en lugar de uno. Grafomap gestiona toda la cadena. Si valoras esa comodidad y te encanta la estética minimalista, el recargo de Grafomap vale la pena. Si deseas un estilo de acuarela o tinta china generado por IA que Grafomap no ofrece, Cartosketch más un servicio de impresión es el único camino.
 
@@ -109,7 +110,7 @@ Cartosketch, sin duda. Necesitas un archivo digital en un estilo que coincida co
 
 ### Bloguero de viajes que desea un mapa estilizado de un viaje reciente
 
-Cartosketch. Genera un boceto en acuarela o dibujado a mano del vecindario que exploraste, descárgalo y úsalo en el encabezado de tu publicación o en el gráfico de tus redes sociales (gratis al registrarte). Si también deseas una impresión física para tu oficina, lleva el PNG descargado a una imprenta.
+Cartosketch. Genera un boceto en acuarela o dibujado a mano del vecindario que exploraste, descárgalo y úsalo en el encabezado de tu publicación o en el gráfico de tus redes sociales (gratis al registrarte). Si también deseas una impresión física para tu oficina, lleva el JPEG / PNG descargado a una imprenta.
 
 ### Diseñador de interiores que busca arte mural para un cliente
 
@@ -119,19 +120,19 @@ Grafomap si el cliente desea un aspecto limpio y moderno-minimalista que se comb
 
 :::faq
 ### ¿Es Cartosketch una buena alternativa a Grafomap?
-Para uso digital, sí, y es significativamente más barato. Para impresiones físicas listas para colgar, Cartosketch requiere un paso adicional (imprime el tuyo propio a partir del PNG descargado). Si deseas un producto físico sin esfuerzo adicional, Grafomap sigue siendo la opción más sencilla. Si deseas estilos artísticos generados por IA como acuarela o tinta china que Grafomap no ofrece, Cartosketch es el único camino.
+Para uso digital, sí, y es significativamente más barato. Para impresiones físicas listas para colgar, Cartosketch requiere un paso adicional (imprime el tuyo propio a partir del JPEG / PNG descargado). Si deseas un producto físico sin esfuerzo adicional, Grafomap sigue siendo la opción más sencilla. Si deseas estilos artísticos generados por IA como acuarela o tinta china que Grafomap no ofrece, Cartosketch es el único camino.
 
 ### ¿Puedo hacer un póster de mapa minimalista con Cartosketch?
 Sí. Cartosketch incluye un estilo de mapa vintage que produce un resultado cartográfico antiguo de pergamino envejecido con un carácter diferente al minimalismo moderno de Grafomap: piensa en un atlas marítimo del siglo XVIII en lugar de un trazo escandinavo limpio. También puedes usar prompts personalizados para ajustar la paleta y el grosor exactos. El resultado es un archivo digital que luego imprimes tú mismo.
 
 ### ¿Envía Cartosketch impresiones físicas?
-No. Cartosketch solo ofrece descargas de PNG digitales. Para obtener una impresión física, descarga tu mapa y cárgalo en un servicio de impresión bajo demanda (Printful, Canva Print, etc.) o llévalo a una imprenta local. La resolución de 2K es suficiente para tamaños de póster de hasta A3 o 11×14 pulgadas.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar. Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 
 ### ¿Cuál es la diferencia de precio entre Cartosketch y Grafomap?
-Una sola impresión de Grafomap suele costar entre $50 y $100+ incluido el envío. Cartosketch te da un mapa gratuito al registrarte y el paquete de créditos cuesta actualmente $5 por 5 créditos. Si imprimes el PNG de Cartosketch a través de un servicio de impresión de terceros, el total suele ser más barato que un pedido de Grafomap, pero requiere un paso adicional.
+Una sola impresión de Grafomap suele costar entre $50 y $100+ incluido el envío. Cartosketch te da un mapa gratuito al registrarte y el paquete de créditos cuesta actualmente $5 por 5 créditos. Si imprimes el JPEG / PNG de Cartosketch a través de un servicio de impresión de terceros, el total suele ser más barato que un pedido de Grafomap, pero requiere un paso adicional.
 
 ### ¿Puedo usar mapas de Cartosketch comercialmente?
-Sí, se permite el uso comercial en todos los planes de pago de Cartosketch (Paquete de créditos, Plus y Pro). Esto hace que Cartosketch sea adecuado para publicaciones, mercancía y trabajo de clientes. Los términos de licencia comercial de Grafomap deben verificarse directamente con Grafomap.
+Revisa las condiciones y los derechos de terceros antes de publicar o vender la obra.
 
 ### ¿Qué herramienta es mejor para regalos?
 Grafomap es mejor si deseas regalar una impresión física lista para enmarcar: se encarga de todo y llega lista para regalar. Cartosketch es mejor si deseas regalar un archivo de arte digital (para alguien que ya tiene una imprenta favorita) o si deseas un estilo de arte de IA expresivo en lugar de un póster minimalista.
@@ -144,7 +145,7 @@ Sí. Las cuentas nuevas reciben un crédito de generación gratuito al registrar
 
 Grafomap es un producto pulido y bien ejecutado en el mercado de pósteres de mapas. Su estética minimalista es realmente hermosa, la experiencia de pedido es fluida y el resultado es un objeto físico, algo que puedes colgar en tu pared y tocar. Para la decoración del hogar y los regalos, bien vale su precio.
 
-Cartosketch cumple un papel diferente. Es una herramienta creativa para personas que necesitan arte cartográfico en un estilo específico, rápidamente, como un archivo digital que pueden usar en varios proyectos. La IA genera estilos que ningún servicio de pósteres ofrece (lavados de acuarela, líneas de tinta gestuales, cuadrículas de cyberpunk de neón) y las herramientas iterativas Modify e Inpainting te permiten perfeccionar el resultado sin empezar de nuevo. El crédito gratuito al registrarse significa que puedes probarlo sin ningún compromiso.
+Elige una versión, describe un cambio en Edit selected version y revisa el precio en Edit. Make current recupera una versión anterior.
 
 Si deseas un póster minimalista listo para colgar enviado a tu puerta, Grafomap es el producto adecuado. Si deseas arte de mapa generado por IA en cualquier estilo, disponible en minutos como un archivo digital, Cartosketch es la herramienta. Explora los estilos en /gallery o consulta /pricing para encontrar el plan que se adapte a tu flujo de trabajo.
 

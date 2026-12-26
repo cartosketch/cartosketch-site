@@ -6,6 +6,7 @@ date: '2026-04-20'
 author: Jack Pan
 readingTime: 约 7 分钟阅读
 ctaHref: "/dash/routes/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -92,5 +93,5 @@ Caption: Sportymaps 是运动印刷品；Cartosketch 是路线优先的 AI 生�
 如果你想要现成运动海报格式，用 Sportymaps。如果你想让马拉松路线本身变成 AI 风格化地图艺术，用 Cartosketch。
 
 ### Cartosketch 能加比赛数据吗？
-Cartosketch 可以包含路线上下文，并支持路线优先生成。如果需要很重的字体设计，先生成路线艺术，再到设计工具里完成版式。
+在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。
 :::

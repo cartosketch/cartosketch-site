@@ -9,6 +9,7 @@ date: '2026-05-19'
 author: Jack Pan
 readingTime: 7 min di lettura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -18,7 +19,7 @@ Se vendi poster cartografici su Etsy, decori un piccolo negozio o stampi un rega
 :::summary title="In breve"
 - Adobe Firefly è enterprise-safe e con licenze pulite, ma genera da prompt — non conosce né la tua città né il tuo percorso.
 - Canva ha bei template di mappe con tipografia e cornici, ma le mappe sono esse stesse template — non il tuo quartiere o tracciato effettivo.
-- Cartosketch parte da una cattura Mapbox reale o dal tuo GPX, la ristilizza e include l'uso commerciale in ogni piano a pagamento.
+- Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista.
 :::
 
 ## Dove vince Firefly
@@ -31,14 +32,14 @@ Canva è, in questo gruppo, lo strumento in cui porti più facilmente un poster 
 
 ## Dove si inserisce Cartosketch
 
-Cartosketch lo usi quando conta il luogo reale e vuoi stamparlo. La geometria viene da Mapbox una volta scelta l'inquadratura — i canali che vuoi sono i canali che ottieni —, e 22 stili curati coprono lo spettro visivo dall'acquerello e dall'inchiostro al comic, blueprint e mappa vintage. Ogni piano a pagamento include l'uso commerciale, con l'unica limitazione di non usare un nome o un logo ufficiale come marchio.
+Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista. In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.
 
 :::compare before="/examples/map/styles/watercolor-venice-input.png" after="/examples/map/styles/watercolor-venice-sketch.jpg" alt="Venedig, Italien im Aquarellstil" caption="Venezia — le forme reali delle isole e la griglia dei canali, ristilizzate in acquerello. Un template Canva ti dà una Venezia stilizzata; Cartosketch ti dà la tua." beforeLabel="Mapbox"
 :::
 
 ## I percorsi sono la lacuna più grande
 
-Firefly e Canva sono sostanzialmente ciechi ai percorsi GPS. Firefly non accetta il GPX come geometria; puoi descrivere il percorso in un prompt e accettare il risultato allucinato. Canva ha strumenti di linea, quindi un designer esperto può ricalcare a mano un percorso su una mappa base — ore per pezzo. Cartosketch legge il GPX direttamente e renderizza la polilinea reale, con la scheda statistiche già cablata.
+Importa in Route un GPX o FIT fino a 25 MB. Salva il progetto e verifica il tracciato in Adjust map. La linea segue le coordinate. Aggiungi le statistiche di gara separatamente.
 
 :::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="Paris-Marathon-Route im Ölgemälde-Stil" caption="Maratona di Parigi — il tracciato esatto renderizzato su Mapbox, ristilizzato come dipinto a olio. Niente ricalco, niente template." beforeLabel="GPX on Mapbox"
 :::
@@ -50,9 +51,8 @@ Firefly e Canva sono sostanzialmente ciechi ai percorsi GPS. Firefly non accetta
 | Input | Prompt testuale + immagini di riferimento | Template + trascina e rilascia | Vista Mapbox o GPX / FIT |
 | Precisione geografica reale | Allucina | Basata su template, non la tua inquadratura | Preservata da Mapbox |
 | Acquisizione percorsi GPS | Nessuna | Ricalco manuale | Nativa |
-| Ampiezza di stili per mappe | Aperta via prompt | Template predefiniti | 22 stili curati |
+| Ampiezza di stili per mappe | Aperta via prompt | Template predefiniti | 26 stili curati |
 | Risoluzione di stampa | Fino a 2K | Dipende dal template | Fino a 2K |
-| Uso commerciale | Consentito secondo i termini Adobe | Consentito nel livello Pro | Incluso in ogni piano a pagamento |
 | Tempo alla prima stampa | Minuti (dal prompt al finale) | Minuti (ritocco del template) | Circa tre minuti |
 
 ## Quando usare quale strumento
@@ -63,20 +63,16 @@ Firefly per asset di marca su licenza che non devono essere un luogo reale. Canv
 
 ## Come Cartosketch gestisce il lato commerciale
 
-1. L'uso commerciale è incluso in ogni piano a pagamento; puoi vendere stampe, pubblicare su Etsy o usare l'immagine in lavori per clienti.
-2. L'unica limitazione è quella ovvia: non usare un nome di marca o un logo di terzi come marchio proprio.
-3. I piani a pagamento producono fino a 2K con download senza filigrana — adatto alla stampa di grande formato.
-4. La variante con filigrana è l'anteprima pubblica; il PNG originale viene consegnato senza filigrana.
-5. Per regali una tantum puoi testare il workflow con il credito gratuito prima di pagare.
+Verifica condizioni e diritti di terzi prima di pubblicare o vendere il lavoro. I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 
 ## Domande frequenti
 
 :::faq
 ### Gli output di Cartosketch sono sicuri da vendere su Etsy?
-Sì. L'uso commerciale è incluso in ogni piano a pagamento; il tipico workflow di poster cartografici su Etsy — generare, etichettare il luogo, stampare on demand — è esattamente il caso che la licenza copre.
+Verifica condizioni e diritti di terzi prima di pubblicare o vendere il lavoro.
 
 ### Posso usare gli output di Cartosketch in lavori per clienti?
-Sì. La licenza consente l'uso commerciale in ogni piano a pagamento, comprese le consegne ai clienti. Non usare un nome o un logo ufficiale come marchio.
+Verifica condizioni e diritti di terzi prima di pubblicare o vendere il lavoro.
 
 ### Perdo i metadati di provenienza in stile Adobe?
 Le Content Credentials di Adobe non vengono incorporate automaticamente. Se ti serve una catena di prove per un cliente enterprise, Firefly è lo strumento giusto per quel passaggio; il materiale cartografico sottostante può comunque venire da Cartosketch.

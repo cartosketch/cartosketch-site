@@ -24,16 +24,16 @@
     "zh": "将你的真实路线变成艺术"
   },
   "textUploadAGPXOrFIT": {
-    "en": "Upload a GPX or FIT file in chat and describe your artwork. Review the settings and price before generating. The route is drawn over the AI-styled basemap from your uploaded coordinates.",
-    "ar": "ارفع ملف GPX أو FIT في المحادثة وصِف عملك الفني. راجع الإعدادات والسعر. يُرسم المسار من إحداثياتك فوق خلفية الخريطة التي صمّمها الذكاء الاصطناعي.",
-    "de": "Lade im Chat eine GPX- oder FIT-Datei hoch und beschreibe dein Bild. Prüfe Einstellungen und Preis. Die Route wird aus deinen Koordinaten über die KI-gestaltete Grundkarte gezeichnet.",
-    "es": "Sube un archivo GPX o FIT en el chat y describe tu obra. Revisa los ajustes y el precio. La ruta se dibuja a partir de tus coordenadas sobre el mapa estilizado por IA.",
-    "fr": "Importez un fichier GPX ou FIT dans le chat et décrivez votre œuvre. Vérifiez les réglages et le prix. Le parcours est tracé à partir de vos coordonnées sur le fond de carte stylisé par l’IA.",
-    "it": "Carica un file GPX o FIT in chat e descrivi la tua opera. Controlla impostazioni e prezzo. Il percorso viene disegnato dalle tue coordinate sopra la mappa stilizzata dall’IA.",
-    "ja": "チャットで GPX または FIT ファイルをアップロードし、作品を説明して設定と料金を確認します。ルートはアップロードした座標から、AI が描いた背景地図の上に重ねて描画されます。",
-    "ko": "채팅에 GPX 또는 FIT 파일을 업로드하고 작품을 설명하세요. 설정과 가격을 확인하면 업로드한 좌표로 경로를 그려 AI 배경 지도 위에 겹칩니다.",
-    "pt": "Envie um arquivo GPX ou FIT no chat e descreva sua arte. Confira as configurações e o preço. A rota é desenhada com suas coordenadas sobre o mapa estilizado pela IA.",
-    "zh": "在对话中上传 GPX 或 FIT 文件并描述作品，检查设置和价格后生成。路线根据上传的坐标绘制在 AI 风格化底图之上。"
+    "en": "Import a GPX or FIT file up to 25 MB in Route. Save the project and check the full track in Adjust map. The line follows the uploaded coordinates. Add any race statistics separately.",
+    "ar": "استورد ملف GPX أو FIT حتى 25 ميغابايت في Route. احفظ المشروع وراجع المسار في Adjust map. يتبع الخط الإحداثيات. أضف إحصاءات السباق بشكل منفصل.",
+    "de": "Importiere in Route eine GPX- oder FIT-Datei bis 25 MB. Speichere das Projekt und prüfe die Strecke in Adjust map. Die Linie folgt den Koordinaten. Ergänze Wettkampfdaten separat.",
+    "es": "Importa un GPX o FIT de hasta 25 MB en Route. Guarda el proyecto y revisa el recorrido en Adjust map. La línea sigue las coordenadas. Añade las estadísticas de carrera aparte.",
+    "fr": "Importez un GPX ou FIT de 25 Mo maximum dans Route. Enregistrez et vérifiez le tracé dans Adjust map. La ligne suit les coordonnées. Ajoutez les statistiques de course séparément.",
+    "it": "Importa in Route un GPX o FIT fino a 25 MB. Salva il progetto e verifica il tracciato in Adjust map. La linea segue le coordinate. Aggiungi le statistiche di gara separatamente.",
+    "ja": "Route に 25 MB 以下の GPX または FIT を読み込み、保存して Adjust map で経路を確認します。線は座標に沿って描かれます。レースの記録は別途追加してください。",
+    "ko": "Route에서 최대 25MB의 GPX 또는 FIT를 가져오세요. 저장 후 Adjust map에서 경로를 확인하세요. 선은 좌표를 따릅니다. 경기 기록은 별도로 추가하세요.",
+    "pt": "Importe um GPX ou FIT de até 25 MB em Route. Salve o projeto e confira o trajeto em Adjust map. A linha segue as coordenadas. Adicione as estatísticas da prova separadamente.",
+    "zh": "在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。"
   },
   "textUploadARoute": {
     "en": "Upload a route",

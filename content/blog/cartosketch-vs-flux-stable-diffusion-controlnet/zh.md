@@ -7,6 +7,7 @@ date: '2026-05-15'
 author: Jack Pan
 readingTime: 约 8 分钟阅读
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -34,9 +35,9 @@ Cartosketch 把这些都藏了。你框好地点，挑好风格，系统把截�
 
 ## 路线把门槛抬得更高
 
-路线让 DIY 这条梯子长一倍。你需要 GPX/FIT 解析器、投影步骤、一个在 Mapbox 风格底图（或自定义底图）上画折线的渲染器、统计卡（距离、海拔、时间）的拼接器，然后才是 ControlNet 条件化的那一步。每一项都是一份可维护的 Python 脚本。加在一起就是一个小产品。
 
-Cartosketch 把整条路线流水线交给你。你上传 GPX，浏览器解析它并在 Mapbox 画面上画好，模型重绘，可打印变体上已经烧入了统计卡。
+
+在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。
 
 :::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="蓝图风格的纽约马拉松路线" caption="纽约马拉松——精确 GPX 轨迹在 Mapbox 上渲染再风格化。用 Flux + ControlNet 端到端做出来可行，但是几天的活。" beforeLabel="GPX on Mapbox"
 :::
@@ -48,7 +49,6 @@ Cartosketch 把整条路线流水线交给你。你上传 GPX，浏览器解析�
 - Mapbox 切片截取 | yes | no
 - GPX / FIT 路线流水线 | yes | no
 - 风格库 | yes | limited
-- 路线统计卡叠加 | yes | no
 - 分辨率与水印 | yes | limited
 - 输出版权 | yes | yes
 :::
@@ -61,11 +61,8 @@ Cartosketch 把整条路线流水线交给你。你上传 GPX，浏览器解析�
 
 ## Cartosketch 不用 ControlNet 是怎么保住几何的
 
-1. 浏览器在用户选定的取景上抓取实时 Mapbox 画面（Standard 或 Satellite）。
-2. 路线场景里，GPX/FIT 轨迹被解析并画在同一张画面上，附带距离与海拔统计。
-3. 这张画面作为模型输入上传——不是关于地点的提示词，而是真实渲染好的切片。
-4. 来自 Sketches::Styles 的特定风格提示词告诉模型如何在不改变布局的前提下重绘。
-5. MiniMagick 把成品缩放到套餐档位，并在变体上烧入 Cartosketch 水印。
+1. 在 Map 搜索地点并保存项目。平移地图、调整视角并检查四边，生成范围就是整张可见地图。
+2. 在 Artwork 选择风格和分辨率，核对 Generate 按钮上的积分。图片细节可能与地图不同，尤其是标注和建筑。
 
 ## 常见问题
 
@@ -80,5 +77,5 @@ Cartosketch 把整条路线流水线交给你。你上传 GPX，浏览器解析�
 不行，Cartosketch 不开放模型训练。如果自定义 LoRA 是你工作流的核心，DIY 栈是对的工具。Cartosketch 的精选风格库提供的是一组一致风格的小集合，而不是无限定制。
 
 ### 我能拿到全分辨率 PNG 吗？
-可以——付费套餐拿到最高 2K 的无水印 PNG 原图，外加带水印的 JPEG 变体。所有付费套餐均包含商用授权。
+免费下载为带水印的 JPEG。Plus、Pro、积分包仍有余额或该版本已解锁时，可下载无水印 PNG。打印前核对实际像素。
 :::

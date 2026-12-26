@@ -3,10 +3,10 @@ title: Transformer un itinéraire AllTrails en carte artistique imprimable
 description: Téléchargez un GPX depuis AllTrails, importez-le dans Cartosketch et transformez une randonnée, un trail ou un trek en art mural généré par IA.
 category: Guide d’itinéraire
 date: '2026-06-29'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 6 min de lecture
-ctaHref: "/dash/chats"
+ctaHref: "/dash/routes/new"
 ---
 
 :::lead
@@ -16,7 +16,7 @@ Beaucoup de randonnées commencent sur AllTrails. Cartosketch transforme le sent
 :::summary title="Workflow rapide"
 - Ouvrez la carte, le sentier ou l’activité AllTrails à conserver.
 - Téléchargez ou exportez l’itinéraire en GPX depuis l’interface web.
-- Décrivez l’œuvre dans le [chat Cartosketch](/dash/chats), importez le GPX et vérifiez la proposition. Affinez les réglages dans l’éditeur, puis confirmez la génération et téléchargez.
+- [Route](/dash/routes/new) · GPX / FIT
 :::
 
 ## 1. Télécharger le GPX depuis AllTrails
@@ -31,10 +31,12 @@ Les itinéraires de randonnée peuvent contenir beaucoup de lacets et de petits 
 
 ## 3. Importer dans Cartosketch
 
-1. Ouvrez le [chat Cartosketch](/dash/chats), décrivez votre affiche et joignez le fichier GPX ou FIT. Le tracé vient de ce fichier ; un nom de lieu ou une description ne suffit pas à fournir un itinéraire.
-2. Vérifiez l’aperçu, le style, le format, la résolution et le coût en crédits. Utilisez « Edit all settings » pour ajuster la proposition. Watercolor et Vintage Map conviennent aux souvenirs ; Comic et Blueprint donnent un rendu plus marqué.
-3. Ouvrez l’éditeur d’itinéraire lié pour affiner cadrage, style de carte, éclairage et libellés, et vérifier les statistiques importées. Durée et dénivelé dépendent des données du fichier source. Confirmez ensuite la génération dans le chat ou lancez-la depuis l’éditeur.
-4. Vérifiez l’image terminée et téléchargez-la depuis l’éditeur. Vous pouvez aussi demander une retouche visuelle dans le chat et confirmer sa carte de modification avant de créer une nouvelle version.
+1. Importez un GPX ou FIT de 25 Mo maximum dans Route. Enregistrez et vérifiez le tracé dans Adjust map. La ligne suit les coordonnées. Ajoutez les statistiques de course séparément.
+2. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
+3. Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.
+
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::
 
 Cartosketch dessine le tracé à partir des coordonnées GPX ou FIT sous forme de calque séparé et déterministe sur le fond artistique généré par IA. L’IA ne redessine ni n’invente la ligne. Les erreurs GPS de la source restent pertinentes ; rues, relief et littoral artistiques peuvent différer de la réalité. Le résultat n’est pas une carte de navigation.
 

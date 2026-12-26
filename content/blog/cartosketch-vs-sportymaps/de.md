@@ -6,6 +6,7 @@ date: '2026-04-20'
 author: Jack Pan
 readingTime: 7 Min. Lesezeit
 ctaHref: "/dash/routes/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -92,5 +93,5 @@ Ja. Cartosketch unterstützt Workflows auf Basis von GPX-/FIT-Daten und stilisie
 Nutze Sportymaps, wenn du ein fertiges Sportposter-Format willst. Nutze Cartosketch, wenn die Marathonroute selbst zur KI-stilisierten Kartenkunst werden soll.
 
 ### Kann ich in Cartosketch Renndaten hinzufügen?
-Cartosketch kann Routenkontext einbeziehen und unterstützt routenorientierte Generierung. Für stark gestaltete Typografie erzeugst du zuerst die Routenkunst und beendest das Layout in einem Design-Tool.
+Importiere in Route eine GPX- oder FIT-Datei bis 25 MB. Speichere das Projekt und prüfe die Strecke in Adjust map. Die Linie folgt den Koordinaten. Ergänze Wettkampfdaten separat.
 :::

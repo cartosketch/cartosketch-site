@@ -3,7 +3,7 @@ title: 'Cartosketch face à Sportymaps : tirages d''exploit sportif vs art d''it
 description: Sportymaps crée des tirages personnalisés d'exploits sportifs. Cartosketch transforme de vrais itinéraires GPX et FIT en art de parcours par IA pour coureurs, cyclistes, randonneurs et finishers.
 category: Comparatif
 date: '2026-04-20'
-updated: '2026-09-17'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 7 min de lecture
 ctaHref: "/dash/routes/new"
@@ -16,7 +16,6 @@ Sportymaps et Cartosketch touchent presque la même tâche émotionnelle : cél�
 :::callout title="Sources et guides utiles"
 Les pages officielles Sportymaps expliquent les [quatre étapes de personnalisation](https://sportymaps.com/customizing-your-sportymaps-print/) et les [supports disponibles](https://sportymaps.com/products/). Vérifiez les tarifs et options sur ces sources avant de commander. Pour créer une œuvre à partir de votre tracé réel, consultez le [générateur d'art de parcours GPX](/gpx-route-art-generator) et le [guide des affiches de marathon](/guides/turn-your-marathon-gpx-into-wall-art). Ce comparatif n'est pas sponsorisé.
 :::
-
 
 :::summary title="En bref"
 - Sportymaps convient si vous voulez une affiche sportive structurée autour d'un exploit.
@@ -98,5 +97,5 @@ Oui. Cartosketch prend en charge des workflows basés sur GPX/FIT, puis stylise 
 Utilisez Sportymaps si vous voulez un format d'affiche sportive prêt. Utilisez Cartosketch si vous voulez que le parcours de marathon devienne une carte stylisée par IA.
 
 ### Puis-je ajouter les statistiques de course dans Cartosketch ?
-Cartosketch peut inclure du contexte d'itinéraire et prend en charge la génération centrée sur la route. Pour une typographie très travaillée, générez d'abord l'art du parcours et terminez la mise en page dans un outil de design.
+Importez un GPX ou FIT de 25 Mo maximum dans Route. Enregistrez et vérifiez le tracé dans Adjust map. La ligne suit les coordonnées. Ajoutez les statistiques de course séparément.
 :::

@@ -9,6 +9,7 @@ date: '2026-05-21'
 author: Jack Pan
 readingTime: 6 Min. Lesezeit
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -59,9 +60,7 @@ Nimm Ideogram, wenn die Komposition an Typografie hängt. Nimm Cartosketch, wenn
 
 ## Wie Cartosketch textlastige Designs behandelt
 
-1. Karte oder Route wird zuerst gerendert, damit Labels und Routen-Stats auf echter Geometrie liegen.
-2. Die Stile sind auf gut lesbare Poster getrimmt, nicht auf frei experimentelle Kunst.
-3. Das Ergebnis ist für den Druck ausgelegt, sodass du es nach dem Download in einer Design-App fertig machen kannst.
-4. Kommerzielle Nutzung ist in jedem bezahlten Plan enthalten.
+1. Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt.
+2. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 
 ## Häufige Fragen

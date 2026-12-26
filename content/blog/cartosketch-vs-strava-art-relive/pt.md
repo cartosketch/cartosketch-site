@@ -9,6 +9,7 @@ date: '2026-05-22'
 author: Jack Pan
 readingTime: 6 min de leitura
 ctaHref: "/dash/routes/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -31,7 +32,7 @@ O Relive transformou a rota em narrativa. Os vídeos de flyover deles — a câm
 
 ## Onde o Cartosketch se encaixa
 
-Nem Strava nem Relive foram feitos para imprimir. As imagens de mapa que você consegue exportar são dimensionadas para feed, e o visual é o da plataforma, não o seu. O Cartosketch pega o mesmo GPX que você já tem no Strava ou no Garmin e o transforma numa peça pronta para emoldurar em um de 22 estilos de arte — aquarela, quadrinhos, ghibli, blueprint, nanquim e mais — em até 2K. A linha na parede é a linha que você correu.
+Nem Strava nem Relive foram feitos para imprimir. As imagens de mapa que você consegue exportar são dimensionadas para feed, e o visual é o da plataforma, não o seu. O Cartosketch pega o mesmo GPX que você já tem no Strava ou no Garmin e o transforma numa peça pronta para emoldurar em um de 26 estilos de arte — aquarela, quadrinhos, ghibli, blueprint, nanquim e mais — em até 2K. A linha na parede é a linha que você correu.
 
 :::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="Maratona da Jungfrau em estilo Ghibli" caption="Maratona da Jungfrau — o percurso alpino exato, restilizado em pastoral Ghibli. O Strava pode mostrar, o Relive pode sobrevoar, o Cartosketch deixa você emoldurar." beforeLabel="GPX on Mapbox"
 :::
@@ -50,10 +51,8 @@ Strava e Relive são só rotas. Eles não são exatamente ferramentas de arte ca
 | Saída principal | Imagem no feed / heatmap anual | Vídeo de flyover | Arte imprimível (imagem fixa) |
 | Suporte a rota GPS | Nativo (é a fonte) | Nativo | Nativo (upload GPX / FIT) |
 | Só lugar (sem rota) | Não | Não | Sim (fluxo Novo mapa) |
-| Variedade de estilos | Estilo de marca Strava | Estilo de flyover Relive | 22 estilos de arte curados |
+| Variedade de estilos | Estilo de marca Strava | Estilo de flyover Relive | 26 estilos de arte curados |
 | Resolução para impressão | Tamanho de celular | Frames de vídeo | Até 2K |
-| Sobreposição de estatísticas | Nativa no feed | Nativa no vídeo | Cartão de estatísticas embutido na impressão |
-| Uso comercial | Uso pessoal/social | Uso pessoal/social | Incluído em todos os planos pagos |
 
 ## Quando usar qual
 
@@ -63,17 +62,14 @@ O Strava captura a corrida, o Relive faz o flyover, o Cartosketch faz a lembran�
 
 ## Como o Cartosketch trata uma rota
 
-1. Exporte o GPX do Strava (Atividade → ⋯ → Exportar GPX) ou do Garmin Connect, ou use o arquivo oficial do percurso da prova.
-2. Abra o Cartosketch → Nova rota e arraste o arquivo. A polilinha exata é renderizada num canvas do Mapbox com distância e elevação parseadas.
-3. Escolha um estilo — Ghibli, aquarela e nanquim se leem como lembranças; quadrinhos, blueprint e cyberpunk soam ousados e modernos.
-4. Gere. O formato da rota é preservado pela captura do canvas; só o visual muda.
-5. Baixe em até 2K e emoldure ou imprima. O uso comercial está incluído em todos os planos pagos.
+1. Importe um GPX ou FIT de até 25 MB em Route. Salve o projeto e confira o trajeto em Adjust map. A linha segue as coordenadas. Adicione as estatísticas da prova separadamente.
+2. Em Artwork, escolha estilo e resolução. Confira o custo em Generate. Rótulos e edifícios podem diferir do mapa.
 
 ## Perguntas frequentes
 
 :::faq
 ### Posso só exportar a imagem do Strava e imprimir?
-Pode, mas a exportação é tamanho-de-feed — boa no celular, embaçada numa moldura. O Cartosketch gera em resolução de impressão e restiliza a rota em um de 22 estilos de arte.
+Pode, mas a exportação é tamanho-de-feed — boa no celular, embaçada numa moldura. O Cartosketch gera em resolução de impressão e restiliza a rota em um de 26 estilos de arte.
 
 ### O Cartosketch anima a rota como o Relive?
 Não — o Cartosketch é uma ferramenta de imagem fixa. Os dois são complementares: Relive para o highlight reel, Cartosketch para a peça emoldurada.

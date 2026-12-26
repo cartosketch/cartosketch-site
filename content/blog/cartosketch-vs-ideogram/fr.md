@@ -10,6 +10,7 @@ date: '2026-05-21'
 author: Jack Pan
 readingTime: 6 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -60,9 +61,7 @@ Utilisez Ideogram quand la composition dépend de la typographie. Utilisez Carto
 
 ## Comment Cartosketch traite les designs très textuels
 
-1. La carte ou l'itinéraire est rendu d'abord, donc labels et stats reposent sur une vraie géométrie.
-2. Les styles sont réglés pour des posters lisibles, pas pour de l'art expérimental libre.
-3. Le résultat est pensé pour l'impression, donc vous pouvez le finaliser dans une app de design après téléchargement.
-4. L'usage commercial est inclus dans tous les plans payants.
+1. Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.
+2. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
 
 ## Questions fréquentes

@@ -6,6 +6,7 @@ date: '2026-07-03'
 author: Jack Pan
 readingTime: 4 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ L'art populaire mexicain transforme une carte en une explosion de couleur et de 
 
 :::summary title="Ce qu'il vous faut"
 - Un lieu que vous aimez — une ville, une place, un quartier ou un monument.
-- Un compte Cartosketch gratuit — un crédit suffit pour votre premier tirage.
-- Environ trois minutes.
+- Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 :::
 
 ## Une brève histoire de l'art populaire mexicain
@@ -26,18 +26,14 @@ L'art populaire mexicain — *arte popular* — est une tradition vivante d'arti
 
 Un tracé de rues offre à l'art populaire une toile naturelle de formes à remplir et à décorer. Les îlots deviennent des panneaux de couleur saturée, les bords s'épanouissent de fleurs peintes et de bordures festonnées, et les places et parcs se changent en motifs ornementaux. Une palette vive et contrastée et des contours nets, faits main, transforment un plan ordinaire en quelque chose de festif. Cela fonctionne pour presque tout lieu de caractère — centres historiques, places, quartiers colorés et vieilles villes piétonnes se traduisent tous magnifiquement en motif et couleur.
 
-La géographie reste exacte. Le tracé des rues, la forme de la place, les lignes de chaque îlot — tout est préservé des données Mapbox réelles, puis recoloré par l'IA en motif d'art populaire. Vous ne générez pas une illustration générique ; vous stylisez le lieu réel que vous avez cadré.
-
 :::compare before="/examples/map/styles/mexican-folk-paseo-juarez-input.png" after="/examples/map/styles/mexican-folk-paseo-juarez-sketch.jpg" alt="Paseo Juárez El Llano, Oaxaca, en style art populaire mexicain" caption="Paseo Juárez El Llano, Oaxaca — la place et ses rues recolorées en motif festif, tons vifs et bordures florales peintes." beforeLabel="Mapbox"
 :::
 
 ## Comment créer la vôtre
 
-1. Ouvrez Cartosketch → Nouvelle carte, cherchez le lieu ou faites glisser la carte pour la cadrer.
-2. Choisissez Standard ou Satellite ; réglez zoom, orientation et inclinaison jusqu'à ce que la composition vous plaise.
-3. Choisissez le style Art populaire mexicain.
-4. Générez — en quelques secondes, vous obtenez une œuvre finie avec la géographie réelle préservée.
-5. Téléchargez jusqu'en 2K et imprimez ou encadrez. L'usage commercial est inclus dans tous les forfaits.
+1. Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.
+2. Choisissez le style Art populaire mexicain.
+3. Dans Artwork, choisissez le style et la résolution. La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 :::callout title="Choisissez un lieu de caractère"
 L'art populaire mexicain adore la couleur et le motif, alors un centre historique animé, une place centrale ou un quartier coloré lui donne le plus de matière. Cadrez assez serré pour que les îlots deviennent des panneaux décoratifs plutôt qu'un fin maillage, et laissez la palette vive parler.
@@ -45,24 +41,22 @@ L'art populaire mexicain adore la couleur et le motif, alors un centre historiqu
 
 ## Tailles d'impression et résolution
 
-| Forfait | Résolution max. | Format | Idéal pour |
-| --- | --- | --- | --- |
-| Free | 1K | Les dix formats standard | Posts sociaux, un tirage d'essai rapide |
-| Paid | Jusqu'à 2K | Tout (portrait/paysage inclus) | Art mural encadré, tirages grand format |
-Caption: Astuce : le détail floral fin et la couleur nette gagnent à la résolution. Pour un tirage où chaque fleur reste nette, choisissez un forfait payant et générez en 2K.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
+
+Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 ## Foire aux questions
 
 :::faq
 ### Est-ce de l'IA ?
-Oui. Cartosketch restyle une géographie Mapbox réelle avec un modèle d'IA — la disposition est réelle et préservée ; la couleur, le motif et le détail floral sont générés.
+Oui. L’IA interprète la carte selon le style choisi. Comparez les détails à l’original avant impression.
 
 ### Est-ce le lieu réel ou une illustration générique ?
-Le lieu réel. Il est construit à partir de la vue cartographique que vous cadrez, donc rues, places et monuments correspondent à la réalité.
+La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 ### Puis-je l'imprimer et le vendre ?
-Imprimez à n'importe quelle taille jusqu'à la résolution de votre forfait ; l'usage commercial est inclus dans tous les forfaits. Ne réutilisez simplement pas un nom ou un logo officiel comme marque.
+Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.
 
 ### Combien ça coûte ?
-Les nouveaux comptes reçoivent un crédit gratuit. Les forfaits payants ajoutent une résolution plus élevée (jusqu'en 2K), des téléchargements sans filigrane et plus de crédits.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
 :::

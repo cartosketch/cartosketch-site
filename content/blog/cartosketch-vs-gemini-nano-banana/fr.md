@@ -6,7 +6,7 @@ description: Cartosketch réunit recherche de lieu, cadrage cartographique et cr
   maîtriser leurs prompts et concevoir leurs propres outils.
 category: Comparatif
 date: '2026-05-12'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 3 min de lecture
 ctaHref: "/dash/chats"
@@ -24,7 +24,7 @@ Décrivez un lieu ou joignez un fichier GPX/FIT dans la conversation. Vérifiez 
 
 Pour Route, le modèle produit un fond artistique sans tracé. Le logiciel superpose ensuite de manière déterministe la trace projetée, sa direction et ses extrémités. L’IA ne redessine pas le parcours. Cela préserve la géométrie fournie dans la composition, sans transformer le fond en relevé topographique ni corriger les mesures GPS.
 
-Une image Map/Route peut être modifiée dans la même conversation : examinez la proposition, puis confirmez une nouvelle génération. Les retouches Route portent sur le fond propre, avant de réappliquer la trace. Les anciennes versions sans ce fond nécessitent une nouvelle génération préalable.
+Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.
 
 ## Modèles, résolutions et crédits
 

@@ -612,12 +612,12 @@
     "pt": "Abra /dash/chats e anexe seu arquivo GPX ou FIT a uma mensagem descrevendo o pôster desejado."
   },
   "textPickAStyleThatMatches": {
-    "en": "Pick a style that matches the city (e.g. Blueprint for NYC, Ghibli for Jungfrau, Cyberpunk for Shanghai). Review the proposed style, aspect ratio, resolution, and credit cost, then confirm generation. Processing time varies.",
-    "ar": "اختر نمطًا يناسب المدينة (مثلًا مخطط أزرق لنيويورك، جيبلي ليونغفراو، سايبربانك لشنغهاي). راجع النمط ونسبة الأبعاد والدقة وتكلفة الأرصدة المقترحة ثم أكّد التوليد. يختلف وقت المعالجة حسب الظروف.",
-    "de": "Pick a style that matches the city (e.g. Blueprint for NYC, Ghibli for Jungfrau, Cyberpunk for Shanghai). Review the proposed style, aspect ratio, resolution, and credit cost, then confirm generation. Processing time varies.",
-    "es": "Pick a style that matches the city (e.g. Blueprint for NYC, Ghibli for Jungfrau, Cyberpunk for Shanghai). Review the proposed style, aspect ratio, resolution, and credit cost, then confirm generation. Processing time varies.",
-    "it": "Pick a style that matches the city (e.g. Blueprint for NYC, Ghibli for Jungfrau, Cyberpunk for Shanghai). Review the proposed style, aspect ratio, resolution, and credit cost, then confirm generation. Processing time varies.",
-    "pt": "Escolha um estilo que combine com a cidade (ex.: Planta técnica para Nova York, Ghibli para Jungfrau, Cyberpunk para Xangai). Revise o estilo, a proporção, a resolução e o custo em créditos propostos, depois confirme a geração. O tempo de processamento varia."
+    "en": "Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.",
+    "ar": "اختر النمط والدقة في Artwork وراجع التكلفة على Generate. قد تختلف الأسماء والمباني عن الخريطة.",
+    "de": "Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.",
+    "es": "En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.",
+    "it": "In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.",
+    "pt": "Em Artwork, escolha estilo e resolução. Confira o custo em Generate. Rótulos e edifícios podem diferir do mapa."
   },
   "textOpenTheLinkedRouteEditor": {
     "en": "Open the linked Route editor for fine adjustments to framing and route presentation; regenerate after changes when needed.",
@@ -724,12 +724,12 @@
     "pt": "Posso vender impressões de rotas de prova?"
   },
   "textYesAnyPaidPlanCredit": {
-    "en": "Yes. Any paid plan (Credit Pack, Plus, Pro) includes full commercial rights for finisher prints, run-club merch, and print-on-demand products. Note that race names and logos are trademarks of their organizers — sell the route art, not the branding.",
-    "ar": "نعم. أي خطة مدفوعة (حزمة الأرصدة، Plus، Pro) تشمل حقوقًا تجارية كاملة لمطبوعات المنهين وبضائع أندية الجري ومنتجات الطباعة عند الطلب. لاحظ أن أسماء السباقات وشعاراتها علامات تجارية لمنظميها — بِع فن المسار، لا العلامة.",
-    "de": "Yes. Any paid plan (Credit Pack, Plus, Pro) includes full commercial rights for finisher prints, run-club merch, and print-on-demand products. Note that race names and logos are trademarks of their organizers — sell the route art, not the branding.",
-    "es": "Yes. Any paid plan (Credit Pack, Plus, Pro) includes full commercial rights for finisher prints, run-club merch, and print-on-demand products. Note that race names and logos are trademarks of their organizers — sell the route art, not the branding.",
-    "it": "Yes. Any paid plan (Credit Pack, Plus, Pro) includes full commercial rights for finisher prints, run-club merch, and print-on-demand products. Note that race names and logos are trademarks of their organizers — sell the route art, not the branding.",
-    "pt": "Sim. Qualquer plano pago (Credit Pack, Plus, Pro) inclui direitos comerciais completos para impressões de finisher, merch de clube de corrida e produtos sob demanda. Observe que nomes e logotipos de provas são marcas registradas de seus organizadores — venda a arte da rota, não a marca."
+    "en": "See the terms and any applicable third-party rights before publishing or selling your work.",
+    "ar": "تحقق من الشروط وحقوق الأطراف الأخرى قبل النشر أو البيع.",
+    "de": "Prüfe vor Veröffentlichung oder Verkauf die Nutzungsbedingungen und Rechte Dritter.",
+    "es": "Revisa las condiciones y los derechos de terceros antes de publicar o vender la obra.",
+    "it": "Verifica condizioni e diritti di terzi prima di pubblicare o vendere il lavoro.",
+    "pt": "Confira os termos e direitos de terceiros antes de publicar ou vender sua obra."
   },
   "textTryCartosketchFree": {
     "en": "Try Cartosketch free",

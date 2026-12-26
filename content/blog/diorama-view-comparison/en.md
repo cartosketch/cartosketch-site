@@ -8,11 +8,14 @@ readingTime: "3 min read"
 ctaHref: "/dash/dioramas/new"
 coverImage: "/content-examples/2026-12/diorama/budapest-side.webp"
 aiDisclosure: "These are early Cartosketch experiments. AI helped illustrate the roofs, boats and flower carpet. Each pair shows two views of the same 3D model."
+updated: '2026-12-26'
 ---
 
 :::lead
 You have room for one picture on a postcard. Would you show the shape of a square or the skyline above it? Drag each divider all the way across before you decide.
 :::
+
+These earlier renders illustrate how to read the model. New builds use a fixed 256 × 256 m view.
 
 ## Budapest · Follow the roof to its centre
 

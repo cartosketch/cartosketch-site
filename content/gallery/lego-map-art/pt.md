@@ -6,6 +6,7 @@ date: '2026-06-29'
 author: Jack Pan
 readingTime: 4 min de leitura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ O estilo LEGO transforma um mapa numa cidade de mesa que quase se poderia levant
 
 :::summary title="O que vai precisar"
 - Um lugar que ame — uma cidade, um bairro de canais, uma vizinhança ou um marco.
-- Uma conta Cartosketch gratuita — um crédito faz a sua primeira impressão.
-- Cerca de três minutos.
+- Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 :::
 
 ## Uma breve história da LEGO
@@ -26,18 +26,14 @@ A peça LEGO tal como a conhecemos foi patenteada em 1958 pela empresa dinamarqu
 
 Uma cidade já é modular — quarteirões, lotes e grelhas — que é exatamente como a LEGO pensa. Os edifícios viram pequenas torres de peças, as ruas correm como juntas entre placas, e os parques, praças e água viram azulejos lisos de verde e azul. Uma paleta viva de cores primárias, com um sombreado suave e mate de peça de brinquedo, mantém-na alegre e não brilhante. Funciona melhor em lugares de estrutura clara e regular — bairros de canais, vizinhanças em grelha, portos e qualquer sítio com blocos de edifícios definidos e pontes para construir.
 
-A geografia permanece exata. O traçado dos canais, a linha das ruas, a forma de cada quarteirão — tudo preservado de dados reais do Mapbox e depois reconstruído pela IA em peças. Não está a gerar um set imaginário; está a estilizar o lugar real que enquadrou.
-
 :::compare before="/examples/map/styles/lego-amsterdam-jordaan-input.png" after="/examples/map/styles/lego-amsterdam-jordaan-sketch.jpg" alt="O bairro de canais Jordaan, Amesterdão, em estilo LEGO" caption="O Jordaan de Amesterdão — os anéis de canais e as casas de empena reconstruídos em fileiras arrumadas de peças coloridas e azulejos de água azul." beforeLabel="Mapbox"
 :::
 
 ## Como criar o seu
 
-1. Abra o Cartosketch → Novo mapa, procure o lugar ou arraste o mapa para enquadrá-lo.
-2. Escolha Padrão ou Satélite; ajuste zoom, orientação e inclinação até a composição agradar.
-3. Escolha o estilo LEGO.
-4. Gere — em segundos obtém uma peça finalizada com a geografia real preservada.
-5. Baixe até 2K e imprima ou emoldure. O uso comercial está incluído em todos os planos.
+1. Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada.
+2. Escolha o estilo LEGO.
+3. Em Artwork, escolha estilo e resolução. A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 :::callout title="Escolha um lugar de quarteirões nítidos"
 O estilo LEGO lê-se melhor onde a cidade se decompõe em peças limpas e modulares — bairros de canais, vizinhanças em grelha, portos e pontes. Acrescentar um pouco de inclinação dá altura às peças e faz os edifícios brotarem da placa base. Quanto mais regular o traçado, mais satisfatória a construção.
@@ -45,24 +41,22 @@ O estilo LEGO lê-se melhor onde a cidade se decompõe em peças limpas e modula
 
 ## Tamanhos de impressão e resolução
 
-| Plano | Resolução máx. | Proporção | Bom para |
-| --- | --- | --- | --- |
-| Free | 1K | As dez proporções padrão | Publicações sociais, uma impressão de teste rápida |
-| Paid | Até 2K | Qualquer (incl. retrato/paisagem) | Arte de parede emoldurada, impressões de grande formato |
-Caption: Dica: pinos e juntas entre peças beneficiam da resolução. Para uma impressão que mantenha cada peça nítida, escolha um plano pago e gere em 2K.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
+
+Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 
 ## Perguntas frequentes
 
 :::faq
 ### Isto é IA?
-Sim. O Cartosketch reestiliza geografia real do Mapbox com um modelo de IA — o traçado é real e preservado; as peças, os pinos e o visual de bloco de brinquedo são gerados.
+Sim. A IA interpreta o mapa no estilo escolhido. Compare os detalhes com o original antes de imprimir.
 
 ### É o lugar real ou uma ilustração genérica?
-O lugar real. É construído a partir da vista de mapa que enquadra, por isso ruas, canais e marcos correspondem à realidade.
+A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 ### Posso imprimir e vender?
-Imprima em qualquer tamanho até à resolução do seu plano; o uso comercial está incluído em todos os planos. Apenas não reutilize um nome ou logótipo oficial como marca.
+Confira os termos e direitos de terceiros antes de publicar ou vender sua obra.
 
 ### Quanto custa?
-Contas novas recebem um crédito grátis. Os planos pagos acrescentam maior resolução (até 2K), downloads sem marca d'água e mais créditos.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
 :::

@@ -5,11 +5,8 @@ category: Guía de estilos
 date: '2026-06-25'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
-:::lead
-El estilo blueprint convierte un mapa en un plano de arquitecto. Líneas blancas nítidas sobre un azul de Prusia profundo, finas retículas y la fría precisión de una mesa de dibujo hacen que cualquier lugar parezca trazado en un estudio de ingeniería. Es limpio, técnico y serenamente seguro — una opción impactante para diseñadores, arquitectos, ingenieros y cualquiera que ame un diagrama bien ordenado en la pared. Esta guía muestra cómo convertir cualquier lugar real en un mapa blueprint.
-:::
 
 El blueprint debe su aspecto al cianotipo, un proceso de impresión fotográfica inventado por el astrónomo Sir John Herschel en 1842. Por ser barato y fiable, durante más de un siglo fue la forma estándar de copiar dibujos de arquitectura e ingeniería: el trazado original reproducido como líneas blancas nítidas sobre un fondo azul de Prusia profundo. El proceso estaba tan ligado al diseño y la construcción que la palabra "blueprint" acabó significando el plano mismo — un esquema detallado de cómo se construirá algo. Esa asociación con la precisión, la planificación y el hacer es justo lo que da a un mapa blueprint su autoridad serena.
 
@@ -35,9 +32,9 @@ Consulta la [guía del maratón](/guides/turn-your-marathon-gpx-into-wall-art), 
 
 Blueprint es un estilo ilustrativo, no un plano topográfico o técnico. Sube GPX/FIT para arte de rutas: la línea basada en coordenadas se superpone después de estilizar el fondo. Tras editar el fondo limpio se vuelve a dibujar; comprueba la alineación con las calles, que pueden cambiar.
 
-Cartosketch parte de una vista de mapa o un GPX/FIT. Elige el lugar y revisa estilo, proporción, resolución y precio en el chat. Usa el editor para encuadre y capas. Las coordenadas definen una ruta dibujada por separado después del estilo IA; el fondo artístico puede variar.
+Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista. En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.
 
-Para un Map o Route existente, pide un cambio visual y confirma la tarjeta de edición. Cambiar lugar, encuadre o proporción requiere el editor y otra generación. Se conservan versiones. La edición de imágenes no se aplica a Worlds jugables.
+Elige una versión, describe un cambio en Edit selected version y revisa el precio en Edit. Make current recupera una versión anterior.
 
 ## Descargar e imprimir
 

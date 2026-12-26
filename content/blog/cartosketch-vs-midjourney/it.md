@@ -8,6 +8,7 @@ date: '2026-05-05'
 author: Jack Pan
 readingTime: 7 min di lettura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -50,7 +51,6 @@ I due strumenti vincono su assi diversi — Cartosketch sulla geografia reale e 
 ## Geografia reale
 - Layout reale di strade e coste preservato | yes | no
 - Importazione percorso GPS (GPX / FIT) | yes | no
-- Statistiche percorso in overlay (distanza, dislivello, tempo) | yes | no
 ## Qualità d'immagine e creatività
 - Ampiezza creativa aperta | limited | yes
 - Fotorealismo e texture pittorica | limited | yes
@@ -70,11 +70,7 @@ Se l'immagine deve essere di un luogo reale — la tua città, il tuo percorso, 
 
 ## Come lo risolve Cartosketch
 
-1. Per un luogo: apri Nuova mappa, cerca il luogo, inquadralo in Standard o Satellite.
-2. Per un percorso: apri Nuovo percorso e trascina dentro un file GPX o FIT (Strava, Garmin o file ufficiale del percorso).
-3. Scegli uno degli stili curati — acquerello, comic, pittura a inchiostro, Ligne Claire, blueprint e altri.
-4. Genera. La geografia reale è fissata dalla cattura della tela; l'IA ristilizza ciò che è già lì.
-5. Scarica fino a 2K e stampa. L'uso commerciale è incluso in ogni piano a pagamento.
+Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista. In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa. I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 
 ## Domande frequenti
 
@@ -89,5 +85,5 @@ No. Midjourney accetta prompt testuali e riferimenti di immagine; non conosce GP
 Dipende da cosa va alla parete. Un luogo reale — il tuo quartiere, la tua gara, una costa di nozze — è il dominio di Cartosketch. Una scena puramente immaginaria è il dominio di Midjourney.
 
 ### Cartosketch usa davvero un modello proprietario?
-Cartosketch gira dietro le quinte su Gemini, ma il valore sta nella pipeline che lo circonda: cattura Mapbox, rendering GPX, libreria di stili curata, filigrana e output 2K pronto per la stampa. Il solo accesso al modello non ti dà nulla di tutto questo.
+Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista. In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.
 :::

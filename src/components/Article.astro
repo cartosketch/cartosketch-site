@@ -25,7 +25,8 @@ const { t:world, cases }=worldContent(lang)
 const worldGuidesWithInstall=["/guides/minecraft-world-java-vs-bedrock","/guides/turn-any-location-into-a-minecraft-world"]
 const preview=target===createWorld && cases.find(c=>data.coverImage==='/content-examples/2026-12/world/'+c.image+'.webp')
 const city=target.startsWith('/dash/dioramas')
-const detail=target===createWorld?worldGuide:city||target.startsWith('/dash/photos')?'':target.startsWith('/dash/routes')?'/gpx-route-art-generator':'/ai-map-art-generator'
+const photo=target.startsWith('/dash/photos')
+const detail=target===createWorld?worldGuide:city||photo?'':target.startsWith('/dash/routes')?'/gpx-route-art-generator':'/ai-map-art-generator'
 const description=data.description
 const schemas:unknown[]=[
  {'@context':'https://schema.org','@type':'BlogPosting',headline:data.title,description,image:image?absolute(image):undefined,datePublished:data.date,dateModified:data.updated||data.date,inLanguage:language,author:{'@type':'Person',name:data.author||'Jack Pan'},publisher:{'@type':'Organization',name:'Cartosketch',logo:{'@type':'ImageObject',url:origin+'/logo.png'}},mainEntityOfPage:url,url},
@@ -43,13 +44,13 @@ const meta={title:data.title, description,canonical:url,image:absolute(image||'/
     </a>
   </div>
   <article lang={language} class="max-w-3xl mx-auto space-y-8 selection:bg-primary/30">
-    {/4K|Codex|Nano Banana|Gemini/i.test(JSON.stringify(data)+post.body)&&
+    {/Codex|Nano Banana|Gemini/i.test(JSON.stringify(data)+post.body)&&
       <aside lang={lang} class="rounded-xl border border-primary/20 bg-primary/5 p-4 text-sm leading-relaxed" data-resolution-retirement>{t['resolution_retirement.article_notice']}</aside>}
     <header class="space-y-4">
       <div class="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
         {data.category&&<span class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold border-border/40 bg-muted text-foreground">{data.category}</span>}
         {data.date&&<time datetime={data.date}>{data.date}</time>}
-        {showWorldGuide && data.updated && data.date!==data.updated && <><span aria-hidden="true">→</span><time datetime={data.updated}>{data.updated}</time></>}
+        {data.updated && data.date!==data.updated && <><span aria-hidden="true">→</span><time datetime={data.updated}>{data.updated}</time></>}
         {data.readingTime&&<><span aria-hidden="true">·</span><span>{data.readingTime}</span></>}
       </div>
       <h1 class="text-3xl md:text-4xl font-bold font-heading tracking-tight leading-tight text-foreground">{data.title}</h1>
@@ -68,7 +69,7 @@ const meta={title:data.title, description,canonical:url,image:absolute(image||'/
     <div class="space-y-6 break-words" set:html={result.html}/>
     {preview && <WorldPreview city={preview.city} image={preview.image}/>}
     <div class="pt-6 flex flex-col sm:flex-row gap-3 items-start sm:items-center border-t border-border">
-      <a href={target} class="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-8 h-12 text-sm font-semibold font-heading hover:bg-primary/90 transition-colors">{target===createWorld?world.create:city?t['photo.diorama']:t['blog_page.tryFree']}</a>
+      <a href={target} class="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-8 h-12 text-sm font-semibold font-heading hover:bg-primary/90 transition-colors">{target===createWorld?world.create:city?t['photo.diorama']:photo?'Photo':t['blog_page.tryFree']}</a>
       <p class="text-sm text-muted-foreground">{target===createWorld?world.billing:city?t['diorama_pricing.details']:t['blog_page.noCardRequired']}
         {detail&&<a href={localize(lang,detail)} class="ms-1 font-medium text-primary hover:underline">{target===createWorld?world.guide:'Product details'}</a>}
       </p>

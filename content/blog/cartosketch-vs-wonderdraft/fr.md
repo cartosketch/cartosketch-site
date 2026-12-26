@@ -9,6 +9,7 @@ date: '2026-04-16'
 author: Jack Pan
 readingTime: 9 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -17,7 +18,7 @@ Cartosketch est un outil web propulsé par l'IA qui donne un style visuel artist
 
 :::summary title="En résumé"
 - Wonderdraft excelle pour l'immersion créative fantasy : vous sculptez chaque côte, placez chaque montagne et possédez le résultat définitivement pour un prix unique de 29,99 $.
-- Cartosketch excelle à transformer n'importe quel endroit de la Terre en œuvre cartographique soignée en moins de deux minutes, sans aucun don d'illustration requis.
+- Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.
 - Ces deux outils sont complémentaires : utilisez Wonderdraft pour les continents inventés, et Cartosketch pour des environnements inspirés de lieux réels ou des supports de présentation.
 - Si votre carte doit représenter de façon reconnaissable un lieu réel, Cartosketch est la seule solution. Si vous avez besoin d'un monde imaginaire sans aucune contrainte géographique, Wonderdraft l'emporte.
 :::
@@ -30,7 +31,7 @@ Il coûte 29,99 $ en achat unique sans abonnement. Le logiciel fonctionne sur Wi
 
 ## Qu'est-ce que Cartosketch ?
 
-Cartosketch est une application web qui récupère une tuile satellite ou plan de rues Mapbox de n'importe quel lieu réel et la soumet à un modèle d'image Google Gemini pour générer un rendu artistique. Vous choisissez un lieu, optez pour un style (croquis, aquarelle, cyberpunk, vintage, etc.), pouvez ajouter un prompt personnalisé et téléchargez le PNG en moins de deux minutes. La modification itérative via Modify et Inpainting vous permet de retoucher des parties de l'image sans devoir tout recommencer.
+Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
 
 Puisque la base est toujours une tuile réelle de Mapbox, la fidélité géographique est préservée automatiquement. Les rues de Tokyo restent au bon endroit, même sous forme de lavis à l'encre.
 
@@ -67,7 +68,7 @@ Cartosketch l'emporte dès qu'il s'agit de cartographier un lieu réel ou lorsqu
 - Il vous faut le résultat en quelques minutes, pas en heures.
 - Vous voulez comparer plusieurs variantes graphiques d'un même lieu (aquarelle, vintage, cyberpunk) sans avoir à tout redessiner.
 - Vous comptez utiliser la carte dans des présentations, des publications en ligne ou un tirage papier repérable par les personnes connaissant le lieu.
-- Vous voulez modifier une zone précise avec Inpainting sans affecter le reste du visuel.
+- Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.
 
 ## Associer les deux outils
 
@@ -105,7 +106,7 @@ Pas de toutes pièces. Cartosketch part toujours d'une tuile réelle Mapbox. Il 
 Pour les passionnés de worldbuilding et les maîtres de jeu de TTRPG qui dessinent régulièrement des mondes originaux, oui — le paiement unique et l'usage illimité offrent une excellente valeur. Pour quelqu'un ayant besoin d'une carte de lieu rapide pour un exposé ou une partie ponctuelle, le Pack de crédits de Cartosketch est plus abordable et rapide.
 
 ### Quel outil offre le format de sortie de plus haute résolution ?
-Wonderdraft peut exporter des images allant jusqu'à 8192×8192 pixels, ce qui est supérieur au maximum 2K (2048×2048) de Cartosketch. Cependant, la sortie 2K de Cartosketch est amplement suffisante pour la plupart des impressions jusqu'au format A3, et le niveau de détail de l'IA fait que l'image ne paraît pas pixellisée dans des conditions normales de lecture.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison. Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 ### Puis-je associer les deux outils pour une campagne TTRPG ?
 Absolument — c'est l'une des méthodes hybrides les plus courantes. Utilisez Wonderdraft pour tracer le continent général et les cartes des grandes contrées, puis servez-vous de Cartosketch pour créer des plans graphiques des villes réelles dans lesquelles se déroulent vos sessions. Les deux rendus se complètent très bien.

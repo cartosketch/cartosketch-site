@@ -10,6 +10,7 @@ date: '2026-04-16'
 author: Jack Pan
 readingTime: 9 min de lectura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -18,7 +19,7 @@ Cartosketch es una herramienta web impulsada por IA que da estilo a la geografí
 
 :::summary title="En resumen"
 - Wonderdraft destaca en la creación profunda de mundos de fantasía: esculpes cada costa, colocas cada montaña y eres dueño del resultado para siempre por un pago único de $29.99.
-- Cartosketch destaca al convertir cualquier lugar real de la Tierra en un arte de mapa pulido en menos de dos minutos, sin necesidad de habilidades de ilustración.
+- Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista.
 - Ambas herramientas son complementarias: usa Wonderdraft para continentes inventados, Cartosketch para entornos inspirados en el mundo real o recursos de presentación.
 - Si tu mapa debe ser reconocible como una ubicación real, Cartosketch es la única opción. Si necesitas un mundo completamente inventado con cero restricciones geográficas, Wonderdraft gana.
 :::
@@ -31,7 +32,7 @@ Cuesta $29.99 en un pago único sin suscripción. El software funciona en Window
 
 ## ¿Qué es Cartosketch?
 
-Cartosketch es una herramienta basada en navegador que obtiene un mosaico de satélite o mapa de calles de Mapbox de cualquier ubicación real y lo pasa a través de un modelo de imagen de Google Gemini para producir una representación artística con estilo. Eliges un estilo (boceto, acuarela, cyberpunk, vintage y más), opcionalmente escribes un prompt personalizado y descargas un PNG en menos de dos minutos. La edición iterativa mediante Modify e Inpainting te permite perfeccionar áreas específicas sin regenerar toda la imagen.
+Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista. En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.
 
 Debido a que la fuente es siempre un mosaico real de Mapbox, la precisión geográfica se conserva automáticamente. Las calles de Tokio se mantienen en el lugar correcto incluso cuando se representan con estilo de tinta china.
 
@@ -68,7 +69,7 @@ Cartosketch gana cuando el mapa debe representar un lugar real, o cuando la velo
 - Necesitas el resultado en minutos, no en horas.
 - Deseas comparar múltiples variantes de estilo del mismo lugar (acuarela vs. vintage vs. cyberpunk) sin tener que redibujar.
 - Planeas usar el mapa en diapositivas, redes sociales o una impresión que una audiencia del mundo real reconocerá.
-- Deseas iterar en un área específica de la imagen usando Inpainting sin tocar el resto.
+- Elige una versión, describe un cambio en Edit selected version y revisa el precio en Edit. Make current recupera una versión anterior.
 
 ## Uso de ambos juntos
 
@@ -106,7 +107,7 @@ No desde cero. Cartosketch siempre comienza desde un mosaico real de Mapbox. Pue
 Para creadores de mundos dedicados y directores de juego de TTRPG que planean crear múltiples mapas ficticios detallados, sí: el costo de pago único y el uso ilimitado hacen que tenga un valor excelente. Para alguien que necesita uno o dos mapas rápidos de ubicación para una presentación o campaña, el paquete de créditos de Cartosketch es más barato y rápido.
 
 ### ¿Qué herramienta produce un resultado de mayor resolución?
-Wonderdraft puede exportar hasta 8192×8192 píxeles, que es más grande que el máximo de 2K (2048×2048) de Cartosketch. Sin embargo, el resultado de 2K de Cartosketch es suficiente para la mayoría de los usos de impresión hasta el tamaño A3, y el detalle generado por IA es lo suficientemente denso como para que rara vez se vea pixelado a distancias de visualización normales.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar. Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 
 ### ¿Puedo usar ambas herramientas para una campaña de TTRPG?
 Absolutamente, este es uno de los flujos de trabajo híbridos más comunes. Usa Wonderdraft para crear el continente del supramundo y los mapas de las regiones principales, luego usa Cartosketch para producir mapas estilizados de ciudades específicas del mundo real donde se desarrollan las sesiones. Ambos resultados se complementan entre sí visual y logísticamente.

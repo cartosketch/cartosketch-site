@@ -1,13 +1,13 @@
 ---
 title: Transformez le GPX de votre marathon en œuvre murale — Guide pas à pas
-description: "Transformez le GPX de votre marathon en œuvre personnelle avec Cartosketch. Importez le tracé, vérifiez la proposition, générez l’image et choisissez le format d’impression selon les pixels du fichier téléchargé."
+description: "Importez un GPX ou FIT de 25 Mo maximum dans Route. Enregistrez et vérifiez le tracé dans Adjust map. La ligne suit les coordonnées. Ajoutez les statistiques de course séparément."
 category: Guide itinéraire
 date: '2026-06-05'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 6 min de lecture
 useCaseSlug: marathon-posters
-ctaHref: "/dash/chats"
+ctaHref: "/dash/routes/new"
 ---
 
 :::lead
@@ -34,11 +34,12 @@ Cartosketch dessine le tracé à partir des coordonnées GPX ou FIT sous forme d
 
 ## Comment le faire vous-même
 
-1. Exportez le GPX de votre course depuis Strava, Garmin Connect ou le site de l'événement (tout .gpx standard fonctionne).
-2. Ouvrez le [chat Cartosketch](/dash/chats), décrivez votre affiche et joignez le fichier GPX ou FIT. Le tracé vient de ce fichier ; un nom de lieu ou une description ne suffit pas à fournir un itinéraire.
-3. Vérifiez l’aperçu, le style, le format, la résolution et le coût en crédits. Utilisez « Edit all settings » pour ajuster la proposition. Watercolor et Vintage Map conviennent aux souvenirs ; Comic et Blueprint donnent un rendu plus marqué.
-4. Ouvrez l’éditeur d’itinéraire lié pour affiner cadrage, style de carte, éclairage et libellés, et vérifier les statistiques importées. Durée et dénivelé dépendent des données du fichier source. Confirmez ensuite la génération dans le chat ou lancez-la depuis l’éditeur.
-5. Vérifiez l’image terminée et téléchargez-la depuis l’éditeur. Vous pouvez aussi demander une retouche visuelle dans le chat et confirmer sa carte de modification avant de créer une nouvelle version.
+1. Importez un GPX ou FIT de 25 Mo maximum dans Route. Enregistrez et vérifiez le tracé dans Adjust map. La ligne suit les coordonnées. Ajoutez les statistiques de course séparément.
+2. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
+3. Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.
+
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::
 
 :::callout title="Idée cadeau pour finisher"
 Vous en faites une pour la course de quelqu'un d'autre ? Choisissez un style assorti à son intérieur, ajoutez le nom de l'événement en légende et encadrez-la à côté d'un emplacement pour sa médaille. Mieux qu'un énième porte-médailles.
@@ -65,5 +66,5 @@ La ligne suit les coordonnées du fichier, y compris les éventuelles erreurs GP
 Choisissez le format d’impression selon les pixels réels et les PPI visés. L’usage commercial est inclus dans toutes les formules ; n’utilisez pas de nom ou logo officiel comme votre propre marque.
 
 ### Combien ça coûte ?
-La génération 1K coûte 1 crédit et est accessible aux comptes gratuits. Un abonnement Plus/Pro actif ou un solde positif de crédits pack permet aussi de choisir 2K pour 2 crédits. Les formats courants sont accessibles à tous.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
 :::

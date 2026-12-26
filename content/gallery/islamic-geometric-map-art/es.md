@@ -6,6 +6,7 @@ date: '2026-07-02'
 author: Jack Pan
 readingTime: 4 min de lectura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ El estilo geométrico islámico convierte un mapa en un patrón minucioso y entr
 
 :::summary title="Lo que necesitas"
 - Un lugar que ames — una ciudad, un barrio antiguo, una plaza o un vecindario.
-- Una cuenta gratuita de Cartosketch — un crédito hace tu primera lámina.
-- Unos tres minutos.
+- Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 :::
 
 ## Breve historia del diseño geométrico islámico
@@ -26,18 +26,14 @@ A lo largo del mundo islámico, el arte decorativo desarrolló un dominio extrao
 
 Un plano de calles ya es un teselado — una superficie dividida en formas entrelazadas —, que es el corazón del ornamento geométrico. Las manzanas se vuelven polígonos de azulejo, los cruces florecen en estrellas, y todo el trazado se teje en un único patrón continuo de color brillante como una joya y contorno fino. Es un tratamiento abstracto y decorativo, no literal, así que funciona para casi cualquier lugar con un tejido de calles rico e irregular — barrios antiguos, centros históricos, vecindarios densos y grandes plazas se traducen todos bellamente en azulejería.
 
-La geografía se mantiene exacta. La trama de las calles, la forma de cada manzana, las líneas de las plazas — todo preservado de datos reales de Mapbox, y luego redibujado por la IA como geometría entrelazada. No generas un patrón genérico; estilizas el lugar real que encuadraste.
-
 :::compare before="/examples/map/styles/islamic-geometric-isfahan-input.png" after="/examples/map/styles/islamic-geometric-isfahan-sketch.jpg" alt="El centro histórico de Isfahán en estilo geométrico islámico" caption="El centro histórico de Isfahán — sus plazas y calles redibujadas como estrellas entrelazadas y azulejería que tesela el espacio." beforeLabel="Mapbox"
 :::
 
 ## Cómo crear el tuyo
 
-1. Abre Cartosketch → Nuevo mapa, busca el lugar o arrastra el mapa para encuadrarlo.
-2. Elige Estándar o Satélite; ajusta zoom, orientación e inclinación hasta que la composición te convenza.
-3. Elige el estilo Geométrico islámico.
-4. Genera — en segundos obtienes una pieza terminada con la geografía real preservada.
-5. Descarga hasta 2K e imprime o enmarca. El uso comercial está incluido en todos los planes.
+1. Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista.
+2. Elige el estilo Geométrico islámico.
+3. En Artwork elige el estilo y la resolución. Se parte de tu vista real del mapa. Las calles, los edificios y los rótulos pueden cambiar.
 
 :::callout title="Elige un tejido de calles rico"
 El estilo geométrico islámico prospera en la complejidad. Un barrio antiguo de callejas sinuosas, un centro histórico o una retícula densa da al patrón más formas que entrelazar. Encuadra bastante ajustado para que las manzanas se vuelvan azulejos legibles, y deja que la trama irregular de las calles guíe el diseño.
@@ -45,24 +41,22 @@ El estilo geométrico islámico prospera en la complejidad. Un barrio antiguo de
 
 ## Tamaños de impresión y resolución
 
-| Plan | Resolución máx. | Relación de aspecto | Ideal para |
-| --- | --- | --- | --- |
-| Free | 1K | Las diez proporciones estándar | Publicaciones sociales, una prueba rápida |
-| Paid | Hasta 2K | Cualquiera (incl. vertical/horizontal) | Arte mural enmarcado, impresiones de gran formato |
-Caption: Consejo: el entrelazado fino y la azulejería se benefician de la resolución. Para una impresión donde cada estrella se mantenga nítida, elige un plan de pago y genera en 2K.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar.
+
+Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 
 ## Preguntas frecuentes
 
 :::faq
 ### ¿Esto es IA?
-Sí. Cartosketch reestiliza geografía real de Mapbox con un modelo de IA — el trazado es real y se conserva; el patrón geométrico, las estrellas y la azulejería se generan.
+Sí. La IA interpreta el mapa con el estilo elegido. Compara los detalles con el original antes de imprimir.
 
 ### ¿Es el lugar real o una ilustración genérica?
-El lugar real. Se construye a partir de la vista de mapa que encuadras, así que calles, plazas y monumentos coinciden con la realidad.
+Se parte de tu vista real del mapa. Las calles, los edificios y los rótulos pueden cambiar.
 
 ### ¿Puedo imprimirlo y venderlo?
-Imprime a cualquier tamaño hasta la resolución de tu plan; el uso comercial está incluido en todos los planes. Solo no reutilices un nombre o logo oficial como marca.
+Revisa las condiciones y los derechos de terceros antes de publicar o vender la obra.
 
 ### ¿Cuánto cuesta?
-Las cuentas nuevas reciben un crédito gratis. Los planes de pago añaden mayor resolución (hasta 2K), descargas sin marca de agua y más créditos.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar.
 :::

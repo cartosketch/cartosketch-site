@@ -6,6 +6,7 @@ date: '2026-07-01'
 author: Jack Pan
 readingTime: 4 min read
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Topographic style turns a landscape into the quiet language of contour lines. St
 
 :::summary title="What you'll need"
 - A place with real relief — a mountain, a canyon, a volcano, or a rugged coast.
-- A free Cartosketch account — one credit makes your first print.
-- About three minutes.
+- Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 :::
 
 ## A short history of topographic mapping
@@ -26,18 +26,14 @@ Topographic mapping grew out of the practical need to put the third dimension �
 
 This is the one style that is *about* elevation, so it rewards places with real relief rather than flat city grids. Ridges and valleys resolve into nested contour rings; peaks become tight bullseyes of stacked lines; soft hillshade and layered tints give the whole scene depth and a sense of height. It is made for mountains, canyons, volcanoes, alpine valleys, and rugged coastlines — anywhere the land rises and falls dramatically. On flat terrain there is little for the contours to describe, so choose a subject with shape.
 
-The geography stays exact. The form of the ridge, the depth of the valley, the line of the coast — all preserved from real Mapbox elevation, then drawn by AI as contour and relief. You're not generating an invented landscape; you're stylizing the real terrain you framed.
-
 :::compare before="/examples/map/styles/topographic-matterhorn-input.png" after="/examples/map/styles/topographic-matterhorn-sketch.jpg" alt="The Matterhorn near Zermatt in topographic style" caption="The Matterhorn — the pyramid peak and its valleys resolved into tight contour rings and soft shaded relief." beforeLabel="Mapbox"
 :::
 
 ## How to make your own
 
-1. Open Cartosketch → New Map, search the place or drag the map to frame it.
-2. Pick Standard or Satellite; set zoom, bearing, and pitch until the composition feels right.
-3. Choose the Topographic style.
-4. Generate — in seconds you get a finished piece with the real geography preserved.
-5. Download up to 2K and print or frame it. Commercial use is included on every plan.
+1. In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.
+2. Choose the Topographic style.
+3. Choose a style and resolution in Artwork. The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 :::callout title="Choose terrain with real height"
 Topographic style needs something to measure. A mountain, a canyon rim, a volcano, or a steep coastline gives the contours their drama — the more elevation change, the more striking the rings. For flat cities, almost any other style will serve you better; save this one for the landscapes that rise and fall.
@@ -45,24 +41,22 @@ Topographic style needs something to measure. A mountain, a canyon rim, a volcan
 
 ## Print sizes & resolution
 
-| Plan | Max resolution | Aspect ratio | Good for |
-| --- | --- | --- | --- |
-| Free | 1K | All ten standard ratios | Social posts, a quick test print |
-| Paid | Up to 2K | Any (incl. portrait/landscape) | Framed wall art, large-format prints |
-Caption: Tip: fine contour lines reward resolution. For a print where every ring stays crisp, choose a paid plan and generate at 2K.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
+
+Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 
 ## Frequently asked questions
 
 :::faq
 ### Is this AI?
-Yes. Cartosketch re-styles real Mapbox geography with an AI model — the layout and terrain are real and preserved; the contour lines, shading, and tints are generated.
+Yes. AI interprets your map using the style you choose. Compare small details with the original before printing.
 
 ### Is it the real place, or a generic illustration?
-The real place. It is built from the actual map view you frame, so ridges, valleys, and coastlines match reality.
+The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 ### Can I print and sell it?
-Print at any size up to your plan's resolution; commercial use is included on every plan. Just don't reuse an official name or logo as branding.
+See the terms and any applicable third-party rights before publishing or selling your work.
 
 ### How much does it cost?
-New accounts get one free credit. Paid plans add higher resolution (up to 2K), watermark-free downloads, and more credits.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
 :::

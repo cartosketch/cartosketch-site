@@ -6,6 +6,7 @@ date: '2026-06-30'
 author: Jack Pan
 readingTime: 4 min di lettura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Il synthwave trasforma una mappa in un sogno a occhi aperti anni 80. Magenta acc
 
 :::summary title="Cosa ti serve"
 - Un luogo che ami — un lungomare, una costa, una città o un viale che ricordi.
-- Un account Cartosketch gratuito — un credito basta per la tua prima stampa.
-- Circa tre minuti.
+- I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 :::
 
 ## Breve storia del synthwave
@@ -26,18 +26,14 @@ Il synthwave è una rinascita, negli anni 2010, del retrofuturismo degli anni 80
 
 Il synthwave ama un orizzonte, e una mappa costiera gliene regala uno. La griglia delle strade diventa la griglia al neon luminosa; la linea dove la terra incontra il mare diventa l'orizzonte di quel tramonto a bande; e una palette satura di viola e magenta, ravvivata di ciano, intride l'intero luogo di un bagliore retrò. Funziona al meglio con lungomari, coste, fasce sull'acqua e città piatte a griglia — ovunque ci sia un lungo bordo e una vista aperta dove mettere un sole dietro.
 
-La geografia resta esatta. La linea della riva, il percorso delle strade, la forma della costa — tutto conservato da dati reali di Mapbox, poi illuminato dall'IA al neon e cromo. Non stai generando una scena immaginaria; stai stilizzando il luogo reale che hai inquadrato.
-
 :::compare before="/examples/map/styles/synthwave-miami-beach-input.png" after="/examples/map/styles/synthwave-miami-beach-sketch.jpg" alt="Miami Beach in stile synthwave" caption="Miami Beach — Ocean Drive e la riva immersi in una griglia magenta e ciano sotto un sole retrò a bande." beforeLabel="Mapbox"
 :::
 
 ## Come crearne una tua
 
-1. Apri Cartosketch → Nuova mappa, cerca il luogo o trascina la mappa per inquadrarlo.
-2. Scegli Standard o Satellite; imposta zoom, orientamento e inclinazione finché la composizione ti convince.
-3. Scegli lo stile Synthwave.
-4. Genera — in pochi secondi ottieni un'opera finita con la geografia reale conservata.
-5. Scarica fino a 2K e stampa o incornicia. L'uso commerciale è incluso in ogni piano.
+1. Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista.
+2. Scegli lo stile Synthwave.
+3. In Artwork scegli stile e risoluzione. Si parte dalla vista reale della mappa. Strade, edifici ed etichette possono cambiare.
 
 :::callout title="Trova un orizzonte"
 Il synthwave dà il meglio con una costa o un bordo lungo e piatto — lungomari, fronti d'acqua e città a griglia sul mare. Un po' di inclinazione fa pendere le strade verso un orizzonte basso, proprio dove la griglia al neon vuole correre e il sole retrò vuole posarsi. I luoghi costieri e balneari risplendono di più.
@@ -45,24 +41,22 @@ Il synthwave dà il meglio con una costa o un bordo lungo e piatto — lungomari
 
 ## Dimensioni di stampa e risoluzione
 
-| Piano | Risoluzione max | Proporzioni | Ideale per |
-| --- | --- | --- | --- |
-| Free | 1K | Tutte le dieci proporzioni standard | Post social, una stampa di prova veloce |
-| Paid | Fino a 2K | Qualsiasi (incl. verticale/orizzontale) | Arte da parete incorniciata, stampe di grande formato |
-Caption: Suggerimento: griglie luminose e sfumature traggono vantaggio dalla risoluzione. Per una stampa che risplenda davvero, scegli un piano a pagamento e genera in 2K — un formato orizzontale si sposa con quell'ampio orizzonte.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna.
+
+I download gratuiti sono JPEG con filigrana. Con Plus, Pro, crediti residui del pacchetto o una versione sbloccata ottieni un PNG senza filigrana. Verifica i pixel prima della stampa.
 
 ## Domande frequenti
 
 :::faq
 ### È IA?
-Sì. Cartosketch ri-stilizza geografia reale di Mapbox con un modello di IA — l'impianto è reale e conservato; la griglia al neon, il tramonto e il bagliore retrò sono generati.
+Sì. L’IA interpreta la mappa nello stile scelto. Confronta i dettagli con l’originale prima di stampare.
 
 ### È il luogo reale o un'illustrazione generica?
-Il luogo reale. È costruito dalla vista di mappa che inquadri, quindi strade, coste e monumenti corrispondono alla realtà.
+Si parte dalla vista reale della mappa. Strade, edifici ed etichette possono cambiare.
 
 ### Posso stamparlo e venderlo?
-Stampa in qualsiasi dimensione fino alla risoluzione del tuo piano; l'uso commerciale è incluso in ogni piano. Solo non riutilizzare un nome o un logo ufficiale come marchio.
+Verifica condizioni e diritti di terzi prima di pubblicare o vendere il lavoro.
 
 ### Quanto costa?
-I nuovi account ricevono un credito gratuito. I piani a pagamento aggiungono risoluzione più alta (fino a 2K), download senza filigrana e più crediti.
+Map, Route e Photo offrono 26 stili. 1K costa 1 credito, 2K costa 2 crediti e richiede Plus, Pro o un saldo positivo del pacchetto. Addebito alla consegna.
 :::

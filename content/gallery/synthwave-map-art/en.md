@@ -6,6 +6,7 @@ date: '2026-06-30'
 author: Jack Pan
 readingTime: 4 min read
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Synthwave turns a map into an 80s daydream. Hot magenta and electric cyan, a glo
 
 :::summary title="What you'll need"
 - A place you love — a beachfront, a coastline, a city, or a strip you remember.
-- A free Cartosketch account — one credit makes your first print.
-- About three minutes.
+- Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 :::
 
 ## A short history of synthwave
@@ -26,18 +26,14 @@ Synthwave is a 2010s revival of 1980s retro-futurism — a look and a sound that
 
 Synthwave loves a horizon, and a coastal map gives it one for free. The grid of the streets becomes the glowing neon grid; the line where land meets sea becomes the horizon for that banded sunset; and a saturated purple-and-magenta palette with cyan highlights drenches the whole place in retro glow. It works best for beachfronts, coastlines, waterfront strips, and flat grid cities — anywhere with a long edge and an open view to put a sun behind.
 
-The geography stays exact. The line of the shore, the run of the streets, the shape of the coast — all preserved from real Mapbox data, then lit by AI in neon and chrome. You're not generating an imaginary scene; you're stylizing the real place you framed.
-
 :::compare before="/examples/map/styles/synthwave-miami-beach-input.png" after="/examples/map/styles/synthwave-miami-beach-sketch.jpg" alt="Miami Beach in synthwave style" caption="Miami Beach — Ocean Drive and the shoreline bathed in a magenta-and-cyan grid beneath a banded retro sun." beforeLabel="Mapbox"
 :::
 
 ## How to make your own
 
-1. Open Cartosketch → New Map, search the place or drag the map to frame it.
-2. Pick Standard or Satellite; set zoom, bearing, and pitch until the composition feels right.
-3. Choose the Synthwave style.
-4. Generate — in seconds you get a finished piece with the real geography preserved.
-5. Download up to 2K and print or frame it. Commercial use is included on every plan.
+1. In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.
+2. Choose the Synthwave style.
+3. Choose a style and resolution in Artwork. The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 :::callout title="Find a horizon"
 Synthwave is at its best with a coastline or a long, flat edge — beachfronts, waterfronts, and grid cities by the sea. A touch of pitch tilts the streets toward a low horizon, exactly where the neon grid wants to run and the retro sun wants to sit. Coastal and seaside places glow hardest.
@@ -45,24 +41,22 @@ Synthwave is at its best with a coastline or a long, flat edge — beachfronts, 
 
 ## Print sizes & resolution
 
-| Plan | Max resolution | Aspect ratio | Good for |
-| --- | --- | --- | --- |
-| Free | 1K | All ten standard ratios | Social posts, a quick test print |
-| Paid | Up to 2K | Any (incl. portrait/landscape) | Framed wall art, large-format prints |
-Caption: Tip: glowing grids and gradients reward resolution. For a print that really radiates, choose a paid plan and generate at 2K — a landscape ratio suits that wide horizon.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
+
+Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 
 ## Frequently asked questions
 
 :::faq
 ### Is this AI?
-Yes. Cartosketch re-styles real Mapbox geography with an AI model — the layout is real and preserved; the neon grid, sunset, and retro glow are generated.
+Yes. AI interprets your map using the style you choose. Compare small details with the original before printing.
 
 ### Is it the real place, or a generic illustration?
-The real place. It is built from the actual map view you frame, so streets, coastlines, and landmarks match reality.
+The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 ### Can I print and sell it?
-Print at any size up to your plan's resolution; commercial use is included on every plan. Just don't reuse an official name or logo as branding.
+See the terms and any applicable third-party rights before publishing or selling your work.
 
 ### How much does it cost?
-New accounts get one free credit. Paid plans add higher resolution (up to 2K), watermark-free downloads, and more credits.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
 :::

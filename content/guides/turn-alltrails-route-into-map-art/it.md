@@ -3,10 +3,10 @@ title: Trasforma una rotta AllTrails in arte cartografica stampabile
 description: Scarica un GPX da AllTrails, caricalo su Cartosketch e trasforma un’escursione, trail run o percorso backpacking in arte da parete generata con IA.
 category: Guida percorso
 date: '2026-06-29'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 6 min di lettura
-ctaHref: "/dash/chats"
+ctaHref: "/dash/routes/new"
 ---
 
 :::lead
@@ -16,7 +16,7 @@ Molte escursioni iniziano su AllTrails. Cartosketch è dove il trail completato 
 :::summary title="Workflow rapido"
 - Apri la mappa, il trail o l’attività AllTrails che vuoi conservare.
 - Scarica o esporta il percorso come GPX dall’interfaccia web.
-- Descrivi l’opera nella [chat di Cartosketch](/dash/chats), carica il GPX e verifica la proposta. Affina i dettagli nell’editor, conferma la generazione e scarica.
+- [Route](/dash/routes/new) · GPX / FIT
 :::
 
 ## 1. Scarica il GPX da AllTrails
@@ -31,10 +31,12 @@ Le rotte di trekking possono includere molti tornanti e piccoli tremolii GPS. È
 
 ## 3. Carica su Cartosketch
 
-1. Apri la [chat di Cartosketch](/dash/chats), descrivi il poster e allega il file GPX o FIT. Il tracciato proviene dal file: un nome di luogo o un prompt da soli non forniscono la rotta.
-2. Controlla anteprima, stile, proporzioni, risoluzione e costo in crediti. Usa «Edit all settings» per modificare la proposta. Watercolor e Vintage Map sono adatti ai ricordi; Comic e Blueprint danno un risultato più deciso.
-3. Apri l’editor del percorso collegato per regolare inquadratura, stile della mappa, illuminazione ed etichette e verificare le statistiche importate. Tempo e dislivello dipendono dai dati del file. Poi conferma la generazione nella chat o genera dall’editor.
-4. Controlla il risultato e scaricalo dall’editor. Puoi anche chiedere una modifica visiva nella chat e confermare la relativa scheda prima di generare una nuova versione.
+1. Importa in Route un GPX o FIT fino a 25 MB. Salva il progetto e verifica il tracciato in Adjust map. La linea segue le coordinate. Aggiungi le statistiche di gara separatamente.
+2. In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.
+3. Scegli una versione, descrivi una modifica in Edit selected version e controlla il costo su Edit. Make current ripristina una versione precedente.
+
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::
 
 Cartosketch disegna il percorso dalle coordinate GPX o FIT come livello separato e deterministico sulla mappa artistica generata dall’IA. L’IA non ridisegna né inventa la linea. Gli errori GPS della fonte restano rilevanti; strade, terreno e coste dello sfondo artistico possono differire dalla realtà. Il risultato non è una mappa di navigazione.
 

@@ -6,12 +6,8 @@ category: Comparison
 date: '2026-05-08'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
- [ChatGPT](https://learn.chatgpt.com/docs/image-generation)
-:::lead
-ChatGPT supports reference images and conversational image editing. The useful distinction is how you obtain the map input, preserve a route and prepare the result. A place name alone is not a guarantee of geographic accuracy in either tool.
-:::
 
 Official capability references checked on 2026-10-24. Written by Jack Pan, Cartosketch’s creator. This article does not report a controlled image-quality test, a tool ranking or current competitor pricing.
 
@@ -21,9 +17,9 @@ Choose ChatGPT when you want to develop a visual idea with your own references a
 
 ## Cartosketch
 
-Cartosketch starts with a selected map view or an uploaded GPX/FIT route. In creation chat, choose the correct place, review the style, ratio, resolution and price, then confirm. Use the editor for exact framing and overlay settings. Route coordinates define a separate overlay drawn after AI styling; the artistic basemap may still change.
+In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
 
-For an existing Map or Route, describe a focused visual change in its chat and review the edit card before applying it. Changing location, framing or aspect ratio belongs in the editor and a new generation. Cartosketch stores generated versions; image editing does not apply to playable Worlds.
+Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.
 
 Free Cartosketch generation is 1K. Plus, Pro or a positive pack balance unlocks 2K. The 1K/2K tiers cost 1/2 credits. Free downloads are watermarked JPEGs; eligible versions offer clean PNGs. Check the downloaded pixels and your printer’s PPI target rather than assuming a tier guarantees a particular poster size.
 

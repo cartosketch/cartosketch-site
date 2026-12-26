@@ -1,7 +1,7 @@
 {
   "/": {
     "title": "Cartosketch — Transforme suas fotos em arte",
-    "description": "Escolha uma foto, ajuste o enquadramento e experimente seis estilos. Também pode usar um mapa ou uma rota GPS.",
+    "description": "Crie uma maquete urbana 3D ou transforme mapas, trajetos GPS e fotos em ilustrações com 26 estilos.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — Ferramenta de estilização de mapas com IA",
     "canonical": "https://cartosketch.com/pt",
@@ -14,7 +14,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "pt",
-        "description": "Escolha uma foto, ajuste o enquadramento e experimente seis estilos. Também pode usar um mapa ou uma rota GPS.",
+        "description": "Crie uma maquete urbana 3D ou transforme mapas, trajetos GPS e fotos em ilustrações com 26 estilos.",
         "featureList": [
           "Estilos de arte com IA integrados",
           "Estilo Aquarela",
@@ -44,14 +44,14 @@
           "Estilo Azulejo",
           "Estilo Bauhaus",
           "Dados geográficos reais do Mapbox",
-          "Estilização de mapa de rotas GPX",
-          "Sobreposição de cartão de estatísticas da rota (distância e ganho de elevação)",
-          "Suporte a prompt personalizado",
-          "Inpainting com IA para refinamentos pontuais",
+          "GPX / FIT · 25 MB",
+          "Editar versão",
+          "GeoJSON · 1 MB",
+          "1K / 2K",
           "1K/2K por 1/2 créditos",
           "Downloads gratuitos são JPEG com marca d’água. Plus/Pro, saldo restante do pacote ou direitos permanentes de uma versão permitem PNG sem marca d’água. Os direitos dessa versão continuam após o saldo acabar.",
-          "Criar uma miniatura 3D com Diorama",
-          "Escolha uma foto, ajuste o enquadramento e experimente seis estilos. Também pode usar um mapa ou uma rota GPS."
+          "Mova o mapa. Toda a vista de 256 × 256 m vira o modelo. Get quote é gratuito. Confirme 5 créditos para iniciar. A cobrança ocorre na entrega.",
+          "Crie uma maquete urbana 3D ou transforme mapas, trajetos GPS e fotos em ilustrações com 26 estilos."
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/og/cartosketch.jpg",
@@ -160,7 +160,7 @@
             "name": "Quais estilos de mapa o Cartosketch oferece?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "O Cartosketch oferece vários estilos artísticos de IA integrados: Aquarela, Nanquim, Pintura a óleo, Quadrinhos, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Planta técnica, Minecraft, Mapa vintage, Cyberpunk, Ukiyo-e, Mecha, Impressionismo australiano, Vitral, Esboço a lápis, LEGO, Synthwave, Topográfico, Geometria islâmica, Arte popular mexicana, Azulejo e Bauhaus. Cada estilo transforma dados geográficos reais do Mapbox em uma estética distinta — de suaves veladuras de aquarela à cartografia em pergaminho envelhecido ou ao brilho neon cyberpunk. Você pode aplicar qualquer estilo a qualquer lugar real e usar o inpainting da IA para refinar áreas específicas."
+              "text": "O Cartosketch oferece vários estilos artísticos de IA integrados: Aquarela, Nanquim, Pintura a óleo, Quadrinhos, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Planta técnica, Minecraft, Mapa vintage, Cyberpunk, Ukiyo-e, Mecha, Impressionismo australiano, Vitral, Esboço a lápis, LEGO, Synthwave, Topográfico, Geometria islâmica, Arte popular mexicana, Azulejo e Bauhaus. Escolha uma versão, descreva uma alteração em Edit selected version e confira o custo em Edit. Make current recupera uma versão anterior."
             }
           },
           {
@@ -208,7 +208,7 @@
             "name": "Preciso de habilidades de design para usar o Cartosketch?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Comece no chat, confira as configurações propostas e confirme a geração. Para uma imagem de mapa ou rota já gerada, descreva uma alteração e confirme a proposta antes de iniciar uma nova geração."
+              "text": "Não precisa de experiência. Comece com um lugar ou arquivo GPX ou FIT e escolha um estilo. Descreva as mudanças para editar o resultado."
             }
           },
           {
@@ -579,7 +579,7 @@
   "/use-cases/travel-photo-illustration": {
     "title": "A travel illustration that keeps the little details",
     "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge.",
-    "image": "https://cartosketch.com/content-examples/2026-12/photo-frame.png",
+    "image": "https://cartosketch.com/content-examples/2026-12/studio/square.png",
     "alt": "Cartosketch — Ferramenta de estilização de mapas com IA",
     "canonical": "https://cartosketch.com/pt/use-cases/travel-photo-illustration",
     "alternates": true,
@@ -919,7 +919,7 @@
   },
   "/gpx-route-art-generator": {
     "title": "Gerador de arte de rotas GPX | Cartosketch",
-    "description": "Envie um arquivo GPX ou FIT e transforme a rota exata em arte de IA pronta para impressão, com distância, duração e elevação.",
+    "description": "Importe um GPX ou FIT de até 25 MB em Route. Salve o projeto e confira o trajeto em Adjust map. A linha segue as coordenadas. Adicione as estatísticas da prova separadamente.",
     "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg",
     "alt": "Cartosketch — Ferramenta de estilização de mapas com IA",
     "canonical": "https://cartosketch.com/gpx-route-art-generator",
@@ -929,7 +929,7 @@
         "@context": "https://schema.org",
         "@type": "WebApplication",
         "name": "Gerador de arte de rotas GPX | Cartosketch",
-        "description": "Envie um arquivo GPX ou FIT e transforme a rota exata em arte de IA pronta para impressão, com distância, duração e elevação.",
+        "description": "Importe um GPX ou FIT de até 25 MB em Route. Salve o projeto e confira o trajeto em Adjust map. A linha segue as coordenadas. Adicione as estatísticas da prova separadamente.",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "url": "https://cartosketch.com/gpx-route-art-generator",
@@ -957,7 +957,7 @@
             "name": "Which file formats are supported?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can upload GPX and FIT files. The browser reads the route coordinates and available distance, duration and elevation data."
+              "text": "Importe um GPX ou FIT de até 25 MB em Route. Salve o projeto e confira o trajeto em Adjust map. A linha segue as coordenadas. Adicione as estatísticas da prova separadamente."
             }
           },
           {

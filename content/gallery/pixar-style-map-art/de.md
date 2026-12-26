@@ -6,6 +6,7 @@ date: '2026-06-19'
 author: Jack Pan
 readingTime: 4 Minuten Lesezeit
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Der Pixar-Stil verwandelt die standardmäßige Kartengeografie in eine verspielt
 
 :::summary title="Was du brauchst"
 - Einen Ort mit dichten Strukturen oder lebendigen Farben — eine historische Altstadt, einen Hafen, einen gewundenen Kanal oder ein belebtes Viertel.
-- Ein kostenloses Cartosketch-Konto — ein Credit reicht für deinen ersten Druck.
-- Etwa drei Minuten Zeit.
+- Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 :::
 
 ## Eine kurze Geschichte des Pixar-Stils
@@ -26,18 +26,14 @@ Die Pixar Animation Studios wurden 1986 in Kalifornien gegründet und revolution
 
 Eine traditionelle flache Karte zeigt dir, wohin Straßen führen, aber eine Pixar-Karte lädt zum Spielen ein. Sie interpretiert reale Gebäude als glatte, spielzeugartige Blöcke mit abgerundeten Ecken und einer knetartigen Oberfläche. Stadtgitter verwandeln sich in farbenfrohe Spielsets, Küstenlinien werden zu glatten Sandbänken und Wasserwege reflektieren einen hellen, glänzenden Glanz. Diese fröhliche, warme Ästhetik eignet sich perfekt für Orte, die mit Freude, Nostalgie oder Abenteuern verbunden sind – ein Viertel aus der Kindheit, ein beliebter Urlaubsort, ein Universitätsgelände oder eine historische Stadt voller farbenfroher Architektur.
 
-Die Geografie bleibt in der von dir ausgewählten realen Mapbox-Ansicht verankert. Die Straßenführung, die Krümmung der Küstenlinie und die Positionen wichtiger Wahrzeichen werden aus echten Daten übernommen. Die KI interpretiert diese Elemente dann als greifbare 3D-Blöcke mit knetartigen Oberflächen und plastischer Beleuchtung im Pixar-Stil neu. So bleibt das tatsächliche Layout erhalten, während eine wunderschöne Spielzeugwelt-Illustration entsteht.
-
 :::compare before="/examples/map/styles/pixar-burano-input.png" after="/examples/map/styles/pixar-burano-sketch.jpg" alt="Burano-Karte im Pixar-Stil" caption="Burano, Italien – die bunte Insel und ihre Kanäle als warmer, spielzeugartiger 3D-Spielplatz." beforeLabel="Mapbox"
 :::
 
 ## So erstellst du deine eigene Karte
 
-1. Öffne Cartosketch → New Map, suche den Ort oder ziehe die Karte, um den Ausschnitt festzulegen.
-2. Wähle Standard oder Satellite; passe Zoom, Ausrichtung und Neigung (Pitch) an.
-3. Wähle den Pixar-Stil.
-4. Klicke auf Generieren – in Sekundenschnelle erhältst du eine fertige Karte, bei der die reale Geografie erhalten bleibt.
-5. Lade das Bild mit bis zu 2K herunter und drucke oder rahme es ein. Die gewerbliche Nutzung ist in jedem Plan enthalten.
+1. Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt.
+2. Wähle den Pixar-Stil.
+3. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 :::callout title="Suche nach farbenfrohen, dichten Orten"
 Der Pixar-Stil lebt von Dichte, Kontrast und Farbe. Er funktioniert am besten an Orten mit einem von Natur aus lebendigen Charakter – wie Burano mit seinen bunt bemalten Häusern, Küstenstädten mit dicht gedrängten Gebäuden, Vergnügungsparks oder dichten historischen Vierteln. Zoome weit genug hinein, damit die spielzeugartigen Blöcke der Gebäude und Straßen in der fertigen Komposition deutlich zur Geltung kommen.
@@ -45,27 +41,25 @@ Der Pixar-Stil lebt von Dichte, Kontrast und Farbe. Er funktioniert am besten an
 
 ## Druckgrößen & Auflösung
 
-| Plan | Max. Auflösung | Seitenverhältnis | Geeignet für |
-| --- | --- | --- | --- |
-| Free | 1K | Alle zehn Standardformate | Social-Media-Posts, einen schnellen Testdruck |
-| Paid | Bis zu 2K | Beliebig (inkl. Hoch-/Querformat) | Gerahmte Wandkunst, großformatige Drucke |
-Caption: Tipp: Karten im Pixar-Stil sehen auf glattem, mattem Papier oder hochwertigem Kunstdruckpapier fantastisch aus, da es die knetartige Textur und die weichen Lichtübergänge optimal betont.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
+
+Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 
 ## Häufig gestellte Fragen
 
 :::faq
 ### Ist das KI?
-Ja. Cartosketch gestaltet die reale Mapbox-Geografie mit einem KI-Modell – das Layout ist echt und bleibt erhalten; der Pixar-inspirierte 3D-Spielzeug-Look wird generiert.
+Ja. Die KI interpretiert deine Karte im gewählten Stil. Prüfe vor dem Druck kleine Details am Original.
 
 ### Ist es der echte Ort oder eine allgemeine Illustration?
-Der echte Ort. Die Karte basiert auf dem von dir ausgewählten realen Kartenausschnitt, sodass Straßen, Küstenlinien und Wahrzeichen der Realität entsprechen.
+Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
 ### Wie unterscheidet sich der Pixar-Stil vom Minecraft-Stil?
 Obwohl beide zur Kategorie 3D & Game gehören, verwandelt der Minecraft-Stil die Karte in scharfkantige Voxel-Blöcke mit geringer Auflösung, die an das beliebte Sandbox-Spiel erinnern. Der Pixar-Stil konzentriert sich dagegen auf glatte, abgerundete Formen, knetartige Texturen und eine hochwertige globale Beleuchtung, die sich wie eine Szene aus einem professionellen 3D-Animationsfilm anfühlt.
 
 ### Kann ich die Karte drucken und verkaufen?
-Du kannst die Karte in jeder Auflösung drucken, die dein Plan unterstützt. Die kommerzielle Nutzung ist in jedem Plan enthalten. Verwende nur keine offiziellen Namen oder Logos als Branding.
+Prüfe vor Veröffentlichung oder Verkauf die Nutzungsbedingungen und Rechte Dritter.
 
 ### Wie viel kostet es?
-Neue Konten erhalten einen kostenlosen Credit. Bezahlte Pläne bieten eine höhere Auflösung (bis zu 2K), benutzerdefinierte Seitenverhältnisse und mehr Credits.
+Map, Route und Photo bieten 26 Stile. 1K kostet 1 Credit, 2K kostet 2 Credits und erfordert Plus, Pro oder Restguthaben aus einem Paket. Abrechnung bei Lieferung.
 :::

@@ -6,6 +6,7 @@ date: '2026-04-20'
 author: Jack Pan
 readingTime: 7 min de leitura
 ctaHref: "/dash/routes/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -92,5 +93,5 @@ Sim. O Cartosketch oferece fluxos de rota baseados em dados GPX/FIT e depois est
 Use o Sportymaps se quiser um formato pronto de pôster esportivo. Use o Cartosketch se quiser que a própria rota da maratona vire arte de mapa por IA.
 
 ### Posso adicionar estatísticas da prova no Cartosketch?
-O Cartosketch pode incluir contexto de rota e oferece geração focada em rotas. Para tipografia muito desenhada, gere primeiro a arte da rota e finalize o layout em uma ferramenta de design.
+Importe um GPX ou FIT de até 25 MB em Route. Salve o projeto e confira o trajeto em Adjust map. A linha segue as coordenadas. Adicione as estatísticas da prova separadamente.
 :::

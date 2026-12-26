@@ -192,16 +192,16 @@
     "zh": "故障排查"
   },
   "textTurnTheModelToSee": {
-    "en": "Turn the model to see what’s behind the first row of buildings. Open the same area to check the map for free.",
-    "ar": "غيّر زاوية الرؤية لتكتشف الشوارع خلف المباني. يمكنك التحقق من بيانات المنطقة نفسها مجانًا.",
-    "de": "Wechsle die Ansicht und entdecke die Straßen hinter den Häusern. Prüfe die Kartendaten für denselben Ausschnitt kostenlos.",
-    "es": "Cambia el ángulo para ver las calles detrás de los edificios. Comprueba gratis los datos de la misma zona.",
-    "fr": "Changez d’angle pour voir les rues derrière les façades. Vérifiez gratuitement les données de la même zone.",
-    "it": "Cambia angolazione per vedere le strade dietro gli edifici. Verifica gratis i dati della stessa zona.",
-    "ja": "角度を変えて建物の裏の通りを探してみましょう。同じ範囲の地図データを無料で確認できます。",
-    "ko": "시점을 바꿔 건물 뒤의 거리를 찾아보세요. 같은 구역의 지도 데이터를 무료로 확인할 수 있습니다.",
-    "pt": "Mude o ângulo para ver as ruas atrás dos edifícios. Confira os dados da mesma área gratuitamente.",
-    "zh": "切换视角，看看前排建筑背后的街道。也可以用同一选区免费预检地图数据。"
+    "en": "Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.",
+    "ar": "حرّك الخريطة. يتحول المشهد المرئي كاملًا بحجم 256 × 256 م إلى مجسم. Get quote مجاني. أكّد تكلفة 5 أرصدة لبدء البناء ويُخصم المبلغ عند التسليم.",
+    "de": "Verschiebe die Karte. Die gesamte sichtbare Fläche von 256 × 256 m wird zum Modell. Get quote ist kostenlos. Bestätige 5 Credits für den Bau. Die Abbuchung erfolgt bei Lieferung.",
+    "es": "Desplaza el mapa. Toda la vista de 256 × 256 m se convierte en el modelo. Get quote es gratis. Confirma 5 créditos para iniciar la creación. Se cobran al entregar el modelo.",
+    "fr": "Déplacez la carte. Toute la vue de 256 × 256 m devient le modèle. Get quote est gratuit. Confirmez les 5 crédits pour lancer la création. Ils sont débités à la livraison.",
+    "it": "Sposta la mappa. L’intera vista di 256 × 256 m diventa il modello. Get quote è gratuito. Conferma 5 crediti per iniziare. L’addebito avviene alla consegna.",
+    "ja": "地図を動かして構図を決めます。表示中の 256 × 256 m 全体が模型になります。Get quote は無料です。5 クレジットの見積もりを承認すると作成が始まり、納品時に課金されます。",
+    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 256 × 256 m 전체가 모델이 됩니다. Get quote는 무료입니다. 5크레딧 견적을 확인하면 제작을 시작하고 전달 시 차감합니다.",
+    "pt": "Mova o mapa. Toda a vista de 256 × 256 m vira o modelo. Get quote é gratuito. Confirme 5 créditos para iniciar. A cobrança ocorre na entrega.",
+    "zh": "平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。"
   },
   "dataguidessearchtextDiorama3DLondonNottingHill": {
     "en": "Diorama 3D london Notting Hill, London Follow the terraces around the bend. 256",
@@ -312,40 +312,40 @@
     "zh": "256 × 256 米 · 5 积分"
   },
   "arialabelUseThisAreaNottingHill": {
-    "en": "Use this area · Notting Hill, London",
-    "ar": "استخدم هذه المنطقة · نوتينغ هيل، لندن",
-    "de": "Ausschnitt nutzen · Notting Hill, London",
-    "es": "Usar esta zona · Notting Hill, Londres",
-    "fr": "Utiliser cette zone · Notting Hill, Londres",
-    "it": "Usa questa zona · Notting Hill, Londra",
-    "ja": "この範囲を使う · ロンドン・ノッティングヒル",
-    "ko": "이 구역 사용 · 런던 노팅힐",
-    "pt": "Usar esta área · Notting Hill, Londres",
-    "zh": "使用此选区 · 伦敦 · 诺丁山"
+    "en": "Open this location · Notting Hill, London",
+    "ar": "افتح الموقع · نوتينغ هيل، لندن",
+    "de": "Ort öffnen · Notting Hill, London",
+    "es": "Abrir ubicación · Notting Hill, Londres",
+    "fr": "Ouvrir ce lieu · Notting Hill, Londres",
+    "it": "Apri il luogo · Notting Hill, Londra",
+    "ja": "この場所を開く · ロンドン・ノッティングヒル",
+    "ko": "이 위치 열기 · 런던 노팅힐",
+    "pt": "Abrir local · Notting Hill, Londres",
+    "zh": "打开此地点 · 诺丁山"
   },
   "textUseThisArea": {
-    "en": "Use this area →",
-    "ar": "استخدم هذه المنطقة →",
-    "de": "Ausschnitt nutzen →",
-    "es": "Usar esta zona →",
-    "fr": "Utiliser cette zone →",
-    "it": "Usa questa zona →",
-    "ja": "この範囲を使う →",
-    "ko": "이 구역 사용 →",
-    "pt": "Usar esta área →",
-    "zh": "使用此选区 →"
+    "en": "Open this location",
+    "ar": "افتح الموقع",
+    "de": "Ort öffnen",
+    "es": "Abrir ubicación",
+    "fr": "Ouvrir ce lieu",
+    "it": "Apri il luogo",
+    "ja": "この場所を開く",
+    "ko": "이 위치 열기",
+    "pt": "Abrir local",
+    "zh": "打开此地点"
   },
   "dataguidessearchtextDiorama3DChicagoTheLoop": {
-    "en": "Diorama 3D chicago The Loop, Chicago Find the street hidden behind the towers. 512",
-    "ar": "Diorama 3D chicago ذا لوب، شيكاغو ابحث عن الشارع خلف الأبراج. 512",
-    "de": "Diorama 3D chicago The Loop, Chicago Finde die Straße hinter den Hochhäusern. 512",
-    "es": "Diorama 3D chicago The Loop, Chicago Encuentra la calle oculta por las torres. 512",
-    "fr": "Diorama 3D chicago The Loop, Chicago Repérez la rue cachée derrière les tours. 512",
-    "it": "Diorama 3D chicago The Loop, Chicago Trova la strada nascosta dalle torri. 512",
-    "ja": "Diorama 3D chicago シカゴ・ループ 高層ビルに隠れた通りを探してみましょう。 512",
-    "ko": "Diorama 3D chicago 시카고 루프 빌딩 뒤에 가려진 거리를 찾아보세요. 512",
-    "pt": "Diorama 3D chicago The Loop, Chicago Encontre a rua escondida pelas torres. 512",
-    "zh": "Diorama 3D chicago 芝加哥 · 卢普区 转个方向，看看高楼挡住了哪条街。 512"
+    "en": "Diorama 3D chicago The Loop, Chicago Find the street hidden behind the towers. 256",
+    "ar": "Diorama 3D chicago ذا لوب، شيكاغو ابحث عن الشارع خلف الأبراج. 256",
+    "de": "Diorama 3D chicago The Loop, Chicago Finde die Straße hinter den Hochhäusern. 256",
+    "es": "Diorama 3D chicago The Loop, Chicago Encuentra la calle oculta por las torres. 256",
+    "fr": "Diorama 3D chicago The Loop, Chicago Repérez la rue cachée derrière les tours. 256",
+    "it": "Diorama 3D chicago The Loop, Chicago Trova la strada nascosta dalle torri. 256",
+    "ja": "Diorama 3D chicago シカゴ・ループ 高層ビルに隠れた通りを探してみましょう。 256",
+    "ko": "Diorama 3D chicago 시카고 루프 빌딩 뒤에 가려진 거리를 찾아보세요. 256",
+    "pt": "Diorama 3D chicago The Loop, Chicago Encontre a rua escondida pelas torres. 256",
+    "zh": "Diorama 3D chicago 芝加哥 · 卢普区 转个方向，看看高楼挡住了哪条街。 256"
   },
   "dataaltTheLoopChicago": {
     "en": "The Loop, Chicago",
@@ -419,41 +419,29 @@
     "pt": "Próxima vista · The Loop, Chicago",
     "zh": "下一个视角 · 芝加哥 · 卢普区"
   },
-  "text512512M8Credits": {
-    "en": "512 × 512 m · 8 credits",
-    "ar": "512 × 512 م · 8 نقاط",
-    "de": "512 × 512 m · 8 Credits",
-    "es": "512 × 512 m · 8 créditos",
-    "fr": "512 × 512 m · 8 crédits",
-    "it": "512 × 512 m · 8 crediti",
-    "ja": "512 × 512 m · 8 クレジット",
-    "ko": "512 × 512m · 8크레딧",
-    "pt": "512 × 512 m · 8 créditos",
-    "zh": "512 × 512 米 · 8 积分"
-  },
   "arialabelUseThisAreaTheLoop": {
-    "en": "Use this area · The Loop, Chicago",
-    "ar": "استخدم هذه المنطقة · ذا لوب، شيكاغو",
-    "de": "Ausschnitt nutzen · The Loop, Chicago",
-    "es": "Usar esta zona · The Loop, Chicago",
-    "fr": "Utiliser cette zone · The Loop, Chicago",
-    "it": "Usa questa zona · The Loop, Chicago",
-    "ja": "この範囲を使う · シカゴ・ループ",
-    "ko": "이 구역 사용 · 시카고 루프",
-    "pt": "Usar esta área · The Loop, Chicago",
-    "zh": "使用此选区 · 芝加哥 · 卢普区"
+    "en": "Open this location · The Loop, Chicago",
+    "ar": "افتح الموقع · ذا لوب، شيكاغو",
+    "de": "Ort öffnen · The Loop, Chicago",
+    "es": "Abrir ubicación · The Loop, Chicago",
+    "fr": "Ouvrir ce lieu · The Loop, Chicago",
+    "it": "Apri il luogo · The Loop, Chicago",
+    "ja": "この場所を開く · シカゴ・ループ",
+    "ko": "이 위치 열기 · 시카고 루프",
+    "pt": "Abrir local · The Loop, Chicago",
+    "zh": "打开此地点 · 卢普区"
   },
   "dataguidessearchtextDiorama3DFlorencePonteVecchio": {
-    "en": "Diorama 3D florence Ponte Vecchio, Florence Trace the shops across the river. 512",
-    "ar": "Diorama 3D florence بونتي فيكيو، فلورنسا تتبّع المتاجر من ضفة إلى أخرى. 512",
-    "de": "Diorama 3D florence Ponte Vecchio, Florenz Folge den Läden über den Fluss. 512",
-    "es": "Diorama 3D florence Ponte Vecchio, Florencia Sigue las tiendas de una orilla a otra. 512",
-    "fr": "Diorama 3D florence Ponte Vecchio, Florence Suivez les boutiques d’une rive à l’autre. 512",
-    "it": "Diorama 3D florence Ponte Vecchio, Firenze Segui le botteghe da una riva all’altra. 512",
-    "ja": "Diorama 3D florence フィレンツェ・ヴェッキオ橋 対岸まで続く橋の上の店をたどってみましょう。 512",
-    "ko": "Diorama 3D florence 피렌체 베키오 다리 강 건너편까지 늘어선 상점을 따라가 보세요. 512",
-    "pt": "Diorama 3D florence Ponte Vecchio, Florença Siga as lojas de uma margem à outra. 512",
-    "zh": "Diorama 3D florence 佛罗伦萨 · 老桥 顺着桥上的商铺，从河岸走到对岸。 512"
+    "en": "Diorama 3D florence Ponte Vecchio, Florence Trace the shops across the river. 256",
+    "ar": "Diorama 3D florence بونتي فيكيو، فلورنسا تتبّع المتاجر من ضفة إلى أخرى. 256",
+    "de": "Diorama 3D florence Ponte Vecchio, Florenz Folge den Läden über den Fluss. 256",
+    "es": "Diorama 3D florence Ponte Vecchio, Florencia Sigue las tiendas de una orilla a otra. 256",
+    "fr": "Diorama 3D florence Ponte Vecchio, Florence Suivez les boutiques d’une rive à l’autre. 256",
+    "it": "Diorama 3D florence Ponte Vecchio, Firenze Segui le botteghe da una riva all’altra. 256",
+    "ja": "Diorama 3D florence フィレンツェ・ヴェッキオ橋 対岸まで続く橋の上の店をたどってみましょう。 256",
+    "ko": "Diorama 3D florence 피렌체 베키오 다리 강 건너편까지 늘어선 상점을 따라가 보세요. 256",
+    "pt": "Diorama 3D florence Ponte Vecchio, Florença Siga as lojas de uma margem à outra. 256",
+    "zh": "Diorama 3D florence 佛罗伦萨 · 老桥 顺着桥上的商铺，从河岸走到对岸。 256"
   },
   "dataaltPonteVecchioFlorence": {
     "en": "Ponte Vecchio, Florence",
@@ -528,16 +516,16 @@
     "zh": "下一个视角 · 佛罗伦萨 · 老桥"
   },
   "arialabelUseThisAreaPonteVecchio": {
-    "en": "Use this area · Ponte Vecchio, Florence",
-    "ar": "استخدم هذه المنطقة · بونتي فيكيو، فلورنسا",
-    "de": "Ausschnitt nutzen · Ponte Vecchio, Florenz",
-    "es": "Usar esta zona · Ponte Vecchio, Florencia",
-    "fr": "Utiliser cette zone · Ponte Vecchio, Florence",
-    "it": "Usa questa zona · Ponte Vecchio, Firenze",
-    "ja": "この範囲を使う · フィレンツェ・ヴェッキオ橋",
-    "ko": "이 구역 사용 · 피렌체 베키오 다리",
-    "pt": "Usar esta área · Ponte Vecchio, Florença",
-    "zh": "使用此选区 · 佛罗伦萨 · 老桥"
+    "en": "Open this location · Ponte Vecchio, Florence",
+    "ar": "افتح الموقع · بونتي فيكيو، فلورنسا",
+    "de": "Ort öffnen · Ponte Vecchio, Florenz",
+    "es": "Abrir ubicación · Ponte Vecchio, Florencia",
+    "fr": "Ouvrir ce lieu · Ponte Vecchio, Florence",
+    "it": "Apri il luogo · Ponte Vecchio, Firenze",
+    "ja": "この場所を開く · フィレンツェ・ヴェッキオ橋",
+    "ko": "이 위치 열기 · 피렌체 베키오 다리",
+    "pt": "Abrir local · Ponte Vecchio, Florença",
+    "zh": "打开此地点 · 老桥"
   },
   "textCreateYourFirstDiorama": {
     "en": "Create your first Diorama",
@@ -660,16 +648,16 @@
     "zh": "从地图选区到下载第一个 3D 城市模型"
   },
   "textTryALondonStreetRead": {
-    "en": "Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution.",
-    "ar": "Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution.",
-    "de": "Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution.",
-    "es": "Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution.",
-    "fr": "Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution.",
-    "it": "Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution.",
-    "ja": "Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution.",
-    "ko": "Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution.",
-    "pt": "Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution.",
-    "zh": "用伦敦诺丁山跟做一次，读懂免费预检和报价，旋转检查模型，再下载 GLB、预览图和数据署名。"
+    "en": "Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.",
+    "ar": "حرّك الخريطة. يتحول المشهد المرئي كاملًا بحجم 256 × 256 م إلى مجسم. Get quote مجاني. أكّد تكلفة 5 أرصدة لبدء البناء ويُخصم المبلغ عند التسليم.",
+    "de": "Verschiebe die Karte. Die gesamte sichtbare Fläche von 256 × 256 m wird zum Modell. Get quote ist kostenlos. Bestätige 5 Credits für den Bau. Die Abbuchung erfolgt bei Lieferung.",
+    "es": "Desplaza el mapa. Toda la vista de 256 × 256 m se convierte en el modelo. Get quote es gratis. Confirma 5 créditos para iniciar la creación. Se cobran al entregar el modelo.",
+    "fr": "Déplacez la carte. Toute la vue de 256 × 256 m devient le modèle. Get quote est gratuit. Confirmez les 5 crédits pour lancer la création. Ils sont débités à la livraison.",
+    "it": "Sposta la mappa. L’intera vista di 256 × 256 m diventa il modello. Get quote è gratuito. Conferma 5 crediti per iniziare. L’addebito avviene alla consegna.",
+    "ja": "地図を動かして構図を決めます。表示中の 256 × 256 m 全体が模型になります。Get quote は無料です。5 クレジットの見積もりを承認すると作成が始まり、納品時に課金されます。",
+    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 256 × 256 m 전체가 모델이 됩니다. Get quote는 무료입니다. 5크레딧 견적을 확인하면 제작을 시작하고 전달 시 차감합니다.",
+    "pt": "Mova o mapa. Toda a vista de 256 × 256 m vira o modelo. Get quote é gratuito. Confirme 5 créditos para iniciar. A cobrança ocorre na entrega.",
+    "zh": "平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。"
   },
   "textHowToReadA3D": {
     "en": "How to Read a 3D City Diorama",
@@ -732,16 +720,16 @@
     "zh": "如何把旅行照片做成手绘作品"
   },
   "textFrameYourShotInPhoto": {
-    "en": "Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading.",
-    "ar": "Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading.",
-    "de": "Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading.",
-    "es": "Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading.",
-    "fr": "Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading.",
-    "it": "Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading.",
-    "ja": "Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading.",
-    "ko": "Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading.",
-    "pt": "Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading.",
-    "zh": "在 Photo 中裁切旅行照片、选择画风、对照原图，再从历史版本里恢复喜欢的一张并下载。"
+    "en": "Open Photo and choose Upload privately. Set Photo ratio, then drag or zoom to frame the subject. Compare original shows the source. Sharing the illustration keeps the original private.",
+    "ar": "افتح Photo واختر Upload privately. اضبط Photo ratio ثم اسحب أو كبّر لضبط الإطار. يعرض Compare original المصدر. تبقى الصورة الأصلية خاصة عند مشاركة الرسم.",
+    "de": "Öffne Photo und wähle Upload privately. Stelle Photo ratio ein und passe den Ausschnitt durch Ziehen oder Zoomen an. Compare original zeigt die Vorlage. Beim Teilen bleibt das Original privat.",
+    "es": "Abre Photo y pulsa Upload privately. Ajusta Photo ratio y arrastra o amplía para encuadrar. Compare original muestra la foto de origen. Al compartir la ilustración, la foto sigue siendo privada.",
+    "fr": "Ouvrez Photo et cliquez sur Upload privately. Réglez Photo ratio et ajustez le cadre par glissement ou zoom. Compare original affiche la source. La photo reste privée lors du partage de l’illustration.",
+    "it": "Apri Photo e scegli Upload privately. Imposta Photo ratio e trascina o ingrandisci per inquadrare. Compare original mostra la fonte. Quando condividi l’illustrazione la foto resta privata.",
+    "ja": "Photo を開いて Upload privately を押します。Photo ratio を選び、ドラッグやズームで調整します。Compare original で元画像を確認できます。イラストを共有しても元画像は非公開です。",
+    "ko": "Photo에서 Upload privately를 누르세요. Photo ratio를 정하고 드래그하거나 확대하세요. Compare original로 원본을 확인하세요. 그림을 공유해도 원본은 비공개입니다.",
+    "pt": "Abra Photo e use Upload privately. Defina Photo ratio e arraste ou amplie para enquadrar. Compare original mostra a foto de origem. Ao compartilhar a ilustração a foto continua privada.",
+    "zh": "打开 Photo，点击 Upload privately 私密上传。设置 Photo ratio，再拖动或缩放取景。用 Compare original 对比原图。分享插画时原图仍然私密。"
   },
   "textCreateYourFirstMapRoute": {
     "en": "Create Your First Map, Route Art, or World with AI Chat",
@@ -768,28 +756,28 @@
     "zh": "描述地点或上传 GPS 轨迹，检查推荐设置与价格，再生成第一份 Cartosketch 作品或游戏存档。"
   },
   "textEditYourMapAndRoute": {
-    "en": "Edit Your Map and Route Art with AI Chat",
-    "ar": "Edit Your Map and Route Art with AI Chat",
-    "de": "Edit Your Map and Route Art with AI Chat",
-    "es": "Edit Your Map and Route Art with AI Chat",
-    "fr": "Edit Your Map and Route Art with AI Chat",
-    "it": "Edit Your Map and Route Art with AI Chat",
-    "ja": "Edit Your Map and Route Art with AI Chat",
-    "ko": "Edit Your Map and Route Art with AI Chat",
-    "pt": "Edit Your Map and Route Art with AI Chat",
-    "zh": "用 AI 对话修改地图与路线作品"
+    "en": "Edit a Map or Route illustration",
+    "ar": "تعديل رسم من Map أو Route",
+    "de": "Eine Map- oder Route-Illustration bearbeiten",
+    "es": "Edita una ilustración de Map o Route",
+    "fr": "Modifier une illustration de Map ou Route",
+    "it": "Modifica un’illustrazione di Map o Route",
+    "ja": "Map または Route のイラストを編集する",
+    "ko": "Map 또는 Route 그림 편집하기",
+    "pt": "Edite uma ilustração de Map ou Route",
+    "zh": "修改 Map 或 Route 插画"
   },
   "textAskForAChangeTo": {
-    "en": "Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result.",
-    "ar": "Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result.",
-    "de": "Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result.",
-    "es": "Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result.",
-    "fr": "Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result.",
-    "it": "Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result.",
-    "ja": "Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result.",
-    "ko": "Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result.",
-    "pt": "Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result.",
-    "zh": "针对已有 Cartosketch 图片提出修改，检查指令和积分报价，在保留历史版本的同时完善作品。"
+    "en": "Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.",
+    "ar": "اختر نسخة وصف تغييرًا في Edit selected version وراجع التكلفة على Edit. استخدم Make current لاسترجاع نسخة سابقة.",
+    "de": "Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.",
+    "es": "Elige una versión, describe un cambio en Edit selected version y revisa el precio en Edit. Make current recupera una versión anterior.",
+    "fr": "Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.",
+    "it": "Scegli una versione, descrivi una modifica in Edit selected version e controlla il costo su Edit. Make current ripristina una versione precedente.",
+    "ja": "バージョンを選び、Edit selected version に変更点を入力して Edit の料金を確認します。以前の版に戻すには Make current を使います。",
+    "ko": "버전을 고르고 Edit selected version에 변경할 내용을 입력한 뒤 Edit의 비용을 확인하세요. 이전 버전은 Make current로 복원하세요.",
+    "pt": "Escolha uma versão, descreva uma alteração em Edit selected version e confira o custo em Edit. Make current recupera uma versão anterior.",
+    "zh": "选中一个版本，在 Edit selected version 中描述一处修改，核对 Edit 按钮上的费用。要恢复旧版，选中后点 Make current。"
   },
   "textChooseTheRightResolutionFor": {
     "en": "Choose the Right Resolution for Map Art Prints",
@@ -852,16 +840,16 @@
     "zh": "把你的马拉松 GPX 变成装裱挂画 —— 分步指南"
   },
   "textTurnYourMarathonGPXInto2": {
-    "en": "Turn your marathon GPX into personal route artwork with Cartosketch. Upload your track, review the proposal, generate, and choose print dimensions from the downloaded file’s pixels.",
-    "ar": "حوّل GPX ماراثونك إلى عمل فني شخصي باستخدام Cartosketch. ارفع المسار وراجع الاقتراح وولّد الصورة، ثم اختر حجم الطباعة حسب بكسلات الملف المنزّل.",
-    "de": "Verwandle deine Marathon-GPX mit Cartosketch in persönliche Routenkunst. Lade den Track hoch, prüfe den Vorschlag und generiere das Bild. Wähle die Druckgröße anhand der Pixel des Downloads.",
-    "es": "Convierte el GPX de tu maratón en arte personal con Cartosketch. Sube el trazado, revisa la propuesta, genera la obra y elige el tamaño de impresión según los píxeles del archivo descargado.",
-    "fr": "Transformez le GPX de votre marathon en œuvre personnelle avec Cartosketch. Importez le tracé, vérifiez la proposition, générez l’image et choisissez le format d’impression selon les pixels du fichier téléchargé.",
-    "it": "Trasforma il GPX della tua maratona in arte personale con Cartosketch. Carica il tracciato, verifica la proposta, genera l’opera e scegli il formato di stampa dai pixel del file scaricato.",
-    "ja": "マラソンの GPX を Cartosketch で自分だけのルートアートに。軌跡をアップロードして提案を確認し、作品を生成します。印刷サイズはダウンロードした画像の実際のピクセル数から選びます。",
-    "ko": "Cartosketch로 마라톤 GPX를 나만의 경로 아트로 만드세요. 트랙을 업로드하고 제안을 확인한 뒤 작품을 생성하세요. 인쇄 크기는 다운로드한 파일의 실제 픽셀 수로 정하세요.",
-    "pt": "Transforme o GPX da sua maratona em arte pessoal com a Cartosketch. Envie o traçado, confira a proposta, gere a obra e escolha o tamanho de impressão pelos pixels do arquivo baixado.",
-    "zh": "用 Cartosketch 把马拉松 GPX 做成个人路线艺术：上传轨迹、核对方案、生成作品，再按下载文件的实际像素选择打印尺寸。"
+    "en": "Import a GPX or FIT file up to 25 MB in Route. Save the project and check the full track in Adjust map. The line follows the uploaded coordinates. Add any race statistics separately.",
+    "ar": "استورد ملف GPX أو FIT حتى 25 ميغابايت في Route. احفظ المشروع وراجع المسار في Adjust map. يتبع الخط الإحداثيات. أضف إحصاءات السباق بشكل منفصل.",
+    "de": "Importiere in Route eine GPX- oder FIT-Datei bis 25 MB. Speichere das Projekt und prüfe die Strecke in Adjust map. Die Linie folgt den Koordinaten. Ergänze Wettkampfdaten separat.",
+    "es": "Importa un GPX o FIT de hasta 25 MB en Route. Guarda el proyecto y revisa el recorrido en Adjust map. La línea sigue las coordenadas. Añade las estadísticas de carrera aparte.",
+    "fr": "Importez un GPX ou FIT de 25 Mo maximum dans Route. Enregistrez et vérifiez le tracé dans Adjust map. La ligne suit les coordonnées. Ajoutez les statistiques de course séparément.",
+    "it": "Importa in Route un GPX o FIT fino a 25 MB. Salva il progetto e verifica il tracciato in Adjust map. La linea segue le coordinate. Aggiungi le statistiche di gara separatamente.",
+    "ja": "Route に 25 MB 以下の GPX または FIT を読み込み、保存して Adjust map で経路を確認します。線は座標に沿って描かれます。レースの記録は別途追加してください。",
+    "ko": "Route에서 최대 25MB의 GPX 또는 FIT를 가져오세요. 저장 후 Adjust map에서 경로를 확인하세요. 선은 좌표를 따릅니다. 경기 기록은 별도로 추가하세요.",
+    "pt": "Importe um GPX ou FIT de até 25 MB em Route. Salve o projeto e confira o trajeto em Adjust map. A linha segue as coordenadas. Adicione as estatísticas da prova separadamente.",
+    "zh": "在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。"
   },
   "textHowToExportAGarmin": {
     "en": "How to Export a Garmin GPX and Turn It Into Map Art",
@@ -996,16 +984,16 @@
     "zh": "新手入门 第一次创作，想留住一座城的哪一面？ 从旅行照片、地点、运动轨迹或街区出发，在 Photo、Map、Route 和 Diorama 中选一个适合自己的入口。 新手入门"
   },
   "dataguidessearchtextGettingStartedEditYourMap": {
-    "en": "Getting started Edit Your Map and Route Art with AI Chat Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result. Map Guide",
-    "ar": "البداية Edit Your Map and Route Art with AI Chat Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result. Map Guide",
-    "de": "Erste Schritte Edit Your Map and Route Art with AI Chat Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result. Map Guide",
-    "es": "Primeros pasos Edit Your Map and Route Art with AI Chat Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result. Map Guide",
-    "fr": "Bien démarrer Edit Your Map and Route Art with AI Chat Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result. Map Guide",
-    "it": "Primi passi Edit Your Map and Route Art with AI Chat Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result. Map Guide",
-    "ja": "はじめに Edit Your Map and Route Art with AI Chat Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result. Map Guide",
-    "ko": "시작하기 Edit Your Map and Route Art with AI Chat Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result. Map Guide",
-    "pt": "Primeiros passos Edit Your Map and Route Art with AI Chat Ask for a change to an existing Cartosketch image, review the edit and credit quote, and keep earlier versions while refining the result. Map Guide",
-    "zh": "新手入门 用 AI 对话修改地图与路线作品 针对已有 Cartosketch 图片提出修改，检查指令和积分报价，在保留历史版本的同时完善作品。 地图指南"
+    "en": "Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.",
+    "ar": "اختر نسخة وصف تغييرًا في Edit selected version وراجع التكلفة على Edit. استخدم Make current لاسترجاع نسخة سابقة.",
+    "de": "Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.",
+    "es": "Elige una versión, describe un cambio en Edit selected version y revisa el precio en Edit. Make current recupera una versión anterior.",
+    "fr": "Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.",
+    "it": "Scegli una versione, descrivi una modifica in Edit selected version e controlla il costo su Edit. Make current ripristina una versione precedente.",
+    "ja": "バージョンを選び、Edit selected version に変更点を入力して Edit の料金を確認します。以前の版に戻すには Make current を使います。",
+    "ko": "버전을 고르고 Edit selected version에 변경할 내용을 입력한 뒤 Edit의 비용을 확인하세요. 이전 버전은 Make current로 복원하세요.",
+    "pt": "Escolha uma versão, descreva uma alteração em Edit selected version e confira o custo em Edit. Make current recupera uma versão anterior.",
+    "zh": "选中一个版本，在 Edit selected version 中描述一处修改，核对 Edit 按钮上的费用。要恢复旧版，选中后点 Make current。"
   },
   "dataguidessearchtextGettingStartedCreateYourFirst": {
     "en": "Getting started Create Your First Map, Route Art, or World with AI Chat Describe a place or upload a GPS track, review the proposed settings and price, and create your first Cartosketch artwork or playable world. Getting Started",
@@ -1092,52 +1080,40 @@
     "zh": "Diorama · 3D 微缩模型里，为什么桥下像被堵住了？ 从佛罗伦萨老桥的俯视图降到水面，再看卢塞恩和阿姆斯特丹的桥。学习区分桥面、桥墩和水面附近的遮挡。 Diorama 实验手记"
   },
   "dataguidessearchtextDiorama3DMakeYourFirst": {
-    "en": "Diorama · 3D Make your first 3D city diorama from a map Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution. Diorama guide",
-    "ar": "Diorama · 3D Make your first 3D city diorama from a map Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution. Diorama guide",
-    "de": "Diorama · 3D Make your first 3D city diorama from a map Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution. Diorama guide",
-    "es": "Diorama · 3D Make your first 3D city diorama from a map Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution. Diorama guide",
-    "fr": "Diorama · 3D Make your first 3D city diorama from a map Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution. Diorama guide",
-    "it": "Diorama · 3D Make your first 3D city diorama from a map Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution. Diorama guide",
-    "ja": "Diorama · 3D Make your first 3D city diorama from a map Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution. Diorama guide",
-    "ko": "Diorama · 3D Make your first 3D city diorama from a map Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution. Diorama guide",
-    "pt": "Diorama · 3D Make your first 3D city diorama from a map Try a London street, read the free area check, confirm a 5-credit miniature and download a GLB with its preview and attribution. Diorama guide",
-    "zh": "Diorama · 3D 从地图选区到下载第一个 3D 城市模型 用伦敦诺丁山跟做一次，读懂免费预检和报价，旋转检查模型，再下载 GLB、预览图和数据署名。 Diorama 入门"
+    "en": "Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.",
+    "ar": "حرّك الخريطة. يتحول المشهد المرئي كاملًا بحجم 256 × 256 م إلى مجسم. Get quote مجاني. أكّد تكلفة 5 أرصدة لبدء البناء ويُخصم المبلغ عند التسليم.",
+    "de": "Verschiebe die Karte. Die gesamte sichtbare Fläche von 256 × 256 m wird zum Modell. Get quote ist kostenlos. Bestätige 5 Credits für den Bau. Die Abbuchung erfolgt bei Lieferung.",
+    "es": "Desplaza el mapa. Toda la vista de 256 × 256 m se convierte en el modelo. Get quote es gratis. Confirma 5 créditos para iniciar la creación. Se cobran al entregar el modelo.",
+    "fr": "Déplacez la carte. Toute la vue de 256 × 256 m devient le modèle. Get quote est gratuit. Confirmez les 5 crédits pour lancer la création. Ils sont débités à la livraison.",
+    "it": "Sposta la mappa. L’intera vista di 256 × 256 m diventa il modello. Get quote è gratuito. Conferma 5 crediti per iniziare. L’addebito avviene alla consegna.",
+    "ja": "地図を動かして構図を決めます。表示中の 256 × 256 m 全体が模型になります。Get quote は無料です。5 クレジットの見積もりを承認すると作成が始まり、納品時に課金されます。",
+    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 256 × 256 m 전체가 모델이 됩니다. Get quote는 무료입니다. 5크레딧 견적을 확인하면 제작을 시작하고 전달 시 차감합니다.",
+    "pt": "Mova o mapa. Toda a vista de 256 × 256 m vira o modelo. Get quote é gratuito. Confirme 5 créditos para iniciar. A cobrança ocorre na entrega.",
+    "zh": "平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。"
   },
   "dataguidessearchtextDiorama3D256MOr": {
-    "en": "Diorama · 3D 256 m or 512 m? Frame a street before you build Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits. Diorama guide",
-    "ar": "Diorama · 3D 256 m or 512 m? Frame a street before you build Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits. Diorama guide",
-    "de": "Diorama · 3D 256 m or 512 m? Frame a street before you build Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits. Diorama guide",
-    "es": "Diorama · 3D 256 m or 512 m? Frame a street before you build Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits. Diorama guide",
-    "fr": "Diorama · 3D 256 m or 512 m? Frame a street before you build Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits. Diorama guide",
-    "it": "Diorama · 3D 256 m or 512 m? Frame a street before you build Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits. Diorama guide",
-    "ja": "Diorama · 3D 256 m or 512 m? Frame a street before you build Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits. Diorama guide",
-    "ko": "Diorama · 3D 256 m or 512 m? Frame a street before you build Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits. Diorama guide",
-    "pt": "Diorama · 3D 256 m or 512 m? Frame a street before you build Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits. Diorama guide",
-    "zh": "Diorama · 3D 选 256 米还是 512 米？先试着框住一条街 固定中心点看两个正方形能装下什么，避开被切开的屋顶，判断多花 3 积分是否值得。 Diorama 取景"
-  },
-  "text256MOr512M": {
-    "en": "256 m or 512 m? Frame a street before you build",
-    "ar": "256 m or 512 m? Frame a street before you build",
-    "de": "256 m or 512 m? Frame a street before you build",
-    "es": "256 m or 512 m? Frame a street before you build",
-    "fr": "256 m or 512 m? Frame a street before you build",
-    "it": "256 m or 512 m? Frame a street before you build",
-    "ja": "256 m or 512 m? Frame a street before you build",
-    "ko": "256 m or 512 m? Frame a street before you build",
-    "pt": "256 m or 512 m? Frame a street before you build",
-    "zh": "选 256 米还是 512 米？先试着框住一条街"
+    "en": "Frame a 256 m street scene Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.",
+    "ar": "تأطير شارع ضمن 256 مترًا حرّك الخريطة. يتحول المشهد المرئي كاملًا بحجم 256 × 256 م إلى مجسم. Get quote مجاني. أكّد تكلفة 5 أرصدة لبدء البناء ويُخصم المبلغ عند التسليم.",
+    "de": "Eine Straße auf 256 m einrahmen Verschiebe die Karte. Die gesamte sichtbare Fläche von 256 × 256 m wird zum Modell. Get quote ist kostenlos. Bestätige 5 Credits für den Bau. Die Abbuchung erfolgt bei Lieferung.",
+    "es": "Encuadra una calle en 256 m Desplaza el mapa. Toda la vista de 256 × 256 m se convierte en el modelo. Get quote es gratis. Confirma 5 créditos para iniciar la creación. Se cobran al entregar el modelo.",
+    "fr": "Cadrer une rue sur 256 m Déplacez la carte. Toute la vue de 256 × 256 m devient le modèle. Get quote est gratuit. Confirmez les 5 crédits pour lancer la création. Ils sont débités à la livraison.",
+    "it": "Inquadra una strada in 256 m Sposta la mappa. L’intera vista di 256 × 256 m diventa il modello. Get quote è gratuito. Conferma 5 crediti per iniziare. L’addebito avviene alla consegna.",
+    "ja": "256 m の範囲に街並みを収める 地図を動かして構図を決めます。表示中の 256 × 256 m 全体が模型になります。Get quote は無料です。5 クレジットの見積もりを承認すると作成が始まり、納品時に課金されます。",
+    "ko": "256m에 거리 풍경 담기 지도를 움직여 구도를 잡으세요. 화면에 보이는 256 × 256 m 전체가 모델이 됩니다. Get quote는 무료입니다. 5크레딧 견적을 확인하면 제작을 시작하고 전달 시 차감합니다.",
+    "pt": "Enquadre uma rua em 256 m Mova o mapa. Toda a vista de 256 × 256 m vira o modelo. Get quote é gratuito. Confirme 5 créditos para iniciar. A cobrança ocorre na entrega.",
+    "zh": "用 256 米取景呈现街景 平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。"
   },
   "textUseASingleCentrePoint": {
-    "en": "Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits.",
-    "ar": "Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits.",
-    "de": "Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits.",
-    "es": "Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits.",
-    "fr": "Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits.",
-    "it": "Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits.",
-    "ja": "Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits.",
-    "ko": "Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits.",
-    "pt": "Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits.",
-    "zh": "固定中心点看两个正方形能装下什么，避开被切开的屋顶，判断多花 3 积分是否值得。"
+    "en": "Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.",
+    "ar": "حرّك الخريطة. يتحول المشهد المرئي كاملًا بحجم 256 × 256 م إلى مجسم. Get quote مجاني. أكّد تكلفة 5 أرصدة لبدء البناء ويُخصم المبلغ عند التسليم.",
+    "de": "Verschiebe die Karte. Die gesamte sichtbare Fläche von 256 × 256 m wird zum Modell. Get quote ist kostenlos. Bestätige 5 Credits für den Bau. Die Abbuchung erfolgt bei Lieferung.",
+    "es": "Desplaza el mapa. Toda la vista de 256 × 256 m se convierte en el modelo. Get quote es gratis. Confirma 5 créditos para iniciar la creación. Se cobran al entregar el modelo.",
+    "fr": "Déplacez la carte. Toute la vue de 256 × 256 m devient le modèle. Get quote est gratuit. Confirmez les 5 crédits pour lancer la création. Ils sont débités à la livraison.",
+    "it": "Sposta la mappa. L’intera vista di 256 × 256 m diventa il modello. Get quote è gratuito. Conferma 5 crediti per iniziare. L’addebito avviene alla consegna.",
+    "ja": "地図を動かして構図を決めます。表示中の 256 × 256 m 全体が模型になります。Get quote は無料です。5 クレジットの見積もりを承認すると作成が始まり、納品時に課金されます。",
+    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 256 × 256 m 전체가 모델이 됩니다. Get quote는 무료입니다. 5크레딧 견적을 확인하면 제작을 시작하고 전달 시 차감합니다.",
+    "pt": "Mova o mapa. Toda a vista de 256 × 256 m vira o modelo. Get quote é gratuito. Confirme 5 créditos para iniciar. A cobrança ocorre na entrega.",
+    "zh": "平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。"
   },
   "dataguidessearchtextDiorama3DHowToRead": {
     "en": "Diorama · 3D How to Read a 3D City Diorama Drag four sliders to see which details come from a map and which ones the artist infers, from the skyline of Frankfurt to the spires of Milan Cathedral. Field Notes",
@@ -1260,16 +1236,16 @@
     "zh": "路线与活动 如何导出 Garmin GPX 并制作成地图艺术 从 Garmin Connect 导出跑步、骑行、徒步或比赛路线，再用 Cartosketch 把精确 GPX 轨迹变成可打印的 AI 路线艺术。 路线指南"
   },
   "dataguidessearchtextRoutesActivitiesTurnYourMarathon": {
-    "en": "Routes & activities Turn Your Marathon GPX Into Wall Art — A Step-by-Step Guide Turn your marathon GPX into personal route artwork with Cartosketch. Upload your track, review the proposal, generate, and choose print dimensions from the downloaded file’s pixels. Route Guide",
-    "ar": "المسارات والأنشطة حوّل ملف GPX لماراثونك إلى فن جداري — دليل خطوة بخطوة حوّل GPX ماراثونك إلى عمل فني شخصي باستخدام Cartosketch. ارفع المسار وراجع الاقتراح وولّد الصورة، ثم اختر حجم الطباعة حسب بكسلات الملف المنزّل. دليل المسارات",
-    "de": "Routen & Aktivitäten Mach aus deiner Marathon-GPX ein Wandbild — Schritt für Schritt Verwandle deine Marathon-GPX mit Cartosketch in persönliche Routenkunst. Lade den Track hoch, prüfe den Vorschlag und generiere das Bild. Wähle die Druckgröße anhand der Pixel des Downloads. Routen-Guide",
-    "es": "Rutas y actividades Convierte el GPX de tu maratón en arte de pared — Guía paso a paso Convierte el GPX de tu maratón en arte personal con Cartosketch. Sube el trazado, revisa la propuesta, genera la obra y elige el tamaño de impresión según los píxeles del archivo descargado. Guía de rutas",
-    "fr": "Itinéraires et activités Transformez le GPX de votre marathon en œuvre murale — Guide pas à pas Transformez le GPX de votre marathon en œuvre personnelle avec Cartosketch. Importez le tracé, vérifiez la proposition, générez l’image et choisissez le format d’impression selon les pixels du fichier téléchargé. Guide itinéraire",
-    "it": "Percorsi e attività Trasforma il GPX della tua maratona in un quadro da parete — passo dopo passo Trasforma il GPX della tua maratona in arte personale con Cartosketch. Carica il tracciato, verifica la proposta, genera l’opera e scegli il formato di stampa dai pixel del file scaricato. Guida ai percorsi",
-    "ja": "ルートとアクティビティ マラソンの GPX をウォールアートに — ステップバイステップガイド マラソンの GPX を Cartosketch で自分だけのルートアートに。軌跡をアップロードして提案を確認し、作品を生成します。印刷サイズはダウンロードした画像の実際のピクセル数から選びます。 ルートガイド",
-    "ko": "경로와 활동 마라톤 GPX를 벽걸이 아트로 — 단계별 가이드 Cartosketch로 마라톤 GPX를 나만의 경로 아트로 만드세요. 트랙을 업로드하고 제안을 확인한 뒤 작품을 생성하세요. 인쇄 크기는 다운로드한 파일의 실제 픽셀 수로 정하세요. 경로 가이드",
-    "pt": "Rotas e atividades Transforme o GPX da sua maratona em arte de parede — Guia passo a passo Transforme o GPX da sua maratona em arte pessoal com a Cartosketch. Envie o traçado, confira a proposta, gere a obra e escolha o tamanho de impressão pelos pixels do arquivo baixado. Guia de rotas",
-    "zh": "路线与活动 把你的马拉松 GPX 变成装裱挂画 —— 分步指南 用 Cartosketch 把马拉松 GPX 做成个人路线艺术：上传轨迹、核对方案、生成作品，再按下载文件的实际像素选择打印尺寸。 路线指南"
+    "en": "Turn Your Marathon GPX Into Wall Art — A Step-by-Step Guide Import a GPX or FIT file up to 25 MB in Route. Save the project and check the full track in Adjust map. The line follows the uploaded coordinates. Add any race statistics separately.",
+    "ar": "حوّل ملف GPX لماراثونك إلى فن جداري — دليل خطوة بخطوة استورد ملف GPX أو FIT حتى 25 ميغابايت في Route. احفظ المشروع وراجع المسار في Adjust map. يتبع الخط الإحداثيات. أضف إحصاءات السباق بشكل منفصل.",
+    "de": "Mach aus deiner Marathon-GPX ein Wandbild — Schritt für Schritt Importiere in Route eine GPX- oder FIT-Datei bis 25 MB. Speichere das Projekt und prüfe die Strecke in Adjust map. Die Linie folgt den Koordinaten. Ergänze Wettkampfdaten separat.",
+    "es": "Convierte el GPX de tu maratón en arte de pared — Guía paso a paso Importa un GPX o FIT de hasta 25 MB en Route. Guarda el proyecto y revisa el recorrido en Adjust map. La línea sigue las coordenadas. Añade las estadísticas de carrera aparte.",
+    "fr": "Transformez le GPX de votre marathon en œuvre murale — Guide pas à pas Importez un GPX ou FIT de 25 Mo maximum dans Route. Enregistrez et vérifiez le tracé dans Adjust map. La ligne suit les coordonnées. Ajoutez les statistiques de course séparément.",
+    "it": "Trasforma il GPX della tua maratona in un quadro da parete — passo dopo passo Importa in Route un GPX o FIT fino a 25 MB. Salva il progetto e verifica il tracciato in Adjust map. La linea segue le coordinate. Aggiungi le statistiche di gara separatamente.",
+    "ja": "マラソンの GPX をウォールアートに — ステップバイステップガイド Route に 25 MB 以下の GPX または FIT を読み込み、保存して Adjust map で経路を確認します。線は座標に沿って描かれます。レースの記録は別途追加してください。",
+    "ko": "마라톤 GPX를 벽걸이 아트로 — 단계별 가이드 Route에서 최대 25MB의 GPX 또는 FIT를 가져오세요. 저장 후 Adjust map에서 경로를 확인하세요. 선은 좌표를 따릅니다. 경기 기록은 별도로 추가하세요.",
+    "pt": "Transforme o GPX da sua maratona em arte de parede — Guia passo a passo Importe um GPX ou FIT de até 25 MB em Route. Salve o projeto e confira o trajeto em Adjust map. A linha segue as coordenadas. Adicione as estatísticas da prova separadamente.",
+    "zh": "把你的马拉松 GPX 变成装裱挂画 —— 分步指南 在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。"
   },
   "dataguidessearchtextRoutesActivitiesUploadARoute": {
     "en": "Routes & activities Upload a route",
@@ -1296,16 +1272,16 @@
     "zh": "路线与活动 下载并打印"
   },
   "dataguidessearchtextPhotoTurnATravelPhoto": {
-    "en": "Photo Turn a travel photo into a hand-drawn illustration Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading. Photo guide",
-    "ar": "Photo Turn a travel photo into a hand-drawn illustration Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading. Photo guide",
-    "de": "Photo Turn a travel photo into a hand-drawn illustration Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading. Photo guide",
-    "es": "Photo Turn a travel photo into a hand-drawn illustration Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading. Photo guide",
-    "fr": "Photo Turn a travel photo into a hand-drawn illustration Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading. Photo guide",
-    "it": "Photo Turn a travel photo into a hand-drawn illustration Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading. Photo guide",
-    "ja": "Photo Turn a travel photo into a hand-drawn illustration Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading. Photo guide",
-    "ko": "Photo Turn a travel photo into a hand-drawn illustration Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading. Photo guide",
-    "pt": "Photo Turn a travel photo into a hand-drawn illustration Frame your shot in Photo, choose a style, compare the result with the original and restore a favourite version before downloading. Photo guide",
-    "zh": "Photo 如何把旅行照片做成手绘作品 在 Photo 中裁切旅行照片、选择画风、对照原图，再从历史版本里恢复喜欢的一张并下载。 Photo 入门"
+    "en": "Open Photo and choose Upload privately. Set Photo ratio, then drag or zoom to frame the subject. Compare original shows the source. Sharing the illustration keeps the original private.",
+    "ar": "افتح Photo واختر Upload privately. اضبط Photo ratio ثم اسحب أو كبّر لضبط الإطار. يعرض Compare original المصدر. تبقى الصورة الأصلية خاصة عند مشاركة الرسم.",
+    "de": "Öffne Photo und wähle Upload privately. Stelle Photo ratio ein und passe den Ausschnitt durch Ziehen oder Zoomen an. Compare original zeigt die Vorlage. Beim Teilen bleibt das Original privat.",
+    "es": "Abre Photo y pulsa Upload privately. Ajusta Photo ratio y arrastra o amplía para encuadrar. Compare original muestra la foto de origen. Al compartir la ilustración, la foto sigue siendo privada.",
+    "fr": "Ouvrez Photo et cliquez sur Upload privately. Réglez Photo ratio et ajustez le cadre par glissement ou zoom. Compare original affiche la source. La photo reste privée lors du partage de l’illustration.",
+    "it": "Apri Photo e scegli Upload privately. Imposta Photo ratio e trascina o ingrandisci per inquadrare. Compare original mostra la fonte. Quando condividi l’illustrazione la foto resta privata.",
+    "ja": "Photo を開いて Upload privately を押します。Photo ratio を選び、ドラッグやズームで調整します。Compare original で元画像を確認できます。イラストを共有しても元画像は非公開です。",
+    "ko": "Photo에서 Upload privately를 누르세요. Photo ratio를 정하고 드래그하거나 확대하세요. Compare original로 원본을 확인하세요. 그림을 공유해도 원본은 비공개입니다.",
+    "pt": "Abra Photo e use Upload privately. Defina Photo ratio e arraste ou amplie para enquadrar. Compare original mostra a foto de origem. Ao compartilhar a ilustração a foto continua privada.",
+    "zh": "打开 Photo，点击 Upload privately 私密上传。设置 Photo ratio，再拖动或缩放取景。用 Compare original 对比原图。分享插画时原图仍然私密。"
   },
   "dataguidessearchtextPhotoStartWithAPhoto": {
     "en": "Photo Start with a photo",
@@ -1524,16 +1500,16 @@
     "zh": "关于 Cartosketch 工作流、计费和输出的简短答案。"
   },
   "dataguidessearchtextHowMuchDoesADiorama": {
-    "en": "How much does a Diorama cost? 256 × 256 m · 5 credits · 512 × 512 m · 8 credits · Check an area for free. Pay once on delivery for the 3D model, preview and ZIP. Repeat downloads are free.",
-    "ar": "كم تبلغ تكلفة إنشاء Diorama؟ 256 × 256 م · 5 نقاط · 512 × 512 م · 8 نقاط · تحقّق من المنطقة مجانًا. تُخصم النقاط مرة واحدة عند تسليم النموذج ثلاثي الأبعاد والمعاينة وملف ZIP. إعادة التنزيل مجانية.",
-    "de": "Was kostet ein Diorama? 256 × 256 m · 5 Credits · 512 × 512 m · 8 Credits · Prüfe ein Gebiet kostenlos. Das 3D-Modell, das Vorschaubild und die ZIP-Datei werden erst bei Lieferung einmalig berechnet. Erneute Downloads sind kostenlos.",
-    "es": "¿Cuánto cuesta un Diorama? 256 × 256 m · 5 créditos · 512 × 512 m · 8 créditos · Comprueba la zona gratis. Paga una sola vez al recibir el modelo 3D, la vista previa y el ZIP. Las descargas posteriores son gratuitas.",
-    "fr": "Combien coûte un Diorama ? 256 × 256 m · 5 crédits · 512 × 512 m · 8 crédits · Vérifiez la zone gratuitement. Le modèle 3D, l’aperçu et le ZIP sont facturés une seule fois à la livraison. Les téléchargements suivants sont gratuits.",
-    "it": "Quanto costa un Diorama? 256 × 256 m · 5 crediti · 512 × 512 m · 8 crediti · Verifica l’area gratuitamente. Paga una sola volta alla consegna del modello 3D, dell’anteprima e dello ZIP. I download successivi sono gratuiti.",
-    "ja": "Diorama の作成に必要なクレジットは？ 256 × 256 m · 5 クレジット · 512 × 512 m · 8 クレジット · エリアの確認は無料です。3Dモデル、プレビュー、ZIPの納品時に一度だけ課金されます。再ダウンロードは無料です。",
-    "ko": "Diorama 제작 비용은 얼마인가요? 256 × 256m · 5크레딧 · 512 × 512m · 8크레딧 · 무료로 구역을 확인하세요. 3D 모델, 미리보기, ZIP 파일이 준비되면 한 번만 결제됩니다. 다시 다운로드하는 것은 무료입니다.",
-    "pt": "Quanto custa um Diorama? 256 × 256 m · 5 créditos · 512 × 512 m · 8 créditos · Verifique a área gratuitamente. Pague uma única vez na entrega do modelo 3D, da prévia e do ZIP. Os próximos downloads são gratuitos.",
-    "zh": "制作一件 Diorama 需要多少积分？ 256 × 256 米 · 5 积分 · 512 × 512 米 · 8 积分 · 免费预检选区，成功交付 3D 模型、预览图和 ZIP 时扣一次积分，重复下载免费。"
+    "en": "Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.",
+    "ar": "حرّك الخريطة. يتحول المشهد المرئي كاملًا بحجم 256 × 256 م إلى مجسم. Get quote مجاني. أكّد تكلفة 5 أرصدة لبدء البناء ويُخصم المبلغ عند التسليم.",
+    "de": "Verschiebe die Karte. Die gesamte sichtbare Fläche von 256 × 256 m wird zum Modell. Get quote ist kostenlos. Bestätige 5 Credits für den Bau. Die Abbuchung erfolgt bei Lieferung.",
+    "es": "Desplaza el mapa. Toda la vista de 256 × 256 m se convierte en el modelo. Get quote es gratis. Confirma 5 créditos para iniciar la creación. Se cobran al entregar el modelo.",
+    "fr": "Déplacez la carte. Toute la vue de 256 × 256 m devient le modèle. Get quote est gratuit. Confirmez les 5 crédits pour lancer la création. Ils sont débités à la livraison.",
+    "it": "Sposta la mappa. L’intera vista di 256 × 256 m diventa il modello. Get quote è gratuito. Conferma 5 crediti per iniziare. L’addebito avviene alla consegna.",
+    "ja": "地図を動かして構図を決めます。表示中の 256 × 256 m 全体が模型になります。Get quote は無料です。5 クレジットの見積もりを承認すると作成が始まり、納品時に課金されます。",
+    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 256 × 256 m 전체가 모델이 됩니다. Get quote는 무료입니다. 5크레딧 견적을 확인하면 제작을 시작하고 전달 시 차감합니다.",
+    "pt": "Mova o mapa. Toda a vista de 256 × 256 m vira o modelo. Get quote é gratuito. Confirme 5 créditos para iniciar. A cobrança ocorre na entrega.",
+    "zh": "平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。"
   },
   "textHowMuchDoesADiorama": {
     "en": "How much does a Diorama cost?",
@@ -1548,16 +1524,16 @@
     "zh": "制作一件 Diorama 需要多少积分？"
   },
   "text256256M5Credits2": {
-    "en": "256 × 256 m · 5 credits · 512 × 512 m · 8 credits · Check an area for free. Pay once on delivery for the 3D model, preview and ZIP. Repeat downloads are free.",
-    "ar": "256 × 256 م · 5 نقاط · 512 × 512 م · 8 نقاط · تحقّق من المنطقة مجانًا. تُخصم النقاط مرة واحدة عند تسليم النموذج ثلاثي الأبعاد والمعاينة وملف ZIP. إعادة التنزيل مجانية.",
-    "de": "256 × 256 m · 5 Credits · 512 × 512 m · 8 Credits · Prüfe ein Gebiet kostenlos. Das 3D-Modell, das Vorschaubild und die ZIP-Datei werden erst bei Lieferung einmalig berechnet. Erneute Downloads sind kostenlos.",
-    "es": "256 × 256 m · 5 créditos · 512 × 512 m · 8 créditos · Comprueba la zona gratis. Paga una sola vez al recibir el modelo 3D, la vista previa y el ZIP. Las descargas posteriores son gratuitas.",
-    "fr": "256 × 256 m · 5 crédits · 512 × 512 m · 8 crédits · Vérifiez la zone gratuitement. Le modèle 3D, l’aperçu et le ZIP sont facturés une seule fois à la livraison. Les téléchargements suivants sont gratuits.",
-    "it": "256 × 256 m · 5 crediti · 512 × 512 m · 8 crediti · Verifica l’area gratuitamente. Paga una sola volta alla consegna del modello 3D, dell’anteprima e dello ZIP. I download successivi sono gratuiti.",
-    "ja": "256 × 256 m · 5 クレジット · 512 × 512 m · 8 クレジット · エリアの確認は無料です。3Dモデル、プレビュー、ZIPの納品時に一度だけ課金されます。再ダウンロードは無料です。",
-    "ko": "256 × 256m · 5크레딧 · 512 × 512m · 8크레딧 · 무료로 구역을 확인하세요. 3D 모델, 미리보기, ZIP 파일이 준비되면 한 번만 결제됩니다. 다시 다운로드하는 것은 무료입니다.",
-    "pt": "256 × 256 m · 5 créditos · 512 × 512 m · 8 créditos · Verifique a área gratuitamente. Pague uma única vez na entrega do modelo 3D, da prévia e do ZIP. Os próximos downloads são gratuitos.",
-    "zh": "256 × 256 米 · 5 积分 · 512 × 512 米 · 8 积分 · 免费预检选区，成功交付 3D 模型、预览图和 ZIP 时扣一次积分，重复下载免费。"
+    "en": "Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.",
+    "ar": "حرّك الخريطة. يتحول المشهد المرئي كاملًا بحجم 256 × 256 م إلى مجسم. Get quote مجاني. أكّد تكلفة 5 أرصدة لبدء البناء ويُخصم المبلغ عند التسليم.",
+    "de": "Verschiebe die Karte. Die gesamte sichtbare Fläche von 256 × 256 m wird zum Modell. Get quote ist kostenlos. Bestätige 5 Credits für den Bau. Die Abbuchung erfolgt bei Lieferung.",
+    "es": "Desplaza el mapa. Toda la vista de 256 × 256 m se convierte en el modelo. Get quote es gratis. Confirma 5 créditos para iniciar la creación. Se cobran al entregar el modelo.",
+    "fr": "Déplacez la carte. Toute la vue de 256 × 256 m devient le modèle. Get quote est gratuit. Confirmez les 5 crédits pour lancer la création. Ils sont débités à la livraison.",
+    "it": "Sposta la mappa. L’intera vista di 256 × 256 m diventa il modello. Get quote è gratuito. Conferma 5 crediti per iniziare. L’addebito avviene alla consegna.",
+    "ja": "地図を動かして構図を決めます。表示中の 256 × 256 m 全体が模型になります。Get quote は無料です。5 クレジットの見積もりを承認すると作成が始まり、納品時に課金されます。",
+    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 256 × 256 m 전체가 모델이 됩니다. Get quote는 무료입니다. 5크레딧 견적을 확인하면 제작을 시작하고 전달 시 차감합니다.",
+    "pt": "Mova o mapa. Toda a vista de 256 × 256 m vira o modelo. Get quote é gratuito. Confirme 5 créditos para iniciar. A cobrança ocorre na entrega.",
+    "zh": "平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。"
   },
   "dataguidessearchtextHowDoCartosketchCreditsWork": {
     "en": "How do Cartosketch credits work? 1K costs 1 credit. 2K costs 2 credits.",
@@ -1692,16 +1668,16 @@
     "zh": "路线几何会保持准确吗？"
   },
   "textUploadAGPXOrFIT": {
-    "en": "Upload a GPX or FIT file. The browser reads the coordinates, and a deterministic overlay draws the route over the generated background; AI does not recreate the track geometry.",
-    "ar": "ارفع ملف GPX أو FIT. يقرأ المتصفح الإحداثيات وترسم طبقة تراكب حتمية المسار فوق الخلفية المولّدة؛ لا يعيد الذكاء الاصطناعي بناء هندسة المسار.",
-    "de": "Lade eine GPX- oder FIT-Datei hoch. Der Browser liest die Koordinaten; eine deterministische Überlagerung zeichnet die Route auf den generierten Hintergrund. Die KI rekonstruiert nicht die Track-Geometrie.",
-    "es": "Sube un archivo GPX o FIT. El navegador lee las coordenadas y una superposición determinista dibuja la ruta sobre el fondo generado; la IA no reconstruye la geometría del trazado.",
-    "fr": "Importez un fichier GPX ou FIT. Le navigateur lit les coordonnées et une superposition déterministe dessine l’itinéraire sur le fond généré ; l’IA ne reconstruit pas la géométrie du tracé.",
-    "it": "Carica un file GPX o FIT. Il browser legge le coordinate e una sovrapposizione deterministica disegna il percorso sullo sfondo generato; l’IA non ricostruisce la geometria della traccia.",
-    "ja": "GPXまたはFITファイルをアップロードします。ブラウザーが座標を読み取り、決定論的なオーバーレイで生成済み背景にルートを描画します。軌跡の形状をAIに再構成させることはありません。",
-    "ko": "GPX 또는 FIT 파일을 업로드하세요. 브라우저가 좌표를 읽고 결정론적 오버레이로 생성된 배경 위에 경로를 그립니다. AI가 트랙의 기하 형태를 재구성하지 않습니다.",
-    "pt": "Envie um arquivo GPX ou FIT. O navegador lê as coordenadas e uma sobreposição determinística desenha a rota sobre o fundo gerado; a IA não reconstrói a geometria do trajeto.",
-    "zh": "上传 GPX 或 FIT 文件，浏览器读取坐标，再用确定性叠加层将路线绘制到生成的底图上；轨迹几何不由 AI 重建。"
+    "en": "Import a GPX or FIT file up to 25 MB in Route. Save the project and check the full track in Adjust map. The line follows the uploaded coordinates. Add any race statistics separately.",
+    "ar": "استورد ملف GPX أو FIT حتى 25 ميغابايت في Route. احفظ المشروع وراجع المسار في Adjust map. يتبع الخط الإحداثيات. أضف إحصاءات السباق بشكل منفصل.",
+    "de": "Importiere in Route eine GPX- oder FIT-Datei bis 25 MB. Speichere das Projekt und prüfe die Strecke in Adjust map. Die Linie folgt den Koordinaten. Ergänze Wettkampfdaten separat.",
+    "es": "Importa un GPX o FIT de hasta 25 MB en Route. Guarda el proyecto y revisa el recorrido en Adjust map. La línea sigue las coordenadas. Añade las estadísticas de carrera aparte.",
+    "fr": "Importez un GPX ou FIT de 25 Mo maximum dans Route. Enregistrez et vérifiez le tracé dans Adjust map. La ligne suit les coordonnées. Ajoutez les statistiques de course séparément.",
+    "it": "Importa in Route un GPX o FIT fino a 25 MB. Salva il progetto e verifica il tracciato in Adjust map. La linea segue le coordinate. Aggiungi le statistiche di gara separatamente.",
+    "ja": "Route に 25 MB 以下の GPX または FIT を読み込み、保存して Adjust map で経路を確認します。線は座標に沿って描かれます。レースの記録は別途追加してください。",
+    "ko": "Route에서 최대 25MB의 GPX 또는 FIT를 가져오세요. 저장 후 Adjust map에서 경로를 확인하세요. 선은 좌표를 따릅니다. 경기 기록은 별도로 추가하세요.",
+    "pt": "Importe um GPX ou FIT de até 25 MB em Route. Salve o projeto e confira o trajeto em Adjust map. A linha segue as coordenadas. Adicione as estatísticas da prova separadamente.",
+    "zh": "在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。"
   },
   "dataguidessearchtextWhatResolutionShouldIUse": {
     "en": "What resolution should I use for printing? For printing, check the downloaded pixel dimensions, intended print size and PPI. 2K requires Plus/Pro or a remaining pack balance; a resolution tier alone does not guarantee a particular paper size or print quality.",
@@ -1740,16 +1716,16 @@
     "zh": "打印前请检查下载图片的像素尺寸、目标印刷尺寸和 PPI。2K 需要 Plus/Pro 或剩余积分包余额；仅凭分辨率档位不能保证某种纸张尺寸或印刷质量。"
   },
   "dataguidessearchtextCanIUseTheArtwork": {
-    "en": "Can I use the artwork commercially? Commercial use is included. Avoid using protected event names, official logos, or third-party branding as your own.",
-    "ar": "هل يمكنني استخدام العمل تجارياً؟ الاستخدام التجاري مشمول. تجنب استخدام أسماء الفعاليات المحمية أو الشعارات الرسمية أو علامات الأطراف الثالثة كعلامتك الخاصة.",
-    "de": "Darf ich die Kunst kommerziell nutzen? Kommerzielle Nutzung ist enthalten. Verwende geschützte Veranstaltungsnamen, offizielle Logos oder Marken Dritter nicht als eigene Marke.",
-    "es": "¿Puedo usar la obra comercialmente? El uso comercial está incluido. Evita usar nombres de eventos protegidos, logotipos oficiales o marcas de terceros como si fueran tuyos.",
-    "fr": "Puis-je utiliser l'image commercialement ? L'usage commercial est inclus. Évitez d'utiliser des noms d'événements protégés, des logos officiels ou des marques tierces comme votre propre marque.",
-    "it": "Posso usare l'opera commercialmente? L'uso commerciale è incluso. Evita di usare nomi di eventi protetti, loghi ufficiali o brand di terzi come se fossero tuoi.",
-    "ja": "作品を商用利用できますか？ 商用利用は含まれています。保護されたイベント名、公式ロゴ、第三者ブランドを自分のブランドとして使うことは避けてください。",
-    "ko": "작품을 상업적으로 사용할 수 있나요? 상업적 사용이 포함되어 있습니다. 보호되는 이벤트 이름, 공식 로고, 제3자 브랜드를 자신의 브랜드처럼 사용하는 것은 피하세요.",
-    "pt": "Posso usar a arte comercialmente? O uso comercial está incluído. Evite usar nomes de eventos protegidos, logotipos oficiais ou marcas de terceiros como se fossem seus.",
-    "zh": "我可以商用这些作品吗？ 可以，商用权已包含在内。请避免把受保护的赛事名称、官方 Logo 或第三方品牌当作自己的品牌使用。"
+    "en": "Can I use the artwork commercially? See the terms and any applicable third-party rights before publishing or selling your work.",
+    "ar": "هل يمكنني استخدام العمل تجارياً؟ تحقق من الشروط وحقوق الأطراف الأخرى قبل النشر أو البيع.",
+    "de": "Darf ich die Kunst kommerziell nutzen? Prüfe vor Veröffentlichung oder Verkauf die Nutzungsbedingungen und Rechte Dritter.",
+    "es": "¿Puedo usar la obra comercialmente? Revisa las condiciones y los derechos de terceros antes de publicar o vender la obra.",
+    "fr": "Puis-je utiliser l'image commercialement ? Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.",
+    "it": "Posso usare l'opera commercialmente? Verifica condizioni e diritti di terzi prima di pubblicare o vendere il lavoro.",
+    "ja": "作品を商用利用できますか？ 公開や販売の前に利用規約と第三者の権利を確認してください。",
+    "ko": "작품을 상업적으로 사용할 수 있나요? 게시나 판매 전에 약관과 제3자의 권리를 확인하세요.",
+    "pt": "Posso usar a arte comercialmente? Confira os termos e direitos de terceiros antes de publicar ou vender sua obra.",
+    "zh": "我可以商用这些作品吗？ 发布或销售作品前，请查阅服务条款，并核对适用的第三方权利。"
   },
   "textCanIUseTheArtwork": {
     "en": "Can I use the artwork commercially?",
@@ -1764,16 +1740,16 @@
     "zh": "我可以商用这些作品吗？"
   },
   "textCommercialUseIsIncludedAvoid": {
-    "en": "Commercial use is included. Avoid using protected event names, official logos, or third-party branding as your own.",
-    "ar": "الاستخدام التجاري مشمول. تجنب استخدام أسماء الفعاليات المحمية أو الشعارات الرسمية أو علامات الأطراف الثالثة كعلامتك الخاصة.",
-    "de": "Kommerzielle Nutzung ist enthalten. Verwende geschützte Veranstaltungsnamen, offizielle Logos oder Marken Dritter nicht als eigene Marke.",
-    "es": "El uso comercial está incluido. Evita usar nombres de eventos protegidos, logotipos oficiales o marcas de terceros como si fueran tuyos.",
-    "fr": "L'usage commercial est inclus. Évitez d'utiliser des noms d'événements protégés, des logos officiels ou des marques tierces comme votre propre marque.",
-    "it": "L'uso commerciale è incluso. Evita di usare nomi di eventi protetti, loghi ufficiali o brand di terzi come se fossero tuoi.",
-    "ja": "商用利用は含まれています。保護されたイベント名、公式ロゴ、第三者ブランドを自分のブランドとして使うことは避けてください。",
-    "ko": "상업적 사용이 포함되어 있습니다. 보호되는 이벤트 이름, 공식 로고, 제3자 브랜드를 자신의 브랜드처럼 사용하는 것은 피하세요.",
-    "pt": "O uso comercial está incluído. Evite usar nomes de eventos protegidos, logotipos oficiais ou marcas de terceiros como se fossem seus.",
-    "zh": "可以，商用权已包含在内。请避免把受保护的赛事名称、官方 Logo 或第三方品牌当作自己的品牌使用。"
+    "en": "See the terms and any applicable third-party rights before publishing or selling your work.",
+    "ar": "تحقق من الشروط وحقوق الأطراف الأخرى قبل النشر أو البيع.",
+    "de": "Prüfe vor Veröffentlichung oder Verkauf die Nutzungsbedingungen und Rechte Dritter.",
+    "es": "Revisa las condiciones y los derechos de terceros antes de publicar o vender la obra.",
+    "fr": "Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.",
+    "it": "Verifica condizioni e diritti di terzi prima di pubblicare o vendere il lavoro.",
+    "ja": "公開や販売の前に利用規約と第三者の権利を確認してください。",
+    "ko": "게시나 판매 전에 약관과 제3자의 권리를 확인하세요.",
+    "pt": "Confira os termos e direitos de terceiros antes de publicar ou vender sua obra.",
+    "zh": "发布或销售作品前，请查阅服务条款，并核对适用的第三方权利。"
   },
   "textNoMatchingGuidesYetTry": {
     "en": "No matching guides yet. Try a different search term or browse the topic sections above.",
@@ -1786,5 +1762,29 @@
     "ko": "일치하는 가이드가 아직 없습니다. 다른 검색어를 입력하거나 위의 주제 섹션을 둘러보세요.",
     "pt": "Ainda não há guias correspondentes. Tente outro termo ou explore as seções acima.",
     "zh": "暂时没有匹配的指南。换个关键词，或浏览上方主题分区。"
+  },
+  "textEarlierSample": {
+    "en": "Earlier sample · New builds cover 256 × 256 m.",
+    "ar": "مثال سابق · مساحة النماذج الجديدة 256 × 256 م.",
+    "de": "Früheres Beispiel · Neue Modelle umfassen 256 × 256 m.",
+    "es": "Ejemplo anterior · Los modelos nuevos cubren 256 × 256 m.",
+    "fr": "Ancien exemple · Les nouveaux modèles couvrent 256 × 256 m.",
+    "it": "Esempio precedente · I nuovi modelli coprono 256 × 256 m.",
+    "ja": "以前の作例 · 新規作成は 256 × 256 m です。",
+    "ko": "이전 예시 · 새 모델은 256 × 256 m입니다.",
+    "pt": "Exemplo anterior · Novos modelos cobrem 256 × 256 m.",
+    "zh": "早期样例 · 新建模型范围为 256 × 256 米。"
+  },
+  "textDioramaFrame": {
+    "en": "Frame a 256 m street scene",
+    "ar": "تأطير شارع ضمن 256 مترًا",
+    "de": "Eine Straße auf 256 m einrahmen",
+    "es": "Encuadra una calle en 256 m",
+    "fr": "Cadrer une rue sur 256 m",
+    "it": "Inquadra una strada in 256 m",
+    "ja": "256 m の範囲に街並みを収める",
+    "ko": "256m에 거리 풍경 담기",
+    "pt": "Enquadre uma rua em 256 m",
+    "zh": "用 256 米取景呈现街景"
   }
 }

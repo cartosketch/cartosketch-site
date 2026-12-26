@@ -9,6 +9,7 @@ date: '2026-05-21'
 author: Jack Pan
 readingTime: 6 min de lectura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -59,9 +60,7 @@ Usa Ideogram cuando la composición dependa de la tipografía. Usa Cartosketch c
 
 ## Cómo trata Cartosketch los diseños cargados de texto
 
-1. El mapa o la ruta se renderiza primero, así las etiquetas y las estadísticas quedan sobre geometría real.
-2. Los estilos están afinados para pósters legibles, no para arte experimental libre.
-3. La salida ya está pensada para impresión, así que puedes rematarla en una app de diseño tras descargarla.
-4. El uso comercial está incluido en todos los planes de pago.
+1. Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista.
+2. En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.
 
 ## Preguntas frecuentes

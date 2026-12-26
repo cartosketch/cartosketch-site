@@ -3,7 +3,7 @@ title: "Pencil Sketch Map Art: Turn Any Place Into a Hand-Drawn Study"
 description: "Turn a real place — your city, an old town, a square — into a graphite pencil-sketch map. Real Mapbox geography, hand-drawn linework and shading, print-ready up to 2K."
 category: Style Guide
 date: '2026-06-28'
-updated: '2026-12-18'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 4 min read
 ctaHref: "/dash/maps/new"
@@ -15,8 +15,7 @@ A pencil sketch is the most honest way to draw a place. Just graphite on paper �
 
 :::summary title="What you'll need"
 - A place you love — a city, an old town, a square, or a landmark.
-- A free Cartosketch account — one credit makes your first print.
-- About three minutes.
+- Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 :::
 
 ## A short history of pencil sketching
@@ -36,11 +35,9 @@ Pick a bridge on the left and follow the Vltava toward the top of the page to th
 
 ## How to make your own
 
-1. [Open a new map](/dash/maps/new). Search for a place or drag the map to frame it.
-2. Pick Standard or Satellite; set zoom, bearing, and pitch until the composition feels right.
-3. Choose the Pencil Sketch style.
-4. Review the frame, resolution and credit cost. Confirm generation, then compare a familiar intersection with the original.
-5. Download the artwork and check the lines at your intended print size.
+1. In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.
+2. Choose the Pencil Sketch style.
+3. Choose a style and resolution in Artwork. The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 :::callout title="Pick a place with strong structure"
 Pencil sketch rewards clear lines and good bones — an old town square, a grand boulevard, a riverbank, or a campus. The medium reads as drawing, so places with distinctive architecture and a legible street plan come through best. Keep the framing fairly tight so individual streets stay crisp.
@@ -48,24 +45,22 @@ Pencil sketch rewards clear lines and good bones — an old town square, a grand
 
 ## Print sizes & resolution
 
-| Plan | Max resolution | Aspect ratio | Good for |
-| --- | --- | --- | --- |
-| Free | 1K | All ten standard ratios | Social posts, a quick test print |
-| Paid | Up to 2K | Any (incl. portrait/landscape) | Framed wall art, large-format prints |
-Caption: Tip: fine linework and paper grain reward resolution. For a framed print that keeps every stroke crisp, choose a paid plan and generate at 2K.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
+
+Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 
 ## Frequently asked questions
 
 :::faq
 ### Is this AI?
-Yes. AI draws the artwork from the Mapbox view you select.
+Yes. AI interprets your map using the style you choose. Compare small details with the original before printing.
 
 ### Is it the real place, or a generic illustration?
-The source shows a real place. Streets, landmarks and lettering can change in the drawing, so compare the result with the source before printing.
+The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 ### Can I print and sell it?
-Print at any size up to your plan's resolution; commercial use is included on every plan. Just don't reuse an official name or logo as branding.
+See the terms and any applicable third-party rights before publishing or selling your work.
 
 ### How much does it cost?
-A 1K map costs 1 credit. Plus, Pro and accounts with a positive pack balance can also choose 2K for 2 credits.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
 :::

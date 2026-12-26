@@ -4,10 +4,10 @@ description: Export a Komoot Tour or planned route as GPX, upload it to Cartoske
   and make a printable poster from the exact cycling, hiking, or running route.
 category: Route Guide
 date: '2026-06-29'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 6 min read
-ctaHref: "/dash/chats"
+ctaHref: "/dash/routes/new"
 ---
 
 :::lead
@@ -17,7 +17,7 @@ Komoot is excellent for planning where you will ride, hike, or run. Cartosketch 
 :::summary title="Quick workflow"
 - Open the Komoot route or Tour on the web.
 - Export it as a GPX file.
-- Describe the artwork in [Cartosketch chat](/dash/chats), upload the GPX, and review the proposal. Fine-tune in the editor if needed, then confirm generation and download.
+- [Route](/dash/routes/new) · GPX / FIT
 :::
 
 ## 1. Export the GPX from Komoot
@@ -32,10 +32,12 @@ Before upload, check whether the route has duplicate loops, wrong starting point
 
 ## 3. Upload the GPX to Cartosketch
 
-1. Open [Cartosketch chat](/dash/chats), describe your route poster, and attach the GPX or FIT file. The route comes from your upload; a place name or prompt alone cannot supply the track.
-2. Review the route preview and proposed style, ratio, resolution, and credit cost. Use “Edit all settings” to adjust the proposal; watercolor and vintage map suit keepsakes, while comic and blueprint give a bolder finish.
-3. Open the linked route editor to fine-tune framing, map style, lighting, and labels, and review the imported statistics. Check the available data: time and elevation depend on the source file. When ready, confirm generation in chat or generate from the editor.
-4. After generation, review the result and download from the editor. You can also request a visual change in chat and confirm its modification card before a new version is generated.
+1. Import a GPX or FIT file up to 25 MB in Route. Save the project and check the full track in Adjust map. The line follows the uploaded coordinates. Add any race statistics separately.
+2. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
+3. Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.
+
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::
 
 Cartosketch uses your uploaded GPX or FIT coordinates to draw the route as a separate, deterministic overlay on the AI-generated artistic basemap. AI does not redraw or invent the route line. GPS errors in the source remain relevant, and the artistic streets, terrain, and coastline may differ from reality; the result is not a navigation map.
 

@@ -3,7 +3,7 @@ title: Cartosketch vs. Gemini（Nano Banana）：地图创作流程还是直接�
 description: Cartosketch 将地点搜索、地图取景和 GPS 路线艺术整合为专用流程。直接使用 Gemini 则更适合希望掌控图片提示词、自建工具的创作者。
 category: 对比评测
 date: '2026-05-12'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 约 3 分钟阅读
 ctaHref: "/dash/chats"
@@ -21,7 +21,7 @@ Google 提供文字与图片输入、图片生成及对话式编辑；Nano Banan
 
 Route 先生成干净的艺术底图，再由程序确定性叠加投影后的轨迹、方向和起终点，不让模型重新描画路线。它保留的是构图中的输入轨迹几何，不会让艺术底图达到测绘精度，也不会修正原始 GPS 误差。
 
-已有 Map/Route 可以在同一对话中提出视觉修改，查看建议后确认新的生成任务。Route 修改基于干净底图，并重新叠加轨迹；没有底图的历史版本需要先重新生成。
+选中一个版本，在 Edit selected version 中描述一处修改，核对 Edit 按钮上的费用。要恢复旧版，选中后点 Make current。
 
 ## 模型、分辨率与积分
 

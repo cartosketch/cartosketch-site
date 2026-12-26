@@ -6,6 +6,7 @@ date: '2026-06-21'
 author: Jack Pan
 readingTime: 4 min read
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Mecha style reimagines standard cartography as a high-tech armor plate of a gian
 
 :::summary title="What you'll need"
 - A place with a dense, complex street layout or famous modern landmarks.
-- A free Cartosketch account — one credit makes your first print.
-- About three minutes.
+- Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 :::
 
 ## A short history of Mecha style
@@ -26,18 +26,14 @@ The Mecha genre originated in Japanese manga and anime during the mid-20th centu
 
 A map is naturally a network of lines and shapes, making it the perfect canvas for a Mecha style. City blocks are transformed into armored segment plates, while streets and railways are re-rendered as glowing energy conduits, fiber-optic tracks, or mechanical grooves. Major landmarks and buildings become armored components, and coastlines take on a sharp, fortified industrial look. With a dark, high-contrast color palette accented by neon red or blue glowing lines, it brings a commanding sci-fi atmosphere to your wall.
 
-Crucially, the geography remains accurate. The streets of Tokyo, the coastline of the harbor, and the position of landmarks are preserved from real Mapbox data. The AI then styles these pathways as mechanical grooves and panels, ensuring the geography is authentic while delivering a high-tech aesthetic.
-
 :::compare before="/examples/map/styles/mecha-tokyo-tower-input.png" after="/examples/map/styles/mecha-tokyo-tower-sketch.jpg" alt="Tokyo Tower map in Mecha style" caption="Tokyo Tower, Japan — the iconic landmark and the surrounding city grid transformed into a high-tech armored mecha plate with glowing pathways." beforeLabel="Mapbox"
 :::
 
 ## How to make your own
 
-1. Open Cartosketch → New Map, search the place or drag the map to frame it.
-2. Pick Standard or Satellite; set zoom, bearing, and pitch to capture the composition.
-3. Choose the Mecha style.
-4. Generate — in seconds you get a finished piece with the real geography preserved.
-5. Download up to 2K and print or frame it. Commercial use is included on every plan.
+1. In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.
+2. Choose the Mecha style.
+3. Choose a style and resolution in Artwork. The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 :::callout title="Look for dense, geometric road networks"
 Mecha style looks most impressive on dense, complex cities with strong grids or ring roads, such as Tokyo, New York, London, or Paris. The intricate lines of the streets translate beautifully into mechanical panel lines and circuit pathways. Zooming in on landmarks like towers, stadiums, or bridges also creates excellent focal points.
@@ -45,24 +41,22 @@ Mecha style looks most impressive on dense, complex cities with strong grids or 
 
 ## Print sizes & resolution
 
-| Plan | Max resolution | Aspect ratio | Good for |
-| --- | --- | --- | --- |
-| Free | 1K | All ten standard ratios | Social posts, a quick test print |
-| Paid | Up to 2K | Any (incl. portrait/landscape) | Framed wall art, large-format prints |
-Caption: Tip: The fine panel lines and technical details of the Mecha style are best appreciated in high resolution. A 2K print highlights every micro-groove and glowing pathway.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
+
+Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 
 ## Frequently asked questions
 
 :::faq
 ### Is this AI?
-Yes. Cartosketch re-styles real Mapbox geography with an AI model — the layout is real and preserved; the high-tech mecha paneling and neon conduits are generated.
+Yes. AI interprets your map using the style you choose. Compare small details with the original before printing.
 
 ### Is it the real place, or a generic illustration?
-The real place. It is built from the actual map view you frame, so the streets, coastlines, and landmarks match reality.
+The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 ### Can I print and sell it?
-Print at any size up to your plan's resolution; commercial use is included on every plan. Just don't reuse an official name or logo as branding.
+See the terms and any applicable third-party rights before publishing or selling your work.
 
 ### How much does it cost?
-New accounts get one free credit. Paid plans add higher resolution (up to 2K), watermark-free downloads, and more credits.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
 :::

@@ -6,6 +6,7 @@ date: '2026-06-17'
 author: Jack Pan
 readingTime: 5 min read
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Ghibli style transforms a map into a scene from a whimsical, hand-painted anime 
 
 :::summary title="What you'll need"
 - A place with natural beauty or fairytale architecture — a coastline, island, mountain pass, or historic town.
-- A free Cartosketch account — one credit makes your first print.
-- About three minutes.
+- Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 :::
 
 ## A short history of Ghibli style
@@ -26,18 +26,14 @@ Studio Ghibli was founded in Tokyo in 1985 by directors Hayao Miyazaki and Isao 
 
 A map usually focuses on utility, but a Ghibli-style map focuses on emotion. It softens concrete and asphalt into gentle stone paths and surrounds roads with vibrant, hand-painted forests and meadows. Coastal waters take on the deep, layered blues of classic anime oceans, while building roofs are bathed in a warm, late-afternoon sunlight. It works beautifully for places that carry personal sentiment or fairytale charm—coastal islands, national parks, winding countryside routes, or medieval villages.
 
-The geography stays grounded in the real Mapbox view you frame. The shape of the coast, the winding path of the roads, and the locations of key buildings are all preserved from actual map data. AI then repaints this structure with painterly textures and Ghibli's signature light; it does not invent a fictional fantasy world.
-
 :::compare before="/examples/map/styles/ghibli-mont-saint-michel-input.png" after="/examples/map/styles/ghibli-mont-saint-michel-sketch.jpg" alt="Mont Saint-Michel map in Ghibli style" caption="Mont Saint-Michel, France — the historic island commune and surrounding sea transformed into a fairytale landscape with lush green details and warm, nostalgic lighting." beforeLabel="Mapbox"
 :::
 
 ## How to make your own
 
-1. Open Cartosketch → New Map, search the place or drag the map to frame it.
-2. Pick Standard or Satellite; set zoom, bearing, and pitch to capture the composition.
-3. Choose the Ghibli style.
-4. Generate — in seconds you get a finished piece with the real geography preserved.
-5. Download up to 2K and print or frame it. Commercial use is included on every plan.
+1. In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.
+2. Choose the Ghibli style.
+3. Choose a style and resolution in Artwork. The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 :::callout title="Embrace the heights and the water"
 Ghibli style shines brightest where nature meets architecture. Coastal islands like Mont Saint-Michel, mountain lakes, or winding rivers provide the perfect canvas for soft water washes and lush greenery. Try adding some pitch (tilt) to your map view to let the silhouettes of hills or high buildings stand out against the landscape.
@@ -45,27 +41,25 @@ Ghibli style shines brightest where nature meets architecture. Coastal islands l
 
 ## Print sizes & resolution
 
-| Plan | Max resolution | Aspect ratio | Good for |
-| --- | --- | --- | --- |
-| Free | 1K | All ten standard ratios | Social posts, a quick test print |
-| Paid | Up to 2K | Any (incl. portrait/landscape) | Framed wall art, large-format prints |
-Caption: Tip: Ghibli style looks spectacular on textured watercolor paper. For a framed poster, choose a paid plan and generate at a high resolution.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
+
+Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 
 ## Frequently asked questions
 
 :::faq
 ### Is this AI?
-Yes. Cartosketch re-styles real Mapbox geography with an AI model — the layout is real and preserved; the Ghibli-inspired watercolor look and hand-drawn feel are generated.
+Yes. AI interprets your map using the style you choose. Compare small details with the original before printing.
 
 ### Is it the real place, or a generic illustration?
-The real place. It is built from the actual map view you frame, so streets, coastlines, water, and building layouts match reality.
+The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 ### How is Ghibli style different from watercolor?
 While both feature watercolor textures, Ghibli style has a distinct anime feel. It includes richer colors, more defined shapes, more lush greenery, and a dramatic, nostalgic lighting reminiscent of theatrical animated films.
 
 ### Can I print and sell it?
-Print at any size up to your plan's resolution; commercial use is included on every plan. Just don't reuse an official name or logo as branding.
+See the terms and any applicable third-party rights before publishing or selling your work.
 
 ### How much does it cost?
-New accounts get one free credit. Paid plans add higher resolution (up to 2K), watermark-free downloads, and more credits.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
 :::

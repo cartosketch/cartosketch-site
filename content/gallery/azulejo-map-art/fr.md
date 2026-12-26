@@ -6,6 +6,7 @@ date: '2026-07-04'
 author: Jack Pan
 readingTime: 4 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Le style azulejo transforme une carte en un panneau de carreaux peint à la main
 
 :::summary title="Ce qu'il vous faut"
 - Un lieu que vous aimez — une ville, des berges, un vieux quartier ou un monument.
-- Un compte Cartosketch gratuit — un crédit suffit pour votre premier tirage.
-- Environ trois minutes.
+- Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 :::
 
 ## Une brève histoire de l'azulejo
@@ -26,18 +26,14 @@ L'*azulejo* — de l'arabe *az-zulayj*, « pierre polie » — est la tradition 
 
 Une carte est un sujet naturel pour l'azulejo, car tous deux sont des dessins au trait. Les rues et les fleuves deviennent des coups de pinceau cobalt assurés, les îlots des champs doucement ombrés de blanc et de bleu, et toute la composition se lit comme un seul panneau peint à la main plutôt qu'une grille de carreaux. La palette retenue bleu et blanc la garde calme et intemporelle. Cela fonctionne à merveille pour les villes fluviales, les vieux quartiers, les villes portuaires et partout où il y a un fort front d'eau — les lieux mêmes que l'azulejo a toujours aimé représenter.
 
-La géographie reste exacte. Le méandre du fleuve, le tracé des rues, la forme de chaque îlot — tout est préservé des données Mapbox réelles, puis repeint par l'IA en cobalt et glaçure blanche. Vous ne générez pas un motif générique ; vous stylisez le lieu réel que vous avez cadré.
-
 :::compare before="/examples/map/styles/azulejo-porto-ribeira-input.png" after="/examples/map/styles/azulejo-porto-ribeira-sketch.jpg" alt="La Ribeira de Porto et le Douro en style azulejo" caption="La Ribeira de Porto — les berges du Douro et la vieille ville peintes en un panneau de carreaux bleu cobalt fluide sur glaçure blanche." beforeLabel="Mapbox"
 :::
 
 ## Comment créer la vôtre
 
-1. Ouvrez Cartosketch → Nouvelle carte, cherchez le lieu ou faites glisser la carte pour la cadrer.
-2. Choisissez Standard ou Satellite ; réglez zoom, orientation et inclinaison jusqu'à ce que la composition vous plaise.
-3. Choisissez le style Azulejo.
-4. Générez — en quelques secondes, vous obtenez une œuvre finie avec la géographie réelle préservée.
-5. Téléchargez jusqu'en 2K et imprimez ou encadrez. L'usage commercial est inclus dans tous les forfaits.
+1. Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.
+2. Choisissez le style Azulejo.
+3. Dans Artwork, choisissez le style et la résolution. La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 :::callout title="Laissez un fleuve guider"
 L'azulejo adore le front d'eau. Une ville fluviale, une ville portuaire ou un vieux quartier au bord de l'eau donne au pinceau cobalt sa fluidité et une ligne naturelle à suivre. Cadrez de sorte que le fleuve ou le littoral ancre la composition, et laissez le bleu et blanc faire le reste.
@@ -45,24 +41,22 @@ L'azulejo adore le front d'eau. Une ville fluviale, une ville portuaire ou un vi
 
 ## Tailles d'impression et résolution
 
-| Forfait | Résolution max. | Format | Idéal pour |
-| --- | --- | --- | --- |
-| Free | 1K | Les dix formats standard | Posts sociaux, un tirage d'essai rapide |
-| Paid | Jusqu'à 2K | Tout (portrait/paysage inclus) | Art mural encadré, tirages grand format |
-Caption: Astuce : la pinceau fin et le craquelé de la glaçure gagnent à la résolution. Pour un tirage qui se lit comme du vrai carrelage, choisissez un forfait payant et générez en 2K.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
+
+Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 ## Foire aux questions
 
 :::faq
 ### Est-ce de l'IA ?
-Oui. Cartosketch restyle une géographie Mapbox réelle avec un modèle d'IA — la disposition est réelle et préservée ; le pinceau cobalt, la glaçure et le craquelé sont générés.
+Oui. L’IA interprète la carte selon le style choisi. Comparez les détails à l’original avant impression.
 
 ### Est-ce le lieu réel ou une illustration générique ?
-Le lieu réel. Il est construit à partir de la vue cartographique que vous cadrez, donc rues, fleuves et monuments correspondent à la réalité.
+La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 ### Puis-je l'imprimer et le vendre ?
-Imprimez à n'importe quelle taille jusqu'à la résolution de votre forfait ; l'usage commercial est inclus dans tous les forfaits. Ne réutilisez simplement pas un nom ou un logo officiel comme marque.
+Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.
 
 ### Combien ça coûte ?
-Les nouveaux comptes reçoivent un crédit gratuit. Les forfaits payants ajoutent une résolution plus élevée (jusqu'en 2K), des téléchargements sans filigrane et plus de crédits.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
 :::

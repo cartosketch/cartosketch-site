@@ -6,6 +6,7 @@ date: '2026-05-26'
 author: Jack Pan
 readingTime: 约 7 分钟阅读
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,7 +15,7 @@ ctaHref: "/dash/maps/new"
 
 :::summary title="速览"
 - Etsy 上的创作者给你一件经过人手、有定制感的作品，另一端是一个真实的人——价格和等待时间相应（通常 30–150 美元、一到三周）。
-- Cartosketch 几分钟内、1 个积分就能给你一件可打印作品，22 种风格、真实 Mapbox 几何、商用授权包含。
+- Cartosketch 几分钟内、1 个积分就能给你一件可打印作品，26 种风格、真实 Mapbox 几何、商用授权包含。
 - 为一份重要礼物买单时，Etsy 创作者很难被超越。要快速迭代、要短交付，或要规模化销售时，Cartosketch 流程更干净。
 :::
 
@@ -31,7 +32,7 @@ Cartosketch 是当「联系卖家、谈规格、等、改、再等」的摩擦�
 
 ## 对路线呢
 
-路线这块差距更小。Etsy 上「custom marathon route art」之类的商品通常会让你提供 GPX 或截图，再由一个人把线重新描下来——做得不错，但慢且不便宜。Cartosketch 直接读 GPX，在 Mapbox 画面上把精确折线画好，几秒钟就完成风格化。几何上和细心的人类画家一样，因为两者都在描同一份源文件。
+在 Map 搜索地点并保存项目。平移地图、调整视角并检查四边，生成范围就是整张可见地图。 以你实际看到的地图为基础。生成后道路、建筑和标注可能发生变化。
 
 :::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="达·芬奇风格的佛罗伦萨马拉松路线" caption="佛罗伦萨马拉松——Etsy 画家会描的同一份 GPX，在这里被重绘为达·芬奇式手稿研究。" beforeLabel="GPX on Mapbox"
 :::
@@ -69,7 +70,7 @@ Cartosketch 是当「联系卖家、谈规格、等、改、再等」的摩擦�
 几何上可以——两者都在描同一份 Mapbox 或 GPX 源。手工质感（毛边纸、烫金、手写字）上 Etsy 创作者占优。Cartosketch 输出的是一份数字文件，你可以拿去任何打印店或自己收尾。
 
 ### 我能转售吗？
-可以。所有付费套餐都包含商用授权，常见用途之一就是在 Etsy 或自营商店卖地图印刷品。一贯的限制：不要把官方名称或标志用作品牌。
+发布或销售作品前，请查阅服务条款，并核对适用的第三方权利。
 
 ### Cartosketch 帮装裱发货吗？
 不——Cartosketch 的边界在可下载文件。下游可以用任何打印店或按需打印服务。

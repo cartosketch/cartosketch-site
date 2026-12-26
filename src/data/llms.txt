@@ -7,12 +7,12 @@ For maps and routes, choose one of 26 art styles including Watercolor, Ink Wash,
 ## Product
 
 - [Cartosketch home](https://cartosketch.com/): Turn photos, maps and GPS routes into illustrations.
-- [Photo editor](https://cartosketch.com/dash/photos/new): Sign in, crop a photo and choose from 6 illustration styles. Photos and their versions are private.
+- [Photo editor](https://cartosketch.com/dash/photos/new): Privately upload a JPEG, PNG or WebP up to 10 MB and 20 megapixels. Compose it in one of 26 styles. Only the selected illustration can be shared.
 - [AI Map Art Generator](https://cartosketch.com/ai-map-art-generator): Search for a place and frame the map view.
-- [Diorama](https://cartosketch.com/guides/create-a-3d-city-diorama) creates a private 3D miniature of a selected square. Check the area for free. Delivery includes the GLB, preview and ZIP.
+- [Diorama](https://cartosketch.com/guides/create-a-3d-city-diorama) turns the entire visible 256 × 256 m map into a GLB. Get a free quote valid for 15 minutes. Delivery costs 5 credits. Preview in 3D and download the ZIP.
 - [World](https://cartosketch.com/real-world-minecraft-generator): Turn the visible map into a Minecraft Java Edition 1.20.4 world. Preview the surface in 3D and download a Creative mode ZIP. A 256 × 256 m world costs 5 credits and a 512 × 512 m world costs 8 credits. Only successful deliveries are charged. [Create a world](https://cartosketch.com/dash/worlds/new).
-- [GPX Route Art Generator](https://cartosketch.com/gpx-route-art-generator): Upload a GPX or FIT activity to create a route poster with optional stats.
-- [Pricing](https://cartosketch.com/pricing): Plans and credits — free, Plus, Pro, and one-off credit packs.
+- [GPX Route Art Generator](https://cartosketch.com/gpx-route-art-generator): Import a GPX or FIT file up to 25 MB, check the line and framing, then create a route poster.
+- [Pricing](https://cartosketch.com/pricing): Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery. Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 - [Gallery](https://cartosketch.com/gallery): Every built-in AI art style (watercolor, blueprint, Ghibli, cyberpunk, and more), each with an example.
 
 ## Use cases

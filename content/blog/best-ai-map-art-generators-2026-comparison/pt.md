@@ -4,7 +4,7 @@ description: Oito caminhos para ilustrações, lembranças de rotas e diagramaç
   editorial, não ranking de testes.
 category: Comparativo
 date: '2026-05-29'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 ctaHref: "/dash/chats"
 ---
@@ -32,7 +32,7 @@ Confira local, rota, pixels e termos de uso. Referências não garantem ruas ou 
 
 ## Cartosketch
 
-Cartosketch parte de uma vista de mapa ou GPX/FIT. Confira local, estilo, proporção, resolução e preço no chat. Use o editor para enquadramento e camadas. A rota é desenhada separadamente pelas coordenadas após a estilização IA; o fundo artístico pode mudar.
+Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada. Em Artwork, escolha estilo e resolução. Confira o custo em Generate. Rótulos e edifícios podem diferir do mapa.
 
 Grátis: 1K. Plus, Pro ou saldo de pack permitem 2K. Os níveis custam 1/2 créditos. Downloads gratuitos: JPEG com marca; versões elegíveis: PNG sem marca. Calcule a impressão pelos pixels reais e PPI desejado.
 

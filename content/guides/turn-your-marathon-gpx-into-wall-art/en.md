@@ -1,13 +1,13 @@
 ---
 title: Turn Your Marathon GPX Into Wall Art — A Step-by-Step Guide
-description: "Turn your marathon GPX into personal route artwork with Cartosketch. Upload your track, review the proposal, generate, and choose print dimensions from the downloaded file’s pixels."
+description: "Import a GPX or FIT file up to 25 MB in Route. Save the project and check the full track in Adjust map. The line follows the uploaded coordinates. Add any race statistics separately."
 category: Route Guide
 date: '2026-06-05'
-updated: '2026-12-18'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 6 min read
 useCaseSlug: marathon-posters
-ctaHref: "/dash/chats"
+ctaHref: "/dash/routes/new"
 ---
 
 :::lead
@@ -17,7 +17,7 @@ A medal goes in a drawer. A finisher photo lives on your phone. But the route yo
 :::summary title="What you'll need"
 - The GPX file of your race (exported from Strava, Garmin, or the event's official course file).
 - A free Cartosketch account — 1 credit makes your first 1K artwork; free downloads are watermarked JPEGs.
-- Review the proposal before generation; completion time varies.
+- Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
 :::
 
 ## Why your route makes better art than a generic city map
@@ -40,11 +40,12 @@ Before sharing a personal route, check whether either end points to your home or
 
 ## How to do it yourself
 
-1. Export your race GPX from Strava, Garmin Connect, or the event site (any standard .gpx works).
-2. Open [Cartosketch chat](/dash/chats), describe your route poster, and attach the GPX or FIT file. The route comes from your upload; a place name or prompt alone cannot supply the track.
-3. Review the route preview and proposed style, ratio, resolution, and credit cost. Use “Edit all settings” to adjust the proposal; watercolor and vintage map suit keepsakes, while comic and blueprint give a bolder finish.
-4. Open the linked route editor to fine-tune framing, map style, lighting, and labels, and review the imported statistics. Check the available data: time and elevation depend on the source file. When ready, confirm generation in chat or generate from the editor.
-5. After generation, review the result and download from the editor. You can also request a visual change in chat and confirm its modification card before a new version is generated.
+1. Import a GPX or FIT file up to 25 MB in Route. Save the project and check the full track in Adjust map. The line follows the uploaded coordinates. Add any race statistics separately.
+2. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
+3. Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.
+
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::
 
 :::callout title="Finisher gift idea"
 Making one for someone else's race? Pick a style that matches their home, add the event name in the caption, and frame it next to space for their medal. It beats another medal hanger.
@@ -71,5 +72,5 @@ The line follows the coordinates in your file, including any GPS errors. Check i
 Choose a print size that suits the actual pixels and target PPI. Commercial use is included on every plan; do not reuse an official name or logo as your own branding.
 
 ### How much does it cost?
-1K costs 1 credit and is available to free accounts. Active Plus/Pro subscribers or users with a positive pack credit balance can also choose 2K for 2 credits. Regular aspect ratios are available to everyone.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
 :::

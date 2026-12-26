@@ -9,6 +9,7 @@ date: '2026-05-15'
 author: Jack Pan
 readingTime: 8 min read
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -36,9 +37,9 @@ Cartosketch hides all of this. You frame a place, you pick a style, and the syst
 
 ## Routes raise the bar
 
-Routes make the DIY ladder twice as long. You need a GPX/FIT parser, a projection step, a polyline renderer on a Mapbox-style basemap (or a custom basemap), a stats card composer (distance, elevation, time), and only then a ControlNet-conditioned pass. Each of those is a maintainable Python script. Together they are a small product.
 
-Cartosketch ships the whole route pipeline. You upload a GPX, the browser parses it and draws it on a Mapbox canvas, the model restyles, and a stats overlay is burned in for the printable variant.
+
+Import a GPX or FIT file up to 25 MB in Route. Save the project and check the full track in Adjust map. The line follows the uploaded coordinates. Add any race statistics separately.
 
 :::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="NYC Marathon route in blueprint style" caption="NYC Marathon — the exact GPX track rendered on Mapbox, then restyled. Building this end-to-end with Flux + ControlNet is doable, but it is days of work." beforeLabel="GPX on Mapbox"
 :::
@@ -50,7 +51,6 @@ Cartosketch ships the whole route pipeline. You upload a GPX, the browser parses
 - Mapbox tile capture | yes | no
 - GPX / FIT route pipeline | yes | no
 - Style library | yes | limited
-- Stats card overlay (routes) | yes | no
 - Resolution & watermarking | yes | limited
 - Output rights | yes | yes
 :::
@@ -63,11 +63,8 @@ If you enjoy building image pipelines and want full model control, the DIY stack
 
 ## How Cartosketch keeps the geometry without ControlNet
 
-1. The browser captures the live Mapbox canvas (Standard or Satellite) at the framing the user chose.
-2. For routes, the GPX/FIT track is parsed and drawn on the same canvas with distance and elevation stats.
-3. That canvas is uploaded as the model input — not a prompt about the place, the actual rendered tile.
-4. A style-specific prompt from Sketches::Styles tells the model how to restyle the image without altering the layout.
-5. MiniMagick scales the result to the plan's tier and burns in a Cartosketch watermark on the variant.
+1. In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.
+2. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
 
 ## Frequently asked questions
 
@@ -82,5 +79,5 @@ Only if you already own the GPU and ignore your own time. Per generation, electr
 No, Cartosketch does not expose model training. If custom LoRAs are central to your workflow, the DIY stack is the right tool. Cartosketch's curated style library is meant to give you a small set of consistent looks, not infinite customisation.
 
 ### Do I get the full-resolution PNG?
-Yes — paid plans get the unwatermarked origin PNG up to 2K, plus the watermarked JPEG variant. Commercial use is included on every paid plan.
+Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 :::

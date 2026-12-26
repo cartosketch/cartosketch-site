@@ -6,11 +6,8 @@ category: Guide de style
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
-:::lead
-L'aquarelle est une manière douce d'accrocher un lieu au mur. Ses lavis et contours diffus apaisent même une grille urbaine dense. Ce guide explique comment transformer n'importe quel lieu réel en carte à encadrer.
-:::
 
 L'aquarelle fut d'abord l'outil portable des naturalistes et géomètres. Aux XVIIIe et XIXe siècles britanniques, Turner et Thomas Girtin en firent une grande tradition paysagère ; en Asie orientale, la peinture à l'encre explorait depuis longtemps l'eau, le pigment et le vide. Cette alliance de topographie et d'atmosphère convient naturellement aux cartes.
 
@@ -38,18 +35,18 @@ Comparez la visibilité du tracé, son environnement et les marges. Ces exemples
 
 Consultez le [guide marathon](/guides/turn-your-marathon-gpx-into-wall-art), l’[export Garmin](/guides/export-gpx-from-garmin-to-map-art) et les [formats d’impression](/guides/choose-map-art-resolution-for-printing).
 
-## Une proposition réelle avant génération
+## Watercolor · 1K
 
-:::image src="/content-examples/2026-10/map-watercolor-plan.jpg" alt="Proposition réelle du lac de Côme : Watercolor, 3:4, 1K, 1 crédit. Carte source et réglages, pas une aquarelle terminée." caption="Proposition réelle du lac de Côme : Watercolor, 3:4, 1K, 1 crédit. Carte source et réglages, pas une aquarelle terminée."
+:::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Solde illustratif"
 :::
 
 ## Créer et affiner
 
 Pour un cadeau aquarelle, choisissez un lieu marquant et des couleurs douces. Demandez ensuite une seule retouche, par exemple des tons plus chauds. Vérifiez la carte et le résultat ; demander de conserver la composition ne garantit pas des détails identiques.
 
-Cartosketch utilise une vue cartographique ou un GPX/FIT. Dans le chat, vérifiez lieu, style, format, résolution et prix. Ajustez cadrage et calques dans l’éditeur. Les coordonnées définissent un tracé ajouté séparément après le traitement IA ; le fond artistique peut varier.
+Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
 
-Pour une Map ou Route existante, demandez une retouche et confirmez la carte de modification. Changer lieu, cadrage ou format nécessite l’éditeur et une nouvelle génération. Les versions sont conservées. Les Worlds jouables ne sont pas concernés par les retouches d’images.
+Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.
 
 ## Télécharger et imprimer
 

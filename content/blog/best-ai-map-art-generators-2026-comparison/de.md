@@ -4,7 +4,7 @@ description: Acht Ansätze für Kartenbilder, Routenerinnerungen und Layout. Ein
   Auswahlhilfe, kein bewerteter Leistungstest.
 category: Vergleich
 date: '2026-05-29'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 ctaHref: "/dash/chats"
 ---
@@ -32,7 +32,7 @@ Prüfe bei jedem Tool Ort, Route, Pixelmaße und Nutzungsbedingungen. Referenzen
 
 ## Cartosketch
 
-Cartosketch beginnt mit einer Kartenansicht oder GPX/FIT-Datei. Wähle im Chat den richtigen Ort und prüfe Stil, Format, Auflösung und Preis. Ausschnitt und Overlays stellst du im Editor ein. Die Route wird anhand ihrer Koordinaten nach der KI-Gestaltung separat gezeichnet; die künstlerische Basiskarte kann abweichen.
+Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 
 Kostenlose Generierung: 1K. Plus, Pro oder Pack-Guthaben erlauben 2K. Die Stufen kosten 1/2 Credits. Kostenlose Downloads sind JPEGs mit Wasserzeichen; berechtigte Versionen bieten saubere PNGs. Berechne die Druckgröße aus tatsächlichen Pixeln und Ziel-PPI.
 

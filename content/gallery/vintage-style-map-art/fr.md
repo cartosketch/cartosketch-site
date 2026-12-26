@@ -6,6 +6,7 @@ date: '2026-06-24'
 author: Jack Pan
 readingTime: 4 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Le style vintage transforme une carte en trésor du temps des grandes exploratio
 
 :::summary title="Ce qu'il vous faut"
 - Un lieu que vous aimez — une ville, un littoral, une île ou un port.
-- Un compte Cartosketch gratuit — un crédit suffit pour votre premier tirage.
-- Environ trois minutes.
+- Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 :::
 
 ## Petite histoire de la cartographie vintage
@@ -26,18 +26,14 @@ L'allure que nous appelons « vintage » vient de la grande époque des explorat
 
 Un traitement vintage flatte presque tous les lieux. Les tons de parchemin vieilli, les ocres et verts marins assourdis, les fines lignes gravées et le caractère du lettrage à la main transforment des rues et des littoraux ordinaires en quelque chose qui semble collectionné plutôt qu'imprimé. Les côtes prennent un tremblé dessiné à la main, l'eau se remplit de hachures discrètes, et l'ensemble se pose dans un calme chaleureux et ancien. Le style convient aux villes côtières, aux îles, aux villes historiques et à tout lieu empreint de voyage ou de découverte.
 
-La géographie reste exacte. La forme de la lagune, le tracé du Grand Canal, la disposition des îles — tout est conservé à partir des données Mapbox réelles, puis regravé par l'IA dans le style d'autrefois. Vous ne générez pas une terre imaginaire ; vous stylisez le lieu réel que vous avez cadré.
-
 :::compare before="/examples/map/styles/vintage-map-venice-input.png" after="/examples/map/styles/vintage-map-venice-sketch.jpg" alt="Venise, Italie en style carte ancienne vintage" caption="Venise, Italie — la lagune et le Grand Canal regravés sur parchemin vieilli, comme une carte d'une république maritime." beforeLabel="Mapbox"
 :::
 
 ## Comment créer la vôtre
 
-1. Ouvrez Cartosketch → Nouvelle carte, recherchez le lieu ou faites glisser la carte pour le cadrer.
-2. Choisissez Standard ou Satellite ; réglez le zoom, l'orientation et l'inclinaison jusqu'à ce que la composition vous plaise.
-3. Choisissez le style Vintage.
-4. Générez — en quelques secondes, vous obtenez une œuvre finie qui préserve la géographie réelle.
-5. Téléchargez jusqu'en 2K et imprimez ou encadrez. L'usage commercial est inclus dans toutes les formules.
+1. Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.
+2. Choisissez le style Vintage.
+3. Dans Artwork, choisissez le style et la résolution. La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 :::callout title="Misez sur les côtes et les voyages"
 Le style vintage brille sur les villes côtières, les îles et les ports, où l'eau peut porter hachures et couleurs d'autrefois — Venise, Lisbonne ou votre bord de mer préféré. Un lieu lié à un voyage ou à un souvenir d'évasion fait encore mieux résonner l'air de carte ancienne.
@@ -45,24 +41,22 @@ Le style vintage brille sur les villes côtières, les îles et les ports, où l
 
 ## Formats d'impression et résolution
 
-| Formule | Résolution max | Format | Idéal pour |
-| --- | --- | --- | --- |
-| Free | 1K | Les dix formats standard | Posts sociaux, un tirage test rapide |
-| Paid | Jusqu'à 2K | Tous (portrait/paysage inclus) | Art mural encadré, tirages grand format |
-Caption: Astuce : les fines lignes gravées et la texture du parchemin gagnent en résolution. Pour un tirage encadré au style ancien, choisissez une formule payante et générez en 2K.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
+
+Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 ## Foire aux questions
 
 :::faq
 ### Est-ce de l'IA ?
-Oui. Cartosketch restyle une géographie Mapbox réelle avec un modèle d'IA — la disposition est réelle et préservée ; le parchemin, les traits gravés et les couleurs d'autrefois sont générés.
+Oui. L’IA interprète la carte selon le style choisi. Comparez les détails à l’original avant impression.
 
 ### Est-ce le lieu réel, ou une illustration générique ?
-Le lieu réel. Il est construit à partir de la vue cartographique que vous cadrez, donc littoraux, rues et monuments correspondent à la réalité.
+La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 ### Puis-je l'imprimer et le vendre ?
-Imprimez dans toute taille jusqu'à la résolution de votre formule ; l'usage commercial est inclus dans toutes les formules. Ne réutilisez simplement pas un nom ou un logo officiel comme marque.
+Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.
 
 ### Combien ça coûte ?
-Les nouveaux comptes reçoivent un crédit gratuit. Les formules payantes ajoutent une résolution supérieure (jusqu'en 2K), des téléchargements sans filigrane et plus de crédits.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
 :::

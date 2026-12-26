@@ -8,6 +8,7 @@ date: '2026-05-05'
 author: Jack Pan
 readingTime: 7 Min. Lesezeit
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -50,7 +51,6 @@ Die beiden Tools gewinnen auf unterschiedlichen Achsen — Cartosketch bei echte
 ## Echte Geografie
 - Echtes Straßen- & Küstenlayout bleibt erhalten | yes | no
 - GPS-Routen-Import (GPX / FIT) | yes | no
-- Routen-Statistik-Overlay (Distanz, Höhe, Zeit) | yes | no
 ## Bildqualität & Kreativität
 - Offener kreativer Spielraum | limited | yes
 - Malerischer Fotorealismus & Textur | limited | yes
@@ -70,11 +70,7 @@ Soll das Bild von einem echten Ort sein — deiner Stadt, deiner Route, einem Ho
 
 ## Wie Cartosketch das löst
 
-1. Für einen Ort: Öffne Neue Karte, suche den Ort, rahme ihn in Standard oder Satellit ein.
-2. Für eine Route: Öffne Neue Route und ziehe eine GPX- oder FIT-Datei hinein (Strava, Garmin oder offizielle Streckendatei).
-3. Wähle einen der kuratierten Stile — Aquarell, Comic, Tuschmalerei, Ligne Claire, Blueprint und mehr.
-4. Generieren. Die echte Geografie wird durch die Leinwand-Erfassung fixiert; die KI restyled, was bereits da ist.
-5. Bis 2K herunterladen und drucken. Kommerzielle Nutzung ist in jedem bezahlten Plan enthalten.
+Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen. Kostenlose Downloads sind JPEGs mit Wasserzeichen. Mit Plus, Pro, Paketguthaben oder einer freigeschalteten Version erhältst du eine PNG ohne Wasserzeichen. Prüfe vor dem Druck die Pixelmaße.
 
 ## Häufige Fragen
 
@@ -89,5 +85,5 @@ Nein. Midjourney akzeptiert Text-Prompts und Bildreferenzen; GPX oder FIT kennt 
 Kommt darauf an, was an die Wand soll. Ein echter Ort — deine Nachbarschaft, dein Rennen, eine Hochzeitsküste — ist die Domäne von Cartosketch. Eine rein imaginäre Szene ist die Domäne von Midjourney.
 
 ### Nutzt Cartosketch wirklich ein eigenes Modell?
-Cartosketch läuft im Hintergrund auf Gemini, aber der Wert liegt in der Pipeline drumherum: Mapbox-Erfassung, GPX-Rendering, kuratierte Stilbibliothek, Wasserzeichen und druckfähige 2K-Ausgabe. Reiner Modellzugriff allein gibt dir nichts davon.
+Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 :::

@@ -6,6 +6,7 @@ date: '2026-06-28'
 author: Jack Pan
 readingTime: 4 min de leitura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Um desenho a lápis é a forma mais honesta de captar um lugar. Apenas grafite s
 
 :::summary title="O que vai precisar"
 - Um lugar que ame — uma cidade, um centro histórico, uma praça ou um marco.
-- Uma conta Cartosketch gratuita — um crédito faz a sua primeira impressão.
-- Cerca de três minutos.
+- Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 :::
 
 ## Uma breve história do desenho a lápis
@@ -26,18 +26,14 @@ O lápis de grafite é uma ferramenta surpreendentemente moderna. A grafite pura
 
 Um mapa já é um desenho de linhas, o que o torna um aliado natural do lápis. As ruas viram traços firmes, parques e praças enchem-se de um sombreado suave, e a textura do papel dá a toda a imagem um grão quente e feito à mão. Uma paleta contida — cinzento grafite sobre branco creme, com o mais leve toque de tom — mantém o foco na estrutura e não na cor. Encaixa especialmente bem em centros históricos, bairros universitários e grandes praças cívicas: lugares de arquitetura forte e planta legível que premeiam um traço cuidado.
 
-A geografia permanece exata. O traçado das ruas, a forma da praça, a linha do rio — tudo preservado de dados reais do Mapbox e depois redesenhado pela IA em grafite. Não está a gerar um esboço imaginário; está a estilizar o lugar real que enquadrou.
-
 :::compare before="/examples/map/styles/pencil-sketch-prague-old-town-input.png" after="/examples/map/styles/pencil-sketch-prague-old-town-sketch.jpg" alt="O centro histórico de Praga e o Vltava em estilo lápis" caption="Centro histórico de Praga — a praça medieval e a curva do Vltava desenhadas a grafite suave, traço e sombra." beforeLabel="Mapbox"
 :::
 
 ## Como criar o seu
 
-1. Abra o Cartosketch → Novo mapa, procure o lugar ou arraste o mapa para enquadrá-lo.
-2. Escolha Padrão ou Satélite; ajuste zoom, orientação e inclinação até a composição agradar.
-3. Escolha o estilo Lápis.
-4. Gere — em segundos obtém uma peça finalizada com a geografia real preservada.
-5. Baixe até 2K e imprima ou emoldure. O uso comercial está incluído em todos os planos.
+1. Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada.
+2. Escolha o estilo Lápis.
+3. Em Artwork, escolha estilo e resolução. A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 :::callout title="Escolha um lugar com estrutura forte"
 O lápis premeia linhas claras e boa ossatura — uma praça de centro histórico, uma grande avenida, uma margem de rio ou um campus. O meio lê-se como desenho, por isso lugares de arquitetura distinta e planta legível saem melhor. Mantenha um enquadramento bastante apertado para que cada rua fique nítida.
@@ -45,24 +41,22 @@ O lápis premeia linhas claras e boa ossatura — uma praça de centro históric
 
 ## Tamanhos de impressão e resolução
 
-| Plano | Resolução máx. | Proporção | Bom para |
-| --- | --- | --- | --- |
-| Free | 1K | As dez proporções padrão | Publicações sociais, uma impressão de teste rápida |
-| Paid | Até 2K | Qualquer (incl. retrato/paisagem) | Arte de parede emoldurada, impressões de grande formato |
-Caption: Dica: o traço fino e o grão do papel beneficiam da resolução. Para uma impressão emoldurada que mantenha cada traço nítido, escolha um plano pago e gere em 2K.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
+
+Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 
 ## Perguntas frequentes
 
 :::faq
 ### Isto é IA?
-Sim. O Cartosketch reestiliza geografia real do Mapbox com um modelo de IA — o traçado é real e preservado; o traço de grafite, o sombreado e a textura do papel são gerados.
+Sim. A IA interpreta o mapa no estilo escolhido. Compare os detalhes com o original antes de imprimir.
 
 ### É o lugar real ou uma ilustração genérica?
-O lugar real. É construído a partir da vista de mapa que enquadra, por isso ruas, praças e marcos correspondem à realidade.
+A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 ### Posso imprimir e vender?
-Imprima em qualquer tamanho até à resolução do seu plano; o uso comercial está incluído em todos os planos. Apenas não reutilize um nome ou logótipo oficial como marca.
+Confira os termos e direitos de terceiros antes de publicar ou vender sua obra.
 
 ### Quanto custa?
-Contas novas recebem um crédito grátis. Os planos pagos acrescentam maior resolução (até 2K), downloads sem marca d'água e mais créditos.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
 :::

@@ -8,6 +8,7 @@ date: '2026-06-13'
 author: Jack Pan
 readingTime: 5 min de leitura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -16,8 +17,7 @@ O impressionismo australiano faz um mapa parecer banhado de sol. Tons quentes de
 
 :::summary title="O que você vai precisar"
 - Um lugar que você ama — porto, litoral, ponto de referência ou paisagem ensolarada.
-- Uma conta gratuita no Cartosketch — um crédito cria sua primeira obra.
-- Cerca de três minutos.
+- Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 :::
 
 ## Uma breve história do impressionismo australiano
@@ -28,18 +28,14 @@ O impressionismo australiano está intimamente ligado à Escola de Heidelberg, c
 
 Uma vista de mapa já é dividida em grandes formas: água, terra, ruas, telhados e céu. Pinceladas fragmentadas e variações de cor dão vida a essas áreas. A luz quente destaca um ponto de referência, enquanto sombras azul-violeta unem a cidade ao redor; verdes de eucalipto e ocres terrosos deixam a paleta leve, sem aparência excessivamente polida. O estilo combina especialmente com portos, praias, cidades ribeirinhas, parques abertos e edifícios de silhueta marcante.
 
-A geografia continua exata. A planta da Ópera, a borda de Bennelong Point, o porto e a cidade ao redor vêm da vista real do Mapbox que você enquadra. A IA muda a luz, a cor e a superfície pictórica; ela não substitui Sydney por uma cena litorânea genérica.
-
 :::compare before="/examples/map/landmarks/input/aussie-impressionism-sydney-opera-house-input.png" after="/examples/map/landmarks/sketch/aussie-impressionism-sydney-opera-house-sketch.jpg" alt="Ópera de Sydney em estilo impressionista australiano" caption="Ópera de Sydney, Austrália — as velas brancas e o porto azul reinterpretados com luz quente ao ar livre e pinceladas de cor." beforeLabel="Mapbox"
 :::
 
 ## Como criar o seu
 
-1. Abra o Cartosketch → Novo mapa, busque o lugar ou arraste o mapa para enquadrar.
-2. Escolha Standard ou Satellite e ajuste zoom, orientação e inclinação para que o ponto de referência ou a costa fiquem claros.
-3. Escolha o estilo Aussie Impressionism.
-4. Gere a imagem — em segundos você recebe uma obra pronta com a geografia real preservada.
-5. Baixe em até 2K para imprimir ou emoldurar. O uso comercial está incluído em todos os planos.
+1. Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada.
+2. Escolha o estilo Aussie Impressionism.
+3. Em Artwork, escolha estilo e resolução. A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 :::callout title="Enquadre sol, água e uma silhueta clara"
 Portos e litorais são ideais porque a água reflete as cores fragmentadas e a luz aberta. Dê à composição uma âncora reconhecível — um cabo, uma ponte, um ponto de referência ou a curva de uma praia — e deixe água ou parque suficiente ao redor para as pinceladas respirarem.
@@ -47,24 +43,22 @@ Portos e litorais são ideais porque a água reflete as cores fragmentadas e a l
 
 ## Tamanhos de impressão e resolução
 
-| Plano | Resolução máxima | Proporção | Ideal para |
-| --- | --- | --- | --- |
-| Grátis | 1K | As dez proporções padrão | Redes sociais, teste rápido |
-| Pago | Até 2K | Qualquer (retrato ou paisagem) | Arte emoldurada, impressão em grande formato |
-Caption: Dica: as nuances das pinceladas fragmentadas aparecem melhor em alta resolução. Para uma obra emoldurada, escolha um plano pago e gere diretamente na proporção final.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
+
+Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 
 ## Perguntas frequentes
 
 :::faq
 ### Isto é IA?
-Sim. O Cartosketch reestiliza geografia real do Mapbox com um modelo de IA. A disposição é real e preservada; a luz, as cores e as pinceladas do impressionismo australiano são geradas.
+Sim. A IA interpreta o mapa no estilo escolhido. Compare os detalhes com o original antes de imprimir.
 
 ### É o lugar real ou uma ilustração genérica?
-É o lugar real. A obra é construída a partir da vista de mapa que você enquadra, então litoral, ruas, edifícios e pontos de referência correspondem à realidade.
+A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 ### Posso imprimir e vender?
-Imprima em qualquer tamanho até a resolução do seu plano; o uso comercial está incluído em todos os planos. Só não reutilize um nome ou logo oficial como marca.
+Confira os termos e direitos de terceiros antes de publicar ou vender sua obra.
 
 ### Quanto custa?
-Contas novas ganham um crédito grátis. Planos pagos adicionam resolução maior até 2K, downloads sem marca d'água e mais créditos.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
 :::

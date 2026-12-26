@@ -6,6 +6,7 @@ date: '2026-07-05'
 author: Jack Pan
 readingTime: 4 min read
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Bauhaus style turns a map into a piece of modernist design. Blocks become clean 
 
 :::summary title="What you'll need"
 - A place you love — a city, a district, a grid, or a waterfront.
-- A free Cartosketch account — one credit makes your first print.
-- About three minutes.
+- Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 :::
 
 ## A short history of the Bauhaus
@@ -26,18 +26,14 @@ The Bauhaus was a design school founded by Walter Gropius in Weimar in 1919, bef
 
 A city plan is full of the raw material Bauhaus loves: lines, grids, and blocks waiting to be abstracted. Streets become crisp rules, blocks resolve into rectangles, circles, and triangles, and the whole layout is composed like a poster in flat primary colour. A restrained palette and strong geometric order turn an ordinary map into a confident piece of design. It works best for grid cities, modern districts, and waterfronts — anywhere with strong, simple structure that rewards reduction to pure shape.
 
-The geography stays exact. The run of the streets, the shape of the blocks, the line of the water — all preserved from real Mapbox data, then re-composed by AI as flat geometry. You're not generating an abstract pattern from nothing; you're stylizing the real place you framed.
-
 :::compare before="/examples/map/styles/bauhaus-dessau-input.png" after="/examples/map/styles/bauhaus-dessau-sketch.jpg" alt="Dessau in Bauhaus style" caption="Dessau — home of the Bauhaus building, its streets and blocks composed into clean primary-colour geometry." beforeLabel="Mapbox"
 :::
 
 ## How to make your own
 
-1. Open Cartosketch → New Map, search the place or drag the map to frame it.
-2. Pick Standard or Satellite; set zoom, bearing, and pitch until the composition feels right.
-3. Choose the Bauhaus style.
-4. Generate — in seconds you get a finished piece with the real geography preserved.
-5. Download up to 2K and print or frame it. Commercial use is included on every plan.
+1. In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.
+2. Choose the Bauhaus style.
+3. Choose a style and resolution in Artwork. The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 :::callout title="Pick strong, simple structure"
 Bauhaus thrives on clear geometry, so a grid city, a modern district, or a waterfront with bold shapes gives it the most to compose. Frame so a few strong lines — a main avenue, a river, a rail line — anchor the layout, and let the primary palette and clean shapes do the rest.
@@ -45,24 +41,22 @@ Bauhaus thrives on clear geometry, so a grid city, a modern district, or a water
 
 ## Print sizes & resolution
 
-| Plan | Max resolution | Aspect ratio | Good for |
-| --- | --- | --- | --- |
-| Free | 1K | All ten standard ratios | Social posts, a quick test print |
-| Paid | Up to 2K | Any (incl. portrait/landscape) | Framed wall art, large-format prints |
-Caption: Tip: flat colour and crisp edges look superb at large sizes. For a poster-style print, choose a paid plan and generate at 2K — a portrait ratio suits the modernist look.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
+
+Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 
 ## Frequently asked questions
 
 :::faq
 ### Is this AI?
-Yes. Cartosketch re-styles real Mapbox geography with an AI model — the layout is real and preserved; the geometry, primary colour, and poster composition are generated.
+Yes. AI interprets your map using the style you choose. Compare small details with the original before printing.
 
 ### Is it the real place, or a generic illustration?
-The real place. It is built from the actual map view you frame, so streets, blocks, and landmarks match reality.
+The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 ### Can I print and sell it?
-Print at any size up to your plan's resolution; commercial use is included on every plan. Just don't reuse an official name or logo as branding.
+See the terms and any applicable third-party rights before publishing or selling your work.
 
 ### How much does it cost?
-New accounts get one free credit. Paid plans add higher resolution (up to 2K), watermark-free downloads, and more credits.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
 :::

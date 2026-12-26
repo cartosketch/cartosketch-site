@@ -6,6 +6,7 @@ date: '2026-06-29'
 author: Jack Pan
 readingTime: 4 min de lectura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ El estilo LEGO convierte un mapa en una ciudad de sobremesa que casi podrías le
 
 :::summary title="Lo que necesitas"
 - Un lugar que ames — una ciudad, un barrio de canales, un vecindario o un monumento.
-- Una cuenta gratuita de Cartosketch — un crédito hace tu primera lámina.
-- Unos tres minutos.
+- Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 :::
 
 ## Breve historia de LEGO
@@ -26,18 +26,14 @@ El ladrillo LEGO tal como lo conocemos se patentó en 1958 por la empresa danesa
 
 Una ciudad ya es modular — manzanas, parcelas y retículas — que es exactamente como piensa LEGO. Los edificios se vuelven pequeñas torres de ladrillo, las calles corren como juntas entre placas, y los parques, plazas y agua se vuelven baldosas lisas de verde y azul. Una paleta vivа de colores primarios, con un sombreado suave y mate de ladrillo de juguete, lo mantiene alegre y no brillante. Funciona mejor con lugares de estructura clara y regular — barrios de canales, vecindarios en cuadrícula, puertos y cualquier sitio con bloques de edificios definidos y puentes que construir.
 
-La geografía se mantiene exacta. El trazado de los canales, la línea de las calles, la forma de cada manzana — todo preservado de datos reales de Mapbox, y luego reconstruido por la IA en ladrillos. No generas un set imaginario; estilizas el lugar real que encuadraste.
-
 :::compare before="/examples/map/styles/lego-amsterdam-jordaan-input.png" after="/examples/map/styles/lego-amsterdam-jordaan-sketch.jpg" alt="El barrio de canales del Jordaan, Ámsterdam, en estilo LEGO" caption="El Jordaan de Ámsterdam — los anillos de canales y las casas con gablete reconstruidos como pulcras hileras de ladrillos de color y baldosas de agua azul." beforeLabel="Mapbox"
 :::
 
 ## Cómo crear el tuyo
 
-1. Abre Cartosketch → Nuevo mapa, busca el lugar o arrastra el mapa para encuadrarlo.
-2. Elige Estándar o Satélite; ajusta zoom, orientación e inclinación hasta que la composición te convenza.
-3. Elige el estilo LEGO.
-4. Genera — en segundos obtienes una pieza terminada con la geografía real preservada.
-5. Descarga hasta 2K e imprime o enmarca. El uso comercial está incluido en todos los planes.
+1. Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista.
+2. Elige el estilo LEGO.
+3. En Artwork elige el estilo y la resolución. Se parte de tu vista real del mapa. Las calles, los edificios y los rótulos pueden cambiar.
 
 :::callout title="Elige un lugar de manzanas claras"
 El estilo LEGO se lee mejor donde la ciudad se descompone en piezas limpias y modulares — barrios de canales, vecindarios en cuadrícula, puertos y puentes. Añadir un poco de inclinación da altura a los ladrillos y hace que los edificios broten de la placa base. Cuanto más regular el trazado, más satisfactoria la construcción.
@@ -45,24 +41,22 @@ El estilo LEGO se lee mejor donde la ciudad se descompone en piezas limpias y mo
 
 ## Tamaños de impresión y resolución
 
-| Plan | Resolución máx. | Relación de aspecto | Ideal para |
-| --- | --- | --- | --- |
-| Free | 1K | Las diez proporciones estándar | Publicaciones sociales, una prueba rápida |
-| Paid | Hasta 2K | Cualquiera (incl. vertical/horizontal) | Arte mural enmarcado, impresiones de gran formato |
-Caption: Consejo: los tetones y las juntas de ladrillo se benefician de la resolución. Para una impresión que conserve cada ladrillo nítido, elige un plan de pago y genera en 2K.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar.
+
+Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 
 ## Preguntas frecuentes
 
 :::faq
 ### ¿Esto es IA?
-Sí. Cartosketch reestiliza geografía real de Mapbox con un modelo de IA — el trazado es real y se conserva; los ladrillos, los tetones y el aspecto de bloque de juguete se generan.
+Sí. La IA interpreta el mapa con el estilo elegido. Compara los detalles con el original antes de imprimir.
 
 ### ¿Es el lugar real o una ilustración genérica?
-El lugar real. Se construye a partir de la vista de mapa que encuadras, así que calles, canales y monumentos coinciden con la realidad.
+Se parte de tu vista real del mapa. Las calles, los edificios y los rótulos pueden cambiar.
 
 ### ¿Puedo imprimirlo y venderlo?
-Imprime a cualquier tamaño hasta la resolución de tu plan; el uso comercial está incluido en todos los planes. Solo no reutilices un nombre o logo oficial como marca.
+Revisa las condiciones y los derechos de terceros antes de publicar o vender la obra.
 
 ### ¿Cuánto cuesta?
-Las cuentas nuevas reciben un crédito gratis. Los planes de pago añaden mayor resolución (hasta 2K), descargas sin marca de agua y más créditos.
+Map, Route y Photo ofrecen 26 estilos. 1K cuesta 1 crédito y 2K cuesta 2 créditos. Para 2K necesitas Plus, Pro o saldo de un paquete. Se cobra al entregar.
 :::

@@ -5,11 +5,8 @@ category: 风格指南
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-12-18'
+updated: '2026-12-26'
 ---
-:::lead
-水彩是把一个地点挂上墙最温和的方式。柔软的色块和自然晕染能让密集街道也变得平静温暖，更像纪念品而不是工程图。本文教你把任意真实地点变成值得装裱的水彩地图。
-:::
 
 水彩最初是一种实用工具。博物学家和测量人员用这种便携、速干的媒介在野外记录植物、海岸和地形。18 至 19 世纪的英国画家透纳和托马斯·吉尔丁将透明而层叠的水彩推向成熟的风景画传统；东亚水墨则早已用水与颜料探索留白和晕染。地形记录与氛围艺术的双重传统，使水彩天然适合地图。
 
@@ -41,18 +38,18 @@ updated: '2026-12-18'
 
 具体操作可看[马拉松指南](/guides/turn-your-marathon-gpx-into-wall-art)或[Garmin 导出指南](/guides/export-gpx-from-garmin-to-map-art)，最后按[打印指南](/guides/choose-map-art-resolution-for-printing)核对尺寸。
 
-## 生成前的真实方案
+## Watercolor · 1K
 
-:::image src="/content-examples/2026-10/map-watercolor-plan.jpg" alt="真实科莫湖方案：Watercolor、3:4、1K，报价 1 credit。这是输入地图与设置，并非已生成的水彩作品。" caption="真实科莫湖方案：Watercolor、3:4、1K，报价 1 credit。这是输入地图与设置，并非已生成的水彩作品。"
+:::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="示例余额"
 :::
 
 ## 创建并调整作品
 
 制作水彩礼物时，先选择有意义的地点和柔和配色。生成后每次提出一项视觉修改，例如更温暖的色调或更柔和的天空。核对修改卡与结果；要求保持构图不等于保证每个细节都不变。
 
-Cartosketch 从选定地图视图或上传的 GPX/FIT 路线开始。在创建对话中选择正确地点，核对风格、比例、分辨率与报价后确认。精细取景与叠加层设置在编辑器完成。路线坐标定义独立叠加层，在 AI 绘制底图后叠加；艺术底图细节仍可能变化。
+在 Map 搜索地点并保存项目。平移地图、调整视角并检查四边，生成范围就是整张可见地图。 在 Artwork 选择风格和分辨率，核对 Generate 按钮上的积分。图片细节可能与地图不同，尤其是标注和建筑。
 
-已有 Map 或 Route 可以在对应对话中提出具体视觉修改，确认修改卡后应用。换地点、取景或比例应在编辑器调整并重新生成。Cartosketch 保留生成版本；图片修改不适用于可玩 World。
+选中一个版本，在 Edit selected version 中描述一处修改，核对 Edit 按钮上的费用。要恢复旧版，选中后点 Make current。
 
 ## 下载与打印
 

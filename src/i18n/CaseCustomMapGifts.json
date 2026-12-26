@@ -174,16 +174,16 @@
     "zh": "调整画面氛围"
   },
   "textAfterGenerationOpenTheArtwork": {
-    "en": "After generation, open the artwork’s chat and request a focused change, such as warmer colors. Review the",
-    "ar": "افتح محادثة العمل واطلب تغييراً محدداً مثل ألوان أدفأ. راجع",
-    "de": "Öffne nach der Erstellung den Chat zum Bild und bitte etwa um wärmere Farben. Prüfe die",
-    "es": "Abre el chat de la obra y pide un cambio concreto, como colores cálidos. Revisa la",
-    "fr": "Ouvrez le chat de l’image et demandez une modification précise, par exemple des couleurs plus chaudes. Vérifiez la",
-    "it": "Apri la chat dell’opera e chiedi una modifica precisa, come colori più caldi. Controlla la",
-    "ja": "作品のチャットで暖かい色など具体的な変更を依頼し、",
-    "ko": "작품 채팅에서 따뜻한 색상처럼 구체적인 변경을 요청하고",
-    "pt": "Abra o chat da arte e peça uma mudança específica, como cores mais quentes. Revise o",
-    "zh": "生成后打开作品的对话，提出具体修改，例如让色调更温暖。确认"
+    "en": "Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.",
+    "ar": "اختر نسخة وصف تغييرًا في Edit selected version وراجع التكلفة على Edit. استخدم Make current لاسترجاع نسخة سابقة.",
+    "de": "Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.",
+    "es": "Elige una versión, describe un cambio en Edit selected version y revisa el precio en Edit. Make current recupera una versión anterior.",
+    "fr": "Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.",
+    "it": "Scegli una versione, descrivi una modifica in Edit selected version e controlla il costo su Edit. Make current ripristina una versione precedente.",
+    "ja": "バージョンを選び、Edit selected version に変更点を入力して Edit の料金を確認します。以前の版に戻すには Make current を使います。",
+    "ko": "버전을 고르고 Edit selected version에 변경할 내용을 입력한 뒤 Edit의 비용을 확인하세요. 이전 버전은 Make current로 복원하세요.",
+    "pt": "Escolha uma versão, descreva uma alteração em Edit selected version e confira o custo em Edit. Make current recupera uma versão anterior.",
+    "zh": "选中一个版本，在 Edit selected version 中描述一处修改，核对 Edit 按钮上的费用。要恢复旧版，选中后点 Make current。"
   },
   "textImageEdit": {
     "en": "image edit",

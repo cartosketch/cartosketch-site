@@ -1,7 +1,7 @@
 {
   "/": {
     "title": "Cartosketch — Make a miniature or illustrate a place",
-    "description": "Explore a city block in 3D, turn a map or GPS track into a poster, or try six illustration styles on a photo you took.",
+    "description": "Build a 3D city block or turn a map, GPS track or photo into artwork in 26 styles.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
     "canonical": "https://cartosketch.com/",
@@ -14,7 +14,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "en",
-        "description": "Explore a city block in 3D, turn a map or GPS track into a poster, or try six illustration styles on a photo you took.",
+        "description": "Build a 3D city block or turn a map, GPS track or photo into artwork in 26 styles.",
         "featureList": [
           "built-in AI art styles",
           "Watercolor style",
@@ -44,14 +44,14 @@
           "Azulejo style",
           "Bauhaus style",
           "Real Mapbox geographic data",
-          "GPX Route map styling",
-          "Route stats card overlay (Distance & Elevation Gain)",
-          "Custom prompt support",
-          "AI inpainting for targeted refinements",
+          "GPX / FIT · 25 MB",
+          "Edit a version",
+          "GeoJSON · 1 MB",
+          "1K / 2K",
           "1K/2K for 1/2 credits",
           "Free downloads are watermarked JPEGs. Plus/Pro, a remaining pack balance or a version with permanent download rights provides watermark-free PNGs. Those version-specific rights remain after the balance is used up.",
-          "Create a 3D miniature with Diorama",
-          "Explore a city block in 3D, turn a map or GPS track into a poster, or try six illustration styles on a photo you took."
+          "Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.",
+          "Build a 3D city block or turn a map, GPS track or photo into artwork in 26 styles."
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/og/cartosketch.jpg",
@@ -160,7 +160,7 @@
             "name": "What map styles does Cartosketch support?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch offers built-in AI art styles: Watercolor, Ink Wash, Oil Painting, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Blueprint, Minecraft, Vintage Map, Cyberpunk, Ukiyo-e, Mecha, Aussie Impressionism, Stained Glass, Pencil Sketch, LEGO, Synthwave, Topographic, Islamic Geometric, Mexican Folk Art, Azulejo and Bauhaus. Each style transforms real Mapbox geographic data into a distinct aesthetic — from soft watercolor washes to aged parchment cartography to neon cyberpunk glow. You can apply any style to any real-world location and use AI inpainting to refine specific areas."
+              "text": "Cartosketch offers built-in AI art styles: Watercolor, Ink Wash, Oil Painting, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Blueprint, Minecraft, Vintage Map, Cyberpunk, Ukiyo-e, Mecha, Aussie Impressionism, Stained Glass, Pencil Sketch, LEGO, Synthwave, Topographic, Islamic Geometric, Mexican Folk Art, Azulejo and Bauhaus. Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result."
             }
           },
           {
@@ -208,7 +208,7 @@
             "name": "Do I need any design skills to use Cartosketch?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Start in chat, review the proposed settings and confirm generation. For a generated map or route image, describe a change and confirm the edit proposal before a new generation starts."
+              "text": "No design experience is needed. Start with a place or a GPX or FIT file and choose a style. You can edit the result by describing a change."
             }
           },
           {
@@ -579,7 +579,7 @@
   "/use-cases/travel-photo-illustration": {
     "title": "A travel illustration that keeps the little details",
     "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge.",
-    "image": "https://cartosketch.com/content-examples/2026-12/photo-frame.png",
+    "image": "https://cartosketch.com/content-examples/2026-12/studio/square.png",
     "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
     "canonical": "https://cartosketch.com/use-cases/travel-photo-illustration",
     "alternates": true,
@@ -919,7 +919,7 @@
   },
   "/gpx-route-art-generator": {
     "title": "GPX Route Art Generator | Cartosketch",
-    "description": "Upload a GPX or FIT file and turn the exact route into print-ready AI art with distance, duration and elevation stats.",
+    "description": "Import a GPX or FIT file up to 25 MB in Route. Save the project and check the full track in Adjust map. The line follows the uploaded coordinates. Add any race statistics separately.",
     "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg",
     "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
     "canonical": "https://cartosketch.com/gpx-route-art-generator",
@@ -929,7 +929,7 @@
         "@context": "https://schema.org",
         "@type": "WebApplication",
         "name": "GPX Route Art Generator | Cartosketch",
-        "description": "Upload a GPX or FIT file and turn the exact route into print-ready AI art with distance, duration and elevation stats.",
+        "description": "Import a GPX or FIT file up to 25 MB in Route. Save the project and check the full track in Adjust map. The line follows the uploaded coordinates. Add any race statistics separately.",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "url": "https://cartosketch.com/gpx-route-art-generator",
@@ -957,7 +957,7 @@
             "name": "Which file formats are supported?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can upload GPX and FIT files. The browser reads the route coordinates and available distance, duration and elevation data."
+              "text": "Import a GPX or FIT file up to 25 MB in Route. Save the project and check the full track in Adjust map. The line follows the uploaded coordinates. Add any race statistics separately."
             }
           },
           {

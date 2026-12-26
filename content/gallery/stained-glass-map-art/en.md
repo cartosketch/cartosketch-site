@@ -6,6 +6,7 @@ date: '2026-06-27'
 author: Jack Pan
 readingTime: 4 min read
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Stained glass turns a map into a luminous window. Streets and rivers become dark
 
 :::summary title="What you'll need"
 - A place you love — a city, an old town, a coastline, or a landmark.
-- A free Cartosketch account — one credit makes your first print.
-- About three minutes.
+- Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 :::
 
 ## A short history of stained glass
@@ -26,18 +26,14 @@ Stained glass is one of the great decorative arts of the medieval world, perfect
 
 A street map is already a web of lines dividing space into shapes — which is exactly what a stained glass window is. Roads and rivers become the dark leading; the blocks, parks, and islands they enclose become panes of glowing colour. A saturated, jewel-toned palette lit as if from behind turns an ordinary plan into a radiant window. It works beautifully for old towns with irregular street patterns, dense islands, and anywhere a river or coastline can carve a strong line through the composition.
 
-The geography stays exact. The course of the streets, the bend of the river, the outline of every block — all preserved from real Mapbox data, then re-lit by AI as leaded glass. You're not generating an imaginary window; you're stylizing the real place you framed.
-
 :::compare before="/examples/map/styles/stained-glass-sainte-chapelle-input.png" after="/examples/map/styles/stained-glass-sainte-chapelle-sketch.jpg" alt="Sainte-Chapelle and the Île de la Cité, Paris in stained glass style" caption="The Île de la Cité, Paris — the Seine and its bridges become dark leading around glowing panes of the old city." beforeLabel="Mapbox"
 :::
 
 ## How to make your own
 
-1. Open Cartosketch → New Map, search the place or drag the map to frame it.
-2. Pick Standard or Satellite; set zoom, bearing, and pitch until the composition feels right.
-3. Choose the Stained Glass style.
-4. Generate — in seconds you get a finished piece with the real geography preserved.
-5. Download up to 2K and print or frame it. Commercial use is included on every plan.
+1. In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.
+2. Choose the Stained Glass style.
+3. Choose a style and resolution in Artwork. The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 :::callout title="Let a river do the work"
 Stained glass reads best when strong lines divide the frame into clear panes. A river, a coastline, or a tangle of old-town streets gives the leading something to follow. Zoom in enough that individual blocks become legible panes rather than a fine mesh — the bolder the divisions, the more the colour glows.
@@ -45,24 +41,22 @@ Stained glass reads best when strong lines divide the frame into clear panes. A 
 
 ## Print sizes & resolution
 
-| Plan | Max resolution | Aspect ratio | Good for |
-| --- | --- | --- | --- |
-| Free | 1K | All ten standard ratios | Social posts, a quick test print |
-| Paid | Up to 2K | Any (incl. portrait/landscape) | Framed wall art, large-format prints |
-Caption: Tip: deep colour and fine leading reward resolution. For a framed print that really glows, choose a paid plan and generate at 2K.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
+
+Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 
 ## Frequently asked questions
 
 :::faq
 ### Is this AI?
-Yes. Cartosketch re-styles real Mapbox geography with an AI model — the layout is real and preserved; the leaded glass, colour, and light are generated.
+Yes. AI interprets your map using the style you choose. Compare small details with the original before printing.
 
 ### Is it the real place, or a generic illustration?
-The real place. It is built from the actual map view you frame, so streets, rivers, and landmarks match reality.
+The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 ### Can I print and sell it?
-Print at any size up to your plan's resolution; commercial use is included on every plan. Just don't reuse an official name or logo as branding.
+See the terms and any applicable third-party rights before publishing or selling your work.
 
 ### How much does it cost?
-New accounts get one free credit. Paid plans add higher resolution (up to 2K), watermark-free downloads, and more credits.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
 :::

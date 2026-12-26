@@ -1,7 +1,7 @@
 {
   "/": {
     "title": "Cartosketch — حوّل صورك إلى لوحات فنية",
-    "description": "اختر صورة واضبط إطارها وجرّب ستة أنماط فنية. يمكنك أيضًا البدء بخريطة أو مسار GPS.",
+    "description": "أنشئ مجسمًا ثلاثي الأبعاد للحي أو حوّل الخرائط ومسارات GPS والصور إلى رسوم باستخدام 26 نمطًا.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "خريطة فنية من إنشاء Cartosketch",
     "canonical": "https://cartosketch.com/ar",
@@ -14,7 +14,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "ar",
-        "description": "اختر صورة واضبط إطارها وجرّب ستة أنماط فنية. يمكنك أيضًا البدء بخريطة أو مسار GPS.",
+        "description": "أنشئ مجسمًا ثلاثي الأبعاد للحي أو حوّل الخرائط ومسارات GPS والصور إلى رسوم باستخدام 26 نمطًا.",
         "featureList": [
           "أنماط فنية مدمجة بالذكاء الاصطناعي",
           "نمط ألوان مائية",
@@ -44,14 +44,14 @@
           "نمط Azulejo",
           "نمط Bauhaus",
           "بيانات Mapbox الجغرافية الحقيقية",
-          "تنميق خرائط مسارات GPX",
-          "بطاقة إحصاءات المسار (المسافة ومجموع الصعود)",
-          "دعم الأوامر المخصصة",
-          "تنقيح موضعي بالذكاء الاصطناعي للتحسينات الدقيقة",
+          "GPX / FIT · 25 MB",
+          "تعديل نسخة",
+          "GeoJSON · 1 MB",
+          "1K / 2K",
           "1K/2K مقابل 1/2 أرصدة",
           "التنزيلات المجانية بصيغة JPEG مع علامة مائية. يتيح Plus/Pro أو رصيد الحزمة المتبقي أو حقوق التنزيل الدائمة لإصدار معين تنزيل PNG بلا علامة مائية. تبقى حقوق ذلك الإصدار بعد نفاد الرصيد.",
-          "أنشئ مجسمًا ثلاثي الأبعاد باستخدام Diorama",
-          "اختر صورة واضبط إطارها وجرّب ستة أنماط فنية. يمكنك أيضًا البدء بخريطة أو مسار GPS."
+          "حرّك الخريطة. يتحول المشهد المرئي كاملًا بحجم 256 × 256 م إلى مجسم. Get quote مجاني. أكّد تكلفة 5 أرصدة لبدء البناء ويُخصم المبلغ عند التسليم.",
+          "أنشئ مجسمًا ثلاثي الأبعاد للحي أو حوّل الخرائط ومسارات GPS والصور إلى رسوم باستخدام 26 نمطًا."
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/og/cartosketch.jpg",
@@ -160,7 +160,7 @@
             "name": "ما أنماط الخرائط التي يدعمها Cartosketch؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "يوفّر Cartosketch أنماطًا فنية مدمجة بالذكاء الاصطناعي: ألوان مائية, حبر صيني, لوحة زيتية, كوميك, بيكسار, الخط الواضح, جيبلي, شينكاي, فان جوخ, دافنشي, مخطط أزرق, ماين كرافت, خريطة عتيقة, سايبربانك, أوكييو-إي, ميكا, الانطباعية الأسترالية, زجاج ملوّن, رسم بالقلم, LEGO, Synthwave, طبوغرافي, هندسة إسلامية, فن شعبي مكسيكي, Azulejo و Bauhaus. يحوّل كل نمط بيانات Mapbox الجغرافية الحقيقية إلى جمالية متميزة — من غسلات الألوان المائية الناعمة إلى رسم الخرائط على رق قديم إلى توهج السايبربانك النيون. يمكنك تطبيق أي نمط على أي موقع واقعي واستخدام التنقيح الموضعي بالذكاء الاصطناعي لتحسين مناطق محددة."
+              "text": "يوفّر Cartosketch أنماطًا فنية مدمجة بالذكاء الاصطناعي: ألوان مائية, حبر صيني, لوحة زيتية, كوميك, بيكسار, الخط الواضح, جيبلي, شينكاي, فان جوخ, دافنشي, مخطط أزرق, ماين كرافت, خريطة عتيقة, سايبربانك, أوكييو-إي, ميكا, الانطباعية الأسترالية, زجاج ملوّن, رسم بالقلم, LEGO, Synthwave, طبوغرافي, هندسة إسلامية, فن شعبي مكسيكي, Azulejo و Bauhaus. اختر نسخة وصف تغييرًا في Edit selected version وراجع التكلفة على Edit. استخدم Make current لاسترجاع نسخة سابقة."
             }
           },
           {
@@ -208,7 +208,7 @@
             "name": "هل أحتاج أي مهارات تصميم لاستخدام Cartosketch؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "ابدأ في الدردشة وراجع الإعدادات المقترحة وأكّد التوليد. لصورة خريطة أو مسار تم توليدها، صِف التغيير وأكّد مقترح التعديل قبل بدء توليد جديد."
+              "text": "لا تحتاج إلى خبرة في التصميم. ابدأ بمكان أو ملف GPX أو FIT واختر نمطًا. يمكنك وصف التغيير لتعديل النتيجة."
             }
           },
           {
@@ -579,7 +579,7 @@
   "/use-cases/travel-photo-illustration": {
     "title": "A travel illustration that keeps the little details",
     "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge.",
-    "image": "https://cartosketch.com/content-examples/2026-12/photo-frame.png",
+    "image": "https://cartosketch.com/content-examples/2026-12/studio/square.png",
     "alt": "خريطة فنية من إنشاء Cartosketch",
     "canonical": "https://cartosketch.com/ar/use-cases/travel-photo-illustration",
     "alternates": true,
@@ -919,7 +919,7 @@
   },
   "/gpx-route-art-generator": {
     "title": "مولّد فن مسارات GPX | Cartosketch",
-    "description": "ارفع ملف GPX أو FIT وحوّل المسار الدقيق إلى فن بالذكاء الاصطناعي جاهز للطباعة مع إحصاءات المسافة والمدة والارتفاع.",
+    "description": "استورد ملف GPX أو FIT حتى 25 ميغابايت في Route. احفظ المشروع وراجع المسار في Adjust map. يتبع الخط الإحداثيات. أضف إحصاءات السباق بشكل منفصل.",
     "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg",
     "alt": "خريطة فنية من إنشاء Cartosketch",
     "canonical": "https://cartosketch.com/gpx-route-art-generator",
@@ -929,7 +929,7 @@
         "@context": "https://schema.org",
         "@type": "WebApplication",
         "name": "مولّد فن مسارات GPX | Cartosketch",
-        "description": "ارفع ملف GPX أو FIT وحوّل المسار الدقيق إلى فن بالذكاء الاصطناعي جاهز للطباعة مع إحصاءات المسافة والمدة والارتفاع.",
+        "description": "استورد ملف GPX أو FIT حتى 25 ميغابايت في Route. احفظ المشروع وراجع المسار في Adjust map. يتبع الخط الإحداثيات. أضف إحصاءات السباق بشكل منفصل.",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "url": "https://cartosketch.com/gpx-route-art-generator",
@@ -957,7 +957,7 @@
             "name": "Which file formats are supported?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can upload GPX and FIT files. The browser reads the route coordinates and available distance, duration and elevation data."
+              "text": "استورد ملف GPX أو FIT حتى 25 ميغابايت في Route. احفظ المشروع وراجع المسار في Adjust map. يتبع الخط الإحداثيات. أضف إحصاءات السباق بشكل منفصل."
             }
           },
           {

@@ -9,6 +9,7 @@ date: '2026-06-15'
 author: Jack Pan
 readingTime: 5 min de leitura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -17,8 +18,7 @@ O estilo quadrinhos transforma um mapa em um pôster, como o que fica na parede 
 
 :::summary title="O que você vai precisar"
 - Um lugar que você ama — uma cidade, um centro, um bairro ou uma orla.
-- Uma conta gratuita no Cartosketch — um crédito basta para a sua primeira impressão.
-- Cerca de três minutos.
+- Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 :::
 
 ## Uma breve história da arte dos quadrinhos
@@ -36,11 +36,9 @@ A geografia continua exata. A malha do Loop, a bifurcação do Chicago River, a 
 
 ## Como criar o seu
 
-1. Abra o Cartosketch → Novo mapa, busque o lugar ou arraste o mapa para enquadrar.
-2. Escolha Standard ou Satellite; ajuste o zoom, a orientação e a inclinação até a composição agradar.
-3. Escolha o estilo Comic.
-4. Gere — em segundos você tem uma obra finalizada que preserva a geografia real.
-5. Baixe até 2K e imprima ou emoldure. O uso comercial está incluído em todos os planos.
+1. Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada.
+2. Escolha o estilo Comic.
+3. Em Artwork, escolha estilo e resolução. A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 :::callout title="Escolha um lugar com malha marcante"
 O estilo quadrinhos brilha onde há formas fortes para contornar — uma malha de centro, uma bifurcação de rio, um porto ou uma linha do horizonte. Enquadre uma âncora clara como o Loop ou uma orla, e aproxime o zoom o suficiente para as ruas se lerem como linhas pretas nítidas, e não como uma malha fina.
@@ -48,24 +46,22 @@ O estilo quadrinhos brilha onde há formas fortes para contornar — uma malha d
 
 ## Tamanhos de impressão e resolução
 
-| Plano | Resolução máx. | Proporção | Ideal para |
-| --- | --- | --- | --- |
-| Gratuito | 1K | As dez proporções padrão | Posts em redes, um teste rápido de impressão |
-| Pago | Até 2K | Qualquer (incl. retrato/paisagem) | Arte de parede emoldurada, impressões em grande formato |
-Caption: Dica: contornos nítidos e pontos de meio-tom se beneficiam da resolução. Para uma impressão emoldurada, escolha um plano pago e gere já na proporção final.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
+
+Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 
 ## Perguntas frequentes
 
 :::faq
 ### Isto é IA?
-Sim. O Cartosketch recria a geografia real do Mapbox com um modelo de IA — o layout é real e preservado; os contornos dos quadrinhos, a cor chapada e os pontos Ben-Day são gerados.
+Sim. A IA interpreta o mapa no estilo escolhido. Compare os detalhes com o original antes de imprimir.
 
 ### É o lugar real ou uma ilustração genérica?
-O lugar real. É construído a partir da vista de mapa que você enquadra, então ruas, rios, litorais e pontos de referência correspondem ao lugar.
+A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
 ### Posso imprimir e vender?
-Imprima em qualquer tamanho até a resolução do seu plano; o uso comercial está incluído em todos os planos. Só não use um nome ou logotipo oficial como marca.
+Confira os termos e direitos de terceiros antes de publicar ou vender sua obra.
 
 ### Quanto custa?
-Contas novas recebem um crédito gratuito. Planos pagos adicionam resolução maior (até 2K), downloads sem marca d'água e mais créditos.
+Map, Route e Photo oferecem 26 estilos. 1K custa 1 crédito e 2K custa 2 créditos. Para 2K é preciso Plus, Pro ou saldo de pacote. Cobrança na entrega.
 :::

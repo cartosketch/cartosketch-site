@@ -3,10 +3,10 @@ title: Garmin-GPX exportieren und in Kartenkunst verwandeln
 description: Exportiere einen Lauf, eine Fahrt, Wanderung oder Rennstrecke aus Garmin Connect und verwandle den exakten GPX-Track mit Cartosketch in druckbare KI-Routenkunst.
 category: Routen-Guide
 date: '2026-06-29'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 6 Min. Lesezeit
-ctaHref: "/dash/chats"
+ctaHref: "/dash/routes/new"
 ---
 
 :::lead
@@ -16,7 +16,7 @@ Garmin hat die Route, die dir wichtig ist, bereits gespeichert: den Marathon, de
 :::summary title="Kurzablauf"
 - Öffne die Aktivität in Garmin Connect im Web.
 - Exportiere die Aktivität oder Strecke als GPX-Datei.
-- Beschreibe das Bild im [Cartosketch-Chat](/dash/chats), lade die GPX hoch und prüfe den Vorschlag. Passe Details im Editor an, bestätige die Generierung und lade das Ergebnis herunter.
+- [Route](/dash/routes/new) · GPX / FIT
 :::
 
 ## 1. GPX aus Garmin Connect exportieren
@@ -33,10 +33,12 @@ Für Geschenkposter ist oft die offizielle Rennstrecken-GPX oder eine saubere Ak
 
 ## 3. In Cartosketch hochladen
 
-1. Öffne den [Cartosketch-Chat](/dash/chats), beschreibe dein Routenposter und lade die GPX- oder FIT-Datei hoch. Die Strecke stammt aus deiner Datei; ein Ortsname oder Prompt allein liefert keinen Track.
-2. Prüfe Routenvorschau, Stil, Seitenverhältnis, Auflösung und Credit-Kosten. Unter „Edit all settings“ kannst du den Vorschlag ändern. Watercolor und Vintage Map passen zu Andenken, Comic und Blueprint wirken kräftiger.
-3. Öffne den verlinkten Routeneditor, um Ausschnitt, Kartenstil, Licht und Beschriftungen genau einzustellen und die importierten Statistiken zu prüfen. Zeit und Höhenmeter hängen von den Daten der Quelldatei ab. Bestätige anschließend die Generierung im Chat oder generiere im Editor.
-4. Prüfe das fertige Bild und lade es im Editor herunter. Visuelle Änderungen kannst du auch im Chat beschreiben; erst nach Bestätigung der Änderungskarte wird eine neue Version erstellt.
+1. Importiere in Route eine GPX- oder FIT-Datei bis 25 MB. Speichere das Projekt und prüfe die Strecke in Adjust map. Die Linie folgt den Koordinaten. Ergänze Wettkampfdaten separat.
+2. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
+3. Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.
+
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::
 
 Cartosketch zeichnet die Route aus deinen GPX- oder FIT-Koordinaten als separate, deterministische Ebene über die KI-generierte künstlerische Grundkarte. Die KI zeichnet oder erfindet die Routenlinie nicht neu. GPS-Fehler der Quelle bleiben relevant; künstlerische Straßen, Gelände und Küsten können von der Realität abweichen. Das Ergebnis ist keine Navigationskarte.
 

@@ -9,6 +9,7 @@ date: '2026-05-26'
 author: Jack Pan
 readingTime: 7 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -17,7 +18,7 @@ Cherchez sur Etsy « custom map print » ou « marathon route art » et toute un
 
 :::summary title="En bref"
 - Un artisan Etsy donne une pièce retouchée à la main, personnalisée, avec une vraie personne en face — et un prix et délai assortis (souvent 30–150 € et une à trois semaines).
-- Cartosketch donne une pièce prête à imprimer en minutes pour un crédit, avec 22 styles, une vraie géométrie Mapbox et l'usage commercial inclus.
+- Cartosketch donne une pièce prête à imprimer en minutes pour un crédit, avec 26 styles, une vraie géométrie Mapbox et l'usage commercial inclus.
 - Pour un grand cadeau unique, un artisan Etsy est dur à battre. Pour l'itération, le délai rapide ou la vente à l'échelle, Cartosketch est le workflow plus propre.
 :::
 
@@ -34,7 +35,7 @@ Cartosketch est ce vers quoi on se tourne quand la friction « contacter le vend
 
 ## Et pour les itinéraires
 
-Les itinéraires resserrent l'écart. Les annonces Etsy de « custom marathon route art » demandent typiquement votre GPX ou une capture, puis une personne redessine la ligne — bien fait, mais lent et pas bon marché. Cartosketch ingère le GPX directement, dessine la polyligne exacte sur une vue Mapbox et la restyle en quelques secondes. La géométrie est identique à ce que ferait un artisan soigneux, parce que les deux tracent la même source.
+Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée. La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 :::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="Marathon de Florence en style Léonard de Vinci" caption="Marathon de Florence — le même GPX qu'un artisan Etsy tracerait, restylé ici comme une étude à la Léonard de Vinci." beforeLabel="GPX on Mapbox"
 :::
@@ -72,7 +73,7 @@ Choisissez un artisan Etsy pour une pièce spéciale unique où la touche humain
 Sur la géométrie, oui — les deux tracent la même source Mapbox ou GPX. Sur la finition manuelle (bords cousus, dorure, lettrage à la main), l'artisan Etsy l'emporte. La sortie Cartosketch est un fichier numérique que vous pouvez amener chez n'importe quel imprimeur ou finir vous-même.
 
 ### Puis-je vendre ce que je crée ?
-Oui. L'usage commercial est inclus sur chaque formule payante, et un cas d'usage courant est la vente de tirages cartographiques sur Etsy ou une boutique personnelle. La réserve habituelle : ne pas réutiliser un nom ou logo officiel comme marque.
+Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.
 
 ### Cartosketch encadre-t-il et expédie-t-il ?
 Non — Cartosketch s'arrête au fichier téléchargeable. À partir de là, vous pouvez utiliser tout imprimeur ou service d'impression à la demande.

@@ -10,6 +10,7 @@ date: '2026-05-15'
 author: Jack Pan
 readingTime: 8 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -37,9 +38,9 @@ Cartosketch cache tout cela. Vous cadrez un lieu, vous choisissez un style et le
 
 ## Les itinéraires montent la barre
 
-Les itinéraires doublent la longueur de l'échelle DIY. Il faut un parseur GPX/FIT, une étape de projection, un moteur de rendu de polyligne sur un fond façon Mapbox (ou un fond personnalisé), un composeur de carte de stats (distance, dénivelé, durée), et seulement ensuite une passe conditionnée par ControlNet. Chacun est un script Python maintenable. Ensemble, c'est un petit produit.
 
-Cartosketch embarque tout le pipeline d'itinéraire. Vous chargez un GPX, le navigateur l'analyse et le dessine sur une vue Mapbox, le modèle restyle, et une superposition de stats est gravée pour la variante imprimable.
+
+Importez un GPX ou FIT de 25 Mo maximum dans Route. Enregistrez et vérifiez le tracé dans Adjust map. La ligne suit les coordonnées. Ajoutez les statistiques de course séparément.
 
 :::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="Marathon de New York en style blueprint" caption="Marathon de New York — la trace GPX exacte rendue sur Mapbox, puis restylée. Construire ça de bout en bout avec Flux + ControlNet est faisable, mais c'est des jours de travail." beforeLabel="GPX on Mapbox"
 :::
@@ -51,7 +52,6 @@ Cartosketch embarque tout le pipeline d'itinéraire. Vous chargez un GPX, le nav
 - Capture de tuiles Mapbox | yes | no
 - Pipeline d'itinéraires GPX / FIT | yes | no
 - Bibliothèque de styles | yes | limited
-- Superposition de carte de stats (itinéraires) | yes | no
 - Résolution et filigrane | yes | limited
 - Droits de sortie | yes | yes
 :::
@@ -64,11 +64,8 @@ Si vous aimez construire des pipelines d'images et voulez le plein contrôle du 
 
 ## Comment Cartosketch préserve la géométrie sans ControlNet
 
-1. Le navigateur capture le canvas Mapbox live (Standard ou Satellite) au cadrage choisi par l'utilisateur.
-2. Pour les itinéraires, la trace GPX/FIT est analysée et dessinée sur la même vue avec distance et dénivelé.
-3. Cette vue est téléversée comme entrée du modèle — pas un prompt sur le lieu, la vraie tuile rendue.
-4. Un prompt spécifique au style issu de Sketches::Styles indique au modèle comment restyler sans altérer le plan.
-5. MiniMagick met à l'échelle au palier de la formule et grave un filigrane Cartosketch sur la variante.
+1. Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.
+2. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
 
 ## Questions fréquentes
 
@@ -83,5 +80,5 @@ Seulement si vous possédez déjà le GPU et ignorez votre propre temps. Par gé
 Non, Cartosketch n'expose pas l'entraînement du modèle. Si les LoRA personnalisées sont centrales pour votre workflow, la pile DIY est le bon outil. La bibliothèque de styles soignée de Cartosketch vise un petit ensemble de rendus cohérents, pas une personnalisation infinie.
 
 ### Est-ce que je récupère le PNG pleine résolution ?
-Oui — les formules payantes donnent le PNG d'origine sans filigrane jusqu'en 2K, plus la variante JPEG filigranée. L'usage commercial est inclus sur chaque formule payante.
+Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 :::

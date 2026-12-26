@@ -3,10 +3,10 @@ title: Garmin の GPX を書き出して地図アートにする方法
 description: Garmin Connect からラン、ライド、ハイク、レースのルートを GPX として書き出し、Cartosketch で正確な軌跡を印刷向け AI ルートアートに変換します。
 category: ルートガイド
 date: '2026-06-29'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 readingTime: 約6分
-ctaHref: "/dash/chats"
+ctaHref: "/dash/routes/new"
 ---
 
 :::lead
@@ -16,7 +16,7 @@ Garmin には、あなたが残したいルートがすでに入っています�
 :::summary title="クイック手順"
 - Web 版 Garmin Connect でアクティビティを開きます。
 - アクティビティまたはコースを GPX ファイルとして書き出します。
-- [Cartosketch のチャット](/dash/chats)で作品を説明し、GPX をアップロードして提案を確認します。必要に応じてエディターで微調整し、生成を確定してダウンロードします。
+- [Route](/dash/routes/new) · GPX / FIT
 :::
 
 ## 1. Garmin Connect から GPX を書き出す
@@ -33,10 +33,12 @@ GPX は、壁に飾りたいルートだけを表している必要がありま�
 
 ## 3. Cartosketch にアップロードする
 
-1. [Cartosketch のチャット](/dash/chats)を開き、作りたいルートポスターを説明して GPX または FIT を添付します。ルートはアップロードしたファイルが元になります。地名や文章だけでは軌跡を用意できません。
-2. ルートのプレビュー、スタイル、比率、解像度、必要クレジットを確認します。「Edit all settings」で設定を変更できます。Watercolor や Vintage Map は記念品に、Comic や Blueprint は印象的な仕上がりに向いています。
-3. リンク先のルートエディターで構図、地図スタイル、光、ラベルを細かく調整し、読み込んだ統計を確認します。時間や獲得標高は元ファイルのデータによります。準備ができたらチャットで生成を確定するか、エディターから生成します。
-4. 完成画像を確認し、エディターからダウンロードします。見た目の変更はチャットでも依頼でき、変更カードを確認・確定してから新しいバージョンを生成します。
+1. Route に 25 MB 以下の GPX または FIT を読み込み、保存して Adjust map で経路を確認します。線は座標に沿って描かれます。レースの記録は別途追加してください。
+2. Artwork でスタイルと解像度を選び、Generate の料金を確認します。地名や建物は元の地図と異なる場合があります。
+3. バージョンを選び、Edit selected version に変更点を入力して Edit の料金を確認します。以前の版に戻すには Make current を使います。
+
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::
 
 Cartosketch は GPX または FIT の座標から、ルートを独立した決定的なレイヤーとして描き、AI が生成したアートの背景地図に重ねます。ルート線を AI が描き直したり創作したりすることはありません。元データの GPS 誤差は影響し、背景の道路、地形、海岸線は現実と異なる場合があります。ナビゲーション用の地図ではありません。
 

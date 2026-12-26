@@ -6,7 +6,7 @@ category: Comparativa
 date: '2026-05-29'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -32,7 +32,7 @@ Revisa lugar, ruta, dimensiones y condiciones de uso en todos los casos. Las ref
 
 ## Cartosketch
 
-Cartosketch parte de una vista de mapa o un GPX/FIT. Elige el lugar y revisa estilo, proporción, resolución y precio en el chat. Usa el editor para encuadre y capas. Las coordenadas definen una ruta dibujada por separado después del estilo IA; el fondo artístico puede variar.
+Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista. En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.
 
 La generación gratuita es 1K. Plus, Pro o saldo de pack permiten 2K. Los niveles cuestan 1/2 créditos. Descargas gratuitas: JPEG con marca; versiones con derecho: PNG sin marca. Calcula el tamaño de impresión con los píxeles reales y el PPI objetivo.
 

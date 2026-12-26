@@ -117,6 +117,85 @@ for (const lang of languages) {
     }
   }
 }
+// Hosted Diorama accepts 256 m only. World has a separate two-size price list.
+const studioImages = "/content-examples/2026-12/studio/";
+for (const lang of languages) {
+  const page = (path: string) =>
+    load(read(routes.files[localize(lang, path)].file));
+  const prices = page("/pricing");
+  const model = prices("[data-diorama-pricing]");
+  assert.match(model.text(), /256 × 256.*5/s, lang);
+  assert.doesNotMatch(model.text(), /512/, lang);
+  assert.deepEqual(
+    prices("[data-diorama-size]")
+      .map((_, el) => prices(el).attr("data-diorama-size"))
+      .get(),
+    ["256"],
+  );
+  assert.match(prices('[data-world-allowance="512"]').text(), /World.*512.*8/s);
+  for (const path of ["/", "/gallery", "/guides"]) {
+    const $ = page(path);
+    const examples = $("[data-city-views]");
+    assert.equal(examples.length, 3, lang + path);
+    for (const card of examples) {
+      assert.doesNotMatch($(card).text(), /512/, lang + path);
+      const link = $(card).find('a[href^="/dash/dioramas/new"]').attr("href");
+      assert(link, lang + path);
+      const url = new URL(link, origin);
+      for (const key of ["lat", "lng"])
+        assert(
+          url.searchParams.has(key) &&
+            Number.isFinite(Number(url.searchParams.get(key))),
+          link,
+        );
+    }
+  }
+  const home = page("/");
+  assert.match(
+    home('meta[name="description"]').attr("content") || "",
+    /26/,
+    lang,
+  );
+  for (const [path, image] of [
+    ["/guides/create-a-3d-city-diorama", "quote"],
+    ["/guides/choose-a-diorama-area", "quote"],
+    ["/guides/create-with-ai-chat", "map"],
+    ["/guides/edit-map-art-with-ai-chat", "edit"],
+    ["/guides/turn-your-marathon-gpx-into-wall-art", "route"],
+    ["/guides/turn-a-travel-photo-into-art", "wide"],
+    ["/use-cases/travel-photo-illustration", "square"],
+  ]) {
+    const $ = page(path);
+    assert(
+      $('main img[src="' + studioImages + image + '.png"]').length,
+      lang + path,
+    );
+    const text = $("main").text();
+    if (image === "quote") {
+      for (const label of [
+        "Get quote",
+        "Change view",
+        "Confirm 5 credits",
+        "Download ZIP",
+      ])
+        assert(text.includes(label), lang + path + label);
+      assert.doesNotMatch(text, /512 *[m米×]/, lang + path);
+    }
+    if (image === "edit")
+      assert(
+        text.includes("Edit selected version") && text.includes("Make current"),
+        lang + path,
+      );
+    if (image === "route")
+      assert(/25[ ]?(MB|Mo|ميغابايت)/.test(text), lang + path);
+    if (image === "wide")
+      assert(
+        /20 (megapixels|MP)|2000 万像素/.test(text) &&
+          text.includes("Compare original"),
+        lang + path,
+      );
+  }
+}
 const missing = new Set();
 let pages = 0;
 for (const [key, entry] of Object.entries(routes.files)) {
@@ -133,6 +212,11 @@ for (const [key, entry] of Object.entries(routes.files)) {
     !/csrf-token|translation missing|localhost:|<%[=#]|\{year\}|\/@vite\/client|x-(?:[a-z0-9]+-)*origin-key/i.test(
       html,
     ),
+    key,
+  );
+  assert.doesNotMatch(
+    html,
+    /map-watercolor-plan\.jpg|chat-edit-applied\.jpg|diorama\/(?:choose|checked|download)\.png|diorama\/squares\.svg|2026-12\/photo-(?:wide|frame)\.png|dioramas\/new\?sample=|six illustration styles|route stats card|edit proposal|AI inpainting|Edit all settings|Confirm and generate/i,
     key,
   );
   const $ = load(html);

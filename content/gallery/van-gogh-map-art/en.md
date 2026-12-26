@@ -8,6 +8,7 @@ date: '2026-06-14'
 author: Jack Pan
 readingTime: 5 min read
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -16,8 +17,7 @@ Van Gogh turns a map into pure energy. Thick swirling brushstrokes, golden yello
 
 :::summary title="What you'll need"
 - A place you love — a city, river, coastline, or open landscape.
-- A free Cartosketch account — one credit makes your first print.
-- About three minutes.
+- Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 :::
 
 ## A short history of Van Gogh's style
@@ -28,18 +28,14 @@ Vincent van Gogh painted for barely a decade, yet his Post-Impressionist style i
 
 A map gives Van Gogh's brush something to follow. Rivers and coastlines become sweeping ribbons of impasto, fields and parks turn to dabs of vivid green and gold, and an open sky can swirl into starry halos above the terrain. The high-contrast palette — cobalt, ultramarine, chrome yellow — makes the whole scene glow on a wall. It suits places with room to breathe: river bends, harbours, vineyards, and night-time cityscapes where light and dark play against each other.
 
-The geography stays exact. The bend of the Rhône, the layout of the old town, the line of the streets — all preserved from the real Mapbox view you frame. AI changes the paint, the colour, and the motion; it does not replace Arles with a generic painted scene.
-
 :::compare before="/examples/map/styles/van-gogh-arles-input.png" after="/examples/map/styles/van-gogh-arles-sketch.jpg" alt="Arles, France in Van Gogh style" caption="Arles, France — the town and the bend of the Rhône recast in swirling impasto, golden yellow against deep starry blue." beforeLabel="Mapbox"
 :::
 
 ## How to make your own
 
-1. Open Cartosketch → New Map, search the place or drag the map to frame it.
-2. Pick Standard or Satellite; set zoom, bearing, and pitch until the composition feels right.
-3. Choose the Van Gogh style.
-4. Generate — in seconds you get a finished piece with the real geography preserved.
-5. Download up to 2K and print or frame it. Commercial use is included on every plan.
+1. In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.
+2. Choose the Van Gogh style.
+3. Choose a style and resolution in Artwork. The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 :::callout title="Give the sky and water room to swirl"
 Van Gogh sings where there's open space for movement — a river, a harbour, a coastline, or a patch of sky to fill with starry swirls. Frame one clear anchor like a bridge or old town, then leave enough water or open land around it for the brushwork to spin.
@@ -47,24 +43,22 @@ Van Gogh sings where there's open space for movement — a river, a harbour, a c
 
 ## Print sizes & resolution
 
-| Plan | Max resolution | Aspect ratio | Good for |
-| --- | --- | --- | --- |
-| Free | 1K | All ten standard ratios | Social posts, a quick test print |
-| Paid | Up to 2K | Any (incl. portrait/landscape) | Framed wall art, large-format prints |
-Caption: Tip: thick impasto texture rewards resolution. For a framed print, choose a paid plan and generate at the final aspect ratio.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
+
+Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 
 ## Frequently asked questions
 
 :::faq
 ### Is this AI?
-Yes. Cartosketch re-styles real Mapbox geography with an AI model — the layout is real and preserved; the Van Gogh colour, impasto, and swirling brushwork are generated.
+Yes. AI interprets your map using the style you choose. Compare small details with the original before printing.
 
 ### Is it the real place, or a generic illustration?
-The real place. It is built from the actual map view you frame, so streets, rivers, coastlines, and landmarks match the location.
+The artwork starts with your actual map view. Streets, buildings and labels can change during generation.
 
 ### Can I print and sell it?
-Print at any size up to your plan's resolution; commercial use is included on every plan. Just don't reuse an official name or logo as branding.
+See the terms and any applicable third-party rights before publishing or selling your work.
 
 ### How much does it cost?
-New accounts get one free credit. Paid plans add higher resolution (up to 2K), watermark-free downloads, and more credits.
+Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery.
 :::

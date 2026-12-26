@@ -6,6 +6,7 @@ date: '2026-06-30'
 author: Jack Pan
 readingTime: 4 min de lecture
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -14,8 +15,7 @@ Le synthwave transforme une carte en rêverie des années 80. Magenta vif et cya
 
 :::summary title="Ce qu'il vous faut"
 - Un lieu que vous aimez — un front de mer, une côte, une ville ou une avenue dont vous vous souvenez.
-- Un compte Cartosketch gratuit — un crédit suffit pour votre premier tirage.
-- Environ trois minutes.
+- Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 :::
 
 ## Une brève histoire du synthwave
@@ -26,18 +26,14 @@ Le synthwave est une renaissance, dans les années 2010, du rétro-futurisme des
 
 Le synthwave adore un horizon, et une carte côtière lui en offre un gratuitement. La grille des rues devient la grille néon lumineuse ; la ligne où la terre rencontre la mer devient l'horizon de ce coucher de soleil en bandes ; et une palette saturée de violet et de magenta, rehaussée de cyan, baigne tout le lieu d'une lueur rétro. Cela fonctionne le mieux avec les fronts de mer, les côtes, les bandes littorales et les villes plates en damier — partout où il y a un long bord et une vue dégagée pour poser un soleil derrière.
 
-La géographie reste exacte. La ligne du rivage, le tracé des rues, la forme de la côte — tout est préservé des données Mapbox réelles, puis éclairé par l'IA en néon et chrome. Vous ne générez pas une scène imaginaire ; vous stylisez le lieu réel que vous avez cadré.
-
 :::compare before="/examples/map/styles/synthwave-miami-beach-input.png" after="/examples/map/styles/synthwave-miami-beach-sketch.jpg" alt="Miami Beach en style synthwave" caption="Miami Beach — Ocean Drive et le rivage baignés dans une grille magenta et cyan sous un soleil rétro en bandes." beforeLabel="Mapbox"
 :::
 
 ## Comment créer la vôtre
 
-1. Ouvrez Cartosketch → Nouvelle carte, cherchez le lieu ou faites glisser la carte pour la cadrer.
-2. Choisissez Standard ou Satellite ; réglez zoom, orientation et inclinaison jusqu'à ce que la composition vous plaise.
-3. Choisissez le style Synthwave.
-4. Générez — en quelques secondes, vous obtenez une œuvre finie avec la géographie réelle préservée.
-5. Téléchargez jusqu'en 2K et imprimez ou encadrez. L'usage commercial est inclus dans tous les forfaits.
+1. Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée.
+2. Choisissez le style Synthwave.
+3. Dans Artwork, choisissez le style et la résolution. La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 :::callout title="Trouvez un horizon"
 Le synthwave donne le meilleur avec une côte ou un long bord plat — fronts de mer, quais et villes en damier au bord de l'eau. Un peu d'inclinaison fait basculer les rues vers un horizon bas, là précisément où la grille néon veut filer et où le soleil rétro veut se poser. Les lieux côtiers et balnéaires brillent le plus fort.
@@ -45,24 +41,22 @@ Le synthwave donne le meilleur avec une côte ou un long bord plat — fronts de
 
 ## Tailles d'impression et résolution
 
-| Forfait | Résolution max. | Format | Idéal pour |
-| --- | --- | --- | --- |
-| Free | 1K | Les dix formats standard | Posts sociaux, un tirage d'essai rapide |
-| Paid | Jusqu'à 2K | Tout (portrait/paysage inclus) | Art mural encadré, tirages grand format |
-Caption: Astuce : les grilles lumineuses et les dégradés gagnent à la résolution. Pour un tirage qui rayonne vraiment, choisissez un forfait payant et générez en 2K — un format paysage épouse ce large horizon.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
+
+Les téléchargements gratuits sont des JPEG avec filigrane. Avec Plus, Pro, un solde de pack ou une version débloquée, vous obtenez un PNG sans filigrane. Vérifiez les pixels avant impression.
 
 ## Foire aux questions
 
 :::faq
 ### Est-ce de l'IA ?
-Oui. Cartosketch restyle une géographie Mapbox réelle avec un modèle d'IA — la disposition est réelle et préservée ; la grille néon, le coucher de soleil et la lueur rétro sont générés.
+Oui. L’IA interprète la carte selon le style choisi. Comparez les détails à l’original avant impression.
 
 ### Est-ce le lieu réel ou une illustration générique ?
-Le lieu réel. Il est construit à partir de la vue cartographique que vous cadrez, donc rues, côtes et monuments correspondent à la réalité.
+La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
 ### Puis-je l'imprimer et le vendre ?
-Imprimez à n'importe quelle taille jusqu'à la résolution de votre forfait ; l'usage commercial est inclus dans tous les forfaits. Ne réutilisez simplement pas un nom ou un logo officiel comme marque.
+Vérifiez les conditions et les droits des tiers avant de publier ou vendre votre création.
 
 ### Combien ça coûte ?
-Les nouveaux comptes reçoivent un crédit gratuit. Les forfaits payants ajoutent une résolution plus élevée (jusqu'en 2K), des téléchargements sans filigrane et plus de crédits.
+Map, Route et Photo offrent 26 styles. Une image 1K coûte 1 crédit. La 2K coûte 2 crédits et nécessite Plus, Pro ou un solde de pack positif. Débit à la livraison.
 :::

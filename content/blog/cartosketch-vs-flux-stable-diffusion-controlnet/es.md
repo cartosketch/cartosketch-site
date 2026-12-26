@@ -9,6 +9,7 @@ date: '2026-05-15'
 author: Jack Pan
 readingTime: 8 min de lectura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -36,9 +37,9 @@ Cartosketch esconde todo esto. Encuadras un lugar, eliges un estilo, y el sistem
 
 ## Las rutas suben el listón
 
-Las rutas duplican la escalera DIY. Necesitas un analizador de GPX/FIT, un paso de proyección, un renderizador de polilínea sobre un mapa base estilo Mapbox (o uno propio), un compositor de tarjeta de estadísticas (distancia, desnivel, tiempo), y solo entonces una pasada condicionada con ControlNet. Cada paso es un script de Python mantenible. Juntos son un pequeño producto.
 
-Cartosketch incluye toda la canalización de rutas. Subes un GPX, el navegador lo analiza y lo dibuja sobre un lienzo de Mapbox, el modelo reestiliza y se graba una superposición de estadísticas para la variante imprimible.
+
+Importa un GPX o FIT de hasta 25 MB en Route. Guarda el proyecto y revisa el recorrido en Adjust map. La línea sigue las coordenadas. Añade las estadísticas de carrera aparte.
 
 :::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="Trazado del Maratón de Nueva York en estilo blueprint" caption="Maratón de Nueva York — la traza GPX exacta renderizada sobre Mapbox y después reestilizada. Construir esto de punta a punta con Flux + ControlNet es factible, pero son días de trabajo." beforeLabel="GPX on Mapbox"
 :::
@@ -50,7 +51,6 @@ Cartosketch incluye toda la canalización de rutas. Subes un GPX, el navegador l
 - Captura de tile de Mapbox | yes | no
 - Canalización de rutas GPX/FIT | yes | no
 - Biblioteca de estilos | yes | limited
-- Tarjeta de estadísticas (rutas) | yes | no
 - Resolución y marca de agua | yes | limited
 - Derechos de salida | yes | yes
 :::
@@ -63,11 +63,8 @@ Si disfrutas construyendo canalizaciones de imagen y quieres control total del m
 
 ## Cómo conserva Cartosketch la geometría sin ControlNet
 
-1. El navegador captura el lienzo de Mapbox en vivo (Standard o Satellite) con el encuadre elegido por la persona usuaria.
-2. Para rutas, la traza GPX/FIT se analiza y se dibuja en el mismo lienzo con estadísticas de distancia y desnivel.
-3. Ese lienzo se sube como entrada del modelo: no es un prompt sobre el lugar, es el tile renderizado de verdad.
-4. Un prompt específico del estilo, sacado de Sketches::Styles, indica al modelo cómo reestilizar la imagen sin alterar el trazado.
-5. MiniMagick escala el resultado al nivel del plan y graba una marca de agua de Cartosketch en la variante.
+1. Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista.
+2. En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.
 
 ## Preguntas frecuentes
 
@@ -82,5 +79,5 @@ Solo si ya tienes la GPU e ignoras tu propio tiempo. Por generación, la electri
 No, Cartosketch no expone entrenamiento del modelo. Si las LoRAs personalizadas son centrales en tu flujo, la pila DIY es la herramienta adecuada. La biblioteca de estilos comisariados de Cartosketch busca darte un conjunto pequeño de aspectos consistentes, no personalización infinita.
 
 ### ¿Recibo el PNG a resolución completa?
-Sí: los planes de pago obtienen el PNG original sin marca de agua hasta 2K, además de la variante JPEG con marca de agua. El uso comercial está incluido en todos los planes de pago.
+Las descargas gratuitas son JPEG con marca de agua. Con Plus, Pro, saldo de un paquete o una versión desbloqueada obtienes un PNG sin marca. Comprueba los píxeles antes de imprimir.
 :::

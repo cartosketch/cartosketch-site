@@ -4,7 +4,7 @@ description: Eight workflows for map illustrations, route keepsakes and layout. 
   editorial selection guide, not a scored benchmark.
 category: Comparison
 date: '2026-05-29'
-updated: '2026-10-24'
+updated: '2026-12-26'
 author: Jack Pan
 ctaHref: "/dash/chats"
 ---
@@ -32,7 +32,7 @@ For every option, check the actual location, route, downloaded dimensions and us
 
 ## Cartosketch
 
-Cartosketch starts with a selected map view or an uploaded GPX/FIT route. In creation chat, choose the correct place, review the style, ratio, resolution and price, then confirm. Use the editor for exact framing and overlay settings. Route coordinates define a separate overlay drawn after AI styling; the artistic basemap may still change.
+In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
 
 Free Cartosketch generation is 1K. Plus, Pro or a positive pack balance unlocks 2K. The 1K/2K tiers cost 1/2 credits. Free downloads are watermarked JPEGs; eligible versions offer clean PNGs. Check the downloaded pixels and your printer’s PPI target rather than assuming a tier guarantees a particular poster size.
 

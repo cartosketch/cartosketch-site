@@ -5,12 +5,8 @@ category: 对比评测
 date: '2026-05-08'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-10-24'
+updated: '2026-12-26'
 ---
- [ChatGPT](https://learn.chatgpt.com/docs/image-generation)
-:::lead
-ChatGPT 支持参考图和对话式图片修改。真正需要比较的是如何准备地图输入、保留路线以及交付文件。对任一工具而言，仅输入地名都不能保证地理准确。
-:::
 
 官方能力资料核查于 2026-10-24。作者 Jack Pan 是 Cartosketch 的创建者。本文不代表受控画质测试、工具排名或竞品当前价格调查。
 
@@ -20,9 +16,9 @@ ChatGPT 支持参考图和对话式图片修改。真正需要比较的是如何
 
 ## Cartosketch
 
-Cartosketch 从选定地图视图或上传的 GPX/FIT 路线开始。在创建对话中选择正确地点，核对风格、比例、分辨率与报价后确认。精细取景与叠加层设置在编辑器完成。路线坐标定义独立叠加层，在 AI 绘制底图后叠加；艺术底图细节仍可能变化。
+在 Map 搜索地点并保存项目。平移地图、调整视角并检查四边，生成范围就是整张可见地图。 在 Artwork 选择风格和分辨率，核对 Generate 按钮上的积分。图片细节可能与地图不同，尤其是标注和建筑。
 
-已有 Map 或 Route 可以在对应对话中提出具体视觉修改，确认修改卡后应用。换地点、取景或比例应在编辑器调整并重新生成。Cartosketch 保留生成版本；图片修改不适用于可玩 World。
+选中一个版本，在 Edit selected version 中描述一处修改，核对 Edit 按钮上的费用。要恢复旧版，选中后点 Make current。
 
 Cartosketch 免费生成支持 1K。Plus、Pro 或有 pack 余额可选 2K，1K/2K 分别消耗 1/2 credits。免费下载为带水印 JPEG，有权益的版本可下载无水印 PNG。按下载文件实际像素和打印服务的 PPI 要求计算尺寸，不能从档位直接推断海报尺寸。
 

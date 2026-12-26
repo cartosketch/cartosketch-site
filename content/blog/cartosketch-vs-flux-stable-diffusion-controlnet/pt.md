@@ -8,6 +8,7 @@ date: '2026-05-15'
 author: Jack Pan
 readingTime: 8 min de leitura
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -35,9 +36,9 @@ Cartosketch esconde tudo isso. Você enquadra um lugar, escolhe um estilo e o si
 
 ## Rotas elevam o sarrafo
 
-Rotas dobram o tamanho da escada DIY. Você precisa de um parser de GPX/FIT, uma etapa de projeção, um renderizador de polilinha num basemap estilo Mapbox (ou um basemap customizado), um compositor de cartão de estatísticas (distância, elevação, tempo) e só então uma passagem condicionada por ControlNet. Cada um deles é um script Python mantível. Juntos, são um pequeno produto.
 
-O Cartosketch entrega o pipeline de rota inteiro. Você envia um GPX, o navegador faz o parse e o desenha num canvas do Mapbox, o modelo restiliza e uma sobreposição de estatísticas é gravada na variante imprimível.
+
+Importe um GPX ou FIT de até 25 MB em Route. Salve o projeto e confira o trajeto em Adjust map. A linha segue as coordenadas. Adicione as estatísticas da prova separadamente.
 
 :::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="Maratona de Nova York em estilo blueprint" caption="Maratona de NY — a trilha GPX exata renderizada no Mapbox e então restilizada. Construir isso ponta a ponta com Flux + ControlNet é viável, mas são dias de trabalho." beforeLabel="GPX on Mapbox"
 :::
@@ -49,7 +50,6 @@ O Cartosketch entrega o pipeline de rota inteiro. Você envia um GPX, o navegado
 - Captura de tile do Mapbox | yes | no
 - Pipeline de rota GPX / FIT | yes | no
 - Biblioteca de estilos | yes | limited
-- Sobreposição de cartão de estatísticas (rotas) | yes | no
 - Resolução e marca d'água | yes | limited
 - Direitos de saída | yes | yes
 :::
@@ -62,11 +62,8 @@ Se você gosta de construir pipelines de imagem e quer controle total do modelo,
 
 ## Como o Cartosketch mantém a geometria sem ControlNet
 
-1. O navegador captura o canvas Mapbox ao vivo (Standard ou Satellite) no enquadramento que o usuário escolheu.
-2. Para rotas, a trilha GPX/FIT é parseada e desenhada no mesmo canvas com estatísticas de distância e elevação.
-3. Esse canvas é enviado como entrada do modelo — não um prompt sobre o lugar, a tile renderizada de fato.
-4. Um prompt específico do estilo vindo de Sketches::Styles diz ao modelo como restilizar a imagem sem alterar o traçado.
-5. MiniMagick escala o resultado para o patamar do plano e grava uma marca d'água Cartosketch na variante.
+1. Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada.
+2. Em Artwork, escolha estilo e resolução. Confira o custo em Generate. Rótulos e edifícios podem diferir do mapa.
 
 ## Perguntas frequentes
 
@@ -81,5 +78,5 @@ Só se você já tiver a GPU e ignorar seu próprio tempo. Por geração, a elet
 Não, o Cartosketch não expõe treinamento de modelo. Se LoRAs customizadas são centrais no seu workflow, a pilha DIY é a ferramenta certa. A biblioteca de estilos curada do Cartosketch é pensada para entregar um pequeno conjunto de aparências consistentes, não customização infinita.
 
 ### Eu pego o PNG em resolução completa?
-Sim — planos pagos recebem o PNG de origem sem marca d'água em até 2K, mais a variante JPEG com marca d'água. O uso comercial está incluído em todos os planos pagos.
+Os downloads gratuitos são JPEG com marca d’água. Plus, Pro, saldo de pacote ou uma versão desbloqueada permitem baixar PNG sem marca. Confira os pixels antes de imprimir.
 :::

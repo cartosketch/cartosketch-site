@@ -9,6 +9,7 @@ date: '2026-05-19'
 author: Jack Pan
 readingTime: 7 min read
 ctaHref: "/dash/maps/new"
+updated: '2026-12-26'
 ---
 
 :::lead
@@ -18,7 +19,7 @@ If you are selling map posters on Etsy, decorating a small business, or printing
 :::summary title="TL;DR"
 - Adobe Firefly is enterprise-safe and licensed cleanly, but it generates from prompts — it does not know your city or your route.
 - Canva has gorgeous map templates with type and frames built in, but the maps are themselves templates — not your actual neighbourhood or course.
-- Cartosketch starts from a real Mapbox capture or your GPX, restyles it, and includes commercial use on every paid plan.
+- In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used.
 :::
 
 ## Where Firefly wins
@@ -31,14 +32,14 @@ Canva is the easiest tool in this group to finish a poster in. The map-poster ca
 
 ## Where Cartosketch fits
 
-Cartosketch is what you reach for when the real place matters and you want to print it. The geometry is captured from Mapbox the moment you frame it — the canals you want are the canals you get — and 22 curated styles cover the visual range from watercolor and ink wash to comic, blueprint, and vintage map. Every paid plan includes commercial use, with the only caveat being not to reuse official names or logos as branding.
+In Map, search for a place and save the project. Pan the map, adjust the camera and check all four edges. The full view is used. Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings.
 
 :::compare before="/examples/map/styles/watercolor-venice-input.png" after="/examples/map/styles/watercolor-venice-sketch.jpg" alt="Venice, Italy in watercolor style" caption="Venice — the actual island shapes and canal grid, restyled in watercolor. A Canva template gives you a stylised Venice; Cartosketch gives you yours." beforeLabel="Mapbox"
 :::
 
 ## Routes are where the gap is widest
 
-Firefly and Canva are essentially blind to GPS routes. Firefly will not ingest a GPX file as geometry; you can describe the route in a prompt and accept the hallucinated result. Canva does have line-drawing tools, so an experienced designer can manually trace a route over a basemap — but that is hours of work per piece. Cartosketch reads the GPX directly and renders the real polyline, with the stats card already wired in.
+Import a GPX or FIT file up to 25 MB in Route. Save the project and check the full track in Adjust map. The line follows the uploaded coordinates. Add any race statistics separately.
 
 :::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="Paris Marathon route in oil painting" caption="Paris Marathon — the exact course rendered on Mapbox, restyled as an oil painting. No tracing, no template." beforeLabel="GPX on Mapbox"
 :::
@@ -50,9 +51,8 @@ Firefly and Canva are essentially blind to GPS routes. Firefly will not ingest a
 | Input | Text prompt + reference images | Templates + drag-and-drop assets | Mapbox view, or GPX / FIT |
 | Real geographic accuracy | Hallucinated | Templated, not your exact frame | Preserved from Mapbox |
 | GPS route ingestion | None | Manual tracing | Native |
-| Style range for maps | Open-ended via prompts | Pre-made templates | 22 curated styles |
+| Style range for maps | Open-ended via prompts | Pre-made templates | 26 curated styles |
 | Print resolution | Up to 2K | Template-dependent | Up to 2K |
-| Commercial use | Allowed under Adobe terms | Allowed in Pro tier | Included on every paid plan |
 | Time to first printable | Minutes (prompt to finish) | Minutes (template tweak) | About three minutes |
 
 ## When to use which
@@ -63,20 +63,16 @@ Pick Firefly for licensed brand assets that do not need to be a real place. Pick
 
 ## How Cartosketch handles the commercial side
 
-1. Commercial use is included on every paid plan; you can sell prints, post on Etsy, or use the image in client work.
-2. The only restriction is the obvious one: do not reuse a third-party brand name or logo as your own branding.
-3. Paid plans output up to 2K at watermark-free downloads — fine for large-format print.
-4. The watermarked variant is the public preview; the origin PNG is delivered unwatermarked for download.
-5. For one-off gifts, the free credit lets you test the workflow before paying.
+See the terms and any applicable third-party rights before publishing or selling your work. Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 
 ## Frequently asked questions
 
 :::faq
 ### Is Cartosketch output safe to sell on Etsy?
-Yes. Commercial use is included on every paid plan; the typical Etsy map-poster workflow — generate, label the place, print on demand — is exactly the case the licensing covers.
+See the terms and any applicable third-party rights before publishing or selling your work.
 
 ### Can I use Cartosketch output in client work?
-Yes. The licence permits commercial use on every paid plan, including client deliverables. Do not reuse an official name or logo as branding.
+See the terms and any applicable third-party rights before publishing or selling your work.
 
 ### Do I lose Adobe-style provenance metadata?
 Adobe's Content Credentials are not embedded automatically. If you need a chain-of-custody trail for an enterprise client, Firefly is the right tool for that part of the workflow; you can still source the underlying map art from Cartosketch.

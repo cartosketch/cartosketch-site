@@ -1,7 +1,7 @@
 {
   "/": {
     "title": "Cartosketch — Transformez vos photos en œuvres d’art",
-    "description": "Choisissez une photo, ajustez le cadrage et essayez six styles. Vous pouvez aussi utiliser une carte ou une trace GPS.",
+    "description": "Créez une maquette urbaine 3D ou illustrez vos cartes, tracés GPS et photos dans 26 styles.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — Outil de stylisation de cartes par IA",
     "canonical": "https://cartosketch.com/fr",
@@ -14,7 +14,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "fr",
-        "description": "Choisissez une photo, ajustez le cadrage et essayez six styles. Vous pouvez aussi utiliser une carte ou une trace GPS.",
+        "description": "Créez une maquette urbaine 3D ou illustrez vos cartes, tracés GPS et photos dans 26 styles.",
         "featureList": [
           "Styles artistiques IA intégrés",
           "Style Aquarelle",
@@ -44,14 +44,14 @@
           "Style Azulejo",
           "Style Bauhaus",
           "Données géographiques réelles Mapbox",
-          "Stylisation de carte d'itinéraire GPX",
-          "Superposition de carte de statistiques d'itinéraire (distance et dénivelé positif)",
-          "Prise en charge de prompts personnalisés",
-          "Retouches ciblées par IA (inpainting)",
+          "GPX / FIT · 25 MB",
+          "Modifier une version",
+          "GeoJSON · 1 MB",
+          "1K / 2K",
           "1K/2K pour 1/2 crédits",
           "Les téléchargements gratuits sont des JPEG avec filigrane. Plus/Pro, un solde de pack ou des droits permanents sur une version donnent accès aux PNG sans filigrane. Les droits de cette version restent acquis après épuisement du solde.",
-          "Créer une miniature 3D avec Diorama",
-          "Choisissez une photo, ajustez le cadrage et essayez six styles. Vous pouvez aussi utiliser une carte ou une trace GPS."
+          "Déplacez la carte. Toute la vue de 256 × 256 m devient le modèle. Get quote est gratuit. Confirmez les 5 crédits pour lancer la création. Ils sont débités à la livraison.",
+          "Créez une maquette urbaine 3D ou illustrez vos cartes, tracés GPS et photos dans 26 styles."
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/og/cartosketch.jpg",
@@ -160,7 +160,7 @@
             "name": "Quels styles de cartes Cartosketch propose-t-il ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch propose de nombreux styles artistiques par IA intégrés : Aquarelle, Lavis d'encre, Peinture à l'huile, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Plan technique, Minecraft, Carte vintage, Cyberpunk, Ukiyo-e, Mecha, Impressionnisme australien, Vitrail, Croquis au crayon, LEGO, Synthwave, Topographique, Géométrie islamique, Art populaire mexicain, Azulejo et Bauhaus. Chaque style transforme de vraies données géographiques Mapbox en une esthétique distincte — des lavis doux d'aquarelle à la cartographie sur parchemin vieilli en passant par la lueur néon cyberpunk. Vous pouvez appliquer n'importe quel style à n'importe quel lieu réel et utiliser l'inpainting par IA pour affiner certaines zones."
+              "text": "Cartosketch propose de nombreux styles artistiques par IA intégrés : Aquarelle, Lavis d'encre, Peinture à l'huile, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Plan technique, Minecraft, Carte vintage, Cyberpunk, Ukiyo-e, Mecha, Impressionnisme australien, Vitrail, Croquis au crayon, LEGO, Synthwave, Topographique, Géométrie islamique, Art populaire mexicain, Azulejo et Bauhaus. Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure."
             }
           },
           {
@@ -208,7 +208,7 @@
             "name": "Faut-il des compétences en design pour utiliser Cartosketch ?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Commencez dans le chat, vérifiez les réglages proposés et confirmez la génération. Pour une carte ou un itinéraire déjà généré, décrivez une modification et confirmez la proposition avant de lancer une nouvelle génération."
+              "text": "Aucune expérience requise. Indiquez un lieu ou importez un GPX ou FIT et choisissez un style. Décrivez ensuite les modifications souhaitées."
             }
           },
           {
@@ -579,7 +579,7 @@
   "/use-cases/travel-photo-illustration": {
     "title": "A travel illustration that keeps the little details",
     "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge.",
-    "image": "https://cartosketch.com/content-examples/2026-12/photo-frame.png",
+    "image": "https://cartosketch.com/content-examples/2026-12/studio/square.png",
     "alt": "Cartosketch — Outil de stylisation de cartes par IA",
     "canonical": "https://cartosketch.com/fr/use-cases/travel-photo-illustration",
     "alternates": true,
@@ -919,7 +919,7 @@
   },
   "/gpx-route-art-generator": {
     "title": "Générateur d&#39;art de parcours GPX | Cartosketch",
-    "description": "Importez un fichier GPX ou FIT et transformez le parcours exact en art IA prêt à imprimer, avec distance, durée et dénivelé.",
+    "description": "Importez un GPX ou FIT de 25 Mo maximum dans Route. Enregistrez et vérifiez le tracé dans Adjust map. La ligne suit les coordonnées. Ajoutez les statistiques de course séparément.",
     "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg",
     "alt": "Cartosketch — Outil de stylisation de cartes par IA",
     "canonical": "https://cartosketch.com/gpx-route-art-generator",
@@ -929,7 +929,7 @@
         "@context": "https://schema.org",
         "@type": "WebApplication",
         "name": "Générateur d'art de parcours GPX | Cartosketch",
-        "description": "Importez un fichier GPX ou FIT et transformez le parcours exact en art IA prêt à imprimer, avec distance, durée et dénivelé.",
+        "description": "Importez un GPX ou FIT de 25 Mo maximum dans Route. Enregistrez et vérifiez le tracé dans Adjust map. La ligne suit les coordonnées. Ajoutez les statistiques de course séparément.",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "url": "https://cartosketch.com/gpx-route-art-generator",
@@ -957,7 +957,7 @@
             "name": "Which file formats are supported?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "You can upload GPX and FIT files. The browser reads the route coordinates and available distance, duration and elevation data."
+              "text": "Importez un GPX ou FIT de 25 Mo maximum dans Route. Enregistrez et vérifiez le tracé dans Adjust map. La ligne suit les coordonnées. Ajoutez les statistiques de course séparément."
             }
           },
           {
