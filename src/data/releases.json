@@ -1,0 +1,266 @@
+[
+  {
+    "version": "1.10.0",
+    "date": "2026-12-20",
+    "title": "City miniatures and travel photos",
+    "summary": "Start in New with a Diorama, Photo, Map or Route. Explore three city models in the gallery and follow a London street from the map to a downloadable 3D file.",
+    "sections": [
+      {
+        "tag": "feature",
+        "items": [
+          "Diorama uses the whole square map. Check the area for free, then confirm 5 credits for 256 m or 8 credits for 512 m. Delivery includes the model, preview and ZIP.",
+          "Try eight views of London, Chicago or Florence and open the same area in the editor.",
+          "Photo lets you crop a picture locally, choose from six styles and return to a previous version.",
+          "Overview now fills the screen with your map, route and Diorama projects.",
+          "Existing Worlds remain available for download. New Worlds and edits are closed."
+        ]
+      },
+      {
+        "tag": "bug_fixed",
+        "items": [
+          "Eligible interrupted Diorama builds can resume once on the original order. A successful delivery is charged once."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.9.0",
+    "date": "2026-10-12",
+    "title": "Create with AI chat",
+    "summary": "Describe what you want to make and Cartosketch AI plans a map, route poster, or Minecraft world for you — nothing is charged until you confirm.",
+    "sections": [
+      {
+        "tag": "feature",
+        "items": [
+          "New AI creation chat: describe a place and an idea in any language, and Cartosketch AI picks the right product and asks only for what's missing.",
+          "Places are found on Google Maps; if a name matches several places, you choose the right one.",
+          "Every plan shows a map preview with recommended settings you can adjust before generating.",
+          "Credits are only spent when you confirm, and the cost is shown up front.",
+          "Chats are saved, and each map, route, or world links back to its chat.",
+          "Buying a credit pack from a download keeps that artwork's clean, watermark-free version unlocked.",
+          "Short on credits for a Minecraft world? Top up and return straight to the same area."
+        ]
+      },
+      {
+        "tag": "bug_fixed",
+        "items": [
+          "New accounts receive the 1-credit signup gift again.",
+          "Minecraft world previews load reliably.",
+          "Latitude/longitude search works again.",
+          "Fixed map editor crashes on some browsers.",
+          "The dashboard no longer fails to load right after an update."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.8.0",
+    "date": "2026-08-18",
+    "title": "A smoother start, mobile-first editing & richer worlds",
+    "summary": "Creating your first project is faster, editors work better across phones and tablets, and Minecraft worlds gain richer buildings, terrain, tunnels, water, trees, and signage.",
+    "sections": [
+      {
+        "tag": "feature",
+        "items": [
+          "At this release, new accounts started with 2 free credits.",
+          "A new welcome card and one-click example locations — the Eiffel Tower, Golden Gate Bridge, Santorini, and Mount Fuji — make it easier to create a first map without searching.",
+          "Sketch editing now includes five ready-to-customize prompt suggestions for quickly exploring common improvements and visual directions.",
+          "Map, route, sketch, and Minecraft world editors now fit phones and tablets more naturally, with responsive previews, larger touch targets, safe-area support, and a three-position settings sheet.",
+          "Map and Minecraft world search now accepts decimal latitude/longitude pairs directly, alongside place names and addresses.",
+          "The Credit Pack is now $5 for 5 permanent credits, with no expiring balance or launch-promotion pricing.",
+          "Minecraft world generation now produces more realistic buildings and roofs, improved road and railway tunnels, better Luanti exports, richer tree cover and signage, and more reliable terrain and water across large areas.",
+          "Product landing pages are now localized across all 10 supported marketing languages."
+        ]
+      },
+      {
+        "tag": "bug_fixed",
+        "items": [
+          "Place search now retries temporary Google Maps and network failures once, with clearer feedback when the service remains unavailable.",
+          "Fixed WebGL context-recovery crashes in the Minecraft world editor on iPhone, iPad, and Safari.",
+          "Dashboard editor controls now remain stable when browser translation extensions rewrite visible text.",
+          "Welcome and product emails now retry transient SMTP failures while keeping a stable message identity to reduce duplicate delivery.",
+          "Subscription access is revoked promptly after a failed renewal and restored correctly when billing recovers."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.7.0",
+    "date": "2026-07-15",
+    "title": "Luanti worlds, richer terrain & world settings",
+    "summary": "Minecraft world generation levels up: a third playable format for the open-source Luanti engine, a terrain-only mode, game mode and time-of-day settings, plus far more detailed terrain, climate-aware biomes, and livelier cities.",
+    "sections": [
+      {
+        "tag": "feature",
+        "items": [
+          "Luanti/Mineclonia support — generate worlds for the free and open-source Luanti engine as a third format alongside Java and Bedrock, downloaded as a ready-to-play world folder.",
+          "New Terrain-only generation mode renders pure real-world elevation — no buildings or roads — alongside the existing Objects + Terrain and Objects-only modes.",
+          "Pick your game mode (Creative, Survival, or Spectator) and starting time of day (Dawn, Day, Dusk, or Night); the region picker's map lighting previews your chosen time.",
+          "Much sharper terrain, built from high-resolution elevation data across 20+ countries — down to 1-meter detail in places.",
+          "Real-world climate now shapes each world's biomes and ground materials, with nearly 500 tree species planted to match — a Mediterranean town, an alpine valley, and a boreal forest each feel distinct.",
+          "Generated cities feel more alive: cars on parking lots, boats in the water, cranes on construction sites, fountains, and more; Java players now spawn with a full world map in hand.",
+          "A cleaner world editor sidebar that shows the selected area and credit cost at a glance before you craft."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.6.0",
+    "date": "2026-07-06",
+    "title": "Minecraft world generation",
+    "summary": "Cartosketch now builds playable Minecraft worlds from real places: search a location, frame the area, and download a Java or Bedrock save. Free accounts can now download watermarked sketches, and the help center gets a full upgrade.",
+    "sections": [
+      {
+        "tag": "feature",
+        "items": [
+          "Minecraft world generation — search any place, frame the area on the map, and generate a playable world with real streets, buildings, and terrain.",
+          "Both Minecraft editions are supported: Java (zipped save folder) and Bedrock (.mcworld), with Objects + Terrain or Objects-only generation modes and an optional custom spawn point.",
+          "World generation is credit-based by area: 1 credit per 10 km² (minimum 1), with automatic refunds if a generation fails.",
+          "Every generated world comes with a top-down map preview, and worlds appear alongside maps and routes on the dashboard overview.",
+          "Free accounts can now download their sketches as watermarked JPEGs — no plan required.",
+          "The guides section is now a full help center with featured articles, topic groups, FAQs, and in-page search.",
+          "The blog is now a comparison hub with scorecard matrices across competitive comparisons, and the marketing site exposes RSS feeds.",
+          "New lifecycle emails: a welcome note on signup and a heads-up when your credits run out."
+        ]
+      },
+      {
+        "tag": "bug_fixed",
+        "items": [
+          "Simplified resolution tiers to 1K/2K/4K by retiring the legacy 0.5K tier.",
+          "Image comparison sliders now handle touch drags reliably.",
+          "Updated vulnerable transitive Ruby gems."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.5.0",
+    "date": "2026-06-24",
+    "title": "Route playback, video export & GeoJSON overlays",
+    "summary": "Routes can now be replayed as animated flyovers and exported as videos, maps support GeoJSON line overlays for circuits and custom paths, and the dashboard gets easier sharing and project management tools.",
+    "sections": [
+      {
+        "tag": "feature",
+        "items": [
+          "Route playback with a cinematic flyover camera, consolidated controls, smoother intro timing, and client-side video export.",
+          "Shareable public links for route sketches, including dedicated preview pages.",
+          "GeoJSON overlay uploads for map sketches, with satellite capture defaults and style-aware line colors for circuits, routes, boundaries, and other line-based artwork.",
+          "Four new regional and design styles: Islamic Geometric, Mexican Folk Art, Azulejo, and Bauhaus.",
+          "The dashboard overview has a richer full-bleed map layout, and map and route cards can be renamed from their action menus.",
+          "Dashboard JSON errors are now standardized across API responses."
+        ]
+      },
+      {
+        "tag": "bug_fixed",
+        "items": [
+          "Oversized and malformed multipart uploads are rejected earlier with clearer handling.",
+          "Route playback video duration now matches the rendered flyover more closely.",
+          "The map and route action menus now close cleanly before opening the rename dialog.",
+          "Updated vulnerable Ruby gems and filtered noisy Sentry events from embedded browser bridges."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.4.0",
+    "date": "2026-06-16",
+    "title": "Richer map controls, Arabic & route visuals",
+    "summary": "Map captures get more expressive basemap and lighting choices, routes render with clearer style-aware overlays, and the marketing site adds Arabic with full RTL support.",
+    "sections": [
+      {
+        "tag": "feature",
+        "items": [
+          "New Mapbox style and light preset controls for choosing the base map mood before generating a sketch.",
+          "Arabic joins the localized marketing site with full right-to-left layout support.",
+          "Recent projects can now be explored on a worldwide dashboard map.",
+          "Route overlays now use deterministic per-style colors for more predictable GPX and route previews.",
+          "Chinese, Japanese, and Korean marketing pages now load bundled Noto Sans CJK web fonts for cleaner typography."
+        ]
+      },
+      {
+        "tag": "bug_fixed",
+        "items": [
+          "Restored signup source attribution in analytics.",
+          "Pinned image comparison sliders to left-to-right interaction so they work correctly on RTL pages.",
+          "Corrected social links and outdated localized marketing copy."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.3.0",
+    "date": "2026-06-14",
+    "title": "FIT route imports, Italian & sharper styles",
+    "summary": "Import routes straight from a .FIT file, browse the site in Italian, and use a sharper Pixar look.",
+    "sections": [
+      {
+        "tag": "feature",
+        "items": [
+          "Import routes from .FIT files (Garmin, Wahoo, and most bike computers), alongside GPX and coordinates.",
+          "Italian (Italiano) joins the marketing site — now available in 9 languages.",
+          "Sharper Pixar style — the prompt now reads as a true 3D diorama with rounded volumes and soft, warm lighting.",
+          "A more varied set of featured styles in the home gallery."
+        ]
+      },
+      {
+        "tag": "bug_fixed",
+        "items": [
+          "Corrected Portuguese translations and restored missing landing-page copy."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.2.0",
+    "date": "2026-06-10",
+    "title": "Five new art styles",
+    "summary": "Five fresh art styles join the picker, spanning illustrated, toy, and technical looks — from leaded stained glass to glowing synthwave and survey-style topographic maps.",
+    "sections": [
+      {
+        "tag": "feature",
+        "items": [
+          "Five new art styles: Stained Glass, Pencil Sketch, LEGO, Synthwave, and Topographic."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.1.0",
+    "date": "2026-06-05",
+    "title": "3D capture & new styles",
+    "summary": "Sketches now capture real building geometry in 3D, two new art styles join the lineup, and output sizing gets easier to control.",
+    "sections": [
+      {
+        "tag": "feature",
+        "items": [
+          "3D map capture — sketches are now taken from a Mapbox 3D view, preserving real building heights, pitch, and bearing.",
+          "Two new art styles: Ukiyo-e and Mecha.",
+          "Adjust a sketch's width and height directly; your chosen size is remembered between generations.",
+          "Clearer pricing copy on output resolution per plan."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.0.0",
+    "date": "2026-06-01",
+    "title": "Cartosketch 1.0",
+    "summary": "The first stable release. Turn any map location or GPS route into AI-generated hand-drawn art across a range of styles.",
+    "sections": [
+      {
+        "tag": "feature",
+        "items": [
+          "Map sketches — capture any satellite or street location and reimagine it as hand-drawn art.",
+          "Route sketches — import a GPX file or coordinates and render the journey as a stylized path.",
+          "A growing set of built-in art styles, including cartoon, watercolor, ink wash, vintage map, cyberpunk, Pixar, and Ligne Claire.",
+          "Resolution tiers up to 4K with custom aspect ratios on paid plans.",
+          "Sketch history — every generation and edit is kept as an immutable record you can revert to.",
+          "Sign in with Google or GitHub.",
+          "Credit-based generation with Free, Plus, Pro, and credit-pack plans.",
+          "Watermark-free, full-resolution downloads on paid plans.",
+          "Marketing site localized into 8 languages."
+        ]
+      }
+    ]
+  }
+]

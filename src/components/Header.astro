@@ -1,0 +1,60 @@
+---
+import copy from "../i18n/Header.json"
+import {localize} from "../lib/urls"
+interface Props {lang: string; path: string}
+const { lang, path } = Astro.props
+---
+<header class={path === "/" ? "fixed top-0 w-full z-50 bg-background/80 backdrop-blur-xl border-b border-border/30" : "sticky top-0 z-40 bg-background/80 backdrop-blur-xl border-b border-border/30"}>
+  <div class="container mx-auto px-4 h-16 flex items-center justify-between">
+    <a href={localize(lang,"/")} class="flex items-center gap-2">
+      <div class="relative w-8 h-8">
+        <img src="/logo.png" alt="Cartosketch" class="w-8 h-8 object-contain" />
+      </div>
+      <span class="hidden sm:inline text-xl font-bold font-heading bg-clip-text text-transparent bg-linear-to-r from-foreground to-foreground/60">Cartosketch</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium font-heading text-muted-foreground">
+      <a href={localize(lang,"/gallery")} class={"hover:text-foreground transition-colors " + (path === "/gallery" ? "text-foreground font-semibold" : "")}>{copy.textGallery[lang]}</a>
+      <a href={localize(lang,"/use-cases")} class={"hover:text-foreground transition-colors " + (path === "/use-cases" ? "text-foreground font-semibold" : "")}>{copy.textUseCases[lang]}</a>
+      <a href={localize(lang,"/guides")} class={"hover:text-foreground transition-colors " + (path === "/guides" ? "text-foreground font-semibold" : "")}>{copy.textGuides[lang]}</a>
+      <a href={localize(lang,"/blog")} class={"hover:text-foreground transition-colors " + (path === "/blog" ? "text-foreground font-semibold" : "")}>{copy.textBlog[lang]}</a>
+      <a href={localize(lang,"/about")} class={"hover:text-foreground transition-colors " + (path === "/about" ? "text-foreground font-semibold" : "")}>{copy.textAbout[lang]}</a>
+      <a href={localize(lang,"/pricing")} class={"hover:text-foreground transition-colors " + (path === "/pricing" ? "text-foreground font-semibold" : "")}>{copy.textPricing[lang]}</a>
+    </nav>
+    <div class="flex items-center gap-2 sm:gap-4">
+      <button class="theme-toggle inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground h-9 w-9" aria-label="Toggle theme">
+        <svg class="h-4 w-4 hidden dark:block text-foreground" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M4.22 4.22l1.59 1.59m12.38 12.38l1.59 1.59M3 12h2.25m13.5 0H21M4.22 19.78l1.59-1.59m12.38-12.38l1.59-1.59M12 7.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9Z"></path>
+        </svg>
+        <svg class="h-4 w-4 block dark:hidden text-foreground" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z"></path>
+        </svg>
+      </button>
+      <div class="flex items-center gap-1">
+        <div class="relative inline-block text-start">
+          <button type="button" class="locale-dropdown-btn inline-flex items-center gap-1.5 rounded-md px-2 sm:px-3 py-1.5 text-xs font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground transition-colors h-9">
+            <span class="sm:hidden text-xs font-semibold text-foreground">{copy.textEN[lang]}</span>
+            <span class="hidden sm:inline text-xs font-semibold text-foreground">{copy.textEnglish[lang]}</span>
+          </button>
+          <div class="hidden absolute end-0 z-50 mt-2 w-max min-w-36 origin-top-right rtl:origin-top-left rounded-md bg-card border border-border shadow-lg focus:outline-hidden">
+            <div class="py-1">
+              <a href={localize("ar",path)} class={copy.classBlockWhitespaceNowrapPx4[lang]}>العربية</a>
+              <a href={localize("de",path)} class={copy.classBlockWhitespaceNowrapPx42[lang]}>Deutsch</a>
+              <a href={localize("en",path)} class={copy.classBlockWhitespaceNowrapPx43[lang]}>English</a>
+              <a href={localize("es",path)} class={copy.classBlockWhitespaceNowrapPx44[lang]}>Español</a>
+              <a href={localize("fr",path)} class={copy.classBlockWhitespaceNowrapPx45[lang]}>Français</a>
+              <a href={localize("it",path)} class={copy.classBlockWhitespaceNowrapPx46[lang]}>Italiano</a>
+              <a href={localize("ja",path)} class={copy.classBlockWhitespaceNowrapPx47[lang]}>日本語</a>
+              <a href={localize("ko",path)} class={copy.classBlockWhitespaceNowrapPx48[lang]}>한국어</a>
+              <a href={localize("pt",path)} class={copy.classBlockWhitespaceNowrapPx49[lang]}>Português</a>
+              <a href={localize("zh",path)} class={copy.classBlockWhitespaceNowrapPx410[lang]}>中文</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="flex items-center gap-1">
+        <a href={localize(lang,"/login")} class="hidden sm:inline-flex items-center justify-center rounded-s-full rounded-e-xl border border-input bg-background px-4 py-2 text-sm font-semibold font-heading hover:bg-accent hover:text-accent-foreground h-9 transition-colors">{copy.textSignIn[lang]}</a>
+        <a href="/dash" class="inline-flex items-center justify-center text-center leading-tight whitespace-normal max-w-[6.5rem] sm:max-w-none rounded-full sm:rounded-e-full sm:rounded-s-xl bg-primary text-primary-foreground px-3 sm:px-4 py-1 sm:py-2 text-sm font-semibold font-heading hover:bg-primary/90 h-9 transition-colors">{copy.textGetStarted[lang]}</a>
+      </div>
+    </div>
+  </div>
+</header>

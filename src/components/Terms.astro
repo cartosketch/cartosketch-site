@@ -1,0 +1,120 @@
+---
+import copy from "../i18n/Terms.json"
+import {localize} from "../lib/urls"
+interface Props {lang: string; path: string}
+const { lang } = Astro.props
+---
+<main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">
+  <div class="max-w-4xl mx-auto space-y-8 selection:bg-primary/30">
+    {(lang === "en") && <>
+    <div class="flex items-center gap-4">
+      <a href={localize(lang,"/")} class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground h-9 w-9">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"></path>
+        </svg>
+        <span class="sr-only">Back to Home</span>
+      </a>
+      <h1 class="text-3xl font-bold font-heading text-foreground">Terms of Service</h1>
+    </div>
+    <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs">
+      <div class="p-6 md:p-8">
+        <h2 class="font-heading text-2xl font-bold mb-6 text-foreground">Last Updated: December 15, 2026</h2>
+        <div class="space-y-6 text-muted-foreground leading-relaxed text-sm md:text-base">
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">1. Acceptance of Terms</h3>
+            <p>By accessing or using Cartosketch (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;), you agree to be bound by these Terms of Service and our Refund Policy. If you do not agree to these terms, please do not use our services.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">2. Description of Service</h3>
+            <p>Cartosketch lets you create and export AI artwork from photos, maps and GPS routes. Diorama also creates downloadable 3D miniatures from selected map areas. The geometry and AI-generated details are illustrative and may differ from the actual location. Only upload photos you have permission to use and share for processing. We reserve the right to modify, suspend, or discontinue any part of the service at any time.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">3. User Accounts</h3>
+            <p>You may need to create an account to access certain features. You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">4. Intellectual Property</h3>
+            <p>The maps, 3D models and images you generate using Cartosketch are subject to the terms of the underlying map data providers (e.g., Mapbox) and our AI service providers. You retain rights to your creations to the extent permitted by applicable law and these third-party terms. Keep the attribution provided with your Diorama when sharing it. The ZIP includes source credits for OpenStreetMap and Mapzen terrain.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">5. Usage Limits</h3>
+            <p>Diorama area checks are free and subject to availability limits. We show the credit price before you confirm each new model. We charge once on delivery. Failed requests, cancellations before delivery and repeat downloads do not cost credits. If your balance falls short during generation, you have 24 hours to add credits and unlock your files.</p>
+            <p>We may impose limits on the number of maps you can generate or export based on your subscription plan. Violation of these limits may result in account suspension.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">6. Limitation of Liability</h3>
+            <p>Cartosketch is provided &quot;as is&quot; without warranties of any kind. We are not liable for any indirect, incidental, or consequential damages arising from your use of the service.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">7. Contact Us</h3>
+            <p>
+              If you have any questions about these Terms, please contact us at
+              <a href="mailto:support@cartosketch.com" class="text-primary hover:underline">support@cartosketch.com</a>
+              .
+            </p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </>}
+    {(lang === "ar" || lang === "de" || lang === "es" || lang === "fr" || lang === "it" || lang === "ja" || lang === "ko" || lang === "pt" || lang === "zh") && <>
+    <div class="flex items-center gap-4">
+      <a href="/" class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground h-9 w-9">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"></path>
+        </svg>
+        <span class="sr-only">{copy.textLabel[lang]}</span>
+      </a>
+      <h1 class="text-3xl font-bold font-heading text-foreground">{copy.textLabel2[lang]}</h1>
+    </div>
+    <div class="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-sm text-foreground flex items-start gap-3">
+      <svg class="mt-0.5 h-5 w-5 shrink-0 text-amber-600" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z"></path>
+      </svg>
+      <div class="space-y-0.5">
+        <p class="font-semibold">{copy.textLabel3[lang]}</p>
+        <p class="text-muted-foreground">{copy.textLabel4[lang]}</p>
+      </div>
+    </div>
+    <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs">
+      <div class="p-6 md:p-8">
+        <h2 class="font-heading text-2xl font-bold mb-6 text-foreground">Last Updated: December 15, 2026</h2>
+        <div class="space-y-6 text-muted-foreground leading-relaxed text-sm md:text-base">
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">1. Acceptance of Terms</h3>
+            <p>By accessing or using Cartosketch (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;), you agree to be bound by these Terms of Service and our Refund Policy. If you do not agree to these terms, please do not use our services.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">2. Description of Service</h3>
+            <p>Cartosketch lets you create and export AI artwork from photos, maps and GPS routes. Diorama also creates downloadable 3D miniatures from selected map areas. The geometry and AI-generated details are illustrative and may differ from the actual location. Only upload photos you have permission to use and share for processing. We reserve the right to modify, suspend, or discontinue any part of the service at any time.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">3. User Accounts</h3>
+            <p>You may need to create an account to access certain features. You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">4. Intellectual Property</h3>
+            <p>The maps, 3D models and images you generate using Cartosketch are subject to the terms of the underlying map data providers (e.g., Mapbox) and our AI service providers. You retain rights to your creations to the extent permitted by applicable law and these third-party terms. Keep the attribution provided with your Diorama when sharing it. The ZIP includes source credits for OpenStreetMap and Mapzen terrain.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">5. Usage Limits</h3>
+            <p>Diorama area checks are free and subject to availability limits. We show the credit price before you confirm each new model. We charge once on delivery. Failed requests, cancellations before delivery and repeat downloads do not cost credits. If your balance falls short during generation, you have 24 hours to add credits and unlock your files.</p>
+            <p>We may impose limits on the number of maps you can generate or export based on your subscription plan. Violation of these limits may result in account suspension.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">6. Limitation of Liability</h3>
+            <p>Cartosketch is provided &quot;as is&quot; without warranties of any kind. We are not liable for any indirect, incidental, or consequential damages arising from your use of the service.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">7. Contact Us</h3>
+            <p>
+              If you have any questions about these Terms, please contact us at
+              <a href="mailto:support@cartosketch.com" class="text-primary hover:underline">support@cartosketch.com</a>
+              .
+            </p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </>}</div>
+</main>

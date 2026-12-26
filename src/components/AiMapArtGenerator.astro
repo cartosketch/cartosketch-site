@@ -1,0 +1,135 @@
+---
+import copy from "../i18n/AiMapArtGenerator.json"
+import {localize} from "../lib/urls"
+interface Props {lang: string; path: string}
+const { lang } = Astro.props
+---
+<main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">
+  <article class="-mx-4 -mt-4">
+    <section class="border-b border-border bg-background px-4 pb-14 pt-12 md:pb-20 md:pt-18">
+      <div class="mx-auto max-w-5xl text-center">
+        <p class="mb-4 text-sm font-semibold text-primary">{copy.textRealGeographyAIStyled[lang]}</p>
+        <h1 class="mx-auto max-w-4xl font-heading text-4xl font-bold leading-tight text-foreground md:text-6xl">{copy.textTurnAnyRealPlaceInto[lang]}</h1>
+        <p class="mx-auto mt-6 max-w-3xl text-lg leading-relaxed text-muted-foreground md:text-xl">{copy.textDescribeAPlaceAndAn[lang]}</p>
+        <div class="mt-8 flex flex-col items-center gap-3">
+          <a href="/dash/chats" class="inline-flex h-14 items-center justify-center rounded-full bg-primary px-8 text-base font-semibold text-primary-foreground transition-colors hover:bg-primary/90">{copy.textChooseAPlace[lang]}</a>
+          <p class="text-sm text-muted-foreground">{copy.text1FreeCreditOnSignup[lang]}</p>
+        </div>
+      </div>
+      <div class="mx-auto mt-12 max-w-5xl overflow-hidden border border-border bg-muted shadow-xl">
+        <div dir="ltr" class="image-comparison relative w-full touch-none select-none overflow-hidden bg-muted" data-image-comparison style="--comparison-position: 50%;">
+          <img src="https://cdn.cartosketch.com/examples/map/landmarks/input/ligne-claire-eiffel-tower-input.png" alt={copy.altEiffelTowerRealMapBefore[lang]} class="block h-auto w-full" fetchpriority="high" />
+          <span class="pointer-events-none absolute end-3 top-3 rounded-full bg-background/90 px-3 py-1 text-xs font-semibold text-foreground">{copy.textRealInput[lang]}</span>
+          <div class="pointer-events-none absolute inset-0 z-10" style="clip-path: inset(0 calc(100% - var(--comparison-position)) 0 0);">
+            <img src="https://cdn.cartosketch.com/examples/map/landmarks/sketch/ligne-claire-eiffel-tower-sketch.jpg" alt={copy.altEiffelTowerRealMapBefore2[lang]} class="h-full w-full object-cover" fetchpriority="high" />
+            <span class="absolute start-3 top-3 rounded-full bg-primary/90 px-3 py-1 text-xs font-semibold text-primary-foreground">{copy.textCartosketchArt[lang]}</span>
+          </div>
+          <div class="pointer-events-none absolute inset-y-0 z-20 w-0.5 -translate-x-1/2 bg-white" style="left: var(--comparison-position);"></div>
+          <input type="range" min="0" max="100" value="50" aria-label={copy.arialabelCompareSourceAndCartosketchResult[lang]} class="absolute inset-0 z-30 h-full w-full cursor-ew-resize opacity-0" data-image-comparison-slider />
+        </div>
+      </div>
+    </section>
+    <section class="border-b border-border bg-muted/30 px-4 py-14 md:py-18">
+      <div class="mx-auto grid max-w-5xl gap-8 md:grid-cols-3">
+        <div>
+          <h2 class="font-heading text-xl font-bold text-foreground">Real Mapbox view</h2>
+          <p class="mt-2 leading-relaxed text-muted-foreground">Choose the exact location, zoom, bearing, pitch, labels and basemap before generation.</p>
+        </div>
+        <div>
+          <h2 class="font-heading text-xl font-bold text-foreground">26 styles</h2>
+          <p class="mt-2 leading-relaxed text-muted-foreground">Watercolor, ink wash, oil painting, blueprint, comic, cyberpunk, Bauhaus and more.</p>
+        </div>
+        <div>
+          <h2 class="font-heading text-xl font-bold text-foreground">Up to 2K</h2>
+          <p class="mt-2 leading-relaxed text-muted-foreground">Every plan can choose the composition ratio; paid access unlocks higher resolution and unwatermarked downloads.</p>
+        </div>
+      </div>
+    </section>
+    <section class="border-b border-border bg-background px-4 py-14 md:py-20">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="font-heading text-3xl font-bold text-foreground md:text-4xl">{copy.textHowItWorks[lang]}</h2>
+        <div class="mt-10 grid gap-8 md:grid-cols-3">
+          <div class="border-t border-border pt-5">
+            <p class="text-sm font-semibold text-primary">01</p>
+            <h3 class="mt-3 font-heading text-xl font-bold text-foreground">Describe</h3>
+            <p class="mt-2 leading-relaxed text-muted-foreground">Open + New and describe a place and the artwork you want. Choose the correct location if several places match.</p>
+          </div>
+          <div class="border-t border-border pt-5">
+            <p class="text-sm font-semibold text-primary">02</p>
+            <h3 class="mt-3 font-heading text-xl font-bold text-foreground">Review</h3>
+            <p class="mt-2 leading-relaxed text-muted-foreground">Check the proposed style, ratio, resolution and price. Use the editor for precise framing, labels or GeoJSON layers.</p>
+          </div>
+          <div class="border-t border-border pt-5">
+            <p class="text-sm font-semibold text-primary">03</p>
+            <h3 class="mt-3 font-heading text-xl font-bold text-foreground">Confirm</h3>
+            <p class="mt-2 leading-relaxed text-muted-foreground">Generate the artwork, then open it to download or request an image edit. Review each edit and its price before confirming.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="border-b border-border bg-muted/30 px-4 py-14 md:py-18">
+      <div class="mx-auto grid max-w-5xl gap-12 md:grid-cols-2">
+        <div>
+          <h2 class="font-heading text-3xl font-bold text-foreground">{copy.textMadeForRealProjects[lang]}</h2>
+          <ul class="mt-6 space-y-3 text-muted-foreground">
+            <li class="border-s-2 border-primary ps-4">City and neighborhood wall art</li>
+            <li class="border-s-2 border-primary ps-4">Wedding and travel keepsakes</li>
+            <li class="border-s-2 border-primary ps-4">Landmark illustrations</li>
+            <li class="border-s-2 border-primary ps-4">Editorial and presentation graphics</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="font-heading text-3xl font-bold text-foreground">{copy.textGoDeeper[lang]}</h2>
+          <nav class="mt-6 divide-y divide-border border-y border-border">
+            <a href={localize(lang,"/use-cases/custom-map-gifts")} class="flex min-h-12 items-center justify-between py-3 font-medium text-foreground transition-colors hover:text-primary">
+              <span>Personal map gifts</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href={localize(lang,"/guides/create-with-ai-chat")} class="flex min-h-12 items-center justify-between py-3 font-medium text-foreground transition-colors hover:text-primary">
+              <span>Create with AI chat</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href={localize(lang,"/gallery")} class="flex min-h-12 items-center justify-between py-3 font-medium text-foreground transition-colors hover:text-primary">
+              <span>Explore all 26 styles</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href={localize(lang,"/guides/famous-landmarks-as-map-art")} class="flex min-h-12 items-center justify-between py-3 font-medium text-foreground transition-colors hover:text-primary">
+              <span>Famous landmarks guide</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href={localize(lang,"/blog/best-ai-map-art-generators-2026-comparison")} class="flex min-h-12 items-center justify-between py-3 font-medium text-foreground transition-colors hover:text-primary">
+              <span>Compare AI map art tools</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </nav>
+        </div>
+      </div>
+    </section>
+    <section class="bg-background px-4 py-14 md:py-20">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="font-heading text-3xl font-bold text-foreground md:text-4xl">{copy.textFrequentlyAskedQuestions[lang]}</h2>
+        <dl class="mt-8 divide-y divide-border border-y border-border">
+          <div class="py-6">
+            <dt class="font-heading text-lg font-bold text-foreground">Is this a fantasy map generator?</dt>
+            <dd class="mt-2 leading-relaxed text-muted-foreground">Cartosketch starts from a real Mapbox view. AI interprets that view as art, so individual streets, buildings and labels may change. The result is an illustration, not a navigation or survey map.</dd>
+          </div>
+          <div class="py-6">
+            <dt class="font-heading text-lg font-bold text-foreground">Can I search for an address or landmark?</dt>
+            <dd class="mt-2 leading-relaxed text-muted-foreground">Yes. Search for a place, then pan and zoom the map until the composition is right.</dd>
+          </div>
+          <div class="py-6">
+            <dt class="font-heading text-lg font-bold text-foreground">What resolution can I download?</dt>
+            <dd class="mt-2 leading-relaxed text-muted-foreground">Free access generates 1K with a watermarked JPEG download. Plus, Pro or a remaining Credit Pack balance unlocks 1K/2K at 1/2 credits per successful generation or edit. Clean PNG downloads require paid access or an existing artwork entitlement. Print size depends on actual pixels and print density.</dd>
+          </div>
+          <div class="py-6">
+            <dt class="font-heading text-lg font-bold text-foreground">Can I use the result commercially?</dt>
+            <dd class="mt-2 leading-relaxed text-muted-foreground">Cartosketch outputs include commercial usage rights, subject to the Terms of Service.</dd>
+          </div>
+        </dl>
+        <div class="mt-10 text-center">
+          <a href="/dash/chats" class="inline-flex h-14 items-center justify-center rounded-full bg-primary px-8 text-base font-semibold text-primary-foreground transition-colors hover:bg-primary/90">{copy.textChooseAPlace[lang]}</a>
+        </div>
+      </div>
+    </section>
+  </article>
+</main>

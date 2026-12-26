@@ -1,0 +1,30 @@
+---
+import { worldContent, worldGuide } from "../lib/world"
+import WorldPrice from "./WorldPrice.astro"
+interface Props {lang: string; path?: string}
+const {lang, path} = Astro.props
+const {t,cases} = worldContent(lang)
+const example = cases.find(c=>c.path===path)
+const {city,image} = example ?? cases[2]
+const src = '/content-examples/2026-12/world/'+image+'.webp'
+const alt = 'World · '+city+' · 3D'
+const Heading = path ? 'h1' : 'h2'
+---
+<section id="world" aria-labelledby="world-heading" class="grid scroll-mt-24 items-center gap-7 lg:grid-cols-2 lg:gap-12" data-guides-search-item>
+  <div class="min-w-0 space-y-4">
+    <p class="text-xs font-semibold uppercase tracking-widest text-primary">World · Minecraft Java Edition</p>
+    <Heading id="world-heading" class="font-heading text-balance text-3xl font-bold tracking-tight sm:text-4xl">{example?.title ?? t.title}</Heading>
+    <p class="leading-relaxed text-muted-foreground">{t.intro}</p>
+    {example && <p class="leading-relaxed">{example.tip}</p>}
+    <WorldPrice {lang} guide={path !== worldGuide}/>
+  </div>
+  <figure class="min-w-0 space-y-2">
+    <button type="button" class="block w-full cursor-zoom-in overflow-hidden rounded-2xl bg-muted" data-marketing-lightbox-trigger data-src={src} data-alt={alt}>
+      <img class="w-full" width="1200" height="800" src={src} alt={alt} loading={path?'eager':'lazy'}/>
+    </button>
+    <figcaption class="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
+      <span dir="ltr">{city} · 512 × 512 m</span>
+      <span dir="ltr"><a class="underline" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · <a class="underline" href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen</a></span>
+    </figcaption>
+  </figure>
+</section>

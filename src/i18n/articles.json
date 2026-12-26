@@ -1,0 +1,452 @@
+{
+  "en": {
+    "common.nav.blog": "Blog",
+    "common.nav.guides": "Guides",
+    "common.nav.gallery": "Gallery",
+    "photo.diorama": "Create a 3D miniature with Diorama",
+    "diorama_pricing.details": "Check an area for free. Pay once on delivery for the 3D model, preview and ZIP. Repeat downloads are free.",
+    "resolution_retirement.article_notice": "Cartosketch update · October 30, 2026: New image generation and editing support 1K (1 credit) and paid 2K (2 credits). Cartosketch 4K generation and editing have been retired; earlier references to Cartosketch 4K describe a former feature. Existing artwork can still be viewed and downloaded. All new Sketches use Nano Banana. Earlier provider-routing descriptions refer to the former service.",
+    "blog_page.aiDisclosure": "All artwork in this article was generated with Cartosketch — an AI tool that re-styles real Mapbox geography and GPS routes.",
+    "blog_page.readMore": "Read comparison",
+    "blog_page.tryFree": "Try Cartosketch free",
+    "blog_page.noCardRequired": "New accounts get one free credit — no credit card required.",
+    "blog_page.relatedUseCase": "Related use case",
+    "blog_page.allArticles": "All comparisons",
+    "guides_page.allGuides": "All guides",
+    "styles_page.allStyles": "All styles",
+    "use_cases_page.routeMap": "Route map",
+    "use_cases_page.cartosketchLabel": "Cartosketch",
+    "metadata.ogAlt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "cases": {
+      "neighborhood-diorama": {
+        "title": "A 3D keepsake of your old neighbourhood",
+        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+      },
+      "travel-photo-illustration": {
+        "title": "A travel illustration that keeps the little details",
+        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+      },
+      "marathon-posters": {
+        "title": "Cartosketch for Marathon Route Posters",
+        "description": "Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file."
+      },
+      "cycling-posters": {
+        "title": "Cartosketch for Cycling Route Posters",
+        "description": "Turn a cycling GPX or FIT into art for a favourite climb, a Grand Tour stage, or your own ride. Create a matching set or a single keepsake, then check the file before printing."
+      },
+      "f1-circuit-posters": {
+        "title": "Formula Race Circuit Map Art Posters",
+        "description": "Turn a racing circuit GeoJSON into map art with the dedicated Map editor. Match the style to the venue and review the generated circuit before publishing or printing."
+      },
+      "custom-map-gifts": {
+        "title": "Create a Personal Map Art Gift",
+        "description": "Make a digital keepsake of a first home, a memorable trip or the place you met. Choose the place and atmosphere together, then prepare the file for your own printer."
+      }
+    }
+  },
+  "ar": {
+    "common.nav.blog": "المدونة",
+    "common.nav.guides": "الأدلة",
+    "common.nav.gallery": "المعرض",
+    "photo.diorama": "أنشئ مجسمًا ثلاثي الأبعاد باستخدام Diorama",
+    "diorama_pricing.details": "تحقّق من المنطقة مجانًا. تُخصم النقاط مرة واحدة عند تسليم النموذج ثلاثي الأبعاد والمعاينة وملف ZIP. إعادة التنزيل مجانية.",
+    "resolution_retirement.article_notice": "تحديث Cartosketch · 30 أكتوبر 2026: تدعم الصور والتعديلات الجديدة 1K برصيد واحد و2K المدفوعة برصيدين. تم إيقاف إنشاء وتعديل صور 4K في Cartosketch؛ الإشارات السابقة تصف ميزة قديمة. لا يزال بإمكانك عرض الأعمال الموجودة وتنزيلها. تستخدم جميع صور Sketch الجديدة نموذج Nano Banana. تشير أوصاف توزيع المزوّدين السابقة إلى الخدمة القديمة.",
+    "blog_page.aiDisclosure": "جميع الأعمال الفنية في هذا المقال أُنشئت بواسطة Cartosketch — أداة ذكاء اصطناعي تعيد تنميق جغرافيا Mapbox الحقيقية ومسارات GPS.",
+    "blog_page.readMore": "اقرأ المقال",
+    "blog_page.tryFree": "جرّب Cartosketch مجانًا",
+    "blog_page.noCardRequired": "الحسابات الجديدة تحصل على رصيد مجاني واحد — دون الحاجة إلى بطاقة ائتمان.",
+    "blog_page.relatedUseCase": "حالة استخدام ذات صلة",
+    "blog_page.allArticles": "كل المقالات",
+    "guides_page.allGuides": "كل الأدلة",
+    "styles_page.allStyles": "All styles",
+    "use_cases_page.routeMap": "خريطة المسار",
+    "use_cases_page.cartosketchLabel": "Cartosketch",
+    "metadata.ogAlt": "خريطة فنية من إنشاء Cartosketch",
+    "cases": {
+      "neighborhood-diorama": {
+        "title": "A 3D keepsake of your old neighbourhood",
+        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+      },
+      "travel-photo-illustration": {
+        "title": "A travel illustration that keeps the little details",
+        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+      },
+      "marathon-posters": {
+        "title": "Cartosketch لملصقات مسارات الماراثون",
+        "description": "حوّل ملف GPX أو FIT لماراثونك إلى فن شخصي للمسار، من أول وصول إلى خط النهاية إلى سباق مدينتك المفضل. اختر النمط وراجع النتيجة وخطّط للطباعة وفق الملف الذي تنزّله."
+      },
+      "cycling-posters": {
+        "title": "Cartosketch لملصقات مسارات الدراجات",
+        "description": "حوّل ملف GPX أو FIT لركوب الدراجات إلى فن لصعودك المفضل أو مرحلة من طواف كبير أو رحلتك الخاصة. أنشئ مجموعة متناسقة أو تذكاراً منفرداً وراجع الملف قبل الطباعة."
+      },
+      "f1-circuit-posters": {
+        "title": "ملصقات فنية لخرائط حلبات السباق",
+        "description": "حوّل GeoJSON لحلبة سباق إلى فن خرائطي في محرر Map المخصص. اختر نمطاً يناسب الموقع وراجع الحلبة المولّدة قبل النشر أو الطباعة."
+      },
+      "custom-map-gifts": {
+        "title": "اصنع هدية بخريطة شخصية",
+        "description": "احتفظ بذكرى أول منزل أو رحلة أو مكان لقاء في عمل رقمي تتولى طباعته بنفسك."
+      }
+    }
+  },
+  "de": {
+    "common.nav.blog": "Blog",
+    "common.nav.guides": "Anleitungen",
+    "common.nav.gallery": "Galerie",
+    "photo.diorama": "Mit Diorama ein 3D-Modell erstellen",
+    "diorama_pricing.details": "Prüfe ein Gebiet kostenlos. Das 3D-Modell, das Vorschaubild und die ZIP-Datei werden erst bei Lieferung einmalig berechnet. Erneute Downloads sind kostenlos.",
+    "resolution_retirement.article_notice": "Cartosketch-Update · 30. Oktober 2026: Neue Bilder und Bearbeitungen unterstützen 1K (1 Credit) und kostenpflichtiges 2K (2 Credits). Die 4K-Erstellung und -Bearbeitung bei Cartosketch wurde eingestellt; frühere Hinweise beschreiben eine ehemalige Funktion. Vorhandene Werke bleiben zum Ansehen und Herunterladen verfügbar. Alle neuen Sketches verwenden Nano Banana. Frühere Beschreibungen der Anbieterzuordnung beziehen sich auf den bisherigen Dienst.",
+    "blog_page.aiDisclosure": "Alle Bilder in diesem Artikel wurden mit Cartosketch erzeugt — einem KI-Tool, das echte Mapbox-Geografie und GPS-Routen neu stilisiert.",
+    "blog_page.readMore": "Artikel lesen",
+    "blog_page.tryFree": "Cartosketch kostenlos testen",
+    "blog_page.noCardRequired": "Neue Konten erhalten einen Gratis-Credit — keine Kreditkarte nötig.",
+    "blog_page.relatedUseCase": "Passender Anwendungsfall",
+    "blog_page.allArticles": "Alle Artikel",
+    "guides_page.allGuides": "Alle Anleitungen",
+    "styles_page.allStyles": "All styles",
+    "use_cases_page.routeMap": "Routenkarte",
+    "use_cases_page.cartosketchLabel": "Cartosketch",
+    "metadata.ogAlt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
+    "cases": {
+      "neighborhood-diorama": {
+        "title": "A 3D keepsake of your old neighbourhood",
+        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+      },
+      "travel-photo-illustration": {
+        "title": "A travel illustration that keeps the little details",
+        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+      },
+      "marathon-posters": {
+        "title": "Cartosketch for Marathon Route Posters",
+        "description": "Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file."
+      },
+      "cycling-posters": {
+        "title": "Cartosketch für Radsport-Routen-Poster",
+        "description": "Gestalte aus einem Rad-GPX oder FIT Kunst für einen Lieblingsanstieg, eine Grand-Tour-Etappe oder deine eigene Fahrt. Erstelle ein Set oder ein einzelnes Andenken und prüfe die Datei vor dem Druck."
+      },
+      "f1-circuit-posters": {
+        "title": "Formel-Rennstrecken als Kartenkunst-Poster",
+        "description": "Verwandle Rennstrecken-GeoJSON im speziellen Map-Editor in Kartenkunst. Stimme den Stil auf den Ort ab und prüfe die erzeugte Strecke vor Veröffentlichung oder Druck."
+      },
+      "custom-map-gifts": {
+        "title": "Ein persönliches Kartenkunst-Geschenk",
+        "description": "Erinnere an das erste Zuhause, eine Reise oder euren Treffpunkt mit einer digitalen Illustration zum selbst organisierten Druck."
+      }
+    }
+  },
+  "es": {
+    "common.nav.blog": "Blog",
+    "common.nav.guides": "Guías",
+    "common.nav.gallery": "Galería",
+    "photo.diorama": "Crear una miniatura 3D con Diorama",
+    "diorama_pricing.details": "Comprueba la zona gratis. Paga una sola vez al recibir el modelo 3D, la vista previa y el ZIP. Las descargas posteriores son gratuitas.",
+    "resolution_retirement.article_notice": "Actualización de Cartosketch · 30 de octubre de 2026: Las nuevas imágenes y ediciones admiten 1K (1 crédito) y 2K de pago (2 créditos). La generación y edición 4K de Cartosketch se han retirado; las referencias anteriores describen una función antigua. Las obras existentes se pueden seguir viendo y descargando. Todos los nuevos Sketches usan Nano Banana. Las descripciones anteriores sobre proveedores corresponden al servicio anterior.",
+    "blog_page.aiDisclosure": "Todas las imágenes de este artículo se generaron con Cartosketch — una herramienta de IA que reestiliza geografía real de Mapbox y rutas GPS.",
+    "blog_page.readMore": "Leer artículo",
+    "blog_page.tryFree": "Prueba Cartosketch gratis",
+    "blog_page.noCardRequired": "Las cuentas nuevas reciben un crédito gratis — sin tarjeta de crédito.",
+    "blog_page.relatedUseCase": "Caso de uso relacionado",
+    "blog_page.allArticles": "Todos los artículos",
+    "guides_page.allGuides": "Todas las guías",
+    "styles_page.allStyles": "All styles",
+    "use_cases_page.routeMap": "Mapa de ruta",
+    "use_cases_page.cartosketchLabel": "Cartosketch",
+    "metadata.ogAlt": "Cartosketch — Herramienta de estilizado de mapas con IA",
+    "cases": {
+      "neighborhood-diorama": {
+        "title": "A 3D keepsake of your old neighbourhood",
+        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+      },
+      "travel-photo-illustration": {
+        "title": "A travel illustration that keeps the little details",
+        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+      },
+      "marathon-posters": {
+        "title": "Cartosketch for Marathon Route Posters",
+        "description": "Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file."
+      },
+      "cycling-posters": {
+        "title": "Cartosketch para pósteres de rutas de ciclismo",
+        "description": "Convierte un GPX o FIT de ciclismo en arte de tu subida favorita, una etapa de gran vuelta o tu propia salida. Crea una colección o un recuerdo individual y revisa el archivo antes de imprimir."
+      },
+      "f1-circuit-posters": {
+        "title": "Pósters de arte cartográfico de circuitos de carreras",
+        "description": "Convierte un GeoJSON de circuito en arte cartográfico con el editor específico de Map. Adapta el estilo al lugar y revisa el circuito generado antes de publicarlo o imprimirlo."
+      },
+      "custom-map-gifts": {
+        "title": "Crea un regalo con un mapa personal",
+        "description": "Recuerda tu primera casa, un viaje o el lugar donde os conocisteis con una ilustración digital para imprimir por tu cuenta."
+      }
+    }
+  },
+  "fr": {
+    "common.nav.blog": "Blog",
+    "common.nav.guides": "Guides",
+    "common.nav.gallery": "Galerie",
+    "photo.diorama": "Créer une miniature 3D avec Diorama",
+    "diorama_pricing.details": "Vérifiez la zone gratuitement. Le modèle 3D, l’aperçu et le ZIP sont facturés une seule fois à la livraison. Les téléchargements suivants sont gratuits.",
+    "resolution_retirement.article_notice": "Mise à jour Cartosketch · 30 octobre 2026 : Les nouvelles images et retouches prennent en charge le 1K (1 crédit) et le 2K payant (2 crédits). La création et la retouche 4K de Cartosketch ont été retirées ; les anciennes mentions décrivent une fonctionnalité passée. Les œuvres existantes restent consultables et téléchargeables. Tous les nouveaux Sketches utilisent Nano Banana. Les anciennes descriptions du choix de fournisseur concernent le service précédent.",
+    "blog_page.aiDisclosure": "Toutes les images de cet article ont été générées avec Cartosketch — un outil d'IA qui restylise une géographie Mapbox réelle et des itinéraires GPS.",
+    "blog_page.readMore": "Lire l'article",
+    "blog_page.tryFree": "Essayer Cartosketch gratuitement",
+    "blog_page.noCardRequired": "Les nouveaux comptes reçoivent un crédit gratuit — sans carte bancaire.",
+    "blog_page.relatedUseCase": "Cas d'usage associé",
+    "blog_page.allArticles": "Tous les articles",
+    "guides_page.allGuides": "Tous les guides",
+    "styles_page.allStyles": "All styles",
+    "use_cases_page.routeMap": "Carte d'itinéraire",
+    "use_cases_page.cartosketchLabel": "Cartosketch",
+    "metadata.ogAlt": "Cartosketch — Outil de stylisation de cartes par IA",
+    "cases": {
+      "neighborhood-diorama": {
+        "title": "A 3D keepsake of your old neighbourhood",
+        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+      },
+      "travel-photo-illustration": {
+        "title": "A travel illustration that keeps the little details",
+        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+      },
+      "marathon-posters": {
+        "title": "Cartosketch pour les posters d'itinéraire de marathon",
+        "description": "Transformez votre GPX ou FIT de marathon en souvenir artistique, de votre première arrivée à votre course urbaine préférée. Choisissez un style, vérifiez le résultat et préparez l’impression selon le fichier téléchargé."
+      },
+      "cycling-posters": {
+        "title": "Cartosketch pour les posters d'itinéraire cycliste",
+        "description": "Transformez un GPX ou FIT de cyclisme en œuvre pour un col préféré, une étape de grand tour ou votre propre sortie. Créez une série ou un souvenir unique, puis vérifiez le fichier avant impression."
+      },
+      "f1-circuit-posters": {
+        "title": "Affiches d'art cartographique de circuits de course",
+        "description": "Transformez un GeoJSON de circuit en art cartographique dans l’éditeur Map dédié. Adaptez le style au lieu et vérifiez le circuit généré avant publication ou impression."
+      },
+      "custom-map-gifts": {
+        "title": "Offrir une carte artistique personnelle",
+        "description": "Immortalisez un premier logement, un voyage ou votre lieu de rencontre dans une illustration numérique à faire imprimer."
+      }
+    }
+  },
+  "it": {
+    "common.nav.blog": "Blog",
+    "common.nav.guides": "Guide",
+    "common.nav.gallery": "Galleria",
+    "photo.diorama": "Crea una miniatura 3D con Diorama",
+    "diorama_pricing.details": "Verifica l’area gratuitamente. Paga una sola volta alla consegna del modello 3D, dell’anteprima e dello ZIP. I download successivi sono gratuiti.",
+    "resolution_retirement.article_notice": "Aggiornamento Cartosketch · 30 ottobre 2026: Nuove immagini e modifiche supportano 1K (1 credito) e 2K a pagamento (2 crediti). La generazione e la modifica 4K di Cartosketch sono state ritirate; i riferimenti precedenti descrivono una funzione passata. Le opere esistenti restano visualizzabili e scaricabili. Tutti i nuovi Sketch usano Nano Banana. Le descrizioni precedenti dei fornitori riguardano il servizio precedente.",
+    "blog_page.aiDisclosure": "Tutte le immagini di questo articolo sono state create con Cartosketch — uno strumento di IA che reinterpreta geografia Mapbox reale e percorsi GPS.",
+    "blog_page.readMore": "Leggi l'articolo",
+    "blog_page.tryFree": "Prova Cartosketch gratis",
+    "blog_page.noCardRequired": "I nuovi account ricevono un credito gratuito — nessuna carta di credito necessaria.",
+    "blog_page.relatedUseCase": "Caso d'uso correlato",
+    "blog_page.allArticles": "Tutti gli articoli",
+    "guides_page.allGuides": "Tutte le guide",
+    "styles_page.allStyles": "All styles",
+    "use_cases_page.routeMap": "Mappa del percorso",
+    "use_cases_page.cartosketchLabel": "Cartosketch",
+    "metadata.ogAlt": "Cartosketch — Strumento di styling cartografico con IA",
+    "cases": {
+      "neighborhood-diorama": {
+        "title": "A 3D keepsake of your old neighbourhood",
+        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+      },
+      "travel-photo-illustration": {
+        "title": "A travel illustration that keeps the little details",
+        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+      },
+      "marathon-posters": {
+        "title": "Cartosketch for Marathon Route Posters",
+        "description": "Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file."
+      },
+      "cycling-posters": {
+        "title": "Cartosketch per i poster dei percorsi ciclistici",
+        "description": "Trasforma un GPX o FIT di ciclismo in arte per una salita preferita, una tappa di un grande giro o la tua uscita. Crea una serie o un ricordo singolo e controlla il file prima della stampa."
+      },
+      "f1-circuit-posters": {
+        "title": "Poster artistici di mappe dei circuiti",
+        "description": "Trasforma il GeoJSON di un circuito in arte cartografica con l’editor Map dedicato. Abbina lo stile al luogo e controlla il circuito generato prima di pubblicarlo o stamparlo."
+      },
+      "custom-map-gifts": {
+        "title": "Crea un regalo con una mappa personale",
+        "description": "Ricorda la prima casa, un viaggio o il luogo del vostro incontro con un’opera digitale da stampare autonomamente."
+      }
+    }
+  },
+  "ja": {
+    "common.nav.blog": "ブログ",
+    "common.nav.guides": "ガイド",
+    "common.nav.gallery": "ギャラリー",
+    "photo.diorama": "Diorama 3D",
+    "diorama_pricing.details": "エリアの確認は無料です。3Dモデル、プレビュー、ZIPの納品時に一度だけ課金されます。再ダウンロードは無料です。",
+    "resolution_retirement.article_notice": "Cartosketch 更新 · 2026年10月30日：新規画像の生成と編集は1K（1クレジット）と有料の2K（2クレジット）に対応しています。Cartosketchの4K生成・編集は終了しました。以前の4Kに関する説明は過去の機能です。既存の作品は引き続き閲覧・ダウンロードできます。 新しいSketchはすべてNano Bananaを使用します。以前のプロバイダー振り分けの説明は過去の実装です。",
+    "blog_page.aiDisclosure": "本記事のすべての画像は Cartosketch で生成されました — 実在の Mapbox の地理と GPS ルートを再スタイル化する AI ツールです。",
+    "blog_page.readMore": "記事を読む",
+    "blog_page.tryFree": "Cartosketch を無料で試す",
+    "blog_page.noCardRequired": "新規アカウントには無料クレジットが 1 つ付きます — カード登録不要。",
+    "blog_page.relatedUseCase": "関連ユースケース",
+    "blog_page.allArticles": "すべての記事",
+    "guides_page.allGuides": "すべてのガイド",
+    "styles_page.allStyles": "All styles",
+    "use_cases_page.routeMap": "ルート地図",
+    "use_cases_page.cartosketchLabel": "Cartosketch",
+    "metadata.ogAlt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "cases": {
+      "neighborhood-diorama": {
+        "title": "A 3D keepsake of your old neighbourhood",
+        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+      },
+      "travel-photo-illustration": {
+        "title": "A travel illustration that keeps the little details",
+        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+      },
+      "marathon-posters": {
+        "title": "マラソンのルートポスター向けCartosketch",
+        "description": "マラソンのGPXやFITを、自分だけのルートアートに。初完走やお気に入りの都市レースを記念し、スタイルを選んで仕上がりを確認してから、ダウンロードした画像に合わせて印刷サイズを決められます。"
+      },
+      "cycling-posters": {
+        "title": "サイクリングのルートポスター向けCartosketch",
+        "description": "サイクリングのGPXやFITを、お気に入りの登坂、グランツールのステージ、自分のライドを記念するアートに。シリーズにも一枚の記念作品にもでき、印刷前にファイルを確認できます。"
+      },
+      "f1-circuit-posters": {
+        "title": "レーシングサーキットの地図アートポスター",
+        "description": "専用のMapエディターで、サーキットのGeoJSONを地図アートに変換。開催地に合うスタイルを選び、公開や印刷の前に生成されたコースを確認してください。"
+      },
+      "custom-map-gifts": {
+        "title": "思い出の地図をギフトに",
+        "description": "初めての家、旅先、出会った場所をデジタル作品にして、自分で印刷を手配できます。"
+      }
+    }
+  },
+  "ko": {
+    "common.nav.blog": "블로그",
+    "common.nav.guides": "가이드",
+    "common.nav.gallery": "갤러리",
+    "photo.diorama": "Diorama로 3D 미니어처 만들기",
+    "diorama_pricing.details": "무료로 구역을 확인하세요. 3D 모델, 미리보기, ZIP 파일이 준비되면 한 번만 결제됩니다. 다시 다운로드하는 것은 무료입니다.",
+    "resolution_retirement.article_notice": "Cartosketch 업데이트 · 2026년 10월 30일: 새 이미지 생성과 편집은 1K(1크레딧) 및 유료 2K(2크레딧)를 지원합니다. Cartosketch의 4K 생성과 편집은 종료되었으며 이전 설명은 과거 기능에 해당합니다. 기존 작품은 계속 보거나 다운로드할 수 있습니다. 모든 새 Sketch는 Nano Banana를 사용합니다. 이전 공급자 분기 설명은 과거 구현에 해당합니다.",
+    "blog_page.aiDisclosure": "이 글의 모든 이미지는 Cartosketch로 생성되었습니다 — 실제 Mapbox 지형과 GPS 경로를 재해석하는 AI 도구입니다.",
+    "blog_page.readMore": "글 읽기",
+    "blog_page.tryFree": "Cartosketch 무료로 사용해 보기",
+    "blog_page.noCardRequired": "신규 계정에는 무료 크레딧 1개가 제공됩니다 — 카드 등록 불필요.",
+    "blog_page.relatedUseCase": "관련 사용 사례",
+    "blog_page.allArticles": "모든 글",
+    "guides_page.allGuides": "모든 가이드",
+    "styles_page.allStyles": "All styles",
+    "use_cases_page.routeMap": "경로 지도",
+    "use_cases_page.cartosketchLabel": "Cartosketch",
+    "metadata.ogAlt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "cases": {
+      "neighborhood-diorama": {
+        "title": "A 3D keepsake of your old neighbourhood",
+        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+      },
+      "travel-photo-illustration": {
+        "title": "A travel illustration that keeps the little details",
+        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+      },
+      "marathon-posters": {
+        "title": "마라톤 경로 포스터용 Cartosketch",
+        "description": "마라톤 GPX 또는 FIT를 나만의 경로 아트로 만들어 첫 완주나 좋아하는 도시 대회를 기념하세요. 스타일을 고르고 결과를 검토한 다음 다운로드한 파일에 맞춰 인쇄를 계획하세요."
+      },
+      "cycling-posters": {
+        "title": "사이클링 경로 포스터용 Cartosketch",
+        "description": "사이클링 GPX 또는 FIT로 좋아하는 오르막, 그랜드 투어 스테이지, 자신의 라이딩을 기념하는 아트를 만드세요. 시리즈나 한 장의 기념 작품을 만들고 인쇄 전에 파일을 확인하세요."
+      },
+      "f1-circuit-posters": {
+        "title": "레이싱 서킷 지도 아트 포스터",
+        "description": "전용 Map 편집기에서 서킷 GeoJSON을 지도 아트로 만드세요. 개최지에 어울리는 스타일을 고르고 게시하거나 인쇄하기 전에 생성된 서킷을 검토하세요."
+      },
+      "custom-map-gifts": {
+        "title": "나만의 지도 선물 만들기",
+        "description": "첫 집, 여행지 또는 처음 만난 장소를 디지털 그림으로 남기고 직접 인쇄를 준비하세요."
+      }
+    }
+  },
+  "pt": {
+    "common.nav.blog": "Blog",
+    "common.nav.guides": "Guias",
+    "common.nav.gallery": "Galeria",
+    "photo.diorama": "Criar uma miniatura 3D com Diorama",
+    "diorama_pricing.details": "Verifique a área gratuitamente. Pague uma única vez na entrega do modelo 3D, da prévia e do ZIP. Os próximos downloads são gratuitos.",
+    "resolution_retirement.article_notice": "Atualização do Cartosketch · 30 de outubro de 2026: Novas imagens e edições suportam 1K (1 crédito) e 2K pago (2 créditos). A geração e edição 4K do Cartosketch foram descontinuadas; referências anteriores descrevem uma funcionalidade antiga. As obras existentes continuam disponíveis para visualização e download. Todos os novos Sketches usam Nano Banana. As descrições anteriores dos fornecedores referem-se ao serviço anterior.",
+    "blog_page.aiDisclosure": "Todas as imagens deste artigo foram geradas com a Cartosketch — uma ferramenta de IA que reestiliza geografia real do Mapbox e rotas de GPS.",
+    "blog_page.readMore": "Ler artigo",
+    "blog_page.tryFree": "Experimente a Cartosketch grátis",
+    "blog_page.noCardRequired": "Contas novas ganham um crédito grátis — sem cartão de crédito.",
+    "blog_page.relatedUseCase": "Caso de uso relacionado",
+    "blog_page.allArticles": "Todos os artigos",
+    "guides_page.allGuides": "Todos os guias",
+    "styles_page.allStyles": "All styles",
+    "use_cases_page.routeMap": "Mapa da rota",
+    "use_cases_page.cartosketchLabel": "Cartosketch",
+    "metadata.ogAlt": "Cartosketch — Ferramenta de estilização de mapas com IA",
+    "cases": {
+      "neighborhood-diorama": {
+        "title": "A 3D keepsake of your old neighbourhood",
+        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+      },
+      "travel-photo-illustration": {
+        "title": "A travel illustration that keeps the little details",
+        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+      },
+      "marathon-posters": {
+        "title": "Cartosketch para pôsteres de rotas de maratona",
+        "description": "Transforme seu GPX ou FIT de maratona em arte pessoal, da primeira chegada à sua corrida urbana favorita. Escolha um estilo, revise o resultado e planeje a impressão com base no arquivo baixado."
+      },
+      "cycling-posters": {
+        "title": "Cartosketch para pôsteres de rotas de ciclismo",
+        "description": "Transforme um GPX ou FIT de ciclismo em arte de uma subida favorita, uma etapa de grande volta ou seu próprio pedal. Crie uma coleção ou uma lembrança individual e confira o arquivo antes de imprimir."
+      },
+      "f1-circuit-posters": {
+        "title": "Pôsteres de arte cartográfica de circuitos",
+        "description": "Transforme um GeoJSON de circuito em arte cartográfica no editor dedicado de Map. Combine o estilo com o local e revise o circuito gerado antes de publicar ou imprimir."
+      },
+      "custom-map-gifts": {
+        "title": "Crie um presente com um mapa pessoal",
+        "description": "Lembre da primeira casa, de uma viagem ou de onde vocês se conheceram com uma arte digital para imprimir por conta própria."
+      }
+    }
+  },
+  "zh": {
+    "common.nav.blog": "博客",
+    "common.nav.guides": "指南",
+    "common.nav.gallery": "作品集",
+    "photo.diorama": "用 Diorama 创建 3D 微缩景观",
+    "diorama_pricing.details": "免费预检选区，成功交付 3D 模型、预览图和 ZIP 时扣一次积分，重复下载免费。",
+    "resolution_retirement.article_notice": "Cartosketch 更新 · 2026 年 10 月 30 日：新图片生成和修改支持 1K（1 积分）与付费 2K（2 积分）。Cartosketch 已下线 4K 生成和修改；文中对 Cartosketch 4K 的早期介绍属于历史功能。已有作品仍可查看和下载。 所有新 Sketch 统一使用 Nano Banana；文中较早的供应商分流描述属于历史实现。",
+    "blog_page.aiDisclosure": "本文中的艺术作品由 Cartosketch 生成 —— 一款将真实 Mapbox 地理与 GPS 路线重新风格化的 AI 工具。",
+    "blog_page.readMore": "阅读对比",
+    "blog_page.tryFree": "免费试用 Cartosketch",
+    "blog_page.noCardRequired": "新账号赠送 1 个免费积分 —— 无需信用卡。",
+    "blog_page.relatedUseCase": "相关用例",
+    "blog_page.allArticles": "全部对比",
+    "guides_page.allGuides": "全部指南",
+    "styles_page.allStyles": "All styles",
+    "use_cases_page.routeMap": "路线地图",
+    "use_cases_page.cartosketchLabel": "Cartosketch",
+    "metadata.ogAlt": "Cartosketch — AI 驱动的真实地图与 GPX 路线艺术生成器",
+    "cases": {
+      "neighborhood-diorama": {
+        "title": "把住过的街区做成微缩纪念品",
+        "description": "把家门口的弯道、街角小店和对面的草坪放进同一个可以转动的街区模型。"
+      },
+      "travel-photo-illustration": {
+        "title": "把旅行照片里的小细节留在插画中",
+        "description": "从自己拍的照片出发，给记忆里最特别的细节留出空间，比如桥边的一条小船。"
+      },
+      "marathon-posters": {
+        "title": "马拉松路线艺术轨迹图定制",
+        "description": "将马拉松 GPX 或 FIT 变成个人路线艺术，记录首马完赛或喜爱的城市赛事。选择风格、检查成图，再根据下载文件规划打印尺寸。"
+      },
+      "cycling-posters": {
+        "title": "Cartosketch 骑行路线艺术轨迹图定制",
+        "description": "将骑行 GPX 或 FIT 变成艺术画作，纪念招牌爬坡、大环赛赛段或自己的骑行。可制作成套作品或单张纪念图，打印前先检查文件。"
+      },
+      "f1-circuit-posters": {
+        "title": "方程式赛车场地图艺术海报",
+        "description": "在 Map 专用编辑器中，将赛车场 GeoJSON 转化为地图艺术。选择契合举办地的风格，发布或打印前核对生成的赛道图。"
+      },
+      "custom-map-gifts": {
+        "title": "制作有纪念意义的地图礼物",
+        "description": "为第一套家、难忘旅程或相遇地点制作数字纪念画，选好地点与氛围，再为自己的打印服务准备文件。"
+      }
+    }
+  }
+}

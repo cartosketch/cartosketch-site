@@ -1,0 +1,374 @@
+---
+import WorldPrice from "./WorldPrice.astro"
+import {worldContent} from "../lib/world"
+import copy from "../i18n/Pricing.json"
+import {localize} from "../lib/urls"
+interface Props {lang: string; path: string}
+const { lang } = Astro.props
+---
+<main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">
+  <section class="pt-12 pb-12 text-center px-4">
+    <div class="container mx-auto max-w-2xl space-y-4">
+      <h1 class="text-4xl sm:text-5xl font-bold font-heading text-foreground">{copy.textSimpleTransparentPricing[lang]}</h1>
+      <p class="text-lg text-muted-foreground leading-relaxed">
+        {copy.textFreeAccountsGenerate1KImages[lang]}
+        <span class="mt-2 block font-medium text-foreground">{copy.textMapRoutePhoto1KCosts[lang]}</span>
+      </p>
+      <aside data-diorama-pricing class="rounded-xl border bg-card p-4 text-sm text-foreground">
+        <a href="/dash/dioramas/new" class="font-semibold underline underline-offset-4">Diorama</a>
+        <ul class="my-2 flex flex-wrap justify-center gap-x-6 gap-y-1 font-medium">
+          <li>{copy.text256256M5Credits[lang]}</li>
+          <li>{copy.text512512M8Credits[lang]}</li>
+        </ul>
+        <p class="text-muted-foreground">{copy.textCheckAnAreaForFree[lang]}</p>
+        <div class="mt-3 flex flex-wrap justify-center gap-x-5 gap-y-2 underline underline-offset-4">
+          <a href={localize(lang,"/guides/choose-a-diorama-area")}>256 m / 512 m</a>
+          <a href="#diorama-allowance">{copy.textCompareAllPlansSideBy[lang]}</a>
+          <a href={localize(lang,"/gallery#diorama-examples")}>{copy.textExploreACityBlockIn[lang]}</a>
+          <a href={localize(lang,"/guides/create-a-3d-city-diorama")}>{copy.textCreateYourFirstDiorama[lang]}</a>
+        </div>
+      </aside>
+      <aside id="world-pricing" class="scroll-mt-24 space-y-3 rounded-xl border bg-card p-5 text-start">
+        <h2 class="font-heading text-lg font-semibold">World · Minecraft Java Edition</h2>
+        <WorldPrice {lang}/>
+      </aside>
+    </div>
+  </section>
+  <div class="container mx-auto px-4 max-w-6xl mb-8">
+    <div class="rounded-xl border border-primary/20 bg-primary/5 px-5 py-4 text-center text-sm text-foreground">
+      {copy.textStartFreeEveryNewAccount[lang]}
+      <strong>{copy.text1Credit[lang]}</strong>
+      {copy.textToTryCartosketchNoCredit[lang]}
+    </div>
+  </div>
+  <section class="container mx-auto px-4 max-w-6xl pb-16">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="rounded-xl border border-border bg-card/50 backdrop-blur-sm shadow-xs flex flex-col h-full p-6">
+        <div class="flex-1 space-y-4">
+          <h3 class="text-2xl font-bold font-heading text-foreground">{copy.textFree[lang]}</h3>
+          <div class="text-4xl font-bold font-heading mt-4 text-foreground">
+            $0
+            <span class="text-lg font-normal text-muted-foreground font-sans"></span>
+          </div>
+          <p class="text-muted-foreground text-sm mt-2">{copy.textTryItWithNoCommitment[lang]}</p>
+          <ul class="space-y-3 pt-4 border-t border-border/50">
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.text1WelcomeCredit[lang]}</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.textArtStyles[lang]}</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>
+                {copy.text1KResolution[lang]}
+                <span class="block text-xs text-muted-foreground/70 mt-0.5">{copy.textSharpOnScreensSocial[lang]}</span>
+              </span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.textCreditNeverExpires[lang]}</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.textWatermarkedJPEGDownload[lang]}</span>
+            </li>
+          </ul>
+        </div>
+        <div class="pt-6">
+          <a href={localize(lang,"/login")} class="w-full inline-flex items-center justify-center rounded-md border border-input bg-background h-10 text-sm font-semibold font-heading hover:bg-accent hover:text-accent-foreground transition-all">{copy.textGetStartedFree[lang]}</a>
+        </div>
+      </div>
+      <div class="rounded-xl border border-border bg-card/50 backdrop-blur-sm shadow-xs relative overflow-hidden flex flex-col h-full p-6">
+        <div class="flex-1 space-y-4">
+          <h3 class="text-2xl font-bold font-heading text-foreground">{copy.textCreditPack[lang]}</h3>
+          <div class="mt-4 flex items-baseline gap-2 flex-wrap">
+            <span class="text-4xl font-bold font-heading text-foreground">$5</span>
+            <span class="text-lg font-normal text-muted-foreground font-sans">{copy.textPack[lang]}</span>
+          </div>
+          <p class="text-muted-foreground text-sm mt-2">{copy.textForOneOffPrintsGifts[lang]}</p>
+          <ul class="space-y-3 pt-4 border-t border-border/50">
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.text5CreditsPerPack[lang]}</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.textArtStyles[lang]}</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>
+                {copy.textUpTo2KResolution[lang]}
+                <span class="block text-xs text-muted-foreground/70 mt-0.5">{copy.text1K2KFor12[lang]}</span>
+              </span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.textCreditsNeverExpire[lang]}</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.textLosslessPNGDownload[lang]}</span>
+            </li>
+          </ul>
+        </div>
+        <div class="pt-6">
+          <a href="/dash/billing" class="w-full inline-flex items-center justify-center rounded-md bg-foreground text-background hover:bg-foreground/90 h-10 text-sm font-semibold font-heading transition-all">{copy.textBuyAPack[lang]}</a>
+        </div>
+      </div>
+      <div class="rounded-xl border border-border bg-card/50 backdrop-blur-sm shadow-xs flex flex-col h-full p-6">
+        <div class="flex-1 space-y-4">
+          <h3 class="text-2xl font-bold font-heading text-foreground">Plus</h3>
+          <div class="text-4xl font-bold font-heading mt-4 text-foreground">
+            $10
+            <span class="text-lg font-normal text-muted-foreground font-sans">{copy.textMo[lang]}</span>
+          </div>
+          <p class="text-muted-foreground text-sm mt-2">{copy.textForRegularCreators[lang]}</p>
+          <ul class="space-y-3 pt-4 border-t border-border/50">
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.text30CreditsMonth[lang]}</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.textArtStyles[lang]}</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>
+                {copy.textUpTo2KResolution[lang]}
+                <span class="block text-xs text-muted-foreground/70 mt-0.5">{copy.text1K2KFor12[lang]}</span>
+              </span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.textCreditsResetMonthly[lang]}</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.textLosslessPNGDownload[lang]}</span>
+            </li>
+          </ul>
+        </div>
+        <div class="pt-6">
+          <a href="/dash/billing" class="w-full inline-flex items-center justify-center rounded-md bg-foreground text-background hover:bg-foreground/90 h-10 text-sm font-semibold font-heading transition-all">{copy.textSubscribeToPlus[lang]}</a>
+        </div>
+      </div>
+      <div class="rounded-xl border border-primary/30 bg-primary/10 relative overflow-hidden flex flex-col h-full p-6">
+        <span class="absolute top-0 end-0 inline-flex items-center rounded-es-lg bg-primary px-3 py-1 text-xs font-semibold text-primary-foreground font-heading pointer-events-none">{copy.textBESTVALUE[lang]}</span>
+        <div class="flex-1 space-y-4">
+          <h3 class="text-2xl font-bold font-heading text-primary">Pro</h3>
+          <div class="text-4xl font-bold font-heading mt-4 text-foreground">
+            $20
+            <span class="text-lg font-normal text-muted-foreground font-sans">{copy.textMo[lang]}</span>
+          </div>
+          <p class="text-muted-foreground text-sm mt-2">{copy.textForDesignersPrintClientWork[lang]}</p>
+          <ul class="space-y-3 pt-4 border-t border-border/50">
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.text100CreditsMonth[lang]}</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.textArtStyles[lang]}</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>
+                {copy.textUpTo2KResolution[lang]}
+                <span class="block text-xs text-muted-foreground/70 mt-0.5">{copy.text1K2KFor12[lang]}</span>
+              </span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.textCreditsResetMonthly[lang]}</span>
+            </li>
+            <li class="flex items-start gap-3 text-sm text-muted-foreground">
+              <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
+              </svg>
+              <span>{copy.textLosslessPNGDownload[lang]}</span>
+            </li>
+          </ul>
+        </div>
+        <div class="pt-6">
+          <a href="/dash/billing" class="w-full inline-flex items-center justify-center rounded-md bg-primary hover:bg-primary/90 text-primary-foreground h-10 text-sm font-semibold font-heading transition-all">{copy.textSubscribeToPro[lang]}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="container mx-auto px-4 max-w-4xl pb-20">
+    <h2 class="text-center text-sm text-muted-foreground mb-4 font-semibold">{copy.textCompareAllPlansSideBy[lang]}</h2>
+    <div class="overflow-x-auto rounded-xl border border-border">
+      <table class="w-full text-sm text-start border-collapse">
+        <thead>
+          <tr class="border-b border-border bg-muted/30">
+            <th class="py-3 px-4 font-heading font-semibold text-foreground">{copy.textFeature[lang]}</th>
+            <th class="py-3 px-4 font-heading font-semibold text-foreground text-center">Free</th>
+            <th class="py-3 px-4 font-heading font-semibold text-foreground text-center">{copy.textCreditPack[lang]}</th>
+            <th class="py-3 px-4 font-heading font-semibold text-foreground text-center">Plus</th>
+            <th class="py-3 px-4 font-heading font-semibold text-foreground text-center">Pro</th>
+          </tr>
+        </thead>
+        <tbody class="text-muted-foreground">
+          <tr class="border-b border-border/50">
+            <td class="py-3 px-4 font-medium text-foreground">{copy.textPrice[lang]}</td>
+            <td class="py-3 px-4 text-center">{copy.textFree2[lang]}</td>
+            <td class="py-3 px-4 text-center">{copy.text5Pack[lang]}</td>
+            <td class="py-3 px-4 text-center">{copy.text10Mo[lang]}</td>
+            <td class="py-3 px-4 text-center">{copy.text20Mo[lang]}</td>
+          </tr>
+          <tr class="border-b border-border/50">
+            <td class="py-3 px-4 font-medium text-foreground">{copy.textBilling[lang]}</td>
+            <td class="py-3 px-4 text-center">—</td>
+            <td class="py-3 px-4 text-center">{copy.textOneTime[lang]}</td>
+            <td class="py-3 px-4 text-center">{copy.textMonthly[lang]}</td>
+            <td class="py-3 px-4 text-center">{copy.textMonthly[lang]}</td>
+          </tr>
+          <tr class="border-b border-border/50">
+            <td class="py-3 px-4 font-medium text-foreground">{copy.textCredits[lang]}</td>
+            <td class="py-3 px-4 text-center">{copy.text1WelcomeGift[lang]}</td>
+            <td class="py-3 px-4 text-center">5</td>
+            <td class="py-3 px-4 text-center">{copy.text30Mo[lang]}</td>
+            <td class="py-3 px-4 text-center">{copy.text100Mo[lang]}</td>
+          </tr>
+          <tr id="diorama-allowance" class="scroll-mt-24 border-b border-border/50 bg-primary/5">
+            <th colspan="5" class="px-4 py-3 text-start text-sm font-medium">Diorama / World · {worldContent(lang).t.allowance}</th>
+          </tr>
+          <tr data-diorama-size="256" class="border-b border-border/50">
+            <th scope="row" class="px-4 py-3 text-start font-medium">{copy.text256256M5Credits[lang]}</th>
+            <td class="px-4 py-3 text-center tabular-nums">0</td>
+            <td class="px-4 py-3 text-center tabular-nums">1</td>
+            <td class="px-4 py-3 text-center tabular-nums">6</td>
+            <td class="px-4 py-3 text-center tabular-nums">20</td>
+          </tr>
+          <tr data-diorama-size="512" class="border-b border-border/50">
+            <th scope="row" class="px-4 py-3 text-start font-medium">{copy.text512512M8Credits[lang]}</th>
+            <td class="px-4 py-3 text-center tabular-nums">0</td>
+            <td class="px-4 py-3 text-center tabular-nums">0</td>
+            <td class="px-4 py-3 text-center tabular-nums">3</td>
+            <td class="px-4 py-3 text-center tabular-nums">12</td>
+          </tr>
+          <tr class="border-b border-border/50">
+            <td class="py-3 px-4 font-medium text-foreground">{copy.textArtStyles[lang]}</td>
+            <td class="py-3 px-4 text-center text-primary">✓</td>
+            <td class="py-3 px-4 text-center text-primary">✓</td>
+            <td class="py-3 px-4 text-center text-primary">✓</td>
+            <td class="py-3 px-4 text-center text-primary">✓</td>
+          </tr>
+          <tr class="border-b border-border/50">
+            <td class="py-3 px-4 font-medium text-foreground">{copy.text2DResolution[lang]}</td>
+            <td class="py-3 px-4 text-center">1K</td>
+            <td class="py-3 px-4 text-center">1K/2K</td>
+            <td class="py-3 px-4 text-center">1K/2K</td>
+            <td class="py-3 px-4 text-center">1K/2K</td>
+          </tr>
+          <tr class="border-b border-border/50">
+            <td class="py-3 px-4 font-medium text-foreground">{copy.textImageModel[lang]}</td>
+            <td class="py-3 px-4 text-center">GPT Image</td>
+            <td class="py-3 px-4 text-center">GPT Image</td>
+            <td class="py-3 px-4 text-center">GPT Image</td>
+            <td class="py-3 px-4 text-center">GPT Image</td>
+          </tr>
+          <tr class="border-b border-border/50">
+            <td class="py-3 px-4 font-medium text-foreground">{copy.textCreditExpiry[lang]}</td>
+            <td class="py-3 px-4 text-center">{copy.textNever[lang]}</td>
+            <td class="py-3 px-4 text-center">{copy.textNever[lang]}</td>
+            <td class="py-3 px-4 text-center">{copy.textMonthlyReset[lang]}</td>
+            <td class="py-3 px-4 text-center">{copy.textMonthlyReset[lang]}</td>
+          </tr>
+          <tr class="border-b border-border/50">
+            <td class="py-3 px-4 font-medium text-foreground">{copy.textDownloads[lang]}</td>
+            <td class="py-3 px-4 text-center text-muted-foreground/60">{copy.textJPEGOnly[lang]}</td>
+            <td class="py-3 px-4 text-center">{copy.textUnlimitedPNG[lang]}</td>
+            <td class="py-3 px-4 text-center">{copy.textUnlimitedPNG[lang]}</td>
+            <td class="py-3 px-4 text-center">{copy.textUnlimitedPNG[lang]}</td>
+          </tr>
+          <tr class="border-b border-border/50">
+            <td class="py-3 px-4 font-medium text-foreground">{copy.textSketchMapsAllStyles[lang]}</td>
+            <td class="py-3 px-4 text-center text-primary">✓</td>
+            <td class="py-3 px-4 text-center text-primary">✓</td>
+            <td class="py-3 px-4 text-center text-primary">✓</td>
+            <td class="py-3 px-4 text-center text-primary">✓</td>
+          </tr>
+          <tr class="border-b border-border/50">
+            <td class="py-3 px-4 font-medium text-foreground">{copy.textAIInpainting[lang]}</td>
+            <td class="py-3 px-4 text-center text-primary">✓</td>
+            <td class="py-3 px-4 text-center text-primary">✓</td>
+            <td class="py-3 px-4 text-center text-primary">✓</td>
+            <td class="py-3 px-4 text-center text-primary">✓</td>
+          </tr>
+          <tr>
+            <td class="py-3 px-4 font-medium text-foreground">{copy.textLosslessPNGExport[lang]}</td>
+            <td class="py-3 px-4 text-center text-muted-foreground/40">✗</td>
+            <td class="py-3 px-4 text-center text-primary">✓</td>
+            <td class="py-3 px-4 text-center text-primary">✓</td>
+            <td class="py-3 px-4 text-center text-primary">✓</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section class="bg-muted/30 border-t border-border py-16">
+    <div class="container mx-auto px-4 max-w-3xl">
+      <h2 class="text-2xl font-bold font-heading text-foreground mb-6">{copy.textPaidPlansOutputUpTo[lang]}</h2>
+      <div class="rounded-xl border border-primary/30 bg-primary/5 p-5 space-y-2 text-sm">
+        <p class="font-heading font-semibold text-foreground">{copy.textFree1KPlusProOr[lang]}</p>
+        <p class="text-muted-foreground leading-relaxed">{copy.textForPrintingCheckTheDownloaded[lang]}</p>
+      </div>
+    </div>
+  </section>
+  <section class="py-20 bg-background border-t border-border text-center px-4">
+    <div class="container mx-auto max-w-xl space-y-5">
+      <h2 class="text-3xl font-bold font-heading text-foreground">{copy.textStartWith1FreeCredit[lang]}</h2>
+      <p class="text-muted-foreground leading-relaxed">{copy.textNewAccountsReceive1Free[lang]}</p>
+      <a href="/dash/chats" class="inline-flex items-center justify-center px-8 h-14 bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-semibold text-lg shadow-[0_4px_14px_0_rgba(var(--primary),0.39)] hover:shadow-[0_6px_20px_rgba(var(--primary),0.23)] hover:-translate-y-0.5 transition-all duration-200">
+        {copy.textTryItFree[lang]}
+        <svg class="w-5 h-5 ms-2 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+        </svg>
+      </a>
+    </div>
+  </section>
+</main>

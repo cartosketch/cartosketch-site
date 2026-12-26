@@ -1,0 +1,2039 @@
+{
+  "redirects": {
+    "/favicon.ico": {
+      "status": 301,
+      "to": "/favicon/favicon.ico"
+    },
+    "/pt-BR": {
+      "status": 301,
+      "to": "/pt"
+    },
+    "/en": {
+      "status": 301,
+      "to": "/"
+    },
+    "/ar/dash": {
+      "status": 302,
+      "to": "/dash"
+    },
+    "/de/dash": {
+      "status": 302,
+      "to": "/dash"
+    },
+    "/es/dash": {
+      "status": 302,
+      "to": "/dash"
+    },
+    "/fr/dash": {
+      "status": 302,
+      "to": "/dash"
+    },
+    "/it/dash": {
+      "status": 302,
+      "to": "/dash"
+    },
+    "/ja/dash": {
+      "status": 302,
+      "to": "/dash"
+    },
+    "/ko/dash": {
+      "status": 302,
+      "to": "/dash"
+    },
+    "/pt/dash": {
+      "status": 302,
+      "to": "/dash"
+    },
+    "/zh/dash": {
+      "status": 302,
+      "to": "/dash"
+    },
+    "/ar/styles": {
+      "status": 301,
+      "to": "/ar/gallery"
+    },
+    "/de/styles": {
+      "status": 301,
+      "to": "/de/gallery"
+    },
+    "/styles": {
+      "status": 301,
+      "to": "/gallery"
+    },
+    "/es/styles": {
+      "status": 301,
+      "to": "/es/gallery"
+    },
+    "/fr/styles": {
+      "status": 301,
+      "to": "/fr/gallery"
+    },
+    "/it/styles": {
+      "status": 301,
+      "to": "/it/gallery"
+    },
+    "/ja/styles": {
+      "status": 301,
+      "to": "/ja/gallery"
+    },
+    "/ko/styles": {
+      "status": 301,
+      "to": "/ko/gallery"
+    },
+    "/pt/styles": {
+      "status": 301,
+      "to": "/pt/gallery"
+    },
+    "/zh/styles": {
+      "status": 301,
+      "to": "/zh/gallery"
+    },
+    "/ar/blog/cartosketch-vs-midjourney-map-art": {
+      "status": 301,
+      "to": "/ar/blog/cartosketch-vs-midjourney"
+    },
+    "/de/blog/cartosketch-vs-midjourney-map-art": {
+      "status": 301,
+      "to": "/de/blog/cartosketch-vs-midjourney"
+    },
+    "/blog/cartosketch-vs-midjourney-map-art": {
+      "status": 301,
+      "to": "/blog/cartosketch-vs-midjourney"
+    },
+    "/es/blog/cartosketch-vs-midjourney-map-art": {
+      "status": 301,
+      "to": "/es/blog/cartosketch-vs-midjourney"
+    },
+    "/fr/blog/cartosketch-vs-midjourney-map-art": {
+      "status": 301,
+      "to": "/fr/blog/cartosketch-vs-midjourney"
+    },
+    "/it/blog/cartosketch-vs-midjourney-map-art": {
+      "status": 301,
+      "to": "/it/blog/cartosketch-vs-midjourney"
+    },
+    "/ja/blog/cartosketch-vs-midjourney-map-art": {
+      "status": 301,
+      "to": "/ja/blog/cartosketch-vs-midjourney"
+    },
+    "/ko/blog/cartosketch-vs-midjourney-map-art": {
+      "status": 301,
+      "to": "/ko/blog/cartosketch-vs-midjourney"
+    },
+    "/pt/blog/cartosketch-vs-midjourney-map-art": {
+      "status": 301,
+      "to": "/pt/blog/cartosketch-vs-midjourney"
+    },
+    "/zh/blog/cartosketch-vs-midjourney-map-art": {
+      "status": 301,
+      "to": "/zh/blog/cartosketch-vs-midjourney"
+    },
+    "/ar/blog/cartosketch-vs-dalle-map-generation": {
+      "status": 301,
+      "to": "/ar/blog/cartosketch-vs-chatgpt-image"
+    },
+    "/de/blog/cartosketch-vs-dalle-map-generation": {
+      "status": 301,
+      "to": "/de/blog/cartosketch-vs-chatgpt-image"
+    },
+    "/blog/cartosketch-vs-dalle-map-generation": {
+      "status": 301,
+      "to": "/blog/cartosketch-vs-chatgpt-image"
+    },
+    "/es/blog/cartosketch-vs-dalle-map-generation": {
+      "status": 301,
+      "to": "/es/blog/cartosketch-vs-chatgpt-image"
+    },
+    "/fr/blog/cartosketch-vs-dalle-map-generation": {
+      "status": 301,
+      "to": "/fr/blog/cartosketch-vs-chatgpt-image"
+    },
+    "/it/blog/cartosketch-vs-dalle-map-generation": {
+      "status": 301,
+      "to": "/it/blog/cartosketch-vs-chatgpt-image"
+    },
+    "/ja/blog/cartosketch-vs-dalle-map-generation": {
+      "status": 301,
+      "to": "/ja/blog/cartosketch-vs-chatgpt-image"
+    },
+    "/ko/blog/cartosketch-vs-dalle-map-generation": {
+      "status": 301,
+      "to": "/ko/blog/cartosketch-vs-chatgpt-image"
+    },
+    "/pt/blog/cartosketch-vs-dalle-map-generation": {
+      "status": 301,
+      "to": "/pt/blog/cartosketch-vs-chatgpt-image"
+    },
+    "/zh/blog/cartosketch-vs-dalle-map-generation": {
+      "status": 301,
+      "to": "/zh/blog/cartosketch-vs-chatgpt-image"
+    },
+    "/ar/blog/best-ai-map-generators-2026": {
+      "status": 301,
+      "to": "/ar/blog/best-ai-map-art-generators-2026-comparison"
+    },
+    "/de/blog/best-ai-map-generators-2026": {
+      "status": 301,
+      "to": "/de/blog/best-ai-map-art-generators-2026-comparison"
+    },
+    "/blog/best-ai-map-generators-2026": {
+      "status": 301,
+      "to": "/blog/best-ai-map-art-generators-2026-comparison"
+    },
+    "/es/blog/best-ai-map-generators-2026": {
+      "status": 301,
+      "to": "/es/blog/best-ai-map-art-generators-2026-comparison"
+    },
+    "/fr/blog/best-ai-map-generators-2026": {
+      "status": 301,
+      "to": "/fr/blog/best-ai-map-art-generators-2026-comparison"
+    },
+    "/it/blog/best-ai-map-generators-2026": {
+      "status": 301,
+      "to": "/it/blog/best-ai-map-art-generators-2026-comparison"
+    },
+    "/ja/blog/best-ai-map-generators-2026": {
+      "status": 301,
+      "to": "/ja/blog/best-ai-map-art-generators-2026-comparison"
+    },
+    "/ko/blog/best-ai-map-generators-2026": {
+      "status": 301,
+      "to": "/ko/blog/best-ai-map-art-generators-2026-comparison"
+    },
+    "/pt/blog/best-ai-map-generators-2026": {
+      "status": 301,
+      "to": "/pt/blog/best-ai-map-art-generators-2026-comparison"
+    },
+    "/zh/blog/best-ai-map-generators-2026": {
+      "status": 301,
+      "to": "/zh/blog/best-ai-map-art-generators-2026-comparison"
+    },
+    "/ar/use-cases/marathon-poster": {
+      "status": 301,
+      "to": "/ar/use-cases/marathon-posters"
+    },
+    "/de/use-cases/marathon-poster": {
+      "status": 301,
+      "to": "/de/use-cases/marathon-posters"
+    },
+    "/use-cases/marathon-poster": {
+      "status": 301,
+      "to": "/use-cases/marathon-posters"
+    },
+    "/es/use-cases/marathon-poster": {
+      "status": 301,
+      "to": "/es/use-cases/marathon-posters"
+    },
+    "/fr/use-cases/marathon-poster": {
+      "status": 301,
+      "to": "/fr/use-cases/marathon-posters"
+    },
+    "/it/use-cases/marathon-poster": {
+      "status": 301,
+      "to": "/it/use-cases/marathon-posters"
+    },
+    "/ja/use-cases/marathon-poster": {
+      "status": 301,
+      "to": "/ja/use-cases/marathon-posters"
+    },
+    "/ko/use-cases/marathon-poster": {
+      "status": 301,
+      "to": "/ko/use-cases/marathon-posters"
+    },
+    "/pt/use-cases/marathon-poster": {
+      "status": 301,
+      "to": "/pt/use-cases/marathon-posters"
+    },
+    "/zh/use-cases/marathon-poster": {
+      "status": 301,
+      "to": "/zh/use-cases/marathon-posters"
+    },
+    "/ar/blog/aussie-impressionism-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/aussie-impressionism-map-art"
+    },
+    "/de/blog/aussie-impressionism-map-art": {
+      "status": 301,
+      "to": "/de/gallery/aussie-impressionism-map-art"
+    },
+    "/blog/aussie-impressionism-map-art": {
+      "status": 301,
+      "to": "/gallery/aussie-impressionism-map-art"
+    },
+    "/es/blog/aussie-impressionism-map-art": {
+      "status": 301,
+      "to": "/es/gallery/aussie-impressionism-map-art"
+    },
+    "/fr/blog/aussie-impressionism-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/aussie-impressionism-map-art"
+    },
+    "/it/blog/aussie-impressionism-map-art": {
+      "status": 301,
+      "to": "/it/gallery/aussie-impressionism-map-art"
+    },
+    "/ja/blog/aussie-impressionism-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/aussie-impressionism-map-art"
+    },
+    "/ko/blog/aussie-impressionism-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/aussie-impressionism-map-art"
+    },
+    "/pt/blog/aussie-impressionism-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/aussie-impressionism-map-art"
+    },
+    "/zh/blog/aussie-impressionism-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/aussie-impressionism-map-art"
+    },
+    "/ar/blog/azulejo-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/azulejo-map-art"
+    },
+    "/de/blog/azulejo-map-art": {
+      "status": 301,
+      "to": "/de/gallery/azulejo-map-art"
+    },
+    "/blog/azulejo-map-art": {
+      "status": 301,
+      "to": "/gallery/azulejo-map-art"
+    },
+    "/es/blog/azulejo-map-art": {
+      "status": 301,
+      "to": "/es/gallery/azulejo-map-art"
+    },
+    "/fr/blog/azulejo-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/azulejo-map-art"
+    },
+    "/it/blog/azulejo-map-art": {
+      "status": 301,
+      "to": "/it/gallery/azulejo-map-art"
+    },
+    "/ja/blog/azulejo-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/azulejo-map-art"
+    },
+    "/ko/blog/azulejo-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/azulejo-map-art"
+    },
+    "/pt/blog/azulejo-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/azulejo-map-art"
+    },
+    "/zh/blog/azulejo-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/azulejo-map-art"
+    },
+    "/ar/blog/bauhaus-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/bauhaus-map-art"
+    },
+    "/de/blog/bauhaus-map-art": {
+      "status": 301,
+      "to": "/de/gallery/bauhaus-map-art"
+    },
+    "/blog/bauhaus-map-art": {
+      "status": 301,
+      "to": "/gallery/bauhaus-map-art"
+    },
+    "/es/blog/bauhaus-map-art": {
+      "status": 301,
+      "to": "/es/gallery/bauhaus-map-art"
+    },
+    "/fr/blog/bauhaus-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/bauhaus-map-art"
+    },
+    "/it/blog/bauhaus-map-art": {
+      "status": 301,
+      "to": "/it/gallery/bauhaus-map-art"
+    },
+    "/ja/blog/bauhaus-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/bauhaus-map-art"
+    },
+    "/ko/blog/bauhaus-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/bauhaus-map-art"
+    },
+    "/pt/blog/bauhaus-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/bauhaus-map-art"
+    },
+    "/zh/blog/bauhaus-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/bauhaus-map-art"
+    },
+    "/ar/blog/blueprint-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/blueprint-map-art"
+    },
+    "/de/blog/blueprint-map-art": {
+      "status": 301,
+      "to": "/de/gallery/blueprint-map-art"
+    },
+    "/blog/blueprint-map-art": {
+      "status": 301,
+      "to": "/gallery/blueprint-map-art"
+    },
+    "/es/blog/blueprint-map-art": {
+      "status": 301,
+      "to": "/es/gallery/blueprint-map-art"
+    },
+    "/fr/blog/blueprint-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/blueprint-map-art"
+    },
+    "/it/blog/blueprint-map-art": {
+      "status": 301,
+      "to": "/it/gallery/blueprint-map-art"
+    },
+    "/ja/blog/blueprint-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/blueprint-map-art"
+    },
+    "/ko/blog/blueprint-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/blueprint-map-art"
+    },
+    "/pt/blog/blueprint-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/blueprint-map-art"
+    },
+    "/zh/blog/blueprint-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/blueprint-map-art"
+    },
+    "/ar/blog/comic-book-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/comic-book-map-art"
+    },
+    "/de/blog/comic-book-map-art": {
+      "status": 301,
+      "to": "/de/gallery/comic-book-map-art"
+    },
+    "/blog/comic-book-map-art": {
+      "status": 301,
+      "to": "/gallery/comic-book-map-art"
+    },
+    "/es/blog/comic-book-map-art": {
+      "status": 301,
+      "to": "/es/gallery/comic-book-map-art"
+    },
+    "/fr/blog/comic-book-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/comic-book-map-art"
+    },
+    "/it/blog/comic-book-map-art": {
+      "status": 301,
+      "to": "/it/gallery/comic-book-map-art"
+    },
+    "/ja/blog/comic-book-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/comic-book-map-art"
+    },
+    "/ko/blog/comic-book-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/comic-book-map-art"
+    },
+    "/pt/blog/comic-book-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/comic-book-map-art"
+    },
+    "/zh/blog/comic-book-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/comic-book-map-art"
+    },
+    "/ar/blog/cyberpunk-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/cyberpunk-map-art"
+    },
+    "/de/blog/cyberpunk-map-art": {
+      "status": 301,
+      "to": "/de/gallery/cyberpunk-map-art"
+    },
+    "/blog/cyberpunk-map-art": {
+      "status": 301,
+      "to": "/gallery/cyberpunk-map-art"
+    },
+    "/es/blog/cyberpunk-map-art": {
+      "status": 301,
+      "to": "/es/gallery/cyberpunk-map-art"
+    },
+    "/fr/blog/cyberpunk-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/cyberpunk-map-art"
+    },
+    "/it/blog/cyberpunk-map-art": {
+      "status": 301,
+      "to": "/it/gallery/cyberpunk-map-art"
+    },
+    "/ja/blog/cyberpunk-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/cyberpunk-map-art"
+    },
+    "/ko/blog/cyberpunk-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/cyberpunk-map-art"
+    },
+    "/pt/blog/cyberpunk-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/cyberpunk-map-art"
+    },
+    "/zh/blog/cyberpunk-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/cyberpunk-map-art"
+    },
+    "/ar/blog/da-vinci-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/da-vinci-map-art"
+    },
+    "/de/blog/da-vinci-map-art": {
+      "status": 301,
+      "to": "/de/gallery/da-vinci-map-art"
+    },
+    "/blog/da-vinci-map-art": {
+      "status": 301,
+      "to": "/gallery/da-vinci-map-art"
+    },
+    "/es/blog/da-vinci-map-art": {
+      "status": 301,
+      "to": "/es/gallery/da-vinci-map-art"
+    },
+    "/fr/blog/da-vinci-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/da-vinci-map-art"
+    },
+    "/it/blog/da-vinci-map-art": {
+      "status": 301,
+      "to": "/it/gallery/da-vinci-map-art"
+    },
+    "/ja/blog/da-vinci-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/da-vinci-map-art"
+    },
+    "/ko/blog/da-vinci-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/da-vinci-map-art"
+    },
+    "/pt/blog/da-vinci-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/da-vinci-map-art"
+    },
+    "/zh/blog/da-vinci-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/da-vinci-map-art"
+    },
+    "/ar/blog/ghibli-style-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/ghibli-style-map-art"
+    },
+    "/de/blog/ghibli-style-map-art": {
+      "status": 301,
+      "to": "/de/gallery/ghibli-style-map-art"
+    },
+    "/blog/ghibli-style-map-art": {
+      "status": 301,
+      "to": "/gallery/ghibli-style-map-art"
+    },
+    "/es/blog/ghibli-style-map-art": {
+      "status": 301,
+      "to": "/es/gallery/ghibli-style-map-art"
+    },
+    "/fr/blog/ghibli-style-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/ghibli-style-map-art"
+    },
+    "/it/blog/ghibli-style-map-art": {
+      "status": 301,
+      "to": "/it/gallery/ghibli-style-map-art"
+    },
+    "/ja/blog/ghibli-style-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/ghibli-style-map-art"
+    },
+    "/ko/blog/ghibli-style-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/ghibli-style-map-art"
+    },
+    "/pt/blog/ghibli-style-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/ghibli-style-map-art"
+    },
+    "/zh/blog/ghibli-style-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/ghibli-style-map-art"
+    },
+    "/ar/blog/ink-wash-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/ink-wash-map-art"
+    },
+    "/de/blog/ink-wash-map-art": {
+      "status": 301,
+      "to": "/de/gallery/ink-wash-map-art"
+    },
+    "/blog/ink-wash-map-art": {
+      "status": 301,
+      "to": "/gallery/ink-wash-map-art"
+    },
+    "/es/blog/ink-wash-map-art": {
+      "status": 301,
+      "to": "/es/gallery/ink-wash-map-art"
+    },
+    "/fr/blog/ink-wash-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/ink-wash-map-art"
+    },
+    "/it/blog/ink-wash-map-art": {
+      "status": 301,
+      "to": "/it/gallery/ink-wash-map-art"
+    },
+    "/ja/blog/ink-wash-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/ink-wash-map-art"
+    },
+    "/ko/blog/ink-wash-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/ink-wash-map-art"
+    },
+    "/pt/blog/ink-wash-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/ink-wash-map-art"
+    },
+    "/zh/blog/ink-wash-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/ink-wash-map-art"
+    },
+    "/ar/blog/islamic-geometric-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/islamic-geometric-map-art"
+    },
+    "/de/blog/islamic-geometric-map-art": {
+      "status": 301,
+      "to": "/de/gallery/islamic-geometric-map-art"
+    },
+    "/blog/islamic-geometric-map-art": {
+      "status": 301,
+      "to": "/gallery/islamic-geometric-map-art"
+    },
+    "/es/blog/islamic-geometric-map-art": {
+      "status": 301,
+      "to": "/es/gallery/islamic-geometric-map-art"
+    },
+    "/fr/blog/islamic-geometric-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/islamic-geometric-map-art"
+    },
+    "/it/blog/islamic-geometric-map-art": {
+      "status": 301,
+      "to": "/it/gallery/islamic-geometric-map-art"
+    },
+    "/ja/blog/islamic-geometric-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/islamic-geometric-map-art"
+    },
+    "/ko/blog/islamic-geometric-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/islamic-geometric-map-art"
+    },
+    "/pt/blog/islamic-geometric-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/islamic-geometric-map-art"
+    },
+    "/zh/blog/islamic-geometric-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/islamic-geometric-map-art"
+    },
+    "/ar/blog/lego-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/lego-map-art"
+    },
+    "/de/blog/lego-map-art": {
+      "status": 301,
+      "to": "/de/gallery/lego-map-art"
+    },
+    "/blog/lego-map-art": {
+      "status": 301,
+      "to": "/gallery/lego-map-art"
+    },
+    "/es/blog/lego-map-art": {
+      "status": 301,
+      "to": "/es/gallery/lego-map-art"
+    },
+    "/fr/blog/lego-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/lego-map-art"
+    },
+    "/it/blog/lego-map-art": {
+      "status": 301,
+      "to": "/it/gallery/lego-map-art"
+    },
+    "/ja/blog/lego-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/lego-map-art"
+    },
+    "/ko/blog/lego-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/lego-map-art"
+    },
+    "/pt/blog/lego-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/lego-map-art"
+    },
+    "/zh/blog/lego-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/lego-map-art"
+    },
+    "/ar/blog/ligne-claire-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/ligne-claire-map-art"
+    },
+    "/de/blog/ligne-claire-map-art": {
+      "status": 301,
+      "to": "/de/gallery/ligne-claire-map-art"
+    },
+    "/blog/ligne-claire-map-art": {
+      "status": 301,
+      "to": "/gallery/ligne-claire-map-art"
+    },
+    "/es/blog/ligne-claire-map-art": {
+      "status": 301,
+      "to": "/es/gallery/ligne-claire-map-art"
+    },
+    "/fr/blog/ligne-claire-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/ligne-claire-map-art"
+    },
+    "/it/blog/ligne-claire-map-art": {
+      "status": 301,
+      "to": "/it/gallery/ligne-claire-map-art"
+    },
+    "/ja/blog/ligne-claire-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/ligne-claire-map-art"
+    },
+    "/ko/blog/ligne-claire-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/ligne-claire-map-art"
+    },
+    "/pt/blog/ligne-claire-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/ligne-claire-map-art"
+    },
+    "/zh/blog/ligne-claire-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/ligne-claire-map-art"
+    },
+    "/ar/blog/mecha-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/mecha-map-art"
+    },
+    "/de/blog/mecha-map-art": {
+      "status": 301,
+      "to": "/de/gallery/mecha-map-art"
+    },
+    "/blog/mecha-map-art": {
+      "status": 301,
+      "to": "/gallery/mecha-map-art"
+    },
+    "/es/blog/mecha-map-art": {
+      "status": 301,
+      "to": "/es/gallery/mecha-map-art"
+    },
+    "/fr/blog/mecha-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/mecha-map-art"
+    },
+    "/it/blog/mecha-map-art": {
+      "status": 301,
+      "to": "/it/gallery/mecha-map-art"
+    },
+    "/ja/blog/mecha-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/mecha-map-art"
+    },
+    "/ko/blog/mecha-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/mecha-map-art"
+    },
+    "/pt/blog/mecha-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/mecha-map-art"
+    },
+    "/zh/blog/mecha-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/mecha-map-art"
+    },
+    "/ar/blog/mexican-folk-art-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/mexican-folk-art-map-art"
+    },
+    "/de/blog/mexican-folk-art-map-art": {
+      "status": 301,
+      "to": "/de/gallery/mexican-folk-art-map-art"
+    },
+    "/blog/mexican-folk-art-map-art": {
+      "status": 301,
+      "to": "/gallery/mexican-folk-art-map-art"
+    },
+    "/es/blog/mexican-folk-art-map-art": {
+      "status": 301,
+      "to": "/es/gallery/mexican-folk-art-map-art"
+    },
+    "/fr/blog/mexican-folk-art-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/mexican-folk-art-map-art"
+    },
+    "/it/blog/mexican-folk-art-map-art": {
+      "status": 301,
+      "to": "/it/gallery/mexican-folk-art-map-art"
+    },
+    "/ja/blog/mexican-folk-art-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/mexican-folk-art-map-art"
+    },
+    "/ko/blog/mexican-folk-art-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/mexican-folk-art-map-art"
+    },
+    "/pt/blog/mexican-folk-art-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/mexican-folk-art-map-art"
+    },
+    "/zh/blog/mexican-folk-art-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/mexican-folk-art-map-art"
+    },
+    "/ar/blog/minecraft-style-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/minecraft-style-map-art"
+    },
+    "/de/blog/minecraft-style-map-art": {
+      "status": 301,
+      "to": "/de/gallery/minecraft-style-map-art"
+    },
+    "/blog/minecraft-style-map-art": {
+      "status": 301,
+      "to": "/gallery/minecraft-style-map-art"
+    },
+    "/es/blog/minecraft-style-map-art": {
+      "status": 301,
+      "to": "/es/gallery/minecraft-style-map-art"
+    },
+    "/fr/blog/minecraft-style-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/minecraft-style-map-art"
+    },
+    "/it/blog/minecraft-style-map-art": {
+      "status": 301,
+      "to": "/it/gallery/minecraft-style-map-art"
+    },
+    "/ja/blog/minecraft-style-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/minecraft-style-map-art"
+    },
+    "/ko/blog/minecraft-style-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/minecraft-style-map-art"
+    },
+    "/pt/blog/minecraft-style-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/minecraft-style-map-art"
+    },
+    "/zh/blog/minecraft-style-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/minecraft-style-map-art"
+    },
+    "/ar/blog/oil-painting-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/oil-painting-map-art"
+    },
+    "/de/blog/oil-painting-map-art": {
+      "status": 301,
+      "to": "/de/gallery/oil-painting-map-art"
+    },
+    "/blog/oil-painting-map-art": {
+      "status": 301,
+      "to": "/gallery/oil-painting-map-art"
+    },
+    "/es/blog/oil-painting-map-art": {
+      "status": 301,
+      "to": "/es/gallery/oil-painting-map-art"
+    },
+    "/fr/blog/oil-painting-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/oil-painting-map-art"
+    },
+    "/it/blog/oil-painting-map-art": {
+      "status": 301,
+      "to": "/it/gallery/oil-painting-map-art"
+    },
+    "/ja/blog/oil-painting-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/oil-painting-map-art"
+    },
+    "/ko/blog/oil-painting-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/oil-painting-map-art"
+    },
+    "/pt/blog/oil-painting-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/oil-painting-map-art"
+    },
+    "/zh/blog/oil-painting-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/oil-painting-map-art"
+    },
+    "/ar/blog/pencil-sketch-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/pencil-sketch-map-art"
+    },
+    "/de/blog/pencil-sketch-map-art": {
+      "status": 301,
+      "to": "/de/gallery/pencil-sketch-map-art"
+    },
+    "/blog/pencil-sketch-map-art": {
+      "status": 301,
+      "to": "/gallery/pencil-sketch-map-art"
+    },
+    "/es/blog/pencil-sketch-map-art": {
+      "status": 301,
+      "to": "/es/gallery/pencil-sketch-map-art"
+    },
+    "/fr/blog/pencil-sketch-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/pencil-sketch-map-art"
+    },
+    "/it/blog/pencil-sketch-map-art": {
+      "status": 301,
+      "to": "/it/gallery/pencil-sketch-map-art"
+    },
+    "/ja/blog/pencil-sketch-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/pencil-sketch-map-art"
+    },
+    "/ko/blog/pencil-sketch-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/pencil-sketch-map-art"
+    },
+    "/pt/blog/pencil-sketch-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/pencil-sketch-map-art"
+    },
+    "/zh/blog/pencil-sketch-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/pencil-sketch-map-art"
+    },
+    "/ar/blog/pixar-style-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/pixar-style-map-art"
+    },
+    "/de/blog/pixar-style-map-art": {
+      "status": 301,
+      "to": "/de/gallery/pixar-style-map-art"
+    },
+    "/blog/pixar-style-map-art": {
+      "status": 301,
+      "to": "/gallery/pixar-style-map-art"
+    },
+    "/es/blog/pixar-style-map-art": {
+      "status": 301,
+      "to": "/es/gallery/pixar-style-map-art"
+    },
+    "/fr/blog/pixar-style-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/pixar-style-map-art"
+    },
+    "/it/blog/pixar-style-map-art": {
+      "status": 301,
+      "to": "/it/gallery/pixar-style-map-art"
+    },
+    "/ja/blog/pixar-style-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/pixar-style-map-art"
+    },
+    "/ko/blog/pixar-style-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/pixar-style-map-art"
+    },
+    "/pt/blog/pixar-style-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/pixar-style-map-art"
+    },
+    "/zh/blog/pixar-style-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/pixar-style-map-art"
+    },
+    "/ar/blog/shinkai-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/shinkai-map-art"
+    },
+    "/de/blog/shinkai-map-art": {
+      "status": 301,
+      "to": "/de/gallery/shinkai-map-art"
+    },
+    "/blog/shinkai-map-art": {
+      "status": 301,
+      "to": "/gallery/shinkai-map-art"
+    },
+    "/es/blog/shinkai-map-art": {
+      "status": 301,
+      "to": "/es/gallery/shinkai-map-art"
+    },
+    "/fr/blog/shinkai-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/shinkai-map-art"
+    },
+    "/it/blog/shinkai-map-art": {
+      "status": 301,
+      "to": "/it/gallery/shinkai-map-art"
+    },
+    "/ja/blog/shinkai-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/shinkai-map-art"
+    },
+    "/ko/blog/shinkai-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/shinkai-map-art"
+    },
+    "/pt/blog/shinkai-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/shinkai-map-art"
+    },
+    "/zh/blog/shinkai-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/shinkai-map-art"
+    },
+    "/ar/blog/stained-glass-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/stained-glass-map-art"
+    },
+    "/de/blog/stained-glass-map-art": {
+      "status": 301,
+      "to": "/de/gallery/stained-glass-map-art"
+    },
+    "/blog/stained-glass-map-art": {
+      "status": 301,
+      "to": "/gallery/stained-glass-map-art"
+    },
+    "/es/blog/stained-glass-map-art": {
+      "status": 301,
+      "to": "/es/gallery/stained-glass-map-art"
+    },
+    "/fr/blog/stained-glass-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/stained-glass-map-art"
+    },
+    "/it/blog/stained-glass-map-art": {
+      "status": 301,
+      "to": "/it/gallery/stained-glass-map-art"
+    },
+    "/ja/blog/stained-glass-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/stained-glass-map-art"
+    },
+    "/ko/blog/stained-glass-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/stained-glass-map-art"
+    },
+    "/pt/blog/stained-glass-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/stained-glass-map-art"
+    },
+    "/zh/blog/stained-glass-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/stained-glass-map-art"
+    },
+    "/ar/blog/synthwave-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/synthwave-map-art"
+    },
+    "/de/blog/synthwave-map-art": {
+      "status": 301,
+      "to": "/de/gallery/synthwave-map-art"
+    },
+    "/blog/synthwave-map-art": {
+      "status": 301,
+      "to": "/gallery/synthwave-map-art"
+    },
+    "/es/blog/synthwave-map-art": {
+      "status": 301,
+      "to": "/es/gallery/synthwave-map-art"
+    },
+    "/fr/blog/synthwave-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/synthwave-map-art"
+    },
+    "/it/blog/synthwave-map-art": {
+      "status": 301,
+      "to": "/it/gallery/synthwave-map-art"
+    },
+    "/ja/blog/synthwave-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/synthwave-map-art"
+    },
+    "/ko/blog/synthwave-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/synthwave-map-art"
+    },
+    "/pt/blog/synthwave-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/synthwave-map-art"
+    },
+    "/zh/blog/synthwave-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/synthwave-map-art"
+    },
+    "/ar/blog/topographic-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/topographic-map-art"
+    },
+    "/de/blog/topographic-map-art": {
+      "status": 301,
+      "to": "/de/gallery/topographic-map-art"
+    },
+    "/blog/topographic-map-art": {
+      "status": 301,
+      "to": "/gallery/topographic-map-art"
+    },
+    "/es/blog/topographic-map-art": {
+      "status": 301,
+      "to": "/es/gallery/topographic-map-art"
+    },
+    "/fr/blog/topographic-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/topographic-map-art"
+    },
+    "/it/blog/topographic-map-art": {
+      "status": 301,
+      "to": "/it/gallery/topographic-map-art"
+    },
+    "/ja/blog/topographic-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/topographic-map-art"
+    },
+    "/ko/blog/topographic-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/topographic-map-art"
+    },
+    "/pt/blog/topographic-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/topographic-map-art"
+    },
+    "/zh/blog/topographic-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/topographic-map-art"
+    },
+    "/ar/blog/ukiyo-e-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/ukiyo-e-map-art"
+    },
+    "/de/blog/ukiyo-e-map-art": {
+      "status": 301,
+      "to": "/de/gallery/ukiyo-e-map-art"
+    },
+    "/blog/ukiyo-e-map-art": {
+      "status": 301,
+      "to": "/gallery/ukiyo-e-map-art"
+    },
+    "/es/blog/ukiyo-e-map-art": {
+      "status": 301,
+      "to": "/es/gallery/ukiyo-e-map-art"
+    },
+    "/fr/blog/ukiyo-e-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/ukiyo-e-map-art"
+    },
+    "/it/blog/ukiyo-e-map-art": {
+      "status": 301,
+      "to": "/it/gallery/ukiyo-e-map-art"
+    },
+    "/ja/blog/ukiyo-e-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/ukiyo-e-map-art"
+    },
+    "/ko/blog/ukiyo-e-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/ukiyo-e-map-art"
+    },
+    "/pt/blog/ukiyo-e-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/ukiyo-e-map-art"
+    },
+    "/zh/blog/ukiyo-e-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/ukiyo-e-map-art"
+    },
+    "/ar/blog/van-gogh-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/van-gogh-map-art"
+    },
+    "/de/blog/van-gogh-map-art": {
+      "status": 301,
+      "to": "/de/gallery/van-gogh-map-art"
+    },
+    "/blog/van-gogh-map-art": {
+      "status": 301,
+      "to": "/gallery/van-gogh-map-art"
+    },
+    "/es/blog/van-gogh-map-art": {
+      "status": 301,
+      "to": "/es/gallery/van-gogh-map-art"
+    },
+    "/fr/blog/van-gogh-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/van-gogh-map-art"
+    },
+    "/it/blog/van-gogh-map-art": {
+      "status": 301,
+      "to": "/it/gallery/van-gogh-map-art"
+    },
+    "/ja/blog/van-gogh-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/van-gogh-map-art"
+    },
+    "/ko/blog/van-gogh-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/van-gogh-map-art"
+    },
+    "/pt/blog/van-gogh-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/van-gogh-map-art"
+    },
+    "/zh/blog/van-gogh-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/van-gogh-map-art"
+    },
+    "/ar/blog/vintage-style-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/vintage-style-map-art"
+    },
+    "/de/blog/vintage-style-map-art": {
+      "status": 301,
+      "to": "/de/gallery/vintage-style-map-art"
+    },
+    "/blog/vintage-style-map-art": {
+      "status": 301,
+      "to": "/gallery/vintage-style-map-art"
+    },
+    "/es/blog/vintage-style-map-art": {
+      "status": 301,
+      "to": "/es/gallery/vintage-style-map-art"
+    },
+    "/fr/blog/vintage-style-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/vintage-style-map-art"
+    },
+    "/it/blog/vintage-style-map-art": {
+      "status": 301,
+      "to": "/it/gallery/vintage-style-map-art"
+    },
+    "/ja/blog/vintage-style-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/vintage-style-map-art"
+    },
+    "/ko/blog/vintage-style-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/vintage-style-map-art"
+    },
+    "/pt/blog/vintage-style-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/vintage-style-map-art"
+    },
+    "/zh/blog/vintage-style-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/vintage-style-map-art"
+    },
+    "/ar/blog/watercolor-map-art": {
+      "status": 301,
+      "to": "/ar/gallery/watercolor-map-art"
+    },
+    "/de/blog/watercolor-map-art": {
+      "status": 301,
+      "to": "/de/gallery/watercolor-map-art"
+    },
+    "/blog/watercolor-map-art": {
+      "status": 301,
+      "to": "/gallery/watercolor-map-art"
+    },
+    "/es/blog/watercolor-map-art": {
+      "status": 301,
+      "to": "/es/gallery/watercolor-map-art"
+    },
+    "/fr/blog/watercolor-map-art": {
+      "status": 301,
+      "to": "/fr/gallery/watercolor-map-art"
+    },
+    "/it/blog/watercolor-map-art": {
+      "status": 301,
+      "to": "/it/gallery/watercolor-map-art"
+    },
+    "/ja/blog/watercolor-map-art": {
+      "status": 301,
+      "to": "/ja/gallery/watercolor-map-art"
+    },
+    "/ko/blog/watercolor-map-art": {
+      "status": 301,
+      "to": "/ko/gallery/watercolor-map-art"
+    },
+    "/pt/blog/watercolor-map-art": {
+      "status": 301,
+      "to": "/pt/gallery/watercolor-map-art"
+    },
+    "/zh/blog/watercolor-map-art": {
+      "status": 301,
+      "to": "/zh/gallery/watercolor-map-art"
+    },
+    "/ar/blog/choose-a-diorama-area": {
+      "status": 301,
+      "to": "/ar/guides/choose-a-diorama-area"
+    },
+    "/de/blog/choose-a-diorama-area": {
+      "status": 301,
+      "to": "/de/guides/choose-a-diorama-area"
+    },
+    "/blog/choose-a-diorama-area": {
+      "status": 301,
+      "to": "/guides/choose-a-diorama-area"
+    },
+    "/es/blog/choose-a-diorama-area": {
+      "status": 301,
+      "to": "/es/guides/choose-a-diorama-area"
+    },
+    "/fr/blog/choose-a-diorama-area": {
+      "status": 301,
+      "to": "/fr/guides/choose-a-diorama-area"
+    },
+    "/it/blog/choose-a-diorama-area": {
+      "status": 301,
+      "to": "/it/guides/choose-a-diorama-area"
+    },
+    "/ja/blog/choose-a-diorama-area": {
+      "status": 301,
+      "to": "/ja/guides/choose-a-diorama-area"
+    },
+    "/ko/blog/choose-a-diorama-area": {
+      "status": 301,
+      "to": "/ko/guides/choose-a-diorama-area"
+    },
+    "/pt/blog/choose-a-diorama-area": {
+      "status": 301,
+      "to": "/pt/guides/choose-a-diorama-area"
+    },
+    "/zh/blog/choose-a-diorama-area": {
+      "status": 301,
+      "to": "/zh/guides/choose-a-diorama-area"
+    },
+    "/ar/blog/choose-map-art-resolution-for-printing": {
+      "status": 301,
+      "to": "/ar/guides/choose-map-art-resolution-for-printing"
+    },
+    "/de/blog/choose-map-art-resolution-for-printing": {
+      "status": 301,
+      "to": "/de/guides/choose-map-art-resolution-for-printing"
+    },
+    "/blog/choose-map-art-resolution-for-printing": {
+      "status": 301,
+      "to": "/guides/choose-map-art-resolution-for-printing"
+    },
+    "/es/blog/choose-map-art-resolution-for-printing": {
+      "status": 301,
+      "to": "/es/guides/choose-map-art-resolution-for-printing"
+    },
+    "/fr/blog/choose-map-art-resolution-for-printing": {
+      "status": 301,
+      "to": "/fr/guides/choose-map-art-resolution-for-printing"
+    },
+    "/it/blog/choose-map-art-resolution-for-printing": {
+      "status": 301,
+      "to": "/it/guides/choose-map-art-resolution-for-printing"
+    },
+    "/ja/blog/choose-map-art-resolution-for-printing": {
+      "status": 301,
+      "to": "/ja/guides/choose-map-art-resolution-for-printing"
+    },
+    "/ko/blog/choose-map-art-resolution-for-printing": {
+      "status": 301,
+      "to": "/ko/guides/choose-map-art-resolution-for-printing"
+    },
+    "/pt/blog/choose-map-art-resolution-for-printing": {
+      "status": 301,
+      "to": "/pt/guides/choose-map-art-resolution-for-printing"
+    },
+    "/zh/blog/choose-map-art-resolution-for-printing": {
+      "status": 301,
+      "to": "/zh/guides/choose-map-art-resolution-for-printing"
+    },
+    "/ar/blog/choose-the-right-area-for-your-minecraft-world": {
+      "status": 301,
+      "to": "/ar/guides/choose-the-right-area-for-your-minecraft-world"
+    },
+    "/de/blog/choose-the-right-area-for-your-minecraft-world": {
+      "status": 301,
+      "to": "/de/guides/choose-the-right-area-for-your-minecraft-world"
+    },
+    "/blog/choose-the-right-area-for-your-minecraft-world": {
+      "status": 301,
+      "to": "/guides/choose-the-right-area-for-your-minecraft-world"
+    },
+    "/es/blog/choose-the-right-area-for-your-minecraft-world": {
+      "status": 301,
+      "to": "/es/guides/choose-the-right-area-for-your-minecraft-world"
+    },
+    "/fr/blog/choose-the-right-area-for-your-minecraft-world": {
+      "status": 301,
+      "to": "/fr/guides/choose-the-right-area-for-your-minecraft-world"
+    },
+    "/it/blog/choose-the-right-area-for-your-minecraft-world": {
+      "status": 301,
+      "to": "/it/guides/choose-the-right-area-for-your-minecraft-world"
+    },
+    "/ja/blog/choose-the-right-area-for-your-minecraft-world": {
+      "status": 301,
+      "to": "/ja/guides/choose-the-right-area-for-your-minecraft-world"
+    },
+    "/ko/blog/choose-the-right-area-for-your-minecraft-world": {
+      "status": 301,
+      "to": "/ko/guides/choose-the-right-area-for-your-minecraft-world"
+    },
+    "/pt/blog/choose-the-right-area-for-your-minecraft-world": {
+      "status": 301,
+      "to": "/pt/guides/choose-the-right-area-for-your-minecraft-world"
+    },
+    "/zh/blog/choose-the-right-area-for-your-minecraft-world": {
+      "status": 301,
+      "to": "/zh/guides/choose-the-right-area-for-your-minecraft-world"
+    },
+    "/ar/blog/choose-your-first-project": {
+      "status": 301,
+      "to": "/ar/guides/choose-your-first-project"
+    },
+    "/de/blog/choose-your-first-project": {
+      "status": 301,
+      "to": "/de/guides/choose-your-first-project"
+    },
+    "/blog/choose-your-first-project": {
+      "status": 301,
+      "to": "/guides/choose-your-first-project"
+    },
+    "/es/blog/choose-your-first-project": {
+      "status": 301,
+      "to": "/es/guides/choose-your-first-project"
+    },
+    "/fr/blog/choose-your-first-project": {
+      "status": 301,
+      "to": "/fr/guides/choose-your-first-project"
+    },
+    "/it/blog/choose-your-first-project": {
+      "status": 301,
+      "to": "/it/guides/choose-your-first-project"
+    },
+    "/ja/blog/choose-your-first-project": {
+      "status": 301,
+      "to": "/ja/guides/choose-your-first-project"
+    },
+    "/ko/blog/choose-your-first-project": {
+      "status": 301,
+      "to": "/ko/guides/choose-your-first-project"
+    },
+    "/pt/blog/choose-your-first-project": {
+      "status": 301,
+      "to": "/pt/guides/choose-your-first-project"
+    },
+    "/zh/blog/choose-your-first-project": {
+      "status": 301,
+      "to": "/zh/guides/choose-your-first-project"
+    },
+    "/ar/blog/create-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/ar/guides/create-a-3d-city-diorama"
+    },
+    "/de/blog/create-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/de/guides/create-a-3d-city-diorama"
+    },
+    "/blog/create-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/guides/create-a-3d-city-diorama"
+    },
+    "/es/blog/create-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/es/guides/create-a-3d-city-diorama"
+    },
+    "/fr/blog/create-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/fr/guides/create-a-3d-city-diorama"
+    },
+    "/it/blog/create-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/it/guides/create-a-3d-city-diorama"
+    },
+    "/ja/blog/create-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/ja/guides/create-a-3d-city-diorama"
+    },
+    "/ko/blog/create-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/ko/guides/create-a-3d-city-diorama"
+    },
+    "/pt/blog/create-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/pt/guides/create-a-3d-city-diorama"
+    },
+    "/zh/blog/create-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/zh/guides/create-a-3d-city-diorama"
+    },
+    "/ar/blog/create-with-ai-chat": {
+      "status": 301,
+      "to": "/ar/guides/create-with-ai-chat"
+    },
+    "/de/blog/create-with-ai-chat": {
+      "status": 301,
+      "to": "/de/guides/create-with-ai-chat"
+    },
+    "/blog/create-with-ai-chat": {
+      "status": 301,
+      "to": "/guides/create-with-ai-chat"
+    },
+    "/es/blog/create-with-ai-chat": {
+      "status": 301,
+      "to": "/es/guides/create-with-ai-chat"
+    },
+    "/fr/blog/create-with-ai-chat": {
+      "status": 301,
+      "to": "/fr/guides/create-with-ai-chat"
+    },
+    "/it/blog/create-with-ai-chat": {
+      "status": 301,
+      "to": "/it/guides/create-with-ai-chat"
+    },
+    "/ja/blog/create-with-ai-chat": {
+      "status": 301,
+      "to": "/ja/guides/create-with-ai-chat"
+    },
+    "/ko/blog/create-with-ai-chat": {
+      "status": 301,
+      "to": "/ko/guides/create-with-ai-chat"
+    },
+    "/pt/blog/create-with-ai-chat": {
+      "status": 301,
+      "to": "/pt/guides/create-with-ai-chat"
+    },
+    "/zh/blog/create-with-ai-chat": {
+      "status": 301,
+      "to": "/zh/guides/create-with-ai-chat"
+    },
+    "/ar/blog/edit-map-art-with-ai-chat": {
+      "status": 301,
+      "to": "/ar/guides/edit-map-art-with-ai-chat"
+    },
+    "/de/blog/edit-map-art-with-ai-chat": {
+      "status": 301,
+      "to": "/de/guides/edit-map-art-with-ai-chat"
+    },
+    "/blog/edit-map-art-with-ai-chat": {
+      "status": 301,
+      "to": "/guides/edit-map-art-with-ai-chat"
+    },
+    "/es/blog/edit-map-art-with-ai-chat": {
+      "status": 301,
+      "to": "/es/guides/edit-map-art-with-ai-chat"
+    },
+    "/fr/blog/edit-map-art-with-ai-chat": {
+      "status": 301,
+      "to": "/fr/guides/edit-map-art-with-ai-chat"
+    },
+    "/it/blog/edit-map-art-with-ai-chat": {
+      "status": 301,
+      "to": "/it/guides/edit-map-art-with-ai-chat"
+    },
+    "/ja/blog/edit-map-art-with-ai-chat": {
+      "status": 301,
+      "to": "/ja/guides/edit-map-art-with-ai-chat"
+    },
+    "/ko/blog/edit-map-art-with-ai-chat": {
+      "status": 301,
+      "to": "/ko/guides/edit-map-art-with-ai-chat"
+    },
+    "/pt/blog/edit-map-art-with-ai-chat": {
+      "status": 301,
+      "to": "/pt/guides/edit-map-art-with-ai-chat"
+    },
+    "/zh/blog/edit-map-art-with-ai-chat": {
+      "status": 301,
+      "to": "/zh/guides/edit-map-art-with-ai-chat"
+    },
+    "/ar/blog/export-gpx-from-garmin-to-map-art": {
+      "status": 301,
+      "to": "/ar/guides/export-gpx-from-garmin-to-map-art"
+    },
+    "/de/blog/export-gpx-from-garmin-to-map-art": {
+      "status": 301,
+      "to": "/de/guides/export-gpx-from-garmin-to-map-art"
+    },
+    "/blog/export-gpx-from-garmin-to-map-art": {
+      "status": 301,
+      "to": "/guides/export-gpx-from-garmin-to-map-art"
+    },
+    "/es/blog/export-gpx-from-garmin-to-map-art": {
+      "status": 301,
+      "to": "/es/guides/export-gpx-from-garmin-to-map-art"
+    },
+    "/fr/blog/export-gpx-from-garmin-to-map-art": {
+      "status": 301,
+      "to": "/fr/guides/export-gpx-from-garmin-to-map-art"
+    },
+    "/it/blog/export-gpx-from-garmin-to-map-art": {
+      "status": 301,
+      "to": "/it/guides/export-gpx-from-garmin-to-map-art"
+    },
+    "/ja/blog/export-gpx-from-garmin-to-map-art": {
+      "status": 301,
+      "to": "/ja/guides/export-gpx-from-garmin-to-map-art"
+    },
+    "/ko/blog/export-gpx-from-garmin-to-map-art": {
+      "status": 301,
+      "to": "/ko/guides/export-gpx-from-garmin-to-map-art"
+    },
+    "/pt/blog/export-gpx-from-garmin-to-map-art": {
+      "status": 301,
+      "to": "/pt/guides/export-gpx-from-garmin-to-map-art"
+    },
+    "/zh/blog/export-gpx-from-garmin-to-map-art": {
+      "status": 301,
+      "to": "/zh/guides/export-gpx-from-garmin-to-map-art"
+    },
+    "/ar/blog/famous-landmarks-as-map-art": {
+      "status": 301,
+      "to": "/ar/guides/famous-landmarks-as-map-art"
+    },
+    "/de/blog/famous-landmarks-as-map-art": {
+      "status": 301,
+      "to": "/de/guides/famous-landmarks-as-map-art"
+    },
+    "/blog/famous-landmarks-as-map-art": {
+      "status": 301,
+      "to": "/guides/famous-landmarks-as-map-art"
+    },
+    "/es/blog/famous-landmarks-as-map-art": {
+      "status": 301,
+      "to": "/es/guides/famous-landmarks-as-map-art"
+    },
+    "/fr/blog/famous-landmarks-as-map-art": {
+      "status": 301,
+      "to": "/fr/guides/famous-landmarks-as-map-art"
+    },
+    "/it/blog/famous-landmarks-as-map-art": {
+      "status": 301,
+      "to": "/it/guides/famous-landmarks-as-map-art"
+    },
+    "/ja/blog/famous-landmarks-as-map-art": {
+      "status": 301,
+      "to": "/ja/guides/famous-landmarks-as-map-art"
+    },
+    "/ko/blog/famous-landmarks-as-map-art": {
+      "status": 301,
+      "to": "/ko/guides/famous-landmarks-as-map-art"
+    },
+    "/pt/blog/famous-landmarks-as-map-art": {
+      "status": 301,
+      "to": "/pt/guides/famous-landmarks-as-map-art"
+    },
+    "/zh/blog/famous-landmarks-as-map-art": {
+      "status": 301,
+      "to": "/zh/guides/famous-landmarks-as-map-art"
+    },
+    "/ar/blog/how-to-read-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/ar/guides/how-to-read-a-3d-city-diorama"
+    },
+    "/de/blog/how-to-read-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/de/guides/how-to-read-a-3d-city-diorama"
+    },
+    "/blog/how-to-read-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/guides/how-to-read-a-3d-city-diorama"
+    },
+    "/es/blog/how-to-read-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/es/guides/how-to-read-a-3d-city-diorama"
+    },
+    "/fr/blog/how-to-read-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/fr/guides/how-to-read-a-3d-city-diorama"
+    },
+    "/it/blog/how-to-read-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/it/guides/how-to-read-a-3d-city-diorama"
+    },
+    "/ja/blog/how-to-read-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/ja/guides/how-to-read-a-3d-city-diorama"
+    },
+    "/ko/blog/how-to-read-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/ko/guides/how-to-read-a-3d-city-diorama"
+    },
+    "/pt/blog/how-to-read-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/pt/guides/how-to-read-a-3d-city-diorama"
+    },
+    "/zh/blog/how-to-read-a-3d-city-diorama": {
+      "status": 301,
+      "to": "/zh/guides/how-to-read-a-3d-city-diorama"
+    },
+    "/ar/blog/inspect-bridges-in-a-diorama": {
+      "status": 301,
+      "to": "/ar/guides/inspect-bridges-in-a-diorama"
+    },
+    "/de/blog/inspect-bridges-in-a-diorama": {
+      "status": 301,
+      "to": "/de/guides/inspect-bridges-in-a-diorama"
+    },
+    "/blog/inspect-bridges-in-a-diorama": {
+      "status": 301,
+      "to": "/guides/inspect-bridges-in-a-diorama"
+    },
+    "/es/blog/inspect-bridges-in-a-diorama": {
+      "status": 301,
+      "to": "/es/guides/inspect-bridges-in-a-diorama"
+    },
+    "/fr/blog/inspect-bridges-in-a-diorama": {
+      "status": 301,
+      "to": "/fr/guides/inspect-bridges-in-a-diorama"
+    },
+    "/it/blog/inspect-bridges-in-a-diorama": {
+      "status": 301,
+      "to": "/it/guides/inspect-bridges-in-a-diorama"
+    },
+    "/ja/blog/inspect-bridges-in-a-diorama": {
+      "status": 301,
+      "to": "/ja/guides/inspect-bridges-in-a-diorama"
+    },
+    "/ko/blog/inspect-bridges-in-a-diorama": {
+      "status": 301,
+      "to": "/ko/guides/inspect-bridges-in-a-diorama"
+    },
+    "/pt/blog/inspect-bridges-in-a-diorama": {
+      "status": 301,
+      "to": "/pt/guides/inspect-bridges-in-a-diorama"
+    },
+    "/zh/blog/inspect-bridges-in-a-diorama": {
+      "status": 301,
+      "to": "/zh/guides/inspect-bridges-in-a-diorama"
+    },
+    "/ar/blog/minecraft-world-java-vs-bedrock": {
+      "status": 301,
+      "to": "/ar/guides/minecraft-world-java-vs-bedrock"
+    },
+    "/de/blog/minecraft-world-java-vs-bedrock": {
+      "status": 301,
+      "to": "/de/guides/minecraft-world-java-vs-bedrock"
+    },
+    "/blog/minecraft-world-java-vs-bedrock": {
+      "status": 301,
+      "to": "/guides/minecraft-world-java-vs-bedrock"
+    },
+    "/es/blog/minecraft-world-java-vs-bedrock": {
+      "status": 301,
+      "to": "/es/guides/minecraft-world-java-vs-bedrock"
+    },
+    "/fr/blog/minecraft-world-java-vs-bedrock": {
+      "status": 301,
+      "to": "/fr/guides/minecraft-world-java-vs-bedrock"
+    },
+    "/it/blog/minecraft-world-java-vs-bedrock": {
+      "status": 301,
+      "to": "/it/guides/minecraft-world-java-vs-bedrock"
+    },
+    "/ja/blog/minecraft-world-java-vs-bedrock": {
+      "status": 301,
+      "to": "/ja/guides/minecraft-world-java-vs-bedrock"
+    },
+    "/ko/blog/minecraft-world-java-vs-bedrock": {
+      "status": 301,
+      "to": "/ko/guides/minecraft-world-java-vs-bedrock"
+    },
+    "/pt/blog/minecraft-world-java-vs-bedrock": {
+      "status": 301,
+      "to": "/pt/guides/minecraft-world-java-vs-bedrock"
+    },
+    "/zh/blog/minecraft-world-java-vs-bedrock": {
+      "status": 301,
+      "to": "/zh/guides/minecraft-world-java-vs-bedrock"
+    },
+    "/ar/blog/turn-a-travel-photo-into-art": {
+      "status": 301,
+      "to": "/ar/guides/turn-a-travel-photo-into-art"
+    },
+    "/de/blog/turn-a-travel-photo-into-art": {
+      "status": 301,
+      "to": "/de/guides/turn-a-travel-photo-into-art"
+    },
+    "/blog/turn-a-travel-photo-into-art": {
+      "status": 301,
+      "to": "/guides/turn-a-travel-photo-into-art"
+    },
+    "/es/blog/turn-a-travel-photo-into-art": {
+      "status": 301,
+      "to": "/es/guides/turn-a-travel-photo-into-art"
+    },
+    "/fr/blog/turn-a-travel-photo-into-art": {
+      "status": 301,
+      "to": "/fr/guides/turn-a-travel-photo-into-art"
+    },
+    "/it/blog/turn-a-travel-photo-into-art": {
+      "status": 301,
+      "to": "/it/guides/turn-a-travel-photo-into-art"
+    },
+    "/ja/blog/turn-a-travel-photo-into-art": {
+      "status": 301,
+      "to": "/ja/guides/turn-a-travel-photo-into-art"
+    },
+    "/ko/blog/turn-a-travel-photo-into-art": {
+      "status": 301,
+      "to": "/ko/guides/turn-a-travel-photo-into-art"
+    },
+    "/pt/blog/turn-a-travel-photo-into-art": {
+      "status": 301,
+      "to": "/pt/guides/turn-a-travel-photo-into-art"
+    },
+    "/zh/blog/turn-a-travel-photo-into-art": {
+      "status": 301,
+      "to": "/zh/guides/turn-a-travel-photo-into-art"
+    },
+    "/ar/blog/turn-alltrails-route-into-map-art": {
+      "status": 301,
+      "to": "/ar/guides/turn-alltrails-route-into-map-art"
+    },
+    "/de/blog/turn-alltrails-route-into-map-art": {
+      "status": 301,
+      "to": "/de/guides/turn-alltrails-route-into-map-art"
+    },
+    "/blog/turn-alltrails-route-into-map-art": {
+      "status": 301,
+      "to": "/guides/turn-alltrails-route-into-map-art"
+    },
+    "/es/blog/turn-alltrails-route-into-map-art": {
+      "status": 301,
+      "to": "/es/guides/turn-alltrails-route-into-map-art"
+    },
+    "/fr/blog/turn-alltrails-route-into-map-art": {
+      "status": 301,
+      "to": "/fr/guides/turn-alltrails-route-into-map-art"
+    },
+    "/it/blog/turn-alltrails-route-into-map-art": {
+      "status": 301,
+      "to": "/it/guides/turn-alltrails-route-into-map-art"
+    },
+    "/ja/blog/turn-alltrails-route-into-map-art": {
+      "status": 301,
+      "to": "/ja/guides/turn-alltrails-route-into-map-art"
+    },
+    "/ko/blog/turn-alltrails-route-into-map-art": {
+      "status": 301,
+      "to": "/ko/guides/turn-alltrails-route-into-map-art"
+    },
+    "/pt/blog/turn-alltrails-route-into-map-art": {
+      "status": 301,
+      "to": "/pt/guides/turn-alltrails-route-into-map-art"
+    },
+    "/zh/blog/turn-alltrails-route-into-map-art": {
+      "status": 301,
+      "to": "/zh/guides/turn-alltrails-route-into-map-art"
+    },
+    "/ar/blog/turn-any-location-into-a-minecraft-world": {
+      "status": 301,
+      "to": "/ar/guides/turn-any-location-into-a-minecraft-world"
+    },
+    "/de/blog/turn-any-location-into-a-minecraft-world": {
+      "status": 301,
+      "to": "/de/guides/turn-any-location-into-a-minecraft-world"
+    },
+    "/blog/turn-any-location-into-a-minecraft-world": {
+      "status": 301,
+      "to": "/guides/turn-any-location-into-a-minecraft-world"
+    },
+    "/es/blog/turn-any-location-into-a-minecraft-world": {
+      "status": 301,
+      "to": "/es/guides/turn-any-location-into-a-minecraft-world"
+    },
+    "/fr/blog/turn-any-location-into-a-minecraft-world": {
+      "status": 301,
+      "to": "/fr/guides/turn-any-location-into-a-minecraft-world"
+    },
+    "/it/blog/turn-any-location-into-a-minecraft-world": {
+      "status": 301,
+      "to": "/it/guides/turn-any-location-into-a-minecraft-world"
+    },
+    "/ja/blog/turn-any-location-into-a-minecraft-world": {
+      "status": 301,
+      "to": "/ja/guides/turn-any-location-into-a-minecraft-world"
+    },
+    "/ko/blog/turn-any-location-into-a-minecraft-world": {
+      "status": 301,
+      "to": "/ko/guides/turn-any-location-into-a-minecraft-world"
+    },
+    "/pt/blog/turn-any-location-into-a-minecraft-world": {
+      "status": 301,
+      "to": "/pt/guides/turn-any-location-into-a-minecraft-world"
+    },
+    "/zh/blog/turn-any-location-into-a-minecraft-world": {
+      "status": 301,
+      "to": "/zh/guides/turn-any-location-into-a-minecraft-world"
+    },
+    "/ar/blog/turn-komoot-route-into-map-art": {
+      "status": 301,
+      "to": "/ar/guides/turn-komoot-route-into-map-art"
+    },
+    "/de/blog/turn-komoot-route-into-map-art": {
+      "status": 301,
+      "to": "/de/guides/turn-komoot-route-into-map-art"
+    },
+    "/blog/turn-komoot-route-into-map-art": {
+      "status": 301,
+      "to": "/guides/turn-komoot-route-into-map-art"
+    },
+    "/es/blog/turn-komoot-route-into-map-art": {
+      "status": 301,
+      "to": "/es/guides/turn-komoot-route-into-map-art"
+    },
+    "/fr/blog/turn-komoot-route-into-map-art": {
+      "status": 301,
+      "to": "/fr/guides/turn-komoot-route-into-map-art"
+    },
+    "/it/blog/turn-komoot-route-into-map-art": {
+      "status": 301,
+      "to": "/it/guides/turn-komoot-route-into-map-art"
+    },
+    "/ja/blog/turn-komoot-route-into-map-art": {
+      "status": 301,
+      "to": "/ja/guides/turn-komoot-route-into-map-art"
+    },
+    "/ko/blog/turn-komoot-route-into-map-art": {
+      "status": 301,
+      "to": "/ko/guides/turn-komoot-route-into-map-art"
+    },
+    "/pt/blog/turn-komoot-route-into-map-art": {
+      "status": 301,
+      "to": "/pt/guides/turn-komoot-route-into-map-art"
+    },
+    "/zh/blog/turn-komoot-route-into-map-art": {
+      "status": 301,
+      "to": "/zh/guides/turn-komoot-route-into-map-art"
+    },
+    "/ar/blog/turn-your-marathon-gpx-into-wall-art": {
+      "status": 301,
+      "to": "/ar/guides/turn-your-marathon-gpx-into-wall-art"
+    },
+    "/de/blog/turn-your-marathon-gpx-into-wall-art": {
+      "status": 301,
+      "to": "/de/guides/turn-your-marathon-gpx-into-wall-art"
+    },
+    "/blog/turn-your-marathon-gpx-into-wall-art": {
+      "status": 301,
+      "to": "/guides/turn-your-marathon-gpx-into-wall-art"
+    },
+    "/es/blog/turn-your-marathon-gpx-into-wall-art": {
+      "status": 301,
+      "to": "/es/guides/turn-your-marathon-gpx-into-wall-art"
+    },
+    "/fr/blog/turn-your-marathon-gpx-into-wall-art": {
+      "status": 301,
+      "to": "/fr/guides/turn-your-marathon-gpx-into-wall-art"
+    },
+    "/it/blog/turn-your-marathon-gpx-into-wall-art": {
+      "status": 301,
+      "to": "/it/guides/turn-your-marathon-gpx-into-wall-art"
+    },
+    "/ja/blog/turn-your-marathon-gpx-into-wall-art": {
+      "status": 301,
+      "to": "/ja/guides/turn-your-marathon-gpx-into-wall-art"
+    },
+    "/ko/blog/turn-your-marathon-gpx-into-wall-art": {
+      "status": 301,
+      "to": "/ko/guides/turn-your-marathon-gpx-into-wall-art"
+    },
+    "/pt/blog/turn-your-marathon-gpx-into-wall-art": {
+      "status": 301,
+      "to": "/pt/guides/turn-your-marathon-gpx-into-wall-art"
+    },
+    "/zh/blog/turn-your-marathon-gpx-into-wall-art": {
+      "status": 301,
+      "to": "/zh/guides/turn-your-marathon-gpx-into-wall-art"
+    }
+  },
+  "prefixes": {
+    "/pt-BR/": {
+      "status": 301,
+      "to": "/pt/"
+    },
+    "/en/": {
+      "status": 301,
+      "to": "/"
+    },
+    "/ar/dash/": {
+      "status": 302,
+      "to": "/dash/"
+    },
+    "/de/dash/": {
+      "status": 302,
+      "to": "/dash/"
+    },
+    "/es/dash/": {
+      "status": 302,
+      "to": "/dash/"
+    },
+    "/fr/dash/": {
+      "status": 302,
+      "to": "/dash/"
+    },
+    "/it/dash/": {
+      "status": 302,
+      "to": "/dash/"
+    },
+    "/ja/dash/": {
+      "status": 302,
+      "to": "/dash/"
+    },
+    "/ko/dash/": {
+      "status": 302,
+      "to": "/dash/"
+    },
+    "/pt/dash/": {
+      "status": 302,
+      "to": "/dash/"
+    },
+    "/zh/dash/": {
+      "status": 302,
+      "to": "/dash/"
+    }
+  },
+  "dynamic": [
+    "/dash",
+    "/api/v1",
+    "/auth",
+    "/logout",
+    "/webhooks",
+    "/up",
+    "/r",
+    "/unsubscribe",
+    "/indexnow",
+    "/ar/login",
+    "/de/login",
+    "/login",
+    "/es/login",
+    "/fr/login",
+    "/it/login",
+    "/ja/login",
+    "/ko/login",
+    "/pt/login",
+    "/zh/login"
+  ]
+}

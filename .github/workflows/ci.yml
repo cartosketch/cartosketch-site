@@ -1,0 +1,46 @@
+name: Astro CI
+on:
+  public:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: astro-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  ASTRO_TELEMETRY_DISABLED: '1'
+  WRANGLER_SEND_METRICS: 'false'
+
+jobs:
+  build:
+    if: github.event.repository.private == false || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+      - uses: oven-sh/setup-bun@v2
+        with:
+          bun-version: 1.5.0
+      - run: bun install --frozen-lockfile --ignore-scripts
+      - run: bun run build:pages
+      - name: Exercise Pages and Chrome against the packaged site
+        shell: bash
+        run: |
+          bun run preview --ip 127.0.0.1 --port 8907 > "$RUNNER_TEMP/pages.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          curl -fsS --retry 25 --retry-connrefused --retry-delay 1 http://127.0.0.1:8907/ -o /dev/null || { cat "$RUNNER_TEMP/pages.log"; exit 1; }
+          bun tests/preview.ts
+          node tests/browser.mjs

@@ -1,0 +1,19 @@
+---
+import prices from "../i18n/Pricing.json"
+import { createWorld, worldContent, worldGuide } from "../lib/world"
+import { localize } from "../lib/urls"
+interface Props { lang: string; guide?: boolean }
+const { lang, guide = true } = Astro.props
+const { t } = worldContent(lang)
+---
+<div class="space-y-3 text-sm" data-world-pricing>
+  <ul class="flex flex-wrap gap-x-3 gap-y-2 font-semibold tabular-nums">
+    <li class="rounded-lg bg-primary/10 px-3 py-2" data-world-size="256">{prices.text256256M5Credits[lang]}</li>
+    <li class="rounded-lg bg-primary/10 px-3 py-2" data-world-size="512">{prices.text512512M8Credits[lang]}</li>
+  </ul>
+  <p class="text-muted-foreground">{t.billing}</p>
+  <div class="flex flex-wrap items-center gap-4 pt-1">
+    <a class="inline-flex min-h-11 items-center rounded-full bg-primary px-6 py-3 font-semibold text-primary-foreground hover:bg-primary/90" href={createWorld}>{t.create}</a>
+    {guide && <a class="font-medium underline underline-offset-4" href={localize(lang,worldGuide)}>{t.guide}</a>}
+  </div>
+</div>

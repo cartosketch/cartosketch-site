@@ -1,0 +1,1189 @@
+{
+  "textAllUseCases": {
+    "en": "All use cases",
+    "ar": "كل حالات الاستخدام",
+    "de": "Alle Anwendungsbereiche",
+    "es": "Todos los casos de uso",
+    "fr": "Tous les cas d'usage",
+    "it": "Tutti i casi d'uso",
+    "ja": "すべての活用シーン",
+    "ko": "모든 활용 사례",
+    "pt": "Todos os casos de uso",
+    "zh": "全部场景"
+  },
+  "textCyclistsSportiveRidersCyclingClubs": {
+    "en": "Cyclists, sportive riders, cycling clubs, Grand Tour fans, finisher-gift sellers",
+    "ar": "راكبو الدراجات، راكبو السبورتيف، أندية الدراجات، عشاق الطواف الكبير، بائعو هدايا المنهين",
+    "fr": "Cyclistes, cyclosportifs, clubs cyclistes, fans de Grand Tour, vendeurs de cadeaux de finisher",
+    "ja": "サイクリスト、グランフォンド参加者、サイクリングクラブ、グランツールファン、完走記念品販売者",
+    "ko": "사이클리스트, 그란폰도 라이더, 사이클링 클럽, 그랜드 투어 팬, 완주 기념품 판매자",
+    "pt": "Ciclistas, ciclistas de granfondo, clubes de ciclismo, fãs de Grandes Voltas, vendedores de presentes para finishers",
+    "zh": "骑行爱好者、Gran Fondo 骑行者、车队、大环赛车迷、完赛礼品卖家"
+  },
+  "textCartosketchForCyclingRoutePosters": {
+    "en": "Cartosketch for Cycling Route Posters",
+    "ar": "Cartosketch لملصقات مسارات الدراجات",
+    "fr": "Cartosketch pour les posters d'itinéraire cycliste",
+    "ja": "サイクリングのルートポスター向けCartosketch",
+    "ko": "사이클링 경로 포스터용 Cartosketch",
+    "pt": "Cartosketch para pôsteres de rotas de ciclismo",
+    "zh": "Cartosketch 骑行路线艺术轨迹图定制"
+  },
+  "textTurnACyclingGPXOr": {
+    "en": "Turn a cycling GPX or FIT into art for a favourite climb, a Grand Tour stage, or your own ride. Create a matching set or a single keepsake, then check the file before printing.",
+    "ar": "حوّل ملف GPX أو FIT لركوب الدراجات إلى فن لصعودك المفضل أو مرحلة من طواف كبير أو رحلتك الخاصة. أنشئ مجموعة متناسقة أو تذكاراً منفرداً وراجع الملف قبل الطباعة.",
+    "fr": "Transformez un GPX ou FIT de cyclisme en œuvre pour un col préféré, une étape de grand tour ou votre propre sortie. Créez une série ou un souvenir unique, puis vérifiez le fichier avant impression.",
+    "ja": "サイクリングのGPXやFITを、お気に入りの登坂、グランツールのステージ、自分のライドを記念するアートに。シリーズにも一枚の記念作品にもでき、印刷前にファイルを確認できます。",
+    "ko": "사이클링 GPX 또는 FIT로 좋아하는 오르막, 그랜드 투어 스테이지, 자신의 라이딩을 기념하는 아트를 만드세요. 시리즈나 한 장의 기념 작품을 만들고 인쇄 전에 파일을 확인하세요.",
+    "pt": "Transforme um GPX ou FIT de ciclismo em arte de uma subida favorita, uma etapa de grande volta ou seu próprio pedal. Crie uma coleção ou uma lembrança individual e confira o arquivo antes de imprimir.",
+    "zh": "将骑行 GPX 或 FIT 变成艺术画作，纪念招牌爬坡、大环赛赛段或自己的骑行。可制作成套作品或单张纪念图，打印前先检查文件。"
+  },
+  "textMultiple": {
+    "en": "Multiple",
+    "ar": "متعددة",
+    "fr": "Plusieurs styles",
+    "ja": "複数のスタイル",
+    "ko": "다양한 스타일",
+    "pt": "Vários estilos",
+    "zh": "多种风格"
+  },
+  "textArtStyles": {
+    "en": "Art styles",
+    "ar": "الأنماط الفنية",
+    "fr": "Styles artistiques",
+    "ja": "アートスタイル",
+    "ko": "아트 스타일",
+    "pt": "Estilos de arte",
+    "zh": "艺术风格"
+  },
+  "textFree1KPaidUpTo": {
+    "en": "Free 1K; paid up to 2K",
+    "ar": "مجاني 1K؛ مدفوع حتى 2K",
+    "fr": "Gratuit 1K ; payant jusqu’à 2K",
+    "ja": "無料1K・有料は最大2K",
+    "ko": "무료 1K · 유료 최대 2K",
+    "pt": "Grátis 1K; pago até 2K",
+    "zh": "免费 1K；付费最高 2K"
+  },
+  "textMaxResolution": {
+    "en": "Max resolution",
+    "ar": "أقصى دقة",
+    "fr": "Résolution maximale",
+    "ja": "最大解像度",
+    "ko": "최대 해상도",
+    "pt": "Resolução máxima",
+    "zh": "最高分辨率"
+  },
+  "textIncluded": {
+    "en": "Included",
+    "ar": "مشمول",
+    "fr": "Inclus",
+    "ja": "可能",
+    "ko": "포함",
+    "pt": "Incluído",
+    "zh": "已包含授权"
+  },
+  "textCommercialUse": {
+    "en": "Commercial use",
+    "ar": "الاستخدام التجاري",
+    "fr": "Usage commercial",
+    "ja": "商用利用",
+    "ko": "상업적 이용",
+    "pt": "Uso comercial",
+    "zh": "商业使用"
+  },
+  "textAGrandTourIsThree": {
+    "en": "A Grand Tour is three weeks of routes drawn across a country — a flat sprint, a cobbled run, a mountain summit, a final city circuit. Turn a cycling GPX or FIT into art for a favourite climb, a Grand Tour stage, or your own ride. Create a matching set or a single keepsake, then check the file before printing.",
+    "ar": "الطواف الكبير ثلاثة أسابيع من المسارات المرسومة عبر بلد — تسارع سهل، شوط مرصوف بالحصى، قمة جبلية، حلقة مدينة أخيرة. يحوّل حوّل ملف GPX أو FIT لركوب الدراجات إلى فن لصعودك المفضل أو مرحلة من طواف كبير أو رحلتك الخاصة. أنشئ مجموعة متناسقة أو تذكاراً منفرداً وراجع الملف قبل الطباعة.",
+    "fr": "Un Grand Tour, ce sont trois semaines de tracés dessinés à travers tout un pays — un sprint sur le plat, une étape pavée, un sommet de montagne, un circuit final en ville. Transformez un GPX ou FIT de cyclisme en œuvre pour un col préféré, une étape de grand tour ou votre propre sortie. Créez une série ou un souvenir unique, puis vérifiez le fichier avant impression.",
+    "ja": "グランツールとは、3週間にわたって国じゅうに描かれる幾本ものラインです — 平坦路のスプリント、石畳のステージ、山頂、そして最終日の市街地サーキット。 サイクリングのGPXやFITを、お気に入りの登坂、グランツールのステージ、自分のライドを記念するアートに。シリーズにも一枚の記念作品にもでき、印刷前にファイルを確認できます。",
+    "ko": "그랜드 투어는 3주에 걸쳐 한 나라 전역에 그려지는 여러 개의 선입니다 — 평지 스프린트, 자갈길 스테이지, 산 정상, 그리고 마지막 날의 도심 서킷. 사이클링 GPX 또는 FIT로 좋아하는 오르막, 그랜드 투어 스테이지, 자신의 라이딩을 기념하는 아트를 만드세요. 시리즈나 한 장의 기념 작품을 만들고 인쇄 전에 파일을 확인하세요.",
+    "pt": "Uma Grande Volta são três semanas de traçados desenhados por um país inteiro — um sprint no plano, uma etapa de paralelepípedos, um topo de montanha, um circuito final na cidade. O Transforme um GPX ou FIT de ciclismo em arte de uma subida favorita, uma etapa de grande volta ou seu próprio pedal. Crie uma coleção ou uma lembrança individual e confira o arquivo antes de imprimir.",
+    "zh": "一届大环赛，是三周里横跨整个国家画出的一条条线——平路冲刺、石板硬仗、高山之巅、终点城市绕圈。 将骑行 GPX 或 FIT 变成艺术画作，纪念招牌爬坡、大环赛赛段或自己的骑行。可制作成套作品或单张纪念图，打印前先检查文件。"
+  },
+  "textWhatRidersMake": {
+    "en": "What riders make",
+    "ar": "ما الذي يصنعه الراكبون",
+    "fr": "Ce que créent les cyclistes",
+    "ja": "サイクリストの制作例",
+    "ko": "사이클리스트가 만드는 작품",
+    "pt": "O que os ciclistas criam",
+    "zh": "骑行者们用它制作什么"
+  },
+  "textAFramedPosterOfA": {
+    "en": "A framed poster of a signature climb — Mont Ventoux, Alpe d'Huez, the Angliru — in a style that matches the mountain.",
+    "ar": "ملصق مؤطّر لتسلّق مميز — مون فينتو، ألب ديويز، أنغليرو — بنمط يناسب الجبل.",
+    "fr": "Un poster encadré d'une ascension emblématique — le mont Ventoux, l'Alpe d'Huez, l'Angliru — dans un style adapté à la montagne.",
+    "ja": "象徴的な登坂（モン・ヴァントゥー、アルプ・デュエズ、アングリル）を、その山に合うスタイルで描いた額装ポスター。",
+    "ko": "상징적인 클라이밍(몽방투, 알프 뒤에즈, 앙글리루)을 그 산에 어울리는 스타일로 그린 액자 포스터.",
+    "pt": "Um pôster emoldurado de uma subida emblemática — o Mont Ventoux, o Alpe d'Huez, o Angliru — em um estilo que combina com a montanha.",
+    "zh": "标志爬坡纪念：把一座招牌爬坡（旺图山、阿尔普迪埃、安格利鲁）做成装裱海报，配上契合这座山的风格。"
+  },
+  "textAWholeRaceWallEvery": {
+    "en": "A whole-race wall: every stage of a Grand Tour rendered as a multi-panel set, matching or contrasting styles.",
+    "ar": "جدار سباق كامل: كل مرحلة من طواف كبير مُصيَّرة كمجموعة متعددة اللوحات بأنماط متطابقة أو متباينة.",
+    "fr": "Un mur entier de la course — chaque étape d'un Grand Tour rendue en série, styles assortis ou contrastés.",
+    "ja": "大会まるごとの壁 — グランツールの全ステージをセットで、統一またはコントラストのスタイルでレンダリング。",
+    "ko": "대회 전체를 담은 벽 — 그랜드 투어의 모든 스테이지를 통일 또는 대비되는 스타일의 세트로 렌더링.",
+    "pt": "Uma parede da prova inteira — cada etapa de uma Grande Volta renderizada em conjunto, com estilos combinando ou contrastando.",
+    "zh": "整届成套上墙：把一届大环赛的每个赛段渲染成多联画，风格统一或各异。"
+  },
+  "textCyclingClubGiftsAndEvent": {
+    "en": "Cycling-club gifts and event mementos personalized to each member's ride.",
+    "ar": "هدايا أندية الدراجات وتذكارات الفعاليات مخصّصة لرحلة كل عضو.",
+    "fr": "Des cadeaux pour les clubs cyclistes et des souvenirs d'événement personnalisés avec la sortie de chaque membre.",
+    "ja": "各メンバーのライドに合わせてパーソナライズした、サイクリングクラブのギフトやイベント記念品。",
+    "ko": "각 멤버의 라이딩에 맞춰 맞춤 제작한 사이클링 클럽 선물 및 이벤트 기념품.",
+    "pt": "Presentes de clube de ciclismo e lembranças de evento personalizados com a pedalada de cada membro.",
+    "zh": "车队礼品：为成员定制个性化的专属骑行轨迹纪念。"
+  },
+  "textFinisherGiftProductsForSportive": {
+    "en": "Finisher-gift products for sportive and gran fondo organizers — posters, mugs, and jerseys of the official course.",
+    "ar": "منتجات هدايا للمنهين لمنظمي السبورتيف والغران فوندو — ملصقات وأكواب وقمصان للمسار الرسمي.",
+    "fr": "Des produits de finisher pour les organisateurs de cyclosportives et de gran fondo — posters, mugs et maillots du parcours officiel.",
+    "ja": "グランフォンドやサイクリングイベント主催者向けの完走記念品（公式コースのポスター、マグカップ、ジャージなど）。",
+    "ko": "그란폰도 및 사이클링 이벤트 주최자를 위한 공식 코스 완주 기념 제품 — 포스터, 머그잔, 저지.",
+    "pt": "Produtos de presente para finishers para organizadores de granfondos e provas — pôsteres, canecas e camisas do percurso oficial.",
+    "zh": "赛事文创：Gran Fondo 与骑行活动主办方的官方路线完赛周边——海报、马克杯、骑行服。"
+  },
+  "textSocialAndBlogVisualsComparing": {
+    "en": "Social and blog visuals comparing the raw stage map against the stylized art.",
+    "ar": "مرئيات للتواصل الاجتماعي والمدونات تقارن خريطة المرحلة الخام بالفن المنمّق.",
+    "fr": "Des visuels pour les réseaux sociaux et les blogs comparant la carte brute de l'étape et le croquis stylisé.",
+    "ja": "生のステージ地図とスタイリングされたアートを比較する、SNSやブログ用のビジュアル。",
+    "ko": "원본 스테이지 지도와 스타일링된 아트를 비교하는 소셜 미디어 및 블로그 이미지.",
+    "pt": "Visuais para redes sociais e blog comparando o mapa bruto da etapa com a arte estilizada.",
+    "zh": "对比图展示：在博客和社交媒体晒出 raw 赛段图与风格化艺术图的精美对比。"
+  },
+  "idOneGrandTourEveryStage": {
+    "en": "one-grand-tour-every-stage-its-own-style",
+    "ar": "",
+    "fr": "un-grand-tour-chaque-tape-dans-son-propre-style",
+    "ja": "1",
+    "ko": "",
+    "pt": "uma-grande-volta-cada-etapa-no-seu-pr-prio-estilo",
+    "zh": ""
+  },
+  "textOneGrandTourEveryStage": {
+    "en": "One Grand Tour, every stage its own style",
+    "ar": "طواف كبير واحد، كل مرحلة بنمطها الخاص",
+    "fr": "Un Grand Tour, chaque étape dans son propre style",
+    "ja": "グランツール1大会、各ステージがそれぞれのスタイル",
+    "ko": "그랜드 투어 한 대회, 각 스테이지가 저마다의 스타일",
+    "pt": "Uma Grande Volta, cada etapa no seu próprio estilo",
+    "zh": "一届大环赛，每个赛段各自一种风格"
+  },
+  "textEachStyleIsMatchedTo": {
+    "en": "Each style is matched to the character of the stage — the terrain, the city, the day in the race. Below are real stages from the 2026 Tour de France — the GPX-framed map on the left, the finished Cartosketch render on the right.",
+    "ar": "كل نمط مطابق لطابع المرحلة — التضاريس والمدينة واليوم في السباق. أدناه مراحل حقيقية من طواف فرنسا 2026 — الخريطة المؤطّرة بصيغة GPX قبل التنميق، وتصيير Cartosketch النهائي بعده.",
+    "fr": "Chaque style est adapté au caractère de l'étape — le terrain, la ville, la journée dans la course. Ci-dessous figurent de réelles étapes du Tour de France 2026 — la carte cadrée par le GPX à gauche, le croquis Cartosketch finalisé à droite.",
+    "ja": "それぞれのスタイルは、地形、都市、レースの日に応じて、ステージの特徴に合わせて選択されます。以下はツール・ド・フランス 2026 の実際のステージです。左側が GPX で切り取られた元のルートマップ、右側が Cartosketch による最終アートです。",
+    "ko": "각 스타일은 지형, 도시, 레이스 일정 등 스테이지의 특성에 맞춰 구성됩니다. 아래는 투르 드 프랑스 2026의 실제 스테이지들로, 왼쪽은 GPX로 고정된 기본 루트 맵이며 오른쪽은 Cartosketch로 렌더링된 최종 작품입니다.",
+    "pt": "Cada estilo é adaptado ao caráter da etapa — o terreno, a cidade, o dia na corrida. Abaixo estão etapas reais do Tour de France 2026 — o mapa emoldurado pelo GPX à esquerda e o render final do Cartosketch à direita.",
+    "zh": "每种风格都与赛段的特质相得益彰——地形、城市、当天在整场比赛中的角色。以下为 2026 环法的真实赛段——左侧为 GPX 锁定的基础路线图，右侧为 Cartosketch 渲染出的最终画作。"
+  },
+  "altTourDeFrance2026Stage": {
+    "en": "Tour de France 2026 Stage 7 route — Route map",
+    "ar": "مسار المرحلة 7 من طواف فرنسا 2026 — خريطة المسار",
+    "fr": "Itinéraire de l'étape 7 du Tour de France 2026 — Carte d'itinéraire",
+    "ja": "ツール・ド・フランス 2026 第7ステージのルート — ルート地図",
+    "ko": "투르 드 프랑스 2026 스테이지 7 경로 — 경로 지도",
+    "pt": "Percurso da etapa 7 do Tour de France 2026 — Mapa da rota",
+    "zh": "环法 2026 第 7 赛段路线 — 路线地图"
+  },
+  "textRouteMap": {
+    "en": "Route map",
+    "ar": "خريطة المسار",
+    "fr": "Carte d'itinéraire",
+    "ja": "ルート地図",
+    "ko": "경로 지도",
+    "pt": "Mapa da rota",
+    "zh": "路线地图"
+  },
+  "altTourDeFrance2026Stage2": {
+    "en": "Tour de France 2026 Stage 7 route — Cartosketch",
+    "ar": "مسار المرحلة 7 من طواف فرنسا 2026 — Cartosketch",
+    "fr": "Itinéraire de l'étape 7 du Tour de France 2026 — Cartosketch",
+    "ja": "ツール・ド・フランス 2026 第7ステージのルート — Cartosketch",
+    "ko": "투르 드 프랑스 2026 스테이지 7 경로 — Cartosketch",
+    "pt": "Percurso da etapa 7 do Tour de France 2026 — Cartosketch",
+    "zh": "环法 2026 第 7 赛段路线 — Cartosketch"
+  },
+  "arialabelRouteMapCartosketch": {
+    "en": "Route map / Cartosketch",
+    "ar": "خريطة المسار / Cartosketch",
+    "fr": "Carte d'itinéraire / Cartosketch",
+    "ja": "ルート地図 / Cartosketch",
+    "ko": "경로 지도 / Cartosketch",
+    "pt": "Mapa da rota / Cartosketch",
+    "zh": "路线地图 / Cartosketch"
+  },
+  "textStage7TheLongFlat": {
+    "en": "Stage 7 — the long flat sprint run into Bordeaux, drawn in bold Comic linework to capture the raw speed.",
+    "ar": "المرحلة 7 — المسار السريع الطويل نحو بوردو، مرسوم بخطوط كوميك جريئة لتسارع المجموعة الافتتاحي.",
+    "fr": "Étape 7 — le long sprint plat vers Bordeaux, dessiné en lignes fortes style Comic pour capturer la vitesse pure.",
+    "ja": "第7ステージ — ボルドーへと向かう長い平坦スプリント。スピード感を捉える大胆なコミック風の線画。",
+    "ko": "스테이지 7 — 보르도로 향하는 긴 평지 스프린트. 속도감을 담아낸 대담한 코믹 만화풍 선화.",
+    "pt": "Etapa 7 — o longo sprint plano até Bordéus, desenhado com linhas marcantes estilo Comic para capturar a velocidade.",
+    "zh": "第 7 赛段——直达波尔多的漫长平路冲刺段，以粗线条漫画风捕捉风驰电掣的冲线速度感。"
+  },
+  "altTourDeFrance2026Stage3": {
+    "en": "Tour de France 2026 Stage 16 time trial route — Route map",
+    "ar": "مسار المرحلة 16 من طواف فرنسا 2026 (سباق ضد الساعة) — خريطة المسار",
+    "fr": "Itinéraire du contre-la-montre de l'étape 16 du Tour de France 2026 — Carte d'itinéraire",
+    "ja": "ツール・ド・フランス 2026 第16ステージの個人タイムトライアルルート — ルート地図",
+    "ko": "투르 드 프랑스 2026 스테이지 16 개인 독주 경로 — 경로 지도",
+    "pt": "Percurso da etapa 16 do Tour de France 2026 (contrarrelógio) — Mapa da rota",
+    "zh": "环法 2026 第 16 赛段个人计时赛路线 — 路线地图"
+  },
+  "altTourDeFrance2026Stage4": {
+    "en": "Tour de France 2026 Stage 16 time trial route — Cartosketch",
+    "ar": "مسار المرحلة 16 من طواف فرنسا 2026 (سباق ضد الساعة) — Cartosketch",
+    "fr": "Itinéraire du contre-la-montre de l'étape 16 du Tour de France 2026 — Cartosketch",
+    "ja": "ツール・ド・フランス 2026 第16ステージの個人タイムトライアルルート — Cartosketch",
+    "ko": "투르 드 프랑스 2026 스테이지 16 개인 독주 경로 — Cartosketch",
+    "pt": "Percurso da etapa 16 do Tour de France 2026 (contrarrelógio) — Cartosketch",
+    "zh": "环法 2026 第 16 赛段个人计时赛路线 — Cartosketch"
+  },
+  "textStage16TheTechnicalIndividual": {
+    "en": "Stage 16 — the technical individual time trial along Lake Geneva, rendered as a technical Blueprint.",
+    "ar": "المرحلة 16 — سباق ضد الساعة الفردي التقني على طول بحيرة جنيف، مقدم كمخطط أزرق هندسي دقيق.",
+    "fr": "Étape 16 — le contre-la-montre individuel technique le long du lac Léman, rendu en plan technique Blueprint.",
+    "ja": "第16ステージ — レマン湖沿いのテクニカルな個人タイムトライアル。精緻な設計図（青写真）風の描写。",
+    "ko": "스테이지 16 — 제네바 호수를 따라 달리는 기술적인 개인 독주(ITT). 정밀한 독주 엔지니어링 청사진 풍.",
+    "pt": "Etapa 16 — o contrarrelógio individual técnico ao longo do Lago Genebra, renderizado como um Blueprint técnico.",
+    "zh": "第 16 赛段——沿日内瓦湖畔展开的技术型个人计时赛，渲染为精密的工程蓝图。"
+  },
+  "altTourDeFrance2026Stage5": {
+    "en": "Tour de France 2026 Stage 2 route — Route map",
+    "ar": "مسار المرحلة 2 من طواف فرنسا 2026 — خريطة المسار",
+    "fr": "Itinéraire de l'étape 2 du Tour de France 2026 — Carte d'itinéraire",
+    "ja": "ツール・ド・フランス 2026 第2ステージのルート — ルート地図",
+    "ko": "투르 드 프랑스 2026 스테이지 2 경로 — 경로 지도",
+    "pt": "Percurso da etapa 2 do Tour de France 2026 — Mapa da rota",
+    "zh": "环法 2026 第 2 赛段路线 — 路线地图"
+  },
+  "altTourDeFrance2026Stage6": {
+    "en": "Tour de France 2026 Stage 2 route — Cartosketch",
+    "ar": "مسار المرحلة 2 من طواف فرنسا 2026 — Cartosketch",
+    "fr": "Itinéraire de l'étape 2 du Tour de France 2026 — Cartosketch",
+    "ja": "ツール・ド・フランス 2026 第2ステージのルート — Cartosketch",
+    "ko": "투르 드 프랑스 2026 스테이지 2 경로 — Cartosketch",
+    "pt": "Percurso da etapa 2 do Tour de France 2026 — Cartosketch",
+    "zh": "环法 2026 第 2 赛段路线 — Cartosketch"
+  },
+  "textStage2TheCoastalHills": {
+    "en": "Stage 2 — the coastal hills run from Tarragona to Barcelona, washed in soft Watercolor.",
+    "ar": "المرحلة 2 — التلال الساحلية من تاراجونا إلى برشلونة، ملونة بألوان مائية ناعمة.",
+    "fr": "Étape 2 — les colines côtières de Tarragone à Barcelone, baignées d'une Aquarelle douce.",
+    "ja": "第2ステージ — タラゴナからバルセロナへ至る海岸沿いの丘陵ルート。柔らかな水彩画風。",
+    "ko": "스테이지 2 — 타라고나에서 바르셀로나로 이어지는 해안 언덕. 부드러운 수채화풍.",
+    "pt": "Etapa 2 — as colinas costeiras de Tarragona a Barcelona, banhadas em uma suave Aquarela.",
+    "zh": "第 2 赛段——塔拉戈纳至巴塞罗那的地中海海岸丘陵，晕染在柔柔的水彩中。"
+  },
+  "altTourDeFrance2026Stage7": {
+    "en": "Tour de France 2026 Stage 3 route — Route map",
+    "ar": "مسار المرحلة 3 من طواف فرنسا 2026 — خريطة المسار",
+    "fr": "Itinéraire de l'étape 3 du Tour de France 2026 — Carte d'itinéraire",
+    "ja": "ツール・ド・フランス 2026 第3ステージのルート — ルート地図",
+    "ko": "투르 드 프랑스 2026 스테이지 3 경로 — 경로 지도",
+    "pt": "Percurso da etapa 3 do Tour de France 2026 — Mapa da rota",
+    "zh": "环法 2026 第 3 赛段路线 — 路线地图"
+  },
+  "altTourDeFrance2026Stage8": {
+    "en": "Tour de France 2026 Stage 3 route — Cartosketch",
+    "ar": "مسار المرحلة 3 من طواف فرنسا 2026 — Cartosketch",
+    "fr": "Itinéraire de l'étape 3 du Tour de France 2026 — Cartosketch",
+    "ja": "ツール・ド・フランス 2026 第3ステージのルート — Cartosketch",
+    "ko": "투르 드 프랑스 2026 스테이지 3 경로 — Cartosketch",
+    "pt": "Percurso da etapa 3 do Tour de France 2026 — Cartosketch",
+    "zh": "环法 2026 第 3 赛段路线 — Cartosketch"
+  },
+  "textStage3ClimbingIntoThe": {
+    "en": "Stage 3 — climbing into the Pyrenees towards Les Angles, in rich Oil Painting strokes.",
+    "ar": "المرحلة 3 — الصعود في جبال البيرينيه نحو ليز أنجلز، بضربات غنية بالألوان الزيتية.",
+    "fr": "Étape 3 — l'ascension des Pyrénées vers Les Angles, avec les touches riches de la Peinture à l'huile.",
+    "ja": "第3ステージ — レ・ザングルへとピレネーを登るルート。重厚な油絵風のタッチ。",
+    "ko": "스테이지 3 — 레장글을 향해 피레네산맥을 오르는 오르막. 풍부한 유화 질감의 터치.",
+    "pt": "Etapa 3 — a subida nos Pirenéus em direção a Les Angles, em pinceladas ricas de Pintura a óleo.",
+    "zh": "第 3 赛段——直入比利牛斯山脉勒昂格莱的爬坡，笔触饱满的油画质感。"
+  },
+  "altTourDeFrance2026Stage9": {
+    "en": "Tour de France 2026 Stage 6 route — Route map",
+    "ar": "مسار المرحلة 6 من طواف فرنسا 2026 — خريطة المسار",
+    "fr": "Itinéraire de l'étape 6 du Tour de France 2026 — Carte d'itinéraire",
+    "ja": "ツール・ド・フランス 2026 第6ステージのルート — ルート地図",
+    "ko": "투르 드 프랑스 2026 스테이지 6 경로 — 경로 지도",
+    "pt": "Percurso da etapa 6 do Tour de France 2026 — Mapa da rota",
+    "zh": "环法 2026 第 6 赛段路线 — 路线地图"
+  },
+  "altTourDeFrance2026Stage10": {
+    "en": "Tour de France 2026 Stage 6 route — Cartosketch",
+    "ar": "مسار المرحلة 6 من طواف فرنسا 2026 — Cartosketch",
+    "fr": "Itinéraire de l'étape 6 du Tour de France 2026 — Cartosketch",
+    "ja": "ツール・ド・フランス 2026 第6ステージのルート — Cartosketch",
+    "ko": "투르 드 프랑스 2026 스테이지 6 경로 — Cartosketch",
+    "pt": "Percurso da etapa 6 do Tour de France 2026 — Cartosketch",
+    "zh": "环法 2026 第 6 赛段路线 — Cartosketch"
+  },
+  "textStage6PyreneanPeaksAnd": {
+    "en": "Stage 6 — Pyrenean peaks and the UNESCO Gavarnie Cirque summit finish, painted as a Ghibli watercolor.",
+    "ar": "المرحلة 6 — قمم البيرينيه ونهاية القمة في سيرك غافارني (اليونسكو)، مرسومة بألوان مائية جيبلي.",
+    "fr": "Étape 6 — sommets pyrénéens et arrivée au cirque de Gavarnie (UNESCO), peint en aquarelle Ghibli.",
+    "ja": "第6ステージ — ピレネーの山々とユネスコ世界遺産のガヴァルニー圏谷への山頂フィニッシュ。ジブリ風水彩画。",
+    "ko": "스테이지 6 — 피레네의 봉우리들과 유네스코 가바르니 서클 산악 피니시. 지브리 수채화풍.",
+    "pt": "Etapa 6 — picos pirenaicos e chegada no topo do Circo de Gavarnie (UNESCO), pintado como uma aquarela Ghibli.",
+    "zh": "第 6 赛段——比利牛斯高山赛段与加瓦尔涅冰斗山顶终点，绘成吉卜力风的水彩。"
+  },
+  "altTourDeFrance2026Stage11": {
+    "en": "Tour de France 2026 Stage 19 route — Route map",
+    "ar": "مسار المرحلة 19 من طواف فرنسا 2026 — خريطة المسار",
+    "fr": "Itinéraire de l'étape 19 du Tour de France 2026 — Carte d'itinéraire",
+    "ja": "ツール・ド・フランス 2026 第19ステージのルート — ルート地図",
+    "ko": "투르 드 프랑스 2026 스테이지 19 경로 — 경로 지도",
+    "pt": "Percurso da etapa 19 do Tour de France 2026 — Mapa da rota",
+    "zh": "环法 2026 第 19 赛段路线 — 路线地图"
+  },
+  "altTourDeFrance2026Stage12": {
+    "en": "Tour de France 2026 Stage 19 route — Cartosketch",
+    "ar": "مسار المرحلة 19 من طواف فرنسا 2026 — Cartosketch",
+    "fr": "Itinéraire de l'étape 19 du Tour de France 2026 — Cartosketch",
+    "ja": "ツール・ド・フランス 2026 第19ステージのルート — Cartosketch",
+    "ko": "투르 드 프랑스 2026 스테이지 19 경로 — Cartosketch",
+    "pt": "Percurso da etapa 19 do Tour de France 2026 — Cartosketch",
+    "zh": "环法 2026 第 19 赛段路线 — Cartosketch"
+  },
+  "textStage19TheLegendaryClimb": {
+    "en": "Stage 19 — the legendary climb up the 21 hairpins to Alpe d'Huez, swirling with Van Gogh brushwork.",
+    "ar": "المرحلة 19 — الصعود الأسطوري لـ 21 منعطفاً إلى ألب دويز، مع تموجات ضربات فرشاة فان جوخ.",
+    "fr": "Étape 19 — la montée légendaire des 21 virages de l'Alpe d'Huez, tourbillonnant sous les coups de pinceau de Van Gogh.",
+    "ja": "第19ステージ — ラルプ・デュエズの伝説的な21 of ヘアピンカーブ。うねるようなゴッホ風の筆致。",
+    "ko": "스테이지 19 — 알프뒤에즈의 전설적인 21개 헤어핀 오르막. 소용돌이치는 반 고흐풍 붓터치.",
+    "pt": "Etapa 19 — a lendária subida das 21 curvas para Alpe d'Huez, com o movimento das pinceladas de Van Gogh.",
+    "zh": "第 19 赛段——攀登拥有21个经典发卡弯的阿尔普迪埃，旋转的梵高笔触翻涌其间。"
+  },
+  "altTourDeFrance2026Stage13": {
+    "en": "Tour de France 2026 Stage 1 route — Route map",
+    "ar": "مسار المرحلة 1 من طواف فرنسا 2026 — خريطة المسار",
+    "fr": "Itinéraire de l'étape 1 du Tour de France 2026 — Carte d'itinéraire",
+    "ja": "ツール・ド・フランス 2026 第1ステージのルート — ルート地図",
+    "ko": "투르 드 프랑스 2026 스테이지 1 경로 — 경로 지도",
+    "pt": "Percurso da etapa 1 do Tour de France 2026 — Mapa da rota",
+    "zh": "环法 2026 第 1 赛段路线 — 路线地图"
+  },
+  "altTourDeFrance2026Stage14": {
+    "en": "Tour de France 2026 Stage 1 route — Cartosketch",
+    "ar": "مسار المرحلة 1 من طواف فرنسا 2026 — Cartosketch",
+    "fr": "Itinéraire de l'étape 1 du Tour de France 2026 — Cartosketch",
+    "ja": "ツール・ド・フランス 2026 第1ステージのルート — Cartosketch",
+    "ko": "투르 드 프랑스 2026 스테이지 1 경로 — Cartosketch",
+    "pt": "Percurso da etapa 1 do Tour de France 2026 — Cartosketch",
+    "zh": "环法 2026 第 1 赛段路线 — Cartosketch"
+  },
+  "textStage1TheOpeningGrand": {
+    "en": "Stage 1 — the opening Grand Départ team time trial in Barcelona, lit with cinematic Shinkai skies.",
+    "ar": "المرحلة 1 — سباق ضد الساعة للفرق الافتتاحي في برشلونة، تحت سماء شينكاي السينمائية.",
+    "fr": "Étape 1 — le contre-la-montre par équipes du Grand Départ à Barcelone, baigné d'un ciel cinématographique Shinkai.",
+    "ja": "第1ステージ — バルセロナでの開幕チームタイムトライアル。映画のような新海誠風の空。",
+    "ko": "스테이지 1 — 바르셀로나에서 열린 개막 팀 독주(TTT). 영화 같은 신카이풍 하늘.",
+    "pt": "Etapa 1 — o contrarrelógio por equipas inaugural em Barcelona, sob um céu cinematográfico Shinkai.",
+    "zh": "第 1 赛段——巴塞罗那开幕的团队计时赛，沐浴在电影般的新海诚天空下。"
+  },
+  "altTourDeFrance2026Stage15": {
+    "en": "Tour de France 2026 Stage 21 route — Route map",
+    "ar": "مسار المرحلة 21 من طواف فرنسا 2026 — خريطة المسار",
+    "fr": "Itinéraire de l'étape 21 du Tour de France 2026 — Carte d'itinéraire",
+    "ja": "ツール・ド・フランス 2026 第21ステージのルート — ルート地図",
+    "ko": "투르 드 프랑스 2026 스테이지 21 경로 — 경로 지도",
+    "pt": "Percurso da etapa 21 do Tour de France 2026 — Mapa da rota",
+    "zh": "环法 2026 第 21 赛段路线 — 路线地图"
+  },
+  "altTourDeFrance2026Stage16": {
+    "en": "Tour de France 2026 Stage 21 route — Cartosketch",
+    "ar": "مسار المرحلة 21 من طواف فرنسا 2026 — Cartosketch",
+    "fr": "Itinéraire de l'étape 21 du Tour de France 2026 — Cartosketch",
+    "ja": "ツール・ド・フランス 2026 第21ステージのルート — Cartosketch",
+    "ko": "투르 드 프랑스 2026 스테이지 21 경로 — Cartosketch",
+    "pt": "Percurso da etapa 21 do Tour de France 2026 — Cartosketch",
+    "zh": "环法 2026 第 21 赛段路线 — Cartosketch"
+  },
+  "textStage21TheFinalLoop": {
+    "en": "Stage 21 — the final loop on the Champs-Élysées in Paris, glowing in neon Cyberpunk.",
+    "ar": "المرحلة 21 — الجولة النهائية في الشانزلزيه في باريس، متوهجة بأسلوب السايبربانك المضيء.",
+    "fr": "Étape 21 — le final sur les Champs-Élysées à travers Paris, illuminé en Cyberpunk néon.",
+    "ja": "第21ステージ — パリのシャンゼリゼ大通りでの最終周回。ネオンが輝くサイバーパンク風。",
+    "ko": "스테이지 21 — 파리 샹젤리제 거리의 최종 회전 코스. 네온 빛의 사이버펑크풍.",
+    "pt": "Etapa 21 — a volta final nos Campos Elísseos em Paris, brilhando em néon Cyberpunk.",
+    "zh": "第 21 赛段——巴黎香榭丽舍大街的终极收官赛圈，在霓虹赛博朋克中流光溢彩。"
+  },
+  "idWhyCyclistsChooseCartosketch": {
+    "en": "why-cyclists-choose-cartosketch",
+    "ar": "cartosketch",
+    "fr": "pourquoi-les-cyclistes-choisissent-cartosketch",
+    "ja": "cartosketch",
+    "ko": "cartosketch",
+    "pt": "por-que-os-ciclistas-escolhem-o-cartosketch",
+    "zh": "cartosketch"
+  },
+  "textWhyCyclistsChooseCartosketch": {
+    "en": "Why cyclists choose Cartosketch",
+    "ar": "لماذا يختار راكبو الدراجات Cartosketch",
+    "fr": "Pourquoi les cyclistes choisissent Cartosketch",
+    "ja": "サイクリストがCartosketchを選ぶ理由",
+    "ko": "사이클리스트가 Cartosketch를 선택하는 이유",
+    "pt": "Por que os ciclistas escolhem o Cartosketch",
+    "zh": "为什么骑行者选择 Cartosketch"
+  },
+  "textNeed": {
+    "en": "Need",
+    "ar": "الحاجة",
+    "fr": "Besoin",
+    "ja": "ニーズ",
+    "ko": "니즈",
+    "pt": "Necessidade",
+    "zh": "骑行者需求"
+  },
+  "textHowCartosketchHelps": {
+    "en": "How Cartosketch helps",
+    "ar": "كيف يساعد Cartosketch",
+    "fr": "Comment Cartosketch vous aide",
+    "ja": "Cartosketchによる解決策",
+    "ko": "Cartosketch의 해결 방법",
+    "pt": "Como o Cartosketch ajuda",
+    "zh": "Cartosketch 如何助力"
+  },
+  "textRouteFromYourGPSData": {
+    "en": "Route from your GPS data",
+    "ar": "مسار من بيانات GPS الخاصة بك",
+    "fr": "Parcours issu de vos données GPS",
+    "ja": "GPSデータに基づくルート",
+    "ko": "GPS 데이터 기반 경로",
+    "pt": "Rota a partir dos seus dados GPS",
+    "zh": "来自 GPS 数据的路线"
+  },
+  "textYourUploadedCoordinatesSupplyThe": {
+    "en": "Your uploaded coordinates supply the route overlay; review it against the generated background.",
+    "ar": "تحدد الإحداثيات المرفوعة خط المسار؛ راجعه مع الخلفية المولّدة.",
+    "fr": "Vos coordonnées fournissent le tracé superposé ; vérifiez-le avec le fond généré.",
+    "ja": "アップロードした座標をルート線として重ねます。生成された背景と合わせて確認してください。",
+    "ko": "업로드한 좌표로 경로 선을 겹칩니다. 생성된 배경과 함께 확인하세요.",
+    "pt": "As coordenadas enviadas definem a rota sobreposta; confira-a junto com o fundo gerado.",
+    "zh": "根据上传坐标叠加路线线条，生成后请结合底图检查成图。"
+  },
+  "textAStylePerStage": {
+    "en": "A style per stage",
+    "ar": "نمط لكل مرحلة",
+    "fr": "Un style par étape",
+    "ja": "ステージごとのスタイル",
+    "ko": "스테이지별 스타일",
+    "pt": "Um estilo por etapa",
+    "zh": "每个赛段各配风格"
+  },
+  "textComicForTheBunchSprint": {
+    "en": "Comic for the bunch sprint, Blueprint for the time trial, Van Gogh for Ventoux, Cyberpunk for the Paris finale.",
+    "ar": "كوميك لتسارع المجموعة، مخطط أزرق للتجربة الزمنية، فان جوخ لفينتو، سايبربانك لختام باريس.",
+    "fr": "Comic pour le sprint massif, Plan technique pour le contre-la-montre, Van Gogh pour le Ventoux, Cyberpunk pour le final parisien.",
+    "ja": "集団スプリントにはコミック、タイムトライアルにはブループリント、ヴァントゥーにはゴッホ、パリの締めくくりにはサイバーパンクを。",
+    "ko": "집단 스프린트에는 코믹, 타임트라이얼에는 블루프린트, 방투에는 반 고흐, 파리 피날레에는 사이버펑크를.",
+    "pt": "Quadrinhos para o sprint, Planta técnica para o contrarrelógio, Van Gogh para o Ventoux, Cyberpunk para o final em Paris.",
+    "zh": "集团冲刺用漫画，个人计时赛用蓝图，旺图山用梵高，巴黎收官用赛博朋克。"
+  },
+  "textAWholeRaceSet": {
+    "en": "A whole-race set",
+    "ar": "مجموعة سباق كاملة",
+    "fr": "Une série de toute la course",
+    "ja": "大会まるごとのセット",
+    "ko": "대회 전체 세트",
+    "pt": "Um conjunto da prova inteira",
+    "zh": "整届成套呈现"
+  },
+  "textRenderEveryStageOfA": {
+    "en": "Render every stage of a Grand Tour or sportive in matching or contrasting styles for a multi-panel wall.",
+    "ar": "صيّر كل مرحلة من طواف كبير أو سبورتيف بأنماط متطابقة أو متباينة لجدار متعدد اللوحات.",
+    "fr": "Rendez chaque étape d'un Grand Tour ou d'une cyclosportive en styles assortis ou contrastés pour un mur en plusieurs panneaux.",
+    "ja": "グランツールやグランフォンドの全ステージを、統一またはコントラストのスタイルで一面の多パネルウォールにレンダリング。",
+    "ko": "그랜드 투어나 그란폰도의 모든 스테이지를 통일 또는 대비되는 스타일의 여러 패널 벽으로 렌더링.",
+    "pt": "Renderize cada etapa de uma Grande Volta ou granfondo em estilos combinando ou contrastando para uma parede de vários painéis.",
+    "zh": "把一届大环赛或 Gran Fondo 的每个赛段，用统一或对比的风格渲染成一整面多联画墙。"
+  },
+  "textResolutionAndPrintSizing": {
+    "en": "Resolution and print sizing",
+    "ar": "الدقة وحجم الطباعة",
+    "fr": "Résolution et taille d’impression",
+    "ja": "解像度と印刷サイズ",
+    "ko": "해상도와 인쇄 크기",
+    "pt": "Resolução e tamanho de impressão",
+    "zh": "分辨率与打印尺寸"
+  },
+  "textFreeAccountsGenerateAt1K": {
+    "en": "Free accounts generate at 1K; Plus/Pro subscribers or users with a positive credit-pack balance can choose up to 2K. Actual pixel dimensions depend on the provider and aspect ratio.",
+    "ar": "تولّد الحسابات المجانية بدقة 1K; يمكن لمشتركي Plus/Pro أو من لديهم رصيد موجب في حزمة أرصدة اختيار دقة تصل إلى 2K. تعتمد أبعاد البكسل الفعلية على المزوّد ونسبة الأبعاد.",
+    "fr": "Les comptes gratuits génèrent en 1K; Les abonnés Plus/Pro ou les utilisateurs ayant un solde positif de crédits achetés en pack peuvent choisir jusqu’à 2K. Les dimensions réelles en pixels dépendent du fournisseur et du format.",
+    "ja": "無料アカウントは1Kで生成できます。Plus/Proの契約中、またはクレジットパックの残高がある場合は最大2Kを選択できます。実際のピクセル寸法はプロバイダーと縦横比によって異なります。",
+    "ko": "무료 계정은 1K로 생성합니다; Plus/Pro 구독자 또는 크레딧 팩 잔액이 있는 사용자는 최대 2K를 선택할 수 있습니다. 실제 픽셀 크기는 제공업체와 화면 비율에 따라 달라집니다.",
+    "pt": "Contas gratuitas geram em 1K; Assinantes Plus/Pro ou usuários com saldo positivo de pacote de créditos podem escolher até 2K. As dimensões reais em pixels dependem do provedor e da proporção.",
+    "zh": "免费用户生成 1K；Plus/Pro 订阅用户或积分包余额大于零的用户可选择最高 2K。实际像素尺寸取决于供应商和画幅比例。"
+  },
+  "textCommercialLicense": {
+    "en": "Commercial license",
+    "ar": "ترخيص تجاري",
+    "fr": "Licence commerciale",
+    "ja": "商用ライセンス",
+    "ko": "상업용 라이선스",
+    "pt": "Licença comercial",
+    "zh": "商业使用授权"
+  },
+  "textSellFinisherPrintsClubKit": {
+    "en": "Sell finisher prints, club kit graphics, or print-on-demand products with any paid plan.",
+    "ar": "بِع مطبوعات المنهين أو رسومات أطقم النادي أو منتجات الطباعة عند الطلب مع أي خطة مدفوعة.",
+    "fr": "Vendez des impressions de finisher, des visuels de maillots de club ou des produits d'impression à la demande avec n'importe quelle formule payante.",
+    "ja": "いずれの有料プランでも、完走記念プリント、クラブジャージのデザイン、またはオンデマンド印刷製品を販売できます。",
+    "ko": "모든 유료 요금제에서 완주 기념 프린트, 클럽 저지 디자인 또는 주문형 인쇄 상품을 판매할 수 있습니다.",
+    "pt": "Venda impressões de finisher, artes para camisas de clube ou produtos sob demanda com qualquer plano pago.",
+    "zh": "任何付费计划均含商用版权——可售卖完赛印刷品、车队服饰图案或开展按需印刷（POD）。"
+  },
+  "idPlaybookCreateAndReviewYour": {
+    "en": "playbook-create-and-review-your-route-poster",
+    "ar": "",
+    "fr": "guide-cr-er-et-v-rifier-votre-affiche-de-parcours",
+    "ja": "",
+    "ko": "",
+    "pt": "guia-crie-e-revise-seu-p-ster-de-rota",
+    "zh": ""
+  },
+  "textPlaybookCreateAndReviewYour": {
+    "en": "Playbook: create and review your route poster",
+    "ar": "الدليل: إنشاء ملصق المسار ومراجعته",
+    "fr": "Guide : créer et vérifier votre affiche de parcours",
+    "ja": "ルートポスターの作成と確認の手順",
+    "ko": "경로 포스터 만들기 및 검토 안내",
+    "pt": "Guia: crie e revise seu pôster de rota",
+    "zh": "制作指南：创建并检查路线海报"
+  },
+  "textExportEachStageGPXFrom": {
+    "en": "Export each stage GPX from Strava or Garmin — or download the official stage GPX from the race or a site like cyclingstage.",
+    "ar": "صدّر ملف GPX لكل مرحلة من Strava أو Garmin — أو نزّل ملف المرحلة الرسمي من السباق أو من موقع مثل cyclingstage.",
+    "fr": "Exportez le GPX de chaque étape depuis Strava ou Garmin — ou téléchargez le GPX officiel de l'étape depuis le site de la course ou une plateforme comme cyclingstage.",
+    "ja": "StravaやGarminから各ステージのGPXをエクスポートするか、レースの公式サイトやcyclingstageなどのサイトから公式ステージのGPXをダウンロードします。",
+    "ko": "Strava나 Garmin에서 각 스테이지의 GPX를 내보내거나, 대회 공식 사이트 또는 cyclingstage 같은 웹사이트에서 공식 스테이지 GPX를 다운로드하세요.",
+    "pt": "Exporte o GPX de cada etapa do Strava ou Garmin — ou baixe o GPX oficial da etapa no site da prova ou em um site como o cyclingstage.",
+    "zh": "从 Strava 或 Garmin 导出每个赛段的 GPX——或从赛事官网或 cyclingstage 等网站下载官方赛段 GPX。"
+  },
+  "textOpenDashChatsAndAttach": {
+    "en": "Open /dash/chats and attach your GPX or FIT file to a message describing the poster you want.",
+    "ar": "افتح /dash/chats وأرفق ملف GPX أو FIT برسالة تصف الملصق الذي تريده.",
+    "fr": "Ouvrez /dash/chats et joignez votre fichier GPX ou FIT à un message décrivant l’affiche souhaitée.",
+    "ja": "/dash/chatsを開き、作りたいポスターを説明するメッセージにGPXまたはFITファイルを添付します。",
+    "ko": "/dash/chats를 열고 원하는 포스터를 설명하는 메시지에 GPX 또는 FIT 파일을 첨부하세요.",
+    "pt": "Abra /dash/chats e anexe seu arquivo GPX ou FIT a uma mensagem descrevendo o pôster desejado.",
+    "zh": "打开 /dash/chats，在消息中附上 GPX 或 FIT 文件，并描述想制作的海报。"
+  },
+  "textPickAStyleThatFits": {
+    "en": "Pick a style that fits the stage — a sprint, a mountain summit, a time trial, the city finale. Review the proposed style, aspect ratio, resolution, and credit cost, then confirm generation. Processing time varies.",
+    "ar": "اختر نمطًا يناسب المرحلة — تسارع، قمة جبلية، تجربة زمنية، أو ختام المدينة. راجع النمط ونسبة الأبعاد والدقة وتكلفة الأرصدة المقترحة ثم أكّد التوليد. يختلف وقت المعالجة حسب الظروف.",
+    "fr": "Choisissez un style adapté à l'étape — un sprint, un sommet de montagne, un contre-la-montre, le final en ville. Vérifiez le style, le format, la résolution et le coût en crédits proposés, puis confirmez la génération. Le temps de traitement varie.",
+    "ja": "ステージに合うスタイルを選びます（スプリント、山頂、タイムトライアル、市街地フィニッシュなど）。 提案されたスタイル、縦横比、解像度、必要クレジットを確認してから生成を確定します。処理時間は状況によって異なります。",
+    "ko": "스테이지에 어울리는 스타일을 선택하세요 (스프린트, 산 정상, 타임트라이얼, 도심 피날레 등). 제안된 스타일, 화면 비율, 해상도와 크레딧 비용을 검토한 후 생성을 확인하세요. 처리 시간은 상황에 따라 달라집니다.",
+    "pt": "Escolha um estilo que combine com a etapa (por exemplo, um sprint, um topo de montanha, um contrarrelógio, o final na cidade). Revise o estilo, a proporção, a resolução e o custo em créditos propostos, depois confirme a geração. O tempo de processamento varia.",
+    "zh": "选择契合赛段的风格——冲刺、高山之巅、计时赛、城市收官。 检查推荐风格、画幅比例、分辨率和积分报价，再确认生成。处理时间会有变化。"
+  },
+  "textOpenTheLinkedRouteEditor": {
+    "en": "Open the linked Route editor for fine adjustments to framing and route presentation; regenerate after changes when needed.",
+    "ar": "افتح محرر Route المرتبط لضبط التأطير وعرض المسار بدقة، وأعد التوليد بعد التعديلات عند الحاجة.",
+    "fr": "Ouvrez l’éditeur Route associé pour affiner le cadrage et la présentation du parcours. Relancez la génération après les modifications si nécessaire.",
+    "ja": "リンク先のRouteエディターで構図やルートの表示を細かく調整し、変更後は必要に応じて再生成します。",
+    "ko": "연결된 Route 편집기에서 구도와 경로 표시를 세밀하게 조정하고 변경 후 필요하면 다시 생성하세요.",
+    "pt": "Abra o editor de Route vinculado para ajustar o enquadramento e a apresentação da rota. Gere novamente após alterações quando necessário.",
+    "zh": "打开关联的 Route 编辑器，精细调整取景和路线呈现；修改后按需重新生成。"
+  },
+  "textReviewTheFinishedImageAnd": {
+    "en": "Review the finished image and download it from the editor. Free downloads are watermarked JPEGs; paid access or an existing clean-download unlock provides PNG. Check actual pixels and target PPI before printing.",
+    "ar": "راجع الصورة النهائية ونزّلها من المحرر. مجاناً تحصل على JPEG بعلامة مائية؛ ومع الوصول المدفوع أو فتح التنزيل سابقاً تحصل على PNG بلا علامة. تحقق من البكسلات الفعلية وقيمة PPI المستهدفة قبل الطباعة.",
+    "fr": "Vérifiez l’image finale et téléchargez-la depuis l’éditeur. Gratuitement, vous obtenez un JPEG avec filigrane ; avec l’accès payant ou un déblocage existant, un PNG sans filigrane. Vérifiez les pixels réels et les PPI visés avant impression.",
+    "ja": "完成画像を確認し、エディターからダウンロードします。無料は透かし入りJPEG、有料アクセスまたは解除済み作品は透かしなしPNGです。印刷前に実際のピクセル数と目標PPIを確認してください。",
+    "ko": "완성된 이미지를 검토하고 편집기에서 다운로드하세요. 무료는 워터마크 JPEG이며, 유료 권한이나 기존 잠금 해제가 있으면 워터마크 없는 PNG를 받을 수 있습니다. 인쇄 전 실제 픽셀과 목표 PPI를 확인하세요.",
+    "pt": "Revise a imagem final e baixe pelo editor. Grátis, você recebe JPEG com marca d’água; com acesso pago ou desbloqueio existente, PNG sem marca. Confira os pixels reais e o PPI desejado antes de imprimir.",
+    "zh": "检查成图并从编辑器下载。免费为水印 JPEG；有付费权限或作品已解锁无水印下载时可获取 PNG。打印前检查实际像素与目标 PPI。"
+  },
+  "textWholeRaceWallIdea": {
+    "en": "Whole-race wall idea",
+    "ar": "فكرة جدار السباق الكامل",
+    "fr": "Idée de mur pour toute la course",
+    "ja": "大会まるごとウォールのアイデア",
+    "ko": "대회 전체 벽 아이디어",
+    "pt": "Ideia de parede da prova inteira",
+    "zh": "整届成套上墙巧思"
+  },
+  "textAMultiPanelSetOf": {
+    "en": "A multi-panel set of a favourite Grand Tour — the sprint opener, the queen stage on Ventoux, the final Paris circuit — each in a style that matches the day, makes a gallery wall no single photo can.",
+    "ar": "مجموعة متعددة اللوحات لطواف كبير مفضّل — افتتاحية التسارع، المرحلة الملكية على فينتو، حلقة باريس الأخيرة — كل منها بنمط يناسب اليوم، تصنع جدار معرض لا تصنعه صورة واحدة.",
+    "fr": "Une série en plusieurs panneaux d'un Grand Tour préféré — le sprint d'ouverture, l'étape reine sur le Ventoux, le circuit final à Paris — chacun dans un style adapté à la journée, compose un mur de galerie qu'aucune photo unique ne peut égaler.",
+    "ja": "お気に入りのグランツールの多パネルセット（開幕スプリント、ヴァントゥーの女王ステージ、パリの最終サーキット）を、それぞれその日に合うスタイルで揃えれば、1枚の写真では決して表現できないギャラリーウォールが完成します。",
+    "ko": "좋아하는 그랜드 투어를 여러 패널 세트로(개막 스프린트, 방투의 퀸 스테이지, 파리 마지막 서킷) 각각 그날에 어울리는 스타일로 맞추면, 단 한 장의 사진으로는 결코 표현할 수 없는 갤러리 벽이 완성됩니다.",
+    "pt": "Um conjunto de vários painéis de uma Grande Volta favorita — o sprint de abertura, a etapa rainha no Ventoux, o circuito final em Paris — cada um em um estilo que combina com o dia, forma uma parede de galeria que nenhuma foto isolada consegue igualar.",
+    "zh": "把心爱的一届大环赛做成多联画套组——开赛冲刺、旺图山的女王赛段、巴黎收官赛圈——每张都配上契合当天的风格，拼出任何单张照片都无法企及的画廊墙。"
+  },
+  "idFaq": {
+    "en": "faq",
+    "ar": "",
+    "fr": "faq",
+    "ja": "",
+    "ko": "",
+    "pt": "perguntas-frequentes",
+    "zh": ""
+  },
+  "textFAQ": {
+    "en": "FAQ",
+    "ar": "الأسئلة الشائعة",
+    "fr": "FAQ",
+    "ja": "よくある質問",
+    "ko": "자주 묻는 질문",
+    "pt": "Perguntas frequentes",
+    "zh": "常见问题"
+  },
+  "textWhereDoIGetA": {
+    "en": "Where do I get a cycling stage's GPX file?",
+    "ar": "من أين أحصل على ملف GPX لمرحلة دراجات؟",
+    "fr": "Où puis-je obtenir le fichier GPX d'une étape cycliste ?",
+    "ja": "サイクリングステージのGPXファイルはどこで入手できますか？",
+    "ko": "사이클링 스테이지 GPX 파일은 어디서 구할 수 있나요?",
+    "pt": "Onde consigo o arquivo GPX de uma etapa de ciclismo?",
+    "zh": "我该从哪里获取骑行赛段的 GPX 文件？"
+  },
+  "textExportItFromStravaGarmin": {
+    "en": "Export it from Strava, Garmin Connect, or any GPS computer after your ride. For pro races, most organizers publish official stage GPX, and sites like cyclingstage offer free downloads for the Tour de France, Giro, Vuelta and the Classics.",
+    "ar": "صدّره من Strava أو Garmin Connect أو أي حاسوب GPS بعد رحلتك. للسباقات المحترفة، ينشر معظم المنظمين ملف مرحلة رسميًا، وتوفّر مواقع مثل cyclingstage تنزيلات مجانية لطواف فرنسا وجيرو وفويلتا والكلاسيكيات.",
+    "fr": "Exportez-le depuis Strava, Garmin Connect ou n'importe quel compteur GPS après votre sortie. Pour les courses professionnelles, la plupart des organisateurs publient un GPX officiel de l'étape, et des sites comme cyclingstage proposent des téléchargements gratuits pour le Tour de France, le Giro, la Vuelta et les Classiques.",
+    "ja": "ライド後、StravaやGarmin Connect、またはその他のサイクルコンピュータからエクスポートしてください。プロレースの場合、ほとんどの主催者が公式ステージのGPXを公開しているほか、cyclingstageなどのサイトでツール・ド・フランス、ジロ、ブエルタ、クラシックレースのファイルを無料でダウンロードできます。",
+    "ko": "라이딩 후 Strava, Garmin Connect 또는 기타 사이클링 컴퓨터에서 내보낼 수 있습니다. 프로 대회의 경우 대부분의 주최측이 공식 스테이지 GPX를 공개하며, cyclingstage 같은 웹사이트에서 투르 드 프랑스, 지로, 부엘타 및 클래식 대회 파일을 무료로 다운로드할 수 있습니다.",
+    "pt": "Exporte-o do Strava, do Garmin Connect ou de qualquer ciclocomputador depois da pedalada. Em provas profissionais, a maioria dos organizadores publica o GPX oficial da etapa, e sites como o cyclingstage oferecem downloads gratuitos do Tour de France, Giro, Vuelta e das Clássicas.",
+    "zh": "骑行结束后从 Strava、Garmin Connect 或任何码表导出。职业赛事方面，大多数主办方会提供官方赛段 GPX，cyclingstage 等网站也提供环法、环意、环西及古典赛的免费下载。"
+  },
+  "textDoesCartosketchKeepMyExact": {
+    "en": "Does Cartosketch keep my exact route?",
+    "ar": "هل يحتفظ Cartosketch بمساري الدقيق؟",
+    "fr": "Cartosketch conserve-t-il mon itinéraire exact ?",
+    "ja": "Cartosketchは正確なルートをそのまま維持しますか？",
+    "ko": "Cartosketch는 제 정확한 경로를 그대로 유지하나요?",
+    "pt": "O Cartosketch mantém minha rota exata?",
+    "zh": "Cartosketch 会保持我原始路线的准确性吗？"
+  },
+  "textTheRouteLineIsOverlaid": {
+    "en": "The route line is overlaid from your uploaded coordinates on an AI-generated basemap. GPS data can contain errors, and the artistic background may change geographic details; review the result before printing.",
+    "ar": "يُرسم خط المسار من الإحداثيات المرفوعة فوق خريطة خلفية مولّدة بالذكاء الاصطناعي. قد تحتوي بيانات GPS على أخطاء وقد تغيّر الخلفية الفنية تفاصيل جغرافية؛ راجع النتيجة قبل الطباعة.",
+    "fr": "La ligne du parcours est superposée à un fond généré par IA à partir des coordonnées importées. Les données GPS peuvent contenir des erreurs et le fond artistique modifier des détails géographiques. Vérifiez le résultat avant impression.",
+    "ja": "アップロードした座標から描くルート線を、AI生成の背景地図に重ねます。GPSデータには誤差があり、アート化された背景では地理的な細部が変わる場合があります。印刷前に仕上がりを確認してください。",
+    "ko": "업로드한 좌표를 바탕으로 경로 선을 AI가 생성한 배경 지도 위에 겹칩니다. GPS 데이터에는 오차가 있을 수 있고 예술적 배경은 지리적 세부 사항을 바꿀 수 있으므로 인쇄 전에 결과를 검토하세요.",
+    "pt": "A linha da rota é sobreposta a um mapa-base gerado por IA a partir das coordenadas enviadas. Os dados GPS podem conter erros e o fundo artístico pode alterar detalhes geográficos; revise o resultado antes de imprimir.",
+    "zh": "路线线条根据上传的坐标叠加到 AI 生成的底图上。GPS 数据可能有误差，艺术底图也可能改变地理细节；打印前请核对成图。"
+  },
+  "textCanIMakeAMatching": {
+    "en": "Can I make a matching set for a whole Grand Tour?",
+    "ar": "هل يمكنني صنع مجموعة متناسقة لطواف كبير كامل؟",
+    "fr": "Puis-je créer une série assortie pour tout un Grand Tour ?",
+    "ja": "グランツール1大会まるごとの揃いの作品を作れますか？",
+    "ko": "그랜드 투어 한 대회 전체를 통일된 세트로 만들 수 있나요?",
+    "pt": "Posso fazer um conjunto combinando de uma Grande Volta inteira?",
+    "zh": "我可以为一整届大环赛做成套作品吗？"
+  },
+  "textYesKeepOneStyleAcross": {
+    "en": "Yes. Keep one style across stages for a matching set, or vary styles for a multi-panel wall. Review each stage’s route overlay and generated background before printing.",
+    "ar": "نعم. استخدم نمطاً واحداً لكل المراحل أو نوّع الأنماط لتكوين عمل متعدد اللوحات. راجع خط المسار والخلفية المولّدة لكل مرحلة قبل الطباعة.",
+    "fr": "Oui. Gardez le même style pour toutes les étapes ou variez les styles pour un ensemble de plusieurs panneaux. Vérifiez le tracé superposé et le fond généré de chaque étape avant impression.",
+    "ja": "はい。同じスタイルで全ステージを統一したり、異なるスタイルで複数枚の作品を組み合わせたりできます。印刷前に各ステージのルート線と生成された背景を確認してください。",
+    "ko": "네. 모든 스테이지에 같은 스타일을 쓰거나 여러 스타일을 조합해 다중 패널 작품을 만들 수 있습니다. 인쇄 전에 각 스테이지의 경로 오버레이와 생성된 배경을 검토하세요.",
+    "pt": "Sim. Use o mesmo estilo em todas as etapas ou varie para uma composição com vários painéis. Revise a rota sobreposta e o fundo gerado de cada etapa antes de imprimir.",
+    "zh": "可以。各赛段沿用同一种风格可组成统一套组，也可用不同风格制作多联画。打印前逐一检查路线叠加层和生成底图。"
+  },
+  "textCanISellPrintsOf": {
+    "en": "Can I sell prints of race routes?",
+    "ar": "هل يمكنني بيع مطبوعات مسارات السباقات؟",
+    "fr": "Puis-je vendre des impressions d'itinéraires de course ?",
+    "ja": "レースルートの印刷物を販売することはできますか？",
+    "ko": "레이스 경로가 그려진 인쇄물을 판매할 수 있나요?",
+    "pt": "Posso vender impressões de rotas de prova?",
+    "zh": "我可以售卖路线海报的印刷品吗？"
+  },
+  "textYesAnyPaidPlanCredit": {
+    "en": "Yes. Any paid plan (Credit Pack, Plus, Pro) includes full commercial rights for finisher prints, club merch, and print-on-demand products. Note that race names and logos are trademarks of their organizers — sell the route art, not the branding.",
+    "ar": "نعم. أي خطة مدفوعة (حزمة الأرصدة، Plus، Pro) تشمل حقوقًا تجارية كاملة لمطبوعات المنهين وبضائع النادي ومنتجات الطباعة عند الطلب. لاحظ أن أسماء السباقات وشعاراتها علامات تجارية لمنظميها — بِع فن المسار، لا العلامة.",
+    "fr": "Oui. N'importe quelle formule payante (Credit Pack, Plus, Pro) inclut les droits commerciaux complets pour les impressions de finisher, les produits dérivés de club et les produits d'impression à la demande. Notez que les noms et logos des courses sont des marques déposées de leurs organisateurs — vendez l'illustration de l'itinéraire, pas la marque.",
+    "ja": "はい。いずれの有料プラン（クレジットパック、Plus、Pro）でも、完走記念プリント、クラブグッズ、およびオンデマンド印刷製品の完全な商用利用権が含まれています。ただし、レース名やロゴは主催者の商標であるため、ブランド名ではなく、ルートのアート作品として販売するようご注意ください。",
+    "ko": "네. 모든 유료 요금제(크레딧 팩, Plus, Pro)에는 완주 기념 프린트, 클럽 굿즈 및 주문형 인쇄 상품에 대한 상업적 이용 권한이 제공됩니다. 단, 대회 명칭과 로고는 주최측의 상표이므로 브랜딩이 아닌 경로 아트 자체를 판매해야 한다는 점에 유의해 주세요.",
+    "pt": "Sim. Qualquer plano pago (Credit Pack, Plus, Pro) inclui direitos comerciais completos para impressões de finisher, merch de clube e produtos sob demanda. Observe que nomes e logotipos de provas são marcas registradas de seus organizadores — venda a arte da rota, não a marca.",
+    "zh": "可以。任何付费套餐（Credit Pack、Plus、Pro）均包含完整的商业使用权，支持印制完赛纪念品、车队周边和按需印刷商品。请注意，各大赛事名称和 Logo 归主办方所有，建议销售“运动路线艺术画”，而非包含未授权品牌商标的产品。"
+  },
+  "textWhatSizeShouldIGenerate": {
+    "en": "What size should I generate for a poster?",
+    "ar": "ما الحجم الذي يجب أن أولّده لملصق؟",
+    "fr": "Quelle taille dois-je générer pour un poster ?",
+    "ja": "ポスター用にはどのサイズで生成すればよいですか？",
+    "ko": "포스터용으로는 어떤 크기로 생성해야 하나요?",
+    "pt": "Que tamanho devo gerar para um pôster?",
+    "zh": "打印海报我该选择多大尺寸？"
+  },
+  "textChooseARatioSuchAs": {
+    "en": "Choose a ratio such as 2:3 or 3:4 and check the downloaded image’s actual pixels. Print size in inches = pixels ÷ target PPI; 3000 pixels at 300 PPI gives 10 inches (25.4 cm). Up to 2K does not guarantee A2/A3 quality; confirm sizing with your printer.",
+    "ar": "اختر نسبة مثل 2:3 أو 3:4 وتحقق من عدد البكسلات الفعلي في الملف المنزّل. الحجم بالبوصة = البكسلات ÷ قيمة PPI المستهدفة؛ 3000 بكسل عند 300 PPI تعطي 10 بوصات (25.4 سم). الدقة حتى 2K لا تضمن جودة A2/A3؛ اتفق على الحجم مع المطبعة.",
+    "fr": "Choisissez un format comme 2:3 ou 3:4 et vérifiez les pixels réels du fichier téléchargé. Taille en pouces = pixels ÷ PPI cible ; 3000 pixels à 300 PPI donnent 10 pouces (25,4 cm). Jusqu’à 2K ne garantit pas la qualité A2/A3 ; confirmez le format avec l’imprimeur.",
+    "ja": "2:3や3:4などの比率を選び、ダウンロードした画像の実際のピクセル数を確認してください。印刷サイズ（インチ）= ピクセル数 ÷ 目標PPI。3000ピクセルを300 PPIで印刷すると10インチ（25.4 cm）です。最大2KでもA2/A3の画質は保証されません。印刷業者とサイズを確認してください。",
+    "ko": "2:3이나 3:4 등의 비율을 선택하고 다운로드한 이미지의 실제 픽셀을 확인하세요. 인쇄 크기(인치) = 픽셀 수 ÷ 목표 PPI이며, 3000픽셀을 300 PPI로 인쇄하면 10인치(25.4cm)입니다. 최대 2K가 A2/A3 품질을 보장하지는 않으므로 인쇄업체와 크기를 확인하세요.",
+    "pt": "Escolha uma proporção como 2:3 ou 3:4 e confira os pixels reais do arquivo baixado. Tamanho em polegadas = pixels ÷ PPI desejado; 3000 pixels a 300 PPI resultam em 10 polegadas (25,4 cm). Até 2K não garante qualidade A2/A3; confirme o tamanho com a gráfica.",
+    "zh": "可选择 2:3 或 3:4 等比例，并查看下载图片的实际像素。打印尺寸（英寸）= 像素数 ÷ 目标 PPI；例如 3000 像素按 300 PPI 打印为 10 英寸（25.4 厘米）。最高 2K 不代表保证 A2/A3 画质，请与印刷方确认尺寸。"
+  },
+  "textTryCartosketchFree": {
+    "en": "Try Cartosketch free",
+    "ar": "جرّب Cartosketch مجانًا",
+    "fr": "Essayer Cartosketch gratuitement",
+    "ja": "無料でCartosketchを試す",
+    "ko": "Cartosketch 무료로 사용해 보기",
+    "pt": "Teste o Cartosketch grátis",
+    "zh": "免费试用 Cartosketch"
+  },
+  "textNewAccountsGetOneFree": {
+    "en": "New accounts get one free credit — no credit card required.",
+    "ar": "الحسابات الجديدة تحصل على رصيد مجاني واحد — دون الحاجة إلى بطاقة ائتمان.",
+    "fr": "Les nouveaux comptes reçoivent un crédit gratuit — aucune carte bancaire requise.",
+    "ja": "新規アカウント登録で1クレジットを無料で獲得できます。クレジットカードの登録は不要です。",
+    "ko": "신규 계정에는 1개의 무료 크레딧이 제공됩니다 — 신용카드 등록이 필요 없습니다.",
+    "pt": "Novas contas ganham um crédito grátis — sem cartão de crédito.",
+    "zh": "新注册账号送 1 免费积分 — 无需绑定信用卡"
+  },
+  "textMoreUseCases": {
+    "en": "More use cases",
+    "ar": "المزيد من حالات الاستخدام",
+    "fr": "Plus de cas d'usage",
+    "ja": "その他のユースケース",
+    "ko": "더 많은 유스케이스",
+    "pt": "Mais casos de uso",
+    "zh": "更多使用场景"
+  },
+  "textCartosketchForMarathonRoutePosters": {
+    "en": "Cartosketch for Marathon Route Posters",
+    "ar": "Cartosketch لملصقات مسارات الماراثون",
+    "fr": "Cartosketch pour les posters d'itinéraire de marathon",
+    "ja": "マラソンのルートポスター向けCartosketch",
+    "ko": "마라톤 경로 포스터용 Cartosketch",
+    "pt": "Cartosketch para pôsteres de rotas de maratona",
+    "zh": "马拉松路线艺术轨迹图定制"
+  },
+  "textRead": {
+    "en": "Read",
+    "ar": "اقرأ",
+    "fr": "Lire",
+    "ja": "読む",
+    "ko": "자세히 보기",
+    "pt": "Ler",
+    "zh": "查看详情"
+  },
+  "textRadsportlerJedermannFahrerRadsportvereineGrand": {
+    "de": "Radsportler, Jedermann-Fahrer, Radsportvereine, Grand-Tour-Fans, Verkäufer von Finisher-Geschenken",
+    "es": "Ciclistas, cicloturistas, clubes de ciclismo, aficionados a las Grandes Vueltas, vendedores de regalos de meta",
+    "it": "Ciclisti, granfondisti, club ciclistici, appassionati di grandi giri, venditori di regali per finisher"
+  },
+  "textCartosketchFRRadsportRouten": {
+    "de": "Cartosketch für Radsport-Routen-Poster",
+    "es": "Cartosketch para pósteres de rutas de ciclismo",
+    "it": "Cartosketch per i poster dei percorsi ciclistici"
+  },
+  "textGestalteAusEinemRadGPX": {
+    "de": "Gestalte aus einem Rad-GPX oder FIT Kunst für einen Lieblingsanstieg, eine Grand-Tour-Etappe oder deine eigene Fahrt. Erstelle ein Set oder ein einzelnes Andenken und prüfe die Datei vor dem Druck.",
+    "es": "Convierte un GPX o FIT de ciclismo en arte de tu subida favorita, una etapa de gran vuelta o tu propia salida. Crea una colección o un recuerdo individual y revisa el archivo antes de imprimir.",
+    "it": "Trasforma un GPX o FIT di ciclismo in arte per una salita preferita, una tappa di un grande giro o la tua uscita. Crea una serie o un ricordo singolo e controlla il file prima della stampa."
+  },
+  "textVieleStile": {
+    "de": "Viele Stile",
+    "es": "Varios estilos",
+    "it": "Molti stili"
+  },
+  "textKunststile": {
+    "de": "Kunststile",
+    "es": "Estilos artísticos",
+    "it": "Stili artistici"
+  },
+  "textKostenlos1KBezahltBis2K": {
+    "de": "Kostenlos 1K; bezahlt bis 2K",
+    "es": "Gratis 1K; de pago hasta 2K",
+    "it": "Gratis 1K; a pagamento fino a 2K"
+  },
+  "textMaximaleAuflSung": {
+    "de": "Maximale Auflösung",
+    "es": "Resolución máxima",
+    "it": "Risoluzione massima"
+  },
+  "textInklusive": {
+    "de": "Inklusive",
+    "es": "Incluido",
+    "it": "Incluso"
+  },
+  "textKommerzielleNutzung": {
+    "de": "Kommerzielle Nutzung",
+    "es": "Uso comercial",
+    "it": "Uso commerciale"
+  },
+  "textEineGrandTourSindDrei": {
+    "de": "Eine Grand Tour sind drei Wochen voller Strecken, quer durch ein ganzes Land gezogen – ein Flachetappen-Sprint, eine Kopfsteinpflaster-Etappe, ein Berggipfel, ein abschließender Stadtrundkurs. Gestalte aus einem Rad-GPX oder FIT Kunst für einen Lieblingsanstieg, eine Grand-Tour-Etappe oder deine eigene Fahrt. Erstelle ein Set oder ein einzelnes Andenken und prüfe die Datei vor dem Druck.",
+    "es": "Una Gran Vuelta son tres semanas de trazados dibujados por todo un país — un esprint en llano, una etapa de adoquines, una cima de montaña, un circuito final por la ciudad. Convierte un GPX o FIT de ciclismo en arte de tu subida favorita, una etapa de gran vuelta o tu propia salida. Crea una colección o un recuerdo individual y revisa el archivo antes de imprimir.",
+    "it": "Un grande giro sono tre settimane di tracciati, tracciati attraverso un intero paese – uno sprint di tappa pianeggiante, una tappa sul pavé, una vetta di montagna, un circuito cittadino finale. Trasforma un GPX o FIT di ciclismo in arte per una salita preferita, una tappa di un grande giro o la tua uscita. Crea una serie o un ricordo singolo e controlla il file prima della stampa."
+  },
+  "textWasRadsportlerGestalten": {
+    "de": "Was Radsportler gestalten",
+    "es": "Lo que crean los ciclistas",
+    "it": "Cosa creano i ciclisti"
+  },
+  "textEinGerahmtesPosterEinesMarkanten": {
+    "de": "Ein gerahmtes Poster eines markanten Anstiegs – des Mont Ventoux, des Alpe d'Huez, des Angliru – in einem Stil, der zum Berg passt.",
+    "es": "Un póster enmarcado de una subida emblemática (el Mont Ventoux, el Alpe d'Huez, el Angliru) con un estilo que combina con la montaña.",
+    "it": "Un poster incorniciato di una salita iconica – il Mont Ventoux, l'Alpe d'Huez, l'Angliru – in uno stile che si abbina alla montagna."
+  },
+  "textEineWandDesGanzenRennens": {
+    "de": "Eine Wand des ganzen Rennens – jede Etappe einer Grand Tour als Set gerendert, in passenden oder kontrastierenden Stilen.",
+    "es": "Una pared de toda la carrera, con cada etapa de una Gran Vuelta renderizada como un conjunto, en estilos combinados o contrastados.",
+    "it": "Una parete dell'intera gara – ogni tappa di un grande giro resa come set, in stili coordinati o a contrasto."
+  },
+  "textGeschenkeFRRadsportvereineUnd": {
+    "de": "Geschenke für Radsportvereine und Andenken an Events, personalisiert für die Ausfahrt jedes Mitglieds.",
+    "es": "Regalos para clubes de ciclismo y recuerdos de eventos personalizados con la salida de cada miembro.",
+    "it": "Regali per club ciclistici e ricordi di eventi, personalizzati per l'uscita di ogni membro."
+  },
+  "textFinisherGeschenkeFRVeranstalter": {
+    "de": "Finisher-Geschenke für Veranstalter von Jedermann-Touren und Rennen – Poster, Tassen und Trikots der offiziellen Strecke.",
+    "es": "Productos de regalo de meta para organizadores de marchas y carreras (pósteres, tazas y maillots del recorrido oficial).",
+    "it": "Regali finisher per organizzatori di granfondo e gare – poster, tazze e maglie con il tracciato ufficiale."
+  },
+  "textVisualsFRSocialMedia": {
+    "de": "Visuals für Social Media und Blogs, die die rohe Etappenkarte mit der stilisierten Kunst vergleichen.",
+    "es": "Imágenes para redes sociales y blogs que comparan el mapa de la etapa original con el arte estilizado.",
+    "it": "Immagini per social media e blog che confrontano la mappa grezza della tappa con l'arte stilizzata."
+  },
+  "idEineGrandTourJedeEtappe": {
+    "de": "eine-grand-tour-jede-etappe-in-ihrem-eigenen-stil",
+    "es": "una-gran-vuelta-cada-etapa-en-su-propio-estilo",
+    "it": "un-grande-giro-ogni-tappa-nel-proprio-stile"
+  },
+  "textEineGrandTourJedeEtappe": {
+    "de": "Eine Grand Tour, jede Etappe in ihrem eigenen Stil",
+    "es": "Una Gran Vuelta, cada etapa en su propio estilo",
+    "it": "Un grande giro, ogni tappa nel proprio stile"
+  },
+  "textJederStilIstAufDen": {
+    "de": "Jeder Stil ist auf den Charakter der Etappe abgestimmt – das Terrain, die Stadt, den jeweiligen Tag im Rennen. Unten siehst du echte Etappen der Tour de France 2026 – links die im GPX-Rahmen dargestellte Karte, rechts das fertige Cartosketch-Rendering.",
+    "es": "Cada estilo se adapta al carácter de la etapa: el terreno, la ciudad, el día de la carrera. A continuación se muestran etapas reales del Tour de Francia 2026: el mapa enmarcado por el GPX a la izquierda, el renderizado final de Cartosketch a la derecha.",
+    "it": "Ogni stile è abbinato al carattere della tappa: il terreno, la città, il giorno della corsa. Di seguito sono riportate le tappe reali del Tour de France 2026: a sinistra la mappa incorniciata dal GPX, a destra il rendering finale di Cartosketch."
+  },
+  "altRouteDer7EtappeDer": {
+    "de": "Route der 7. Etappe der Tour de France 2026 — Routenkarte",
+    "es": "Ruta de la etapa 7 del Tour de Francia 2026 — Mapa de ruta",
+    "it": "Percorso della tappa 7 del Tour de France 2026 — Mappa del percorso"
+  },
+  "textRoutenkarte": {
+    "de": "Routenkarte",
+    "es": "Mapa de ruta",
+    "it": "Mappa del percorso"
+  },
+  "altRouteDer7EtappeDer2": {
+    "de": "Route der 7. Etappe der Tour de France 2026 — Cartosketch",
+    "es": "Ruta de la etapa 7 del Tour de Francia 2026 — Cartosketch",
+    "it": "Percorso della tappa 7 del Tour de France 2026 — Cartosketch"
+  },
+  "arialabelRoutenkarteCartosketch": {
+    "de": "Routenkarte / Cartosketch",
+    "es": "Mapa de ruta / Cartosketch",
+    "it": "Mappa del percorso / Cartosketch"
+  },
+  "textEtappe7DerLangeFlache": {
+    "de": "Etappe 7 – der lange, flache Sprint nach Bordeaux, gezeichnet in markanter Comic-Linienführung zur Darstellung der reinen Geschwindigkeit.",
+    "es": "Etapa 7 — el largo sprint llano hacia Burdeos, dibujado con líneas audaces estilo Comic para capturar la velocidad.",
+    "it": "Tappa 7 — il lungo sprint pianeggiante verso Bordeaux, disegnato con tratti decisi in stile Comic per catturare la velocità."
+  },
+  "altRouteDer16EtappeDer": {
+    "de": "Route der 16. Etappe der Tour de France 2026 (Einzelzeitfahren) — Routenkarte",
+    "es": "Ruta de la etapa 16 del Tour de Francia 2026 (contrarreloj) — Mapa de ruta",
+    "it": "Percorso della tappa 16 del Tour de France 2026 (cronometro) — Mappa del percorso"
+  },
+  "altRouteDer16EtappeDer2": {
+    "de": "Route der 16. Etappe der Tour de France 2026 (Einzelzeitfahren) — Cartosketch",
+    "es": "Ruta de la etapa 16 del Tour de Francia 2026 (contrarreloj) — Cartosketch",
+    "it": "Percorso della tappa 16 del Tour de France 2026 (cronometro) — Cartosketch"
+  },
+  "textEtappe16DasTechnischeEinzelzeitfahren": {
+    "de": "Etappe 16 – das technische Einzelzeitfahren entlang des Genfersees, gerendert als technisches Blueprint.",
+    "es": "Etapa 16 — la contrarreloj individual técnica a lo largo del lago Lemán, renderizada como un plano técnico de Blueprint.",
+    "it": "Tappa 16 — la cronometro individuale tecnica lungo il Lago di Ginevra, resa come una planimetria tecnica Blueprint."
+  },
+  "altRouteDer2EtappeDer": {
+    "de": "Route der 2. Etappe der Tour de France 2026 — Routenkarte",
+    "es": "Ruta de la etapa 2 del Tour de Francia 2026 — Mapa de ruta",
+    "it": "Percorso della tappa 2 del Tour de France 2026 — Mappa del percorso"
+  },
+  "altRouteDer2EtappeDer2": {
+    "de": "Route der 2. Etappe der Tour de France 2026 — Cartosketch",
+    "es": "Ruta de la etapa 2 del Tour de Francia 2026 — Cartosketch",
+    "it": "Percorso della tappa 2 del Tour de France 2026 — Cartosketch"
+  },
+  "textEtappe2DieKStenh": {
+    "de": "Etappe 2 – die Küstenhügel von Tarragona nach Barcelona, koloriert mit sanften Aquarellfarben.",
+    "es": "Etapa 2 — las colinas costeras de Tarragona a Barcelona, bañadas en una suave Acuarela.",
+    "it": "Tappa 2 — le colline costiere da Tarragona a Barcellona, sfumate in un morbido Acquerello."
+  },
+  "altRouteDer3EtappeDer": {
+    "de": "Route der 3. Etappe der Tour de France 2026 — Routenkarte",
+    "es": "Ruta de la etapa 3 del Tour de Francia 2026 — Mapa de ruta",
+    "it": "Percorso della tappa 3 del Tour de France 2026 — Mappa del percorso"
+  },
+  "altRouteDer3EtappeDer2": {
+    "de": "Route der 3. Etappe der Tour de France 2026 — Cartosketch",
+    "es": "Ruta de la etapa 3 del Tour de Francia 2026 — Cartosketch",
+    "it": "Percorso della tappa 3 del Tour de France 2026 — Cartosketch"
+  },
+  "textEtappe3DerAnstiegIn": {
+    "de": "Etappe 3 – der Anstieg in die Pyrenäen nach Les Angles, in ausdrucksstarken Ölgemälde-Pinselstrichen.",
+    "es": "Etapa 3 — ascenso a los Pirineos hacia Les Angles, con pinceladas ricas de Pintura al óleo.",
+    "it": "Tappa 3 — la salita pirenaica verso Les Angles, con pennellate ricche in stile Dipinto a olio."
+  },
+  "altRouteDer6EtappeDer": {
+    "de": "Route der 6. Etappe der Tour de France 2026 — Routenkarte",
+    "es": "Ruta de la etapa 6 del Tour de Francia 2026 — Mapa de ruta",
+    "it": "Percorso della tappa 6 del Tour de France 2026 — Mappa del percorso"
+  },
+  "altRouteDer6EtappeDer2": {
+    "de": "Route der 6. Etappe der Tour de France 2026 — Cartosketch",
+    "es": "Ruta de la etapa 6 del Tour de Francia 2026 — Cartosketch",
+    "it": "Percorso della tappa 6 del Tour de France 2026 — Cartosketch"
+  },
+  "textEtappe6PyrenEngipfelUnd": {
+    "de": "Etappe 6 – Pyrenäengipfel und die Bergankunft am Gavarnie-Kessel (UNESCO), gemalt als Ghibli-Aquarell.",
+    "es": "Etapa 6 — cumbres pirenaicas y final en alto en el Circo de Gavarnie (UNESCO), pintado como una acuarela Ghibli.",
+    "it": "Tappa 6 — vette pirenaiche e arrivo in salita al Circo di Gavarnie (UNESCO), dipinto in acquerello stile Ghibli."
+  },
+  "altRouteDer19EtappeDer": {
+    "de": "Route der 19. Etappe der Tour de France 2026 — Routenkarte",
+    "es": "Ruta de la etapa 19 del Tour de Francia 2026 — Mapa de ruta",
+    "it": "Percorso della tappa 19 del Tour de France 2026 — Mappa del percorso"
+  },
+  "altRouteDer19EtappeDer2": {
+    "de": "Route der 19. Etappe der Tour de France 2026 — Cartosketch",
+    "es": "Ruta de la etapa 19 del Tour de Francia 2026 — Cartosketch",
+    "it": "Percorso della tappa 19 del Tour de France 2026 — Cartosketch"
+  },
+  "textEtappe19DerLegendRe": {
+    "de": "Etappe 19 – der legendäre Anstieg über die 21 Kehren nach Alpe d'Huez, wirbelnd in Van Goghs Pinselstrichen.",
+    "es": "Etapa 19 — la legendaria subida de las 21 curvas a Alpe d'Huez, con el movimiento de las pinceladas de Van Gogh.",
+    "it": "Tappa 19 — la leggendaria salita dei 21 tornanti dell'Alpe d'Huez, con il movimento delle pennellate di Van Gogh."
+  },
+  "altRouteDer1EtappeDer": {
+    "de": "Route der 1. Etappe der Tour de France 2026 — Routenkarte",
+    "es": "Ruta de la etapa 1 del Tour de Francia 2026 — Mapa de ruta",
+    "it": "Percorso della tappa 1 del Tour de France 2026 — Mappa del percorso"
+  },
+  "altRouteDer1EtappeDer2": {
+    "de": "Route der 1. Etappe der Tour de France 2026 — Cartosketch",
+    "es": "Ruta de la etapa 1 del Tour de Francia 2026 — Cartosketch",
+    "it": "Percorso della tappa 1 del Tour de France 2026 — Cartosketch"
+  },
+  "textEtappe1DasErFfnende": {
+    "de": "Etappe 1 – das eröffnende Mannschaftszeitfahren in Barcelona, erleuchtet mit filmischem Shinkai-Himmel.",
+    "es": "Etapa 1 — la contrarreloj por equipos inaugural en Barcelona, bajo un cielo cinematográfico Shinkai.",
+    "it": "Tappa 1 — la cronosquadre d'apertura a Barcellona, illuminata da un cielo cinematografico Shinkai."
+  },
+  "altRouteDer21EtappeDer": {
+    "de": "Route der 21. Etappe der Tour de France 2026 — Routenkarte",
+    "es": "Ruta de la etapa 21 del Tour de Francia 2026 — Mapa de ruta",
+    "it": "Percorso della tappa 21 del Tour de France 2026 — Mappa del percorso"
+  },
+  "altRouteDer21EtappeDer2": {
+    "de": "Route der 21. Etappe der Tour de France 2026 — Cartosketch",
+    "es": "Ruta de la etapa 21 del Tour de Francia 2026 — Cartosketch",
+    "it": "Percorso della tappa 21 del Tour de France 2026 — Cartosketch"
+  },
+  "textEtappe21DasFinaleAuf": {
+    "de": "Etappe 21 – das Finale auf den Champs-Élysées in Paris, leuchtend in neonfarbenem Cyberpunk.",
+    "es": "Etapa 21 — el bucle final en los Campos Elíseos de París, brillando en neón Cyberpunk.",
+    "it": "Tappa 21 — il circuito finale sugli Champs-Élysées a Parigi, che risplende di neon Cyberpunk."
+  },
+  "idWarumRadsportlerSichFR": {
+    "de": "warum-radsportler-sich-f-r-cartosketch-entscheiden",
+    "es": "por-qu-los-ciclistas-eligen-cartosketch",
+    "it": "perch-i-ciclisti-scelgono-cartosketch"
+  },
+  "textWarumRadsportlerSichFR": {
+    "de": "Warum Radsportler sich für Cartosketch entscheiden",
+    "es": "Por qué los ciclistas eligen Cartosketch",
+    "it": "Perché i ciclisti scelgono Cartosketch"
+  },
+  "textAnforderung": {
+    "de": "Anforderung",
+    "es": "Necesidad",
+    "it": "Esigenza"
+  },
+  "textWieCartosketchHilft": {
+    "de": "Wie Cartosketch hilft",
+    "es": "Cómo ayuda Cartosketch",
+    "it": "Come aiuta Cartosketch"
+  },
+  "textRouteAusDeinenGPSDaten": {
+    "de": "Route aus deinen GPS-Daten",
+    "es": "Ruta a partir de tus datos GPS",
+    "it": "Percorso dai tuoi dati GPS"
+  },
+  "textDeineHochgeladenenKoordinatenLiefernDie": {
+    "de": "Deine hochgeladenen Koordinaten liefern die Routenlinie; prüfe sie zusammen mit dem erzeugten Hintergrund.",
+    "es": "Tus coordenadas definen la ruta superpuesta; revísala junto con el fondo generado.",
+    "it": "Le coordinate caricate definiscono il percorso sovrapposto; controllalo insieme allo sfondo generato."
+  },
+  "textEinStilProEtappe": {
+    "de": "Ein Stil pro Etappe",
+    "es": "Un estilo por etapa",
+    "it": "Uno stile per tappa"
+  },
+  "textComicFRDenMassensprint": {
+    "de": "Comic für den Massensprint, Blueprint für das Zeitfahren, Van Gogh für den Ventoux, Cyberpunk für das Pariser Finale.",
+    "es": "Comic para el esprint, Blueprint para la contrarreloj, Van Gogh para el Ventoux, Cyberpunk para el final parisino.",
+    "it": "Comic per lo sprint di gruppo, cianografia per la cronometro, Van Gogh per il Ventoux, cyberpunk per il finale parigino."
+  },
+  "textEinSetDesGanzenRennens": {
+    "de": "Ein Set des ganzen Rennens",
+    "es": "Un conjunto de toda la carrera",
+    "it": "Un set dell'intera gara"
+  },
+  "textRendereJedeEtappeEinerGrand": {
+    "de": "Rendere jede Etappe einer Grand Tour oder Jedermann-Tour in passenden oder kontrastierenden Stilen zu einer mehrteiligen Wand.",
+    "es": "Renderiza cada etapa de una Gran Vuelta o marcha en estilos combinados o contrastados para una pared de varios paneles.",
+    "it": "Rendi ogni tappa di un grande giro o di una granfondo in stili coordinati o a contrasto per una parete multipla."
+  },
+  "textAuflSungUndDruckgrE": {
+    "de": "Auflösung und Druckgröße",
+    "es": "Resolución y tamaño de impresión",
+    "it": "Risoluzione e formato di stampa"
+  },
+  "textKostenloseKontenErzeugen1KMit": {
+    "de": "Kostenlose Konten erzeugen 1K; Mit Plus/Pro oder positivem Guthaben aus einem Credit Pack sind bis zu 2K wählbar. Die tatsächlichen Pixelmaße hängen vom Anbieter und Seitenverhältnis ab.",
+    "es": "Las cuentas gratuitas generan en 1K; Con Plus/Pro o saldo positivo en un paquete de créditos puedes elegir hasta 2K. Las dimensiones reales en píxeles dependen del proveedor y de la relación de aspecto.",
+    "it": "Gli account gratuiti generano in 1K; Con Plus/Pro o un saldo positivo di crediti acquistati in pacchetto puoi scegliere fino a 2K. Le dimensioni effettive in pixel dipendono dal fornitore e dal rapporto d’aspetto."
+  },
+  "textKommerzielleLizenz": {
+    "de": "Kommerzielle Lizenz",
+    "es": "Licencia comercial",
+    "it": "Licenza commerciale"
+  },
+  "textVerkaufeFinisherDruckeVereinstrikotDesigns": {
+    "de": "Verkaufe Finisher-Drucke, Vereinstrikot-Designs oder Print-on-Demand-Produkte mit jedem kostenpflichtigen Plan.",
+    "es": "Vende impresiones para finalistas, diseños para maillots de club o productos de impresión bajo demanda con cualquier plan de pago.",
+    "it": "Vendi stampe finisher, design di maglie da club o prodotti print-on-demand con qualsiasi piano a pagamento."
+  },
+  "idAnleitungRoutenposterErstellenUndPr": {
+    "de": "anleitung-routenposter-erstellen-und-pr-fen",
+    "es": "gu-a-crea-y-revisa-tu-p-ster-de-ruta",
+    "it": "guida-crea-e-controlla-il-tuo-poster-del-percorso"
+  },
+  "textAnleitungRoutenposterErstellenUndPr": {
+    "de": "Anleitung: Routenposter erstellen und prüfen",
+    "es": "Guía: crea y revisa tu póster de ruta",
+    "it": "Guida: crea e controlla il tuo poster del percorso"
+  },
+  "textExportiereDasGPXJederEtappe": {
+    "de": "Exportiere das GPX jeder Etappe von Strava oder Garmin – oder lade die offizielle Etappen-GPX vom Veranstalter oder einer Seite wie cyclingstage herunter.",
+    "es": "Exporta el GPX de cada etapa desde Strava o Garmin, o descarga el GPX oficial de la etapa desde el sitio de la carrera o una web como cyclingstage.",
+    "it": "Esporta il GPX di ogni tappa da Strava o Garmin – oppure scarica il GPX ufficiale della tappa dall'organizzatore o da un sito come cyclingstage."
+  },
+  "textFfneDashChatsHNge": {
+    "de": "Öffne /dash/chats, hänge deine GPX- oder FIT-Datei an eine Nachricht an und beschreibe dein gewünschtes Poster.",
+    "es": "Abre /dash/chats y adjunta tu archivo GPX o FIT a un mensaje que describa el póster que quieres.",
+    "it": "Apri /dash/chats e allega il tuo file GPX o FIT a un messaggio che descriva il poster desiderato."
+  },
+  "textWHleEinenStilDer": {
+    "de": "Wähle einen Stil, der zur Etappe passt (z. B. ein Sprint, ein Berggipfel, ein Zeitfahren, das Finale in der Stadt). Prüfe Stil, Seitenverhältnis, Auflösung und Credit-Kosten des Vorschlags und bestätige die Generierung. Die Bearbeitungszeit variiert.",
+    "es": "Elige un estilo que combine con la etapa (por ejemplo, un esprint, una cima de montaña, una contrarreloj o el final en la ciudad). Revisa el estilo, la proporción, la resolución y el coste en créditos propuestos; después confirma la generación. El tiempo de procesamiento varía.",
+    "it": "Scegli uno stile che si abbini alla tappa (ad es. uno sprint, una vetta di montagna, una cronometro, il finale in città). Controlla stile, rapporto d’aspetto, risoluzione e costo in crediti proposti, quindi conferma la generazione. Il tempo di elaborazione varia."
+  },
+  "textFfneDenVerknPftenRoute": {
+    "de": "Öffne den verknüpften Route-Editor für Feineinstellungen an Bildausschnitt und Routendarstellung. Generiere nach Änderungen bei Bedarf erneut.",
+    "es": "Abre el editor de Route enlazado para ajustar el encuadre y la presentación de la ruta. Vuelve a generar tras los cambios cuando sea necesario.",
+    "it": "Apri l’editor Route collegato per regolare inquadratura e presentazione del percorso. Dopo le modifiche, genera di nuovo se necessario."
+  },
+  "textPrFeDasFertigeBild": {
+    "de": "Prüfe das fertige Bild und lade es im Editor herunter. Kostenlos erhältst du ein JPEG mit Wasserzeichen; mit bezahltem Zugang oder bestehender Freischaltung ein PNG ohne Wasserzeichen. Prüfe vor dem Druck Pixelmaße und Ziel-PPI.",
+    "es": "Revisa la imagen final y descárgala desde el editor. Gratis obtienes un JPEG con marca de agua; con acceso de pago o desbloqueo previo, un PNG sin marca. Comprueba los píxeles reales y los PPI objetivo antes de imprimir.",
+    "it": "Controlla l’immagine finale e scaricala dall’editor. Gratis ottieni un JPEG con filigrana; con accesso a pagamento o sblocco esistente, un PNG senza filigrana. Verifica pixel effettivi e PPI desiderati prima della stampa."
+  },
+  "textWandIdeeFRsGanze": {
+    "de": "Wand-Idee fürs ganze Rennen",
+    "es": "Idea de pared para toda la carrera",
+    "it": "Idea parete dell'intera gara"
+  },
+  "textEinMehrteiligesSetEinerLieblings": {
+    "de": "Ein mehrteiliges Set einer Lieblings-Grand-Tour – der eröffnende Sprint, die Königsetappe am Ventoux, der abschließende Rundkurs in Paris – jedes in einem Stil, der zum Tag passt, ergibt eine Galeriewand, mit der kein einzelnes Foto mithalten kann.",
+    "es": "Un conjunto de varios paneles de una Gran Vuelta favorita (el esprint inicial, la etapa reina en el Ventoux, el circuito final en París), cada uno con un estilo que combina con el día, forma una pared de galería que ninguna foto individual puede igualar.",
+    "it": "Un set multiplo di un grande giro preferito – lo sprint d'apertura, la tappa regina sul Ventoux, il circuito finale a Parigi – ognuno in uno stile che si abbina alla giornata, crea una parete da galleria con cui nessuna singola foto può competere."
+  },
+  "idFaq2": {
+    "de": "faq",
+    "es": "preguntas-frecuentes",
+    "it": "faq"
+  },
+  "textFAQ2": {
+    "de": "FAQ",
+    "es": "Preguntas frecuentes",
+    "it": "FAQ"
+  },
+  "textWoherBekommeIchDieGPX": {
+    "de": "Woher bekomme ich die GPX-Datei einer Radsport-Etappe?",
+    "es": "¿De dónde obtengo el archivo GPX de una etapa de ciclismo?",
+    "it": "Dove trovo il file GPX di una tappa ciclistica?"
+  },
+  "textExportiereSieNachDeinerAusfahrt": {
+    "de": "Exportiere sie nach deiner Ausfahrt aus Strava, Garmin Connect oder einem beliebigen Radcomputer. Bei Profirennen veröffentlichen die meisten Veranstalter eine offizielle Etappen-GPX, und Seiten wie cyclingstage bieten kostenlose Downloads für die Tour de France, den Giro, die Vuelta und die Klassiker.",
+    "es": "Expórtalo desde Strava, Garmin Connect o cualquier ciclocomputador después de tu salida. En las carreras profesionales, la mayoría de los organizadores publican un GPX oficial de la etapa, y sitios como cyclingstage ofrecen descargas gratuitas del Tour de Francia, el Giro, la Vuelta y las Clásicas.",
+    "it": "Esportalo dopo la tua uscita da Strava, Garmin Connect o qualsiasi ciclocomputer. Per le gare professionistiche, la maggior parte degli organizzatori pubblica un GPX ufficiale della tappa, e siti come cyclingstage offrono download gratuiti per il Tour de France, il Giro, la Vuelta e le classiche."
+  },
+  "textBehLtCartosketchMeineGenaue": {
+    "de": "Behält Cartosketch meine genaue Route bei?",
+    "es": "¿Conserva Cartosketch mi ruta exacta?",
+    "it": "Cartosketch mantiene il mio percorso esatto?"
+  },
+  "textDieRoutenlinieWirdAusDeinen": {
+    "de": "Die Routenlinie wird aus deinen hochgeladenen Koordinaten über eine KI-generierte Basiskarte gelegt. GPS-Daten können Fehler enthalten und der künstlerische Hintergrund geografische Details verändern. Prüfe das Ergebnis vor dem Druck.",
+    "es": "La línea de la ruta se superpone a un mapa base generado por IA a partir de las coordenadas subidas. Los datos GPS pueden contener errores y el fondo artístico puede cambiar detalles geográficos; revisa el resultado antes de imprimir.",
+    "it": "La linea del percorso viene sovrapposta a una mappa di base generata dall’IA usando le coordinate caricate. I dati GPS possono contenere errori e lo sfondo artistico può modificare dettagli geografici; controlla il risultato prima della stampa."
+  },
+  "textKannIchEinZusammenpassendesSet": {
+    "de": "Kann ich ein zusammenpassendes Set für eine ganze Grand Tour erstellen?",
+    "es": "¿Puedo crear un conjunto a juego de una Gran Vuelta entera?",
+    "it": "Posso creare un set coordinato per un intero grande giro?"
+  },
+  "textJaNutzeDenselbenStilF": {
+    "de": "Ja. Nutze denselben Stil für alle Etappen oder unterschiedliche Stile für eine mehrteilige Bilderwand. Prüfe vor dem Druck bei jeder Etappe die Routenüberlagerung und den erzeugten Hintergrund.",
+    "es": "Sí. Mantén el mismo estilo en todas las etapas o varíalo para una composición de varios paneles. Revisa la ruta superpuesta y el fondo generado de cada etapa antes de imprimir.",
+    "it": "Sì. Mantieni lo stesso stile per tutte le tappe oppure alterna gli stili per una composizione a più pannelli. Controlla il percorso sovrapposto e lo sfondo generato di ogni tappa prima della stampa."
+  },
+  "textKannIchDruckeVonRennstrecken": {
+    "de": "Kann ich Drucke von Rennstrecken verkaufen?",
+    "es": "¿Puedo vender impresiones de rutas de carreras?",
+    "it": "Posso vendere stampe di tracciati di gara?"
+  },
+  "textJaJederKostenpflichtigePlanCredit": {
+    "de": "Ja. Jeder kostenpflichtige Plan (Credit Pack, Plus, Pro) umfasst die vollen kommerziellen Nutzungsrechte für Finisher-Drucke, Vereins-Merch und Print-on-Demand-Produkte. Beachte jedoch, dass Namen und Logos von Rennen geschützte Marken der jeweiligen Veranstalter sind – verkaufe die Routen-Kunst, nicht das Branding.",
+    "es": "Sí. Cualquier plan de pago (Paquete de créditos, Plus, Pro) incluye todos los derechos comerciales para impresiones de finalistas, merchandising de clubes y productos de impresión bajo demanda. Ten en cuenta que los nombres y logotipos de las carreras son marcas registradas de sus organizadores: vende el arte de la ruta, no la marca.",
+    "it": "Sì. Ogni piano a pagamento (Credit Pack, Plus, Pro) include i pieni diritti di uso commerciale per stampe finisher, merchandising di club e prodotti print-on-demand. Tieni però presente che i nomi e i loghi delle gare sono marchi protetti dei rispettivi organizzatori – vendi l'arte del percorso, non il branding."
+  },
+  "textWelcheGrESollteIch": {
+    "de": "Welche Größe sollte ich für ein Poster generieren?",
+    "es": "¿Qué tamaño debo generar para un póster?",
+    "it": "Quale dimensione dovrei generare per un poster?"
+  },
+  "textWHleEtwa23": {
+    "de": "Wähle etwa 2:3 oder 3:4 und prüfe die tatsächlichen Pixel der heruntergeladenen Datei. Druckgröße in Zoll = Pixel ÷ Ziel-PPI; 3000 Pixel bei 300 PPI ergeben 10 Zoll (25,4 cm). Bis zu 2K garantiert keine A2/A3-Druckqualität. Stimme die Größe mit der Druckerei ab.",
+    "es": "Elige una proporción como 2:3 o 3:4 y comprueba los píxeles reales del archivo descargado. Tamaño en pulgadas = píxeles ÷ PPI objetivo; 3000 píxeles a 300 PPI equivalen a 10 pulgadas (25,4 cm). Hasta 2K no garantiza calidad A2/A3; confirma el tamaño con la imprenta.",
+    "it": "Scegli un rapporto come 2:3 o 3:4 e controlla i pixel effettivi del file scaricato. Dimensione in pollici = pixel ÷ PPI desiderati; 3000 pixel a 300 PPI danno 10 pollici (25,4 cm). Fino a 2K non garantisce qualità A2/A3; concorda il formato con la tipografia."
+  },
+  "textCartosketchKostenlosAusprobieren": {
+    "de": "Cartosketch kostenlos ausprobieren",
+    "es": "Prueba Cartosketch gratis",
+    "it": "Prova Cartosketch gratis"
+  },
+  "textNeueKontenErhaltenEinenKostenlosen": {
+    "de": "Neue Konten erhalten einen kostenlosen Credit — keine Kreditkarte erforderlich.",
+    "es": "Las cuentas nuevas obtienen un crédito gratis — sin necesidad de tarjeta de crédito.",
+    "it": "I nuovi account ricevono un credito gratuito — nessuna carta di credito necessaria."
+  }
+}

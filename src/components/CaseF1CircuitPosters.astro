@@ -1,0 +1,289 @@
+---
+import copy from "../i18n/CaseF1CircuitPosters.json"
+import {localize} from "../lib/urls"
+interface Props {lang: string; path: string}
+const { lang } = Astro.props
+---
+<main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">
+  <div class="mb-4 xl:mb-0 xl:fixed xl:top-[4.75rem] xl:start-8 xl:z-30">
+    <a href={localize(lang,"/use-cases")} class="group inline-flex h-9 items-center gap-1.5 rounded-full border border-border/50 bg-background/75 px-3 text-sm font-medium text-muted-foreground shadow-sm backdrop-blur-xl transition-colors hover:border-border hover:bg-background hover:text-foreground">
+      <svg class="w-4 h-4 transition-transform group-hover:-translate-x-0.5 rtl:-scale-x-100 rtl:group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"></path>
+      </svg>
+      <span>{copy.textAllUseCases[lang]}</span>
+    </a>
+  </div>
+  <article class="max-w-3xl mx-auto space-y-8 selection:bg-primary/30">
+    <header class="space-y-4">
+      <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors border-border/40 bg-muted text-foreground w-fit">{copy.textMotorsportFansCircuitPosterSellers[lang]}</span>
+      <h1 class="text-3xl md:text-4xl font-bold font-heading tracking-tight leading-tight text-foreground">{copy.textFormulaRaceCircuitMapArt[lang]}</h1>
+      <p class="text-lg text-muted-foreground leading-relaxed">{copy.textTurnARacingCircuitGeoJSON[lang]}</p>
+      <div class="grid grid-cols-3 gap-3 pt-2">
+        <div class="rounded-lg border border-border bg-card/50 p-3">
+          <p class="text-lg font-bold font-heading text-foreground">{copy.text22Circuits[lang]}</p>
+          <p class="text-xs text-muted-foreground">{copy.text2026Set[lang]}</p>
+        </div>
+        <div class="rounded-lg border border-border bg-card/50 p-3">
+          <p class="text-lg font-bold font-heading text-foreground">{copy.textGeoJSONOverlay[lang]}</p>
+          <p class="text-xs text-muted-foreground">{copy.textGeometry[lang]}</p>
+        </div>
+        <div class="rounded-lg border border-border bg-card/50 p-3">
+          <p class="text-lg font-bold font-heading text-foreground">{copy.textDigitalArtwork[lang]}</p>
+          <p class="text-xs text-muted-foreground">{copy.textOutput[lang]}</p>
+        </div>
+      </div>
+    </header>
+    <div class="space-y-6">
+      <p class="text-lg leading-relaxed text-foreground/90 border-s-2 border-primary/60 ps-4">{copy.textARacingCircuitIsA[lang]}</p>
+      <aside class="rounded-lg border border-border bg-muted/30 p-5">
+        <p class="font-heading font-semibold text-foreground mb-2">{copy.textWhatTeamsAndCreatorsMake[lang]}</p>
+        <ul class="list-disc list-outside ps-5 space-y-1.5 text-sm text-muted-foreground marker:text-primary">
+          <li class="leading-relaxed">{copy.textRaceWeekBlogHeroImages[lang]}</li>
+          <li class="leading-relaxed">{copy.textCircuitArtworkToShareAs[lang]}</li>
+          <li class="leading-relaxed">{copy.textCollectorPosterSetsWhereEvery[lang]}</li>
+          <li class="leading-relaxed">{copy.textPrintOnDemandProductsBuilt[lang]}</li>
+          <li class="leading-relaxed">{copy.textSocialVisualsInspiredByCircuit[lang]}</li>
+        </ul>
+      </aside>
+      <h2 id={copy.idOneSeasonOneArtDirection[lang]} class="text-2xl font-bold font-heading text-foreground scroll-mt-24 pt-4">{copy.textOneSeasonOneArtDirection[lang]}</h2>
+      <p class="leading-relaxed text-muted-foreground">{copy.textTheSeriesUsesTheMap[lang]}</p>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/aussie-impressionism-melbourne.jpg" data-alt={copy.dataaltMelbourneCircuitMapArtIn[lang]} data-caption={copy.datacaptionMelbourneAlbertParkLakeScenery[lang]} aria-label={copy.dataaltMelbourneCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/aussie-impressionism-melbourne.jpg" alt={copy.dataaltMelbourneCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionMelbourneAlbertParkLakeScenery[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/ink-wash-shanghai.jpg" data-alt={copy.dataaltShanghaiCircuitMapArtIn[lang]} data-caption={copy.datacaptionShanghaiTheDistinctiveCircuitGeometry[lang]} aria-label={copy.dataaltShanghaiCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/ink-wash-shanghai.jpg" alt={copy.dataaltShanghaiCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionShanghaiTheDistinctiveCircuitGeometry[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/ukiyo-e-suzuka.jpg" data-alt={copy.dataaltSuzukaCircuitMapArtIn[lang]} data-caption={copy.datacaptionSuzukaTheFigureEightCircuit[lang]} aria-label={copy.dataaltSuzukaCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/ukiyo-e-suzuka.jpg" alt={copy.dataaltSuzukaCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionSuzukaTheFigureEightCircuit[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/synthwave-miami.jpg" data-alt={copy.dataaltMiamiCircuitMapArtIn[lang]} data-caption={copy.datacaptionMiamiASunlitStadiumCircuit[lang]} aria-label={copy.dataaltMiamiCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/synthwave-miami.jpg" alt={copy.dataaltMiamiCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionMiamiASunlitStadiumCircuit[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/watercolor-montreal.jpg" data-alt={copy.dataaltMontrealCircuitMapArtIn[lang]} data-caption={copy.datacaptionMontrealIslandRoadsBesideThe[lang]} aria-label={copy.dataaltMontrealCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/watercolor-montreal.jpg" alt={copy.dataaltMontrealCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionMontrealIslandRoadsBesideThe[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/vintage-map-monaco.jpg" data-alt={copy.dataaltMonacoCircuitMapArtIn[lang]} data-caption={copy.datacaptionMonacoHarbourStreetsAndCoastlines[lang]} aria-label={copy.dataaltMonacoCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/vintage-map-monaco.jpg" alt={copy.dataaltMonacoCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionMonacoHarbourStreetsAndCoastlines[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/stained-glass-barcelona.jpg" data-alt={copy.dataaltBarcelonaCircuitMapArtIn[lang]} data-caption={copy.datacaptionBarcelonaCatalanArchitectureAndMosaic[lang]} aria-label={copy.dataaltBarcelonaCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/stained-glass-barcelona.jpg" alt={copy.dataaltBarcelonaCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionBarcelonaCatalanArchitectureAndMosaic[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/ghibli-spielberg.jpg" data-alt={copy.dataaltSpielbergCircuitMapArtIn[lang]} data-caption={copy.datacaptionSpielbergStyrianHillsAndGreen[lang]} aria-label={copy.dataaltSpielbergCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/ghibli-spielberg.jpg" alt={copy.dataaltSpielbergCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionSpielbergStyrianHillsAndGreen[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/blueprint-silverstone.jpg" data-alt={copy.dataaltSilverstoneCircuitMapArtIn[lang]} data-caption={copy.datacaptionSilverstoneTheFormerAirfieldCircuit[lang]} aria-label={copy.dataaltSilverstoneCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/blueprint-silverstone.jpg" alt={copy.dataaltSilverstoneCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionSilverstoneTheFormerAirfieldCircuit[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/ligne-claire-spa.jpg" data-alt={copy.dataaltSpaCircuitMapArtIn[lang]} data-caption={copy.datacaptionSpaArdennesForestRoadsIn[lang]} aria-label={copy.dataaltSpaCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/ligne-claire-spa.jpg" alt={copy.dataaltSpaCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionSpaArdennesForestRoadsIn[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/pencil-sketch-budapest.jpg" data-alt={copy.dataaltBudapestCircuitMapArtIn[lang]} data-caption={copy.datacaptionBudapestACompactCircuitStudy[lang]} aria-label={copy.dataaltBudapestCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/pencil-sketch-budapest.jpg" alt={copy.dataaltBudapestCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionBudapestACompactCircuitStudy[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/van-gogh-zandvoort.jpg" data-alt={copy.dataaltZandvoortCircuitMapArtIn[lang]} data-caption={copy.datacaptionZandvoortCoastalDunesAndSweeping[lang]} aria-label={copy.dataaltZandvoortCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/van-gogh-zandvoort.jpg" alt={copy.dataaltZandvoortCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionZandvoortCoastalDunesAndSweeping[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/da-vinci-monza.jpg" data-alt={copy.dataaltMonzaCircuitMapArtIn[lang]} data-caption={copy.datacaptionMonzaTheTempleOfSpeed[lang]} aria-label={copy.dataaltMonzaCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/da-vinci-monza.jpg" alt={copy.dataaltMonzaCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionMonzaTheTempleOfSpeed[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/oil-painting-madrid.jpg" data-alt={copy.dataaltMadridCircuitMapArtIn[lang]} data-caption={copy.datacaptionMadridANewCityCircuit[lang]} aria-label={copy.dataaltMadridCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/oil-painting-madrid.jpg" alt={copy.dataaltMadridCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionMadridANewCityCircuit[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/cyberpunk-baku.jpg" data-alt={copy.dataaltBakuCircuitMapArtIn[lang]} data-caption={copy.datacaptionBakuOldCityWallsAnd[lang]} aria-label={copy.dataaltBakuCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/cyberpunk-baku.jpg" alt={copy.dataaltBakuCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionBakuOldCityWallsAnd[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/shinkai-singapore.jpg" data-alt={copy.dataaltSingaporeCircuitMapArtIn[lang]} data-caption={copy.datacaptionSingaporeMarinaNightRacingUnder[lang]} aria-label={copy.dataaltSingaporeCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/shinkai-singapore.jpg" alt={copy.dataaltSingaporeCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionSingaporeMarinaNightRacingUnder[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/minecraft-austin.jpg" data-alt={copy.dataaltAustinCircuitMapArtIn[lang]} data-caption={copy.datacaptionAustinTheTexasCircuitRebuilt[lang]} aria-label={copy.dataaltAustinCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/minecraft-austin.jpg" alt={copy.dataaltAustinCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionAustinTheTexasCircuitRebuilt[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/mexican-folk-mexico-city.jpg" data-alt={copy.dataaltMexicoCityCircuitMapArt[lang]} data-caption={copy.datacaptionMexicoCityAHighEnergy[lang]} aria-label={copy.dataaltMexicoCityCircuitMapArt[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/mexican-folk-mexico-city.jpg" alt={copy.dataaltMexicoCityCircuitMapArt[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionMexicoCityAHighEnergy[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/azulejo-interlagos.jpg" data-alt={copy.dataaltInterlagosCircuitMapArtIn[lang]} data-caption={copy.datacaptionInterlagosABrazilianCircuitComposition[lang]} aria-label={copy.dataaltInterlagosCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/azulejo-interlagos.jpg" alt={copy.dataaltInterlagosCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionInterlagosABrazilianCircuitComposition[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/lego-las-vegas.jpg" data-alt={copy.dataaltLasVegasCircuitMapArt[lang]} data-caption={copy.datacaptionLasVegasTheStripNight[lang]} aria-label={copy.dataaltLasVegasCircuitMapArt[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/lego-las-vegas.jpg" alt={copy.dataaltLasVegasCircuitMapArt[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionLasVegasTheStripNight[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/islamic-geometric-lusail.jpg" data-alt={copy.dataaltLusailCircuitMapArtIn[lang]} data-caption={copy.datacaptionLusailDesertNightRacingInterpreted[lang]} aria-label={copy.dataaltLusailCircuitMapArtIn[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/islamic-geometric-lusail.jpg" alt={copy.dataaltLusailCircuitMapArtIn[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionLusailDesertNightRacingInterpreted[lang]}</figcaption>
+        </figure>
+        <figure class="overflow-hidden rounded-xl border border-border bg-card">
+          <button type="button" class="group block w-full cursor-zoom-in text-start" data-marketing-lightbox-trigger data-src="https://cdn.cartosketch.com/examples/circuits/f1-2026/mecha-yas-marina.jpg" data-alt={copy.dataaltYasMarinaCircuitMapArt[lang]} data-caption={copy.datacaptionYasMarinaMarinaLightsAnd[lang]} aria-label={copy.dataaltYasMarinaCircuitMapArt[lang]}>
+            <img src="https://cdn.cartosketch.com/examples/circuits/f1-2026/mecha-yas-marina.jpg" alt={copy.dataaltYasMarinaCircuitMapArt[lang]} class="block aspect-square w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]" loading="lazy" />
+          </button>
+          <figcaption class="border-t border-border/60 px-3 py-2 text-xs text-muted-foreground">{copy.datacaptionYasMarinaMarinaLightsAnd[lang]}</figcaption>
+        </figure>
+      </div>
+      <h2 id={copy.idWhyCircuitCreatorsChooseCartosketch[lang]} class="text-2xl font-bold font-heading text-foreground scroll-mt-24 pt-4">{copy.textWhyCircuitCreatorsChooseCartosketch[lang]}</h2>
+      <figure class="my-2 overflow-x-auto rounded-lg border border-border bg-card/50">
+        <table class="w-full text-sm">
+          <thead class="bg-muted/40">
+            <tr>
+              <th class="px-4 py-3 text-start font-heading font-semibold text-foreground">{copy.textNeed[lang]}</th>
+              <th class="px-4 py-3 text-start font-heading font-semibold text-foreground">{copy.textHowCartosketchHelps[lang]}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="border-t border-border/60">
+              <td class="px-4 py-3 text-muted-foreground align-top">{copy.textCircuitSourceGeometry[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground align-top">{copy.textGeoJSONSuppliesTheInputCircuit[lang]}</td>
+            </tr>
+            <tr class="border-t border-border/60">
+              <td class="px-4 py-3 text-muted-foreground align-top">{copy.textVenueSpecificArtDirection[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground align-top">{copy.textMatchStylesToPlaceUkiyo[lang]}</td>
+            </tr>
+            <tr class="border-t border-border/60">
+              <td class="px-4 py-3 text-muted-foreground align-top">{copy.textASeasonOfPosters[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground align-top">{copy.textGiveEachVenueItsOwn[lang]}</td>
+            </tr>
+            <tr class="border-t border-border/60">
+              <td class="px-4 py-3 text-muted-foreground align-top">{copy.textResolutionAndPrintSizing[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground align-top">{copy.textFreeAccountsGenerateAt1K[lang]}</td>
+            </tr>
+            <tr class="border-t border-border/60">
+              <td class="px-4 py-3 text-muted-foreground align-top">{copy.textBrandSafePresentation[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground align-top">{copy.textFocusOnGeographicCircuitArt[lang]}</td>
+            </tr>
+          </tbody>
+        </table>
+      </figure>
+      <h2 id={copy.idPlaybookForARaceWeek[lang]} class="text-2xl font-bold font-heading text-foreground scroll-mt-24 pt-4">{copy.textPlaybookForARaceWeek[lang]}</h2>
+      <ol class="list-decimal list-outside ps-6 space-y-2 text-muted-foreground marker:text-primary">
+        <li class="leading-relaxed ps-1">{copy.textOpenTheDedicatedMapEditor[lang]}</li>
+        <li class="leading-relaxed ps-1">{copy.textLetCartosketchFrameTheVenue[lang]}</li>
+        <li class="leading-relaxed ps-1">{copy.textChooseTheStyleMatchedTo[lang]}</li>
+        <li class="leading-relaxed ps-1">{copy.textGenerateAndCompareTheCircuit[lang]}</li>
+        <li class="leading-relaxed ps-1">{copy.textDownloadYourFinishedArtworkAdd[lang]}</li>
+      </ol>
+      <aside class="rounded-lg border border-primary/30 bg-primary/5 p-4">
+        <p class="font-heading font-semibold text-foreground mb-1">{copy.textContentSeriesIdea[lang]}</p>
+        <p class="text-sm text-muted-foreground leading-relaxed">{copy.textPublishOneCircuitArtworkOn[lang]}</p>
+      </aside>
+      <h2 id={copy.idFaq[lang]} class="text-2xl font-bold font-heading text-foreground scroll-mt-24 pt-4">{copy.textFAQ[lang]}</h2>
+      <dl class="space-y-4">
+        <div class="rounded-lg border border-border bg-card/40 p-4">
+          <dt class="font-heading font-semibold text-foreground">{copy.textIsThisARouteOr[lang]}</dt>
+          <dd class="mt-1.5 text-sm text-muted-foreground leading-relaxed">{copy.textItIsAMapWorkflow[lang]}</dd>
+        </div>
+        <div class="rounded-lg border border-border bg-card/40 p-4">
+          <dt class="font-heading font-semibold text-foreground">{copy.textDoINeedAnInput[lang]}</dt>
+          <dd class="mt-1.5 text-sm text-muted-foreground leading-relaxed">{copy.textNoForThisUseCase[lang]}</dd>
+        </div>
+        <div class="rounded-lg border border-border bg-card/40 p-4">
+          <dt class="font-heading font-semibold text-foreground">{copy.textCanIMakeAFull[lang]}</dt>
+          <dd class="mt-1.5 text-sm text-muted-foreground leading-relaxed">{copy.textYesCreateEachCircuitIn[lang]}</dd>
+        </div>
+        <div class="rounded-lg border border-border bg-card/40 p-4">
+          <dt class="font-heading font-semibold text-foreground">{copy.textCanISellRacingCircuit[lang]}</dt>
+          <dd class="mt-1.5 text-sm text-muted-foreground leading-relaxed">{copy.textPaidPlansIncludeCommercialUse[lang]}</dd>
+        </div>
+        <div class="rounded-lg border border-border bg-card/40 p-4">
+          <dt class="font-heading font-semibold text-foreground">{copy.textWhatSizeShouldIGenerate[lang]}</dt>
+          <dd class="mt-1.5 text-sm text-muted-foreground leading-relaxed">{copy.textChooseARatioSuchAs[lang]}</dd>
+        </div>
+      </dl>
+    </div>
+    <div class="pt-6 flex flex-col sm:flex-row gap-3 items-start sm:items-center border-t border-border">
+      <a href="/dash/maps/new" class="inline-flex items-center justify-center rounded-full bg-primary px-8 py-3 text-center text-sm font-semibold font-heading text-primary-foreground hover:bg-primary/90">{copy.textTryCartosketchFree[lang]}</a>
+      <p class="text-sm text-muted-foreground">{copy.textNewAccountsGetOneFree[lang]}</p>
+    </div>
+    <section class="pt-6 space-y-4">
+      <h2 class="text-xl font-bold font-heading text-foreground">{copy.textMoreUseCases[lang]}</h2>
+      <div class="grid gap-3 sm:grid-cols-2">
+        <a href={localize(lang,"/use-cases/cycling-posters")} class="group">
+          <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs transition-colors hover:border-primary/50 h-full p-6 space-y-4">
+            <h3 class="font-heading text-base font-bold leading-snug group-hover:text-primary transition-colors text-foreground">{copy.textCartosketchForCyclingRoutePosters[lang]}</h3>
+            <div>
+              <span class="inline-flex items-center gap-1 text-xs text-primary font-medium">
+                <span>{copy.textRead[lang]}</span>
+                <svg class="w-3 h-3 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </a>
+        <a href={localize(lang,"/use-cases/marathon-posters")} class="group">
+          <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs transition-colors hover:border-primary/50 h-full p-6 space-y-4">
+            <h3 class="font-heading text-base font-bold leading-snug group-hover:text-primary transition-colors text-foreground">{copy.textCartosketchForMarathonRoutePosters[lang]}</h3>
+            <div>
+              <span class="inline-flex items-center gap-1 text-xs text-primary font-medium">
+                <span>{copy.textRead[lang]}</span>
+                <svg class="w-3 h-3 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+  </article>
+</main>

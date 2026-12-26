@@ -1,0 +1,1073 @@
+{
+  "/": {
+    "title": "Cartosketch — Make a miniature or illustrate a place",
+    "description": "Explore a city block in 3D, turn a map or GPS track into a poster, or try six illustration styles on a photo you took.",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Cartosketch",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "en",
+        "description": "Explore a city block in 3D, turn a map or GPS track into a poster, or try six illustration styles on a photo you took.",
+        "featureList": [
+          "built-in AI art styles",
+          "Watercolor style",
+          "Ink Wash style",
+          "Oil Painting style",
+          "Comic style",
+          "Pixar style",
+          "Ligne Claire style",
+          "Ghibli style",
+          "Shinkai style",
+          "Van Gogh style",
+          "Da Vinci style",
+          "Blueprint style",
+          "Minecraft style",
+          "Vintage Map style",
+          "Cyberpunk style",
+          "Ukiyo-e style",
+          "Mecha style",
+          "Aussie Impressionism style",
+          "Stained Glass style",
+          "Pencil Sketch style",
+          "LEGO style",
+          "Synthwave style",
+          "Topographic style",
+          "Islamic Geometric style",
+          "Mexican Folk Art style",
+          "Azulejo style",
+          "Bauhaus style",
+          "Real Mapbox geographic data",
+          "GPX Route map styling",
+          "Route stats card overlay (Distance & Elevation Gain)",
+          "Custom prompt support",
+          "AI inpainting for targeted refinements",
+          "1K/2K for 1/2 credits",
+          "Free downloads are watermarked JPEGs. Plus/Pro, a remaining pack balance or a version with permanent download rights provides watermark-free PNGs. Those version-specific rights remain after the balance is used up.",
+          "Create a 3D miniature with Diorama",
+          "Explore a city block in 3D, turn a map or GPS track into a poster, or try six illustration styles on a photo you took."
+        ],
+        "url": "https://cartosketch.com",
+        "image": "https://cartosketch.com/og/cartosketch.jpg",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Credit Pack",
+            "description": "5 Credits per pack",
+            "price": "5",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Plus",
+            "description": "30 Credits / month",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "10.00",
+              "priceCurrency": "USD",
+              "unitText": "MONTH",
+              "referenceQuantity": {
+                "@type": "QuantitativeValue",
+                "value": "1",
+                "unitCode": "MON"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "description": "100 Credits / month",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "20.00",
+              "priceCurrency": "USD",
+              "unitText": "MONTH",
+              "referenceQuantity": {
+                "@type": "QuantitativeValue",
+                "value": "1",
+                "unitCode": "MON"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Cartosketch",
+        "url": "https://cartosketch.com",
+        "logo": "https://cartosketch.com/logo.png",
+        "sameAs": [
+          "https://www.pinterest.com/cartosketch/",
+          "https://github.com/cartosketch"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "support@cartosketch.com",
+          "contactType": "customer service",
+          "availableLanguage": [
+            "German",
+            "English",
+            "Spanish",
+            "French",
+            "Japanese",
+            "Korean",
+            "Portuguese",
+            "Chinese"
+          ]
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "Jack Pan"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Cartosketch",
+        "url": "https://cartosketch.com",
+        "inLanguage": "en"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "en",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Cartosketch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cartosketch is an AI-powered real map and GPS route art generator. It transforms real Mapbox views and GPX routes into artistic visual assets — watercolors, oil paintings, cyberpunk neon maps, pixel art, blueprints, and more. Unlike fantasy map generators that invent imaginary worlds, Cartosketch works with actual geographic data, making it useful for map posters, race route art, game maps, presentations, and visual storytelling."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is Cartosketch different from AI fantasy map generators?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most AI map generators create fictional, prompt-based fantasy maps that have no connection to real geography. Cartosketch is different — it starts from real-world map data pulled from Mapbox, so the streets, coastlines, and landmarks you style are the actual places on Earth. You get location-accurate maps with an artistic AI finish, not random imaginary worlds."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What map styles does Cartosketch support?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cartosketch offers built-in AI art styles: Watercolor, Ink Wash, Oil Painting, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Blueprint, Minecraft, Vintage Map, Cyberpunk, Ukiyo-e, Mecha, Aussie Impressionism, Stained Glass, Pencil Sketch, LEGO, Synthwave, Topographic, Islamic Geometric, Mexican Folk Art, Azulejo and Bauhaus. Each style transforms real Mapbox geographic data into a distinct aesthetic — from soft watercolor washes to aged parchment cartography to neon cyberpunk glow. You can apply any style to any real-world location and use AI inpainting to refine specific areas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use Cartosketch maps commercially?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Maps you create with Cartosketch can be used in commercial projects — including games, presentations, marketing materials, books, and client work — under the terms of your active plan. Please review our Terms of Service for the full license details."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What resolution can I export my maps at?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "1K/2K images cost 1/2 credits respectively. Free accounts use 1K; Plus/Pro or a remaining pack balance unlocks 2K. Pixel dimensions depend on the aspect ratio. Free downloads are watermarked JPEGs. Plus/Pro, a remaining pack balance or a version with permanent download rights provides watermark-free PNGs. Those version-specific rights remain after the balance is used up."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Should I pick Plus or Pro?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Plus ($10/month) includes 30 credits per month; Pro ($20/month) includes 100. Both support 1K/2K images for 1/2 credits and watermark-free downloads."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who is Cartosketch built for?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cartosketch is built for game designers who need stylized maps of real-world locations, content creators and presenters who want eye-catching visuals, tabletop RPG game masters building campaigns in real cities, educators illustrating geography, and any visual storyteller who needs beautiful, location-accurate stylized maps."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is Cartosketch different from Mapiful or Grafomap?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mapiful and Grafomap are print-on-demand poster services — they let you customize a minimalist city map and order a physical print. Cartosketch is an AI creative tool for real maps and GPX routes: pick any location or upload a route, choose from artistic styles (comic, watercolor, vintage map, cyberpunk, blueprint, Van Gogh, Da Vinci, Ghibli, Shinkai, and more), and get an AI-styled illustration that you can download, print, or use in a game, presentation, book, or campaign. Cartosketch adds GPS route art, AI styling, and instant digital output that poster services do not focus on."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need any design skills to use Cartosketch?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Start in chat, review the proposed settings and confirm generation. For a generated map or route image, describe a change and confirm the edit proposal before a new generation starts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is Cartosketch free to try?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every new account gets 1 free credit on signup — no credit card required. That's enough to try out a style and framing before deciding to upgrade. If you want more credits, Credit Packs are $5 for 5 credits, or you can subscribe for $10–$20/mo for 30–100 credits per month."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/pricing": {
+    "title": "Pricing — Cartosketch",
+    "description": "Cartosketch plans start at $5. Credit Pack (5 credits, up to 2K, never expire), Plus ($10/mo, 30 credits, up to 2K), Pro ($20/mo, 100 credits, up to 2K). Every account gets 1 free credit — no card required.",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/pricing",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Cartosketch Pricing",
+        "url": "https://cartosketch.com/pricing",
+        "inLanguage": "en",
+        "description": "Cartosketch plans start at $5. Credit Pack (5 credits, up to 2K, never expire), Plus ($10/mo, 30 credits, up to 2K), Pro ($20/mo, 100 credits, up to 2K). Every account gets 1 free credit — no card required.",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "USD",
+          "lowPrice": "5",
+          "highPrice": "20.00",
+          "offerCount": "3",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Credit Pack",
+              "description": "5 Credits per pack",
+              "price": "5",
+              "priceCurrency": "USD",
+              "url": "https://cartosketch.com/pricing"
+            },
+            {
+              "@type": "Offer",
+              "name": "Plus",
+              "description": "30 Credits / month",
+              "price": "10.00",
+              "priceCurrency": "USD",
+              "url": "https://cartosketch.com/pricing"
+            },
+            {
+              "@type": "Offer",
+              "name": "Pro",
+              "description": "100 Credits / month",
+              "price": "20.00",
+              "priceCurrency": "USD",
+              "url": "https://cartosketch.com/pricing"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "/privacy": {
+    "title": "Privacy Policy",
+    "description": "How Cartosketch collects, uses, and protects your data when you turn photos, maps and GPS routes into AI art.",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/privacy",
+    "alternates": false,
+    "schemas": []
+  },
+  "/terms": {
+    "title": "Terms of Service",
+    "description": "The terms that govern your use of Cartosketch, including licensing of the art you generate.",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/terms",
+    "alternates": false,
+    "schemas": []
+  },
+  "/refund": {
+    "title": "Refund Policy",
+    "description": "Cartosketch&#39;s refund policy for subscriptions and one-off credit packs.",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/refund",
+    "alternates": false,
+    "schemas": []
+  },
+  "/about": {
+    "title": "About Cartosketch — Built by Jack Pan",
+    "description": "The story behind Cartosketch — a solo-built AI map styling tool by Jack Pan.",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/about",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "@id": "https://cartosketch.com/#jack-pan",
+        "name": "Jack Pan",
+        "url": "https://cartosketch.com/about",
+        "jobTitle": "Founder",
+        "description": "Indie developer, designer, and map nerd. Founder of Cartosketch, an AI map styling tool that turns real-world Mapbox data into artwork.",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Cartosketch",
+          "url": "https://cartosketch.com"
+        },
+        "knowsAbout": [
+          "AI map generation",
+          "Cartography",
+          "Generative AI",
+          "Mapbox",
+          "SaaS",
+          "Product design"
+        ],
+        "sameAs": [
+          "https://www.pinterest.com/cartosketch/",
+          "https://www.instagram.com/cartosketch/",
+          "https://github.com/cartosketch"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "@id": "https://cartosketch.com/about#aboutpage",
+        "url": "https://cartosketch.com/about",
+        "name": "About Cartosketch",
+        "description": "The story behind Cartosketch — a solo-built AI map styling tool by Jack Pan.",
+        "inLanguage": "en",
+        "mainEntity": {
+          "@id": "https://cartosketch.com/#jack-pan"
+        },
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Cartosketch",
+          "url": "https://cartosketch.com"
+        }
+      }
+    ]
+  },
+  "/changelog": {
+    "title": "Changelog — Cartosketch",
+    "description": "Every notable change to Cartosketch — new styles, features, and fixes, newest first.",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/changelog",
+    "alternates": false,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "@id": "https://cartosketch.com/changelog#changelog",
+        "url": "https://cartosketch.com/changelog",
+        "name": "Cartosketch Changelog",
+        "description": "Every notable change to Cartosketch — new styles, features, and fixes, newest first.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Cartosketch",
+          "url": "https://cartosketch.com"
+        }
+      }
+    ]
+  },
+  "/gallery": {
+    "title": "3D City Gallery and 26 Map &amp; Route Styles",
+    "description": "Turn three city models to explore their streets. Then browse the styles available for photos, maps and GPS routes.",
+    "image": "https://cdn.cartosketch.com/examples/map/styles/watercolor-santorini-sketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/gallery",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "City miniatures and illustration styles",
+        "description": "Turn three city models to explore their streets. Then browse the styles available for photos, maps and GPS routes.",
+        "url": "https://cartosketch.com/gallery",
+        "inLanguage": "en",
+        "mainEntity": {
+          "@type": "ItemList",
+          "numberOfItems": 26,
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Watercolor"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Ink Wash"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Oil Painting"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Comic"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Pixar"
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "name": "Ligne Claire"
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "name": "Ghibli"
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "name": "Shinkai"
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "name": "Van Gogh"
+            },
+            {
+              "@type": "ListItem",
+              "position": 10,
+              "name": "Da Vinci"
+            },
+            {
+              "@type": "ListItem",
+              "position": 11,
+              "name": "Blueprint"
+            },
+            {
+              "@type": "ListItem",
+              "position": 12,
+              "name": "Minecraft"
+            },
+            {
+              "@type": "ListItem",
+              "position": 13,
+              "name": "Vintage Map"
+            },
+            {
+              "@type": "ListItem",
+              "position": 14,
+              "name": "Cyberpunk"
+            },
+            {
+              "@type": "ListItem",
+              "position": 15,
+              "name": "Ukiyo-e"
+            },
+            {
+              "@type": "ListItem",
+              "position": 16,
+              "name": "Mecha"
+            },
+            {
+              "@type": "ListItem",
+              "position": 17,
+              "name": "Aussie Impressionism"
+            },
+            {
+              "@type": "ListItem",
+              "position": 18,
+              "name": "Stained Glass"
+            },
+            {
+              "@type": "ListItem",
+              "position": 19,
+              "name": "Pencil Sketch"
+            },
+            {
+              "@type": "ListItem",
+              "position": 20,
+              "name": "LEGO"
+            },
+            {
+              "@type": "ListItem",
+              "position": 21,
+              "name": "Synthwave"
+            },
+            {
+              "@type": "ListItem",
+              "position": 22,
+              "name": "Topographic"
+            },
+            {
+              "@type": "ListItem",
+              "position": 23,
+              "name": "Islamic Geometric"
+            },
+            {
+              "@type": "ListItem",
+              "position": 24,
+              "name": "Mexican Folk Art"
+            },
+            {
+              "@type": "ListItem",
+              "position": 25,
+              "name": "Azulejo"
+            },
+            {
+              "@type": "ListItem",
+              "position": 26,
+              "name": "Bauhaus"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "/use-cases": {
+    "title": "Use Cases — Who Uses Cartosketch and How",
+    "description": "Turn a familiar block into a 3D keepsake, frame a travel photo or trace a finish you worked for. Each example starts with a real place.",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/use-cases",
+    "alternates": true,
+    "schemas": []
+  },
+  "/use-cases/neighborhood-diorama": {
+    "title": "A 3D keepsake of your old neighbourhood",
+    "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn.",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/use-cases/neighborhood-diorama",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cartosketch.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Use Cases",
+            "item": "https://cartosketch.com/use-cases"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "A 3D keepsake of your old neighbourhood",
+            "item": "https://cartosketch.com/use-cases/neighborhood-diorama"
+          }
+        ]
+      }
+    ]
+  },
+  "/use-cases/travel-photo-illustration": {
+    "title": "A travel illustration that keeps the little details",
+    "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge.",
+    "image": "https://cartosketch.com/content-examples/2026-12/photo-frame.png",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/use-cases/travel-photo-illustration",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cartosketch.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Use Cases",
+            "item": "https://cartosketch.com/use-cases"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "A travel illustration that keeps the little details",
+            "item": "https://cartosketch.com/use-cases/travel-photo-illustration"
+          }
+        ]
+      }
+    ]
+  },
+  "/use-cases/marathon-posters": {
+    "title": "Cartosketch for Marathon Route Posters",
+    "description": "Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file.",
+    "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/use-cases/marathon-posters",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cartosketch.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Use Cases",
+            "item": "https://cartosketch.com/use-cases"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Cartosketch for Marathon Route Posters",
+            "item": "https://cartosketch.com/use-cases/marathon-posters"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Where do I get my marathon's GPX file?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Export it from Strava, Garmin Connect, or any GPS watch app after your run. For races you didn't run with a watch, most major marathons publish an official course GPX, and aggregator sites like goandrace offer downloadable tracks."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Cartosketch keep my exact route?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The route line is overlaid from your uploaded coordinates on an AI-generated basemap. GPS data can contain errors, and the artistic background may change geographic details; review the result before printing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What size should I generate for a poster?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose a ratio such as 2:3 or 3:4 and check the downloaded image’s actual pixels. Print size in inches = pixels ÷ target PPI; 3000 pixels at 300 PPI gives 10 inches (25.4 cm). Up to 2K does not guarantee A2/A3 quality; confirm sizing with your printer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I sell prints of race routes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Any paid plan (Credit Pack, Plus, Pro) includes full commercial rights for finisher prints, run-club merch, and print-on-demand products. Note that race names and logos are trademarks of their organizers — sell the route art, not the branding."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/use-cases/cycling-posters": {
+    "title": "Cartosketch for Cycling Route Posters",
+    "description": "Turn a cycling GPX or FIT into art for a favourite climb, a Grand Tour stage, or your own ride. Create a matching set or a single keepsake, then check the file before printing.",
+    "image": "https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/comic-stage07-bordeaux-sketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/use-cases/cycling-posters",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cartosketch.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Use Cases",
+            "item": "https://cartosketch.com/use-cases"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Cartosketch for Cycling Route Posters",
+            "item": "https://cartosketch.com/use-cases/cycling-posters"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Where do I get a cycling stage's GPX file?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Export it from Strava, Garmin Connect, or any GPS computer after your ride. For pro races, most organizers publish official stage GPX, and sites like cyclingstage offer free downloads for the Tour de France, Giro, Vuelta and the Classics."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Cartosketch keep my exact route?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The route line is overlaid from your uploaded coordinates on an AI-generated basemap. GPS data can contain errors, and the artistic background may change geographic details; review the result before printing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I make a matching set for a whole Grand Tour?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Keep one style across stages for a matching set, or vary styles for a multi-panel wall. Review each stage’s route overlay and generated background before printing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I sell prints of race routes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Any paid plan (Credit Pack, Plus, Pro) includes full commercial rights for finisher prints, club merch, and print-on-demand products. Note that race names and logos are trademarks of their organizers — sell the route art, not the branding."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What size should I generate for a poster?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose a ratio such as 2:3 or 3:4 and check the downloaded image’s actual pixels. Print size in inches = pixels ÷ target PPI; 3000 pixels at 300 PPI gives 10 inches (25.4 cm). Up to 2K does not guarantee A2/A3 quality; confirm sizing with your printer."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/use-cases/f1-circuit-posters": {
+    "title": "Formula Race Circuit Map Art Posters",
+    "description": "Turn a racing circuit GeoJSON into map art with the dedicated Map editor. Match the style to the venue and review the generated circuit before publishing or printing.",
+    "image": "https://cdn.cartosketch.com/examples/circuits/f1-2026/aussie-impressionism-melbourne.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/use-cases/f1-circuit-posters",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cartosketch.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Use Cases",
+            "item": "https://cartosketch.com/use-cases"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Formula Race Circuit Map Art Posters",
+            "item": "https://cartosketch.com/use-cases/f1-circuit-posters"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this a Route or a Map workflow?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is a Map workflow. Circuits are uploaded as GeoJSON overlays so the track appears as a clean closed line on the captured map, without GPS activity arrows or stats cards."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an input screenshot?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. For this use case, the public page only needs the finished sketch image. The Mapbox canvas input is part of the generation workflow, but the marketing series can show the final artwork only."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I make a full season set?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Create each circuit in a style that suits its venue, then download the finished images and arrange them into a season poster collection."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I sell racing circuit posters?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Paid plans include commercial use for the generated artwork, but race series names, team names, logos, and event marks can be protected trademarks. Sell geographic circuit art and avoid unauthorized branding."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What size should I generate for a poster?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Choose a ratio such as 2:3 or 3:4 and check the downloaded image’s actual pixels. Print size in inches = pixels ÷ target PPI; 3000 pixels at 300 PPI gives 10 inches (25.4 cm). Up to 2K does not guarantee A2/A3 quality; confirm sizing with your printer."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/use-cases/minecraft-neighborhoods": {
+    "title": "Explore your neighbourhood · Minecraft World",
+    "description": "Start at a familiar intersection. Use 256 m to keep your street in view or 512 m to include the next few blocks.",
+    "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
+    "alt": "World · Prague · 3D",
+    "canonical": "https://cartosketch.com/use-cases/minecraft-neighborhoods",
+    "alternates": true,
+    "schemas": []
+  },
+  "/use-cases/custom-map-gifts": {
+    "title": "Create a Personal Map Art Gift",
+    "description": "Make a digital keepsake of a first home, a memorable trip or the place you met. Choose the place and atmosphere together, then prepare the file for your own printer.",
+    "image": "https://cartosketch.com/content-examples/2026-10/eiffel-comic-snow.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/use-cases/custom-map-gifts",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cartosketch.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Use Cases",
+            "item": "https://cartosketch.com/use-cases"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Create a Personal Map Art Gift",
+            "item": "https://cartosketch.com/use-cases/custom-map-gifts"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Will Cartosketch ship a framed poster?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. You receive a digital file. Check the crop, spelling, landmarks and print proof before ordering from your chosen printer."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/use-cases/minecraft-landmark-builds": {
+    "title": "Build around a landmark · Minecraft World",
+    "description": "Centre the map on a bridge or square. Leave room for the streets that lead to it. Building shapes depend on the available map data.",
+    "image": "https://cartosketch.com/content-examples/2026-12/world/nyc.webp",
+    "alt": "World · New York · 3D",
+    "canonical": "https://cartosketch.com/use-cases/minecraft-landmark-builds",
+    "alternates": true,
+    "schemas": []
+  },
+  "/use-cases/minecraft-real-terrain": {
+    "title": "Follow the terrain · Minecraft World",
+    "description": "Trace a river from bank to bank. Rotate the 3D preview to see how the streets climb away from the water.",
+    "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
+    "alt": "World · Lucerne · 3D",
+    "canonical": "https://cartosketch.com/use-cases/minecraft-real-terrain",
+    "alternates": true,
+    "schemas": []
+  },
+  "/gpx-route-art-generator": {
+    "title": "GPX Route Art Generator | Cartosketch",
+    "description": "Upload a GPX or FIT file and turn the exact route into print-ready AI art with distance, duration and elevation stats.",
+    "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/gpx-route-art-generator",
+    "alternates": false,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "GPX Route Art Generator | Cartosketch",
+        "description": "Upload a GPX or FIT file and turn the exact route into print-ready AI art with distance, duration and elevation stats.",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+        "url": "https://cartosketch.com/gpx-route-art-generator",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "1 free credit on signup"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does Cartosketch change my route shape?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The uploaded coordinates define a separate route overlay, drawn after the AI styles the basemap. The route geometry is preserved; the artistic background can differ from the source map."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which file formats are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can upload GPX and FIT files. The browser reads the route coordinates and available distance, duration and elevation data."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use a route exported from Strava or Garmin?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Export the activity as GPX or FIT, then upload that file to Cartosketch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is running or cycling handled differently?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No separate product is required. Runs, rides, hikes and race courses all use the same GPX Route Art workflow."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/ai-map-art-generator": {
+    "title": "AI Map Art Generator | Cartosketch",
+    "description": "Search any real location and transform its streets, coastline and landmarks into print-ready AI map art in 26 styles.",
+    "image": "https://cdn.cartosketch.com/examples/map/landmarks/sketch/ligne-claire-eiffel-tower-sketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/ai-map-art-generator",
+    "alternates": false,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "AI Map Art Generator | Cartosketch",
+        "description": "Search any real location and transform its streets, coastline and landmarks into print-ready AI map art in 26 styles.",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+        "url": "https://cartosketch.com/ai-map-art-generator",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "1 free credit on signup"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this a fantasy map generator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cartosketch starts from a real Mapbox view. AI interprets that view as art, so individual streets, buildings and labels may change. The result is an illustration, not a navigation or survey map."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I search for an address or landmark?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Search for a place, then pan and zoom the map until the composition is right."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What resolution can I download?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Free access generates 1K with a watermarked JPEG download. Plus, Pro or a remaining Credit Pack balance unlocks 1K/2K at 1/2 credits per successful generation or edit. Clean PNG downloads require paid access or an existing artwork entitlement. Print size depends on actual pixels and print density."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use the result commercially?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cartosketch outputs include commercial usage rights, subject to the Terms of Service."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/real-world-minecraft-generator": {
+    "title": "Turn a real place into a Minecraft world",
+    "description": "Build a block version of streets, buildings and terrain from real map data. Explore the surface in 3D in your browser, then download your Java Edition save as a ZIP.",
+    "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
+    "alt": "World · Lucerne · 3D",
+    "canonical": "https://cartosketch.com/real-world-minecraft-generator",
+    "alternates": true,
+    "schemas": []
+  },
+  "/blog": {
+    "title": "3D City Studies, Map Art and Tool Comparisons",
+    "description": "Start with the view you want to keep. Compare a city from above and at an angle, then explore tools for 3D models, illustrated maps and route posters.",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/blog",
+    "alternates": true,
+    "schemas": []
+  },
+  "/guides": {
+    "title": "Cartosketch Help Center — Guides, Tutorials &amp; FAQ",
+    "description": "Frame a city block in 3D, choose a map style, import a GPS track or crop a travel photo. Find examples, costs and download steps for each project.",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/guides",
+    "alternates": true,
+    "schemas": []
+  }
+}

@@ -1,0 +1,84 @@
+---
+import {worldContent,createWorld,worldGuide} from "../lib/world"
+import WorldPrice from "./WorldPrice.astro"
+import Site from '../layouts/Site.astro'
+import {article} from '../lib/markdown'
+import type {Post} from '../lib/articles'
+import {absolute,canonical,origin,localize} from '../lib/urls'
+import labels from '../i18n/articles.json'
+interface Props{lang:string;path:string;post:Post;translated:string[]}
+const {post,path,lang,translated}=Astro.props
+const [section,slug,language]=post.id.split('/')
+const t=labels[lang]
+const data=post.data
+const result=article(post.body||'',lang)
+const image=data.coverImage||result.image
+const url=canonical(language,path)
+const back=t[{blog:'blog_page.allArticles',guides:'guides_page.allGuides',gallery:'styles_page.allStyles'}[section]]
+const related=t.cases[data.useCaseSlug]
+const historical=/^cartosketch-vs-(worldpainter|mapsmith|buildtheearth)$/.test(slug) || (section==='guides' && slug.includes('minecraft'))
+const showWorldGuide = historical || slug==='create-with-ai-chat' || slug==='minecraft-style-map-art'
+const world=worldContent(lang).t
+const target=historical||data.ctaHref?.startsWith('/dash/worlds')?createWorld:data.ctaHref||'/dash/routes/new'
+const city=target.startsWith('/dash/dioramas')
+const detail=target===createWorld?worldGuide:city||target.startsWith('/dash/photos')?'':target.startsWith('/dash/routes')?'/gpx-route-art-generator':'/ai-map-art-generator'
+const description=historical ? worldContent(language).t.intro : data.description
+const schemas:unknown[]=[
+ {'@context':'https://schema.org','@type':'BlogPosting',headline:data.title,description,image:image?absolute(image):undefined,datePublished:data.date,dateModified:data.updated||data.date,inLanguage:language,author:{'@type':'Person',name:data.author||'Jack Pan'},publisher:{'@type':'Organization',name:'Cartosketch',logo:{'@type':'ImageObject',url:origin+'/logo.png'}},mainEntityOfPage:url,url},
+ {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[['Home',canonical(lang,'/')],[t['common.nav.'+section],canonical(lang,'/'+section)],[data.title,url]].map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))}
+]
+if(!historical&&result.faq.length)schemas.push({'@context':'https://schema.org','@type':'FAQPage',mainEntity:result.faq.map(({question,answer})=>({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answer}}))})
+const meta={title:data.title, description,canonical:url,image:absolute(image||'/og/cartosketch.jpg'),alt:data.coverImage?data.title:t['metadata.ogAlt'],alternates:true,schemas}
+---
+<Site {lang} {path} {meta} {translated}>
+<main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">
+  <div class="mb-4 xl:mb-0 xl:fixed xl:top-[4.75rem] xl:start-8 xl:z-30">
+    <a href={localize(lang,'/'+section)} class="group inline-flex h-9 items-center gap-1.5 rounded-full border border-border/50 bg-background/80 px-3 text-sm hover:bg-muted">
+      <svg class="size-4 rtl:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5m7-7-7 7 7 7"/></svg>
+      <span>{back}</span>
+    </a>
+  </div>
+  <article lang={language} class="max-w-3xl mx-auto space-y-8 selection:bg-primary/30">
+    {/4K|Codex|Nano Banana|Gemini/i.test(JSON.stringify(data)+post.body)&&
+      <aside lang={lang} class="rounded-xl border border-primary/20 bg-primary/5 p-4 text-sm leading-relaxed" data-resolution-retirement>{t['resolution_retirement.article_notice']}</aside>}
+    <header class="space-y-4">
+      <div class="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
+        {data.category&&<span class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold border-border/40 bg-muted text-foreground">{data.category}</span>}
+        {data.date&&<time datetime={data.date}>{data.date}</time>}
+        {data.readingTime&&<><span aria-hidden="true">·</span><span>{data.readingTime}</span></>}
+      </div>
+      <h1 class="text-3xl md:text-4xl font-bold font-heading tracking-tight leading-tight text-foreground">{data.title}</h1>
+      {!historical && <p class="text-lg text-muted-foreground leading-relaxed">{description}</p>}
+      <p class="text-sm italic text-muted-foreground/80 border-t border-border pt-4">{data.aiDisclosure||t['blog_page.aiDisclosure']}</p>
+    </header>
+    {showWorldGuide &&
+      <aside lang={lang} class="space-y-4 rounded-2xl border bg-card p-5" data-world-area-pricing>
+        <h2 class="font-heading text-xl font-semibold">{world.guide} · Java Edition 1.20.4</h2>
+        <p>{world.intro}</p>
+        <p>{world.frame}</p>
+        <p>{world.install}</p>
+        <WorldPrice {lang}/>
+      </aside>
+    }
+    {historical ? <details class="space-y-6">
+        <summary class="cursor-pointer font-medium" lang={lang}>{world.legacy}</summary>
+        <div class="space-y-6" set:html={result.html}/>
+    </details> : <div class="space-y-6" set:html={result.html}/>}
+    <div class="pt-6 flex flex-col sm:flex-row gap-3 items-start sm:items-center border-t border-border">
+      <a href={target} class="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-8 h-12 text-sm font-semibold font-heading hover:bg-primary/90 transition-colors">{target===createWorld?world.create:city?t['photo.diorama']:t['blog_page.tryFree']}</a>
+      <p class="text-sm text-muted-foreground">{target===createWorld?world.billing:city?t['diorama_pricing.details']:t['blog_page.noCardRequired']}
+        {detail&&<a href={localize(lang,detail)} class="ms-1 font-medium text-primary hover:underline">{target===createWorld?world.guide:'Product details'}</a>}
+      </p>
+    </div>
+    {related&&<section class="pt-6 space-y-3 border-t border-border">
+      <p class="text-sm font-semibold text-muted-foreground">{t['blog_page.relatedUseCase']}</p>
+      <a href={localize(lang,'/use-cases/'+data.useCaseSlug)} class="group block">
+        <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs transition-colors hover:border-primary/50 p-6 space-y-2">
+          <h3 class="font-heading text-base font-bold leading-snug group-hover:text-primary transition-colors text-foreground">{related.title}</h3>
+          <span class="inline-flex text-xs text-primary font-medium">{t["blog_page.readMore"]}</span>
+        </div>
+      </a>
+    </section>}
+  </article>
+</main>
+</Site>

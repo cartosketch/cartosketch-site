@@ -1,0 +1,103 @@
+---
+import copy from "../../i18n/Home.json"
+import {localize} from "../../lib/urls"
+interface Props { lang:string }
+const {lang}=Astro.props
+---
+<div class="container mx-auto px-5">
+  <section id="diorama-examples" class="scroll-mt-24 space-y-6" data-guides-search-section aria-labelledby="diorama-heading">
+    <header class="max-w-2xl space-y-2">
+      <p class="text-xs font-semibold uppercase tracking-widest text-primary">Diorama</p>
+      <h2 id="diorama-heading" class="font-heading text-3xl font-bold tracking-tight">{copy.textExploreACityBlockIn2[lang]}</h2>
+      <p class="text-muted-foreground">{copy.textTurnTheModelToSee[lang]}</p>
+    </header>
+    <div class="grid gap-5 md:grid-cols-3">
+      <article class="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-border bg-card" data-city-views data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DLondonNottingHill[lang]}>
+        <button type="button" class="relative cursor-zoom-in" data-marketing-lightbox-trigger data-src="/content-examples/2026-12/diorama/london/0.webp" data-alt={copy.dataaltNottingHillLondon[lang]} data-caption={copy.datacaptionFollowTheTerracesAroundThe[lang]} aria-label={copy.arialabelPreviewNottingHillLondon[lang]}>
+          <img class="aspect-[4/3] w-full" width="1080" height="810" loading="lazy" src="/content-examples/2026-12/diorama/london/0.webp" alt={copy.altNottingHillLondonDiorama[lang]} />
+          <span class="absolute end-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-slate-800">{copy.textPreview[lang]}</span>
+        </button>
+        <div class="flex flex-1 flex-col gap-3 p-5">
+          <div class="hidden items-center justify-between gap-2" data-angle-controls dir="ltr">
+            <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelPreviousViewNottingHillLondon[lang]} data-step="-1">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="">
+                <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+              </svg>
+            </button>
+            <output class="text-xs font-medium tabular-nums text-muted-foreground">1 / 8</output>
+            <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelNextViewNottingHillLondon[lang]} data-step="1">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="-scale-x-100">
+                <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+              </svg>
+            </button>
+          </div>
+          <h3 class="text-lg font-semibold tracking-tight">{copy.dataaltNottingHillLondon[lang]}</h3>
+          <p class="grow text-sm text-muted-foreground">{copy.datacaptionFollowTheTerracesAroundThe[lang]}</p>
+          <p class="text-sm font-medium">{copy.text256256M5Credits[lang]}</p>
+          <a class="rounded-full bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground hover:bg-primary/90" href="/dash/dioramas/new?sample=london" aria-label={copy.arialabelUseThisAreaNottingHill[lang]}>{copy.textUseThisArea[lang]}</a>
+        </div>
+      </article>
+      <article class="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-border bg-card" data-city-views data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DChicagoTheLoop[lang]}>
+        <button type="button" class="relative cursor-zoom-in" data-marketing-lightbox-trigger data-src="/content-examples/2026-12/diorama/chicago/0.webp" data-alt={copy.dataaltTheLoopChicago[lang]} data-caption={copy.datacaptionFindTheStreetHiddenBehind[lang]} aria-label={copy.arialabelPreviewTheLoopChicago[lang]}>
+          <img class="aspect-[4/3] w-full" width="1080" height="810" loading="lazy" src="/content-examples/2026-12/diorama/chicago/0.webp" alt={copy.altTheLoopChicagoDiorama[lang]} />
+          <span class="absolute end-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-slate-800">{copy.textPreview[lang]}</span>
+        </button>
+        <div class="flex flex-1 flex-col gap-3 p-5">
+          <div class="hidden items-center justify-between gap-2" data-angle-controls dir="ltr">
+            <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelPreviousViewTheLoopChicago[lang]} data-step="-1">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="">
+                <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+              </svg>
+            </button>
+            <output class="text-xs font-medium tabular-nums text-muted-foreground">1 / 8</output>
+            <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelNextViewTheLoopChicago[lang]} data-step="1">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="-scale-x-100">
+                <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+              </svg>
+            </button>
+          </div>
+          <h3 class="text-lg font-semibold tracking-tight">{copy.dataaltTheLoopChicago[lang]}</h3>
+          <p class="grow text-sm text-muted-foreground">{copy.datacaptionFindTheStreetHiddenBehind[lang]}</p>
+          <p class="text-sm font-medium">{copy.text512512M8Credits[lang]}</p>
+          <a class="rounded-full bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground hover:bg-primary/90" href="/dash/dioramas/new?sample=chicago" aria-label={copy.arialabelUseThisAreaTheLoop[lang]}>{copy.textUseThisArea[lang]}</a>
+        </div>
+      </article>
+      <article class="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-border bg-card" data-city-views data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DFlorencePonteVecchio[lang]}>
+        <button type="button" class="relative cursor-zoom-in" data-marketing-lightbox-trigger data-src="/content-examples/2026-12/diorama/florence/0.webp" data-alt={copy.dataaltPonteVecchioFlorence[lang]} data-caption={copy.datacaptionTraceTheShopsAcrossThe[lang]} aria-label={copy.arialabelPreviewPonteVecchioFlorence[lang]}>
+          <img class="aspect-[4/3] w-full" width="1080" height="810" loading="lazy" src="/content-examples/2026-12/diorama/florence/0.webp" alt={copy.altPonteVecchioFlorenceDiorama[lang]} />
+          <span class="absolute end-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-slate-800">{copy.textPreview[lang]}</span>
+        </button>
+        <div class="flex flex-1 flex-col gap-3 p-5">
+          <div class="hidden items-center justify-between gap-2" data-angle-controls dir="ltr">
+            <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelPreviousViewPonteVecchioFlorence[lang]} data-step="-1">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="">
+                <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+              </svg>
+            </button>
+            <output class="text-xs font-medium tabular-nums text-muted-foreground">1 / 8</output>
+            <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelNextViewPonteVecchioFlorence[lang]} data-step="1">
+              <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="-scale-x-100">
+                <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+              </svg>
+            </button>
+          </div>
+          <h3 class="text-lg font-semibold tracking-tight">{copy.dataaltPonteVecchioFlorence[lang]}</h3>
+          <p class="grow text-sm text-muted-foreground">{copy.datacaptionTraceTheShopsAcrossThe[lang]}</p>
+          <p class="text-sm font-medium">{copy.text512512M8Credits[lang]}</p>
+          <a class="rounded-full bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground hover:bg-primary/90" href="/dash/dioramas/new?sample=florence" aria-label={copy.arialabelUseThisAreaPonteVecchio[lang]}>{copy.textUseThisArea[lang]}</a>
+        </div>
+      </article>
+    </div>
+    <div class="flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium">
+      <a class="underline underline-offset-4" href={localize(lang,"/guides/create-a-3d-city-diorama")}>{copy.textCreateYourFirstDiorama[lang]}</a>
+      <a class="underline underline-offset-4" href={localize(lang,"/blog/map-art-diorama-comparison")}>{copy.text2DMapOr3DModel[lang]}</a>
+      <a class="underline underline-offset-4" href={localize(lang,"/blog/diorama-view-comparison")}>{copy.textBudapestAndBrusselsFromTwo[lang]}</a>
+    </div>
+    <p class="text-xs leading-relaxed text-muted-foreground">
+      {copy.textAIAddsDetailsHeightsMay[lang]}
+      <a class="underline" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+      ·
+      <a class="underline" href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen</a>
+    </p>
+  </section>
+</div>

@@ -1,0 +1,209 @@
+---
+import {worldContent, worldGuide} from "../lib/world"
+import ArticleCard from "./ArticleCard.astro"
+import {catalogue} from "../lib/articles"
+import copy from "../i18n/Blog.json"
+import {localize} from "../lib/urls"
+interface Props {lang: string; path: string}
+const { lang } = Astro.props
+const articles = await catalogue()
+const lookup = (path:string) => articles.get(path)?.get(lang) || articles.get(path)?.get('en')
+const curated = new Set(["/blog/best-ai-map-art-generators-2026-comparison", "/blog/cartosketch-vs-adobe-firefly-canva", "/blog/cartosketch-vs-buildtheearth", "/blog/cartosketch-vs-chatgpt-image", "/blog/cartosketch-vs-doubao", "/blog/cartosketch-vs-etsy-custom-map-art", "/blog/cartosketch-vs-flux-stable-diffusion-controlnet", "/blog/cartosketch-vs-freepik-magnific", "/blog/cartosketch-vs-gemini-nano-banana", "/blog/cartosketch-vs-grafomap", "/blog/cartosketch-vs-ideogram", "/blog/cartosketch-vs-mapchart", "/blog/cartosketch-vs-mapiful", "/blog/cartosketch-vs-mapsmith", "/blog/cartosketch-vs-midjourney", "/blog/cartosketch-vs-positive-prints", "/blog/cartosketch-vs-recraft", "/blog/cartosketch-vs-snazzy-maps", "/blog/cartosketch-vs-sportymaps", "/blog/cartosketch-vs-strava-art-relive", "/blog/cartosketch-vs-wonderdraft", "/blog/cartosketch-vs-worldpainter", "/blog/diorama-view-comparison", "/blog/map-art-diorama-comparison"])
+const recent=[...articles.keys()].filter(path=>path.startsWith('/blog/')&&!curated.has(path)&&!path.match(/minecraft|world/))
+---
+<main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">
+  <div class="max-w-5xl mx-auto space-y-10 selection:bg-primary/30">
+    <header class="space-y-4">
+      <div class="flex flex-wrap items-center gap-3">
+        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors border-border bg-card text-foreground">{copy.textComparisons[lang]}</div>
+        <a href="/blog/feed" class="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2.5 py-0.5 text-xs font-semibold text-muted-foreground transition-colors hover:border-primary/50 hover:text-primary" aria-label={copy.arialabelSubscribeToComparisonRSSFeed[lang]}>
+          <svg class="h-3.5 w-3.5" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 11a9 9 0 0 1 9 9"></path>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4a16 16 0 0 1 16 16"></path>
+            <circle cx="5" cy="19" r="1" fill="currentColor" stroke="none"></circle>
+          </svg>
+          <span>RSS</span>
+        </a>
+      </div>
+      <h1 class="text-4xl md:text-5xl font-bold font-heading tracking-tight text-foreground">{copy.textHowToShowAPlace[lang]}</h1>
+      <p class="text-lg text-muted-foreground max-w-2xl leading-relaxed">{copy.textStartWithTheViewYou[lang]}</p>
+    </header>
+    {recent.length>0 && <section class="grid gap-4 md:grid-cols-2" data-guides-search-section>
+      {recent.map(path=><ArticleCard {lang} {path} post={lookup(path)} label={copy.textReadComparison[lang]}/>)}
+    </section>}
+
+    <section aria-label="Diorama" class="grid gap-5 sm:grid-cols-2">
+      <a href={localize(lang,"/blog/diorama-view-comparison")} class="group overflow-hidden rounded-2xl border border-border bg-card hover:border-primary/50">
+        <img src="/content-examples/2026-12/diorama/budapest-side.webp" alt="" class="aspect-[8/5] w-full object-cover" width="1440" height="900" />
+        <div class="space-y-2 p-5">
+          <p class="text-xs font-semibold uppercase tracking-widest text-primary">Diorama · 2026-12-20</p>
+          <h2 class="font-heading text-xl font-bold group-hover:text-primary">{copy.textWhichViewTellsTheStory[lang]}</h2>
+          <p class="text-sm leading-relaxed text-muted-foreground">{copy.textSlideBetweenOverheadAndAngled[lang]}</p>
+        </div>
+      </a>
+      <a href={localize(lang,"/blog/map-art-diorama-comparison")} class="group overflow-hidden rounded-2xl border border-border bg-card hover:border-primary/50">
+        <img src="/content-examples/2026-12/diorama/chicago/0.webp" alt="" class="aspect-[8/5] w-full object-cover" width="1440" height="900" />
+        <div class="space-y-2 p-5">
+          <p class="text-xs font-semibold uppercase tracking-widest text-primary">Diorama · 2026-12-15</p>
+          <h2 class="font-heading text-xl font-bold group-hover:text-primary">{copy.textMapArtOrA3D[lang]}</h2>
+          <p class="text-sm leading-relaxed text-muted-foreground">{copy.textCompareChicagoAndFlorenceAs[lang]}</p>
+        </div>
+      </a>
+    </section>
+    <section class="rounded-xl border border-border bg-card p-6 md:p-7 shadow-xs">
+      <div class="grid gap-5 md:grid-cols-[1fr_auto] md:items-center">
+        <div class="space-y-2">
+          <p class="text-sm font-semibold text-primary">{copy.textStartHere[lang]}</p>
+          <h2 class="font-heading text-2xl font-bold text-foreground">{copy.textAIMapArtToolsIn[lang]}</h2>
+          <p class="text-sm leading-relaxed text-muted-foreground">{copy.textEightWorkflowsForMapIllustrations[lang]}</p>
+        </div>
+        <a href={localize(lang,"/blog/best-ai-map-art-generators-2026-comparison")} class="inline-flex items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground transition-colors hover:bg-primary/90">{copy.textReadTheFullRoundup[lang]}</a>
+      </div>
+    </section>
+    <section class="space-y-4">
+      <div class="space-y-2">
+        <h2 class="font-heading text-2xl font-bold text-foreground">{copy.textWhichKindOfToolDo[lang]}</h2>
+        <p class="text-sm text-muted-foreground leading-relaxed">{copy.textMostAlternativesSolveADifferent[lang]}</p>
+      </div>
+      <div class="overflow-x-auto rounded-xl border border-border bg-card">
+        <table class="w-full min-w-[760px] text-sm">
+          <thead class="bg-muted/60 text-left text-xs uppercase tracking-wide text-muted-foreground">
+            <tr>
+              <th class="px-4 py-3 font-semibold">{copy.textToolType[lang]}</th>
+              <th class="px-4 py-3 font-semibold">{copy.textBestKnownOptions[lang]}</th>
+              <th class="px-4 py-3 font-semibold">{copy.textRealMapInput[lang]}</th>
+              <th class="px-4 py-3 font-semibold">{copy.textGPXFITRoute[lang]}</th>
+              <th class="px-4 py-3 font-semibold">{copy.textAIArtStyles[lang]}</th>
+              <th class="px-4 py-3 font-semibold">{copy.textBestFor[lang]}</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border">
+            <tr class="align-top">
+              <td class="px-4 py-3 font-semibold text-foreground">{copy.text3DMiniaturesAndIllustrations[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">Cartosketch</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textYes[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textYes[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textYes[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textCityModelsPhotoIllustrationsMaps[lang]}</td>
+            </tr>
+            <tr class="align-top">
+              <td class="px-4 py-3 font-semibold text-foreground">{copy.textGeneralAIImages[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textMidjourneyChatGPTGemini[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textWeak[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textNo[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textYes[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textImaginedScenesAndConceptArt[lang]}</td>
+            </tr>
+            <tr class="align-top">
+              <td class="px-4 py-3 font-semibold text-foreground">{copy.textDesignSuites[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textCanvaFireflyRecraft[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textManual[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textNo[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textPartial[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textPosterLayoutAndFinishing[lang]}</td>
+            </tr>
+            <tr class="align-top">
+              <td class="px-4 py-3 font-semibold text-foreground">{copy.textCustomMapPosters[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textMapifulGrafomapPositivePrints[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textYes[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textLimited[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textNo[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textPhysicalMapGifts[lang]}</td>
+            </tr>
+            <tr class="align-top">
+              <td class="px-4 py-3 font-semibold text-foreground">{copy.textRouteSharing[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textStravaReliveSportymaps[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textRouteNative[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textYes[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textNo[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textSharingOrPrintingSportsAchievements[lang]}</td>
+            </tr>
+            <tr class="align-top">
+              <td class="px-4 py-3 font-semibold text-foreground">{copy.textDIYAIStack[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textFluxStableDiffusionControlNet[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textPossible[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textPossible[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textYes[lang]}</td>
+              <td class="px-4 py-3 text-muted-foreground">{copy.textTechnicalUsersWhoWantFull[lang]}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="space-y-8">
+      <div class="space-y-2">
+        <h2 class="font-heading text-2xl font-bold text-foreground">{copy.textCompareByCategory[lang]}</h2>
+        <p class="text-sm text-muted-foreground leading-relaxed">{copy.textPickTheCategoryClosestTo[lang]}</p>
+      </div>
+      <section class="space-y-4">
+        <div class="space-y-1">
+          <h3 class="font-heading text-xl font-bold text-foreground">{copy.textAIImageGenerators[lang]}</h3>
+          <p class="text-sm text-muted-foreground">{copy.textPromptFirstToolsWithStrong[lang]}</p>
+        </div>
+        <section class="grid gap-4 md:grid-cols-2">
+          <ArticleCard {lang} path="/blog/cartosketch-vs-midjourney" post={lookup("/blog/cartosketch-vs-midjourney")} label={copy.textReadComparison[lang]}/>
+          <ArticleCard {lang} path="/blog/cartosketch-vs-chatgpt-image" post={lookup("/blog/cartosketch-vs-chatgpt-image")} label={copy.textReadComparison[lang]}/>
+          <ArticleCard {lang} path="/blog/cartosketch-vs-gemini-nano-banana" post={lookup("/blog/cartosketch-vs-gemini-nano-banana")} label={copy.textReadComparison[lang]}/>
+          <ArticleCard {lang} path="/blog/cartosketch-vs-flux-stable-diffusion-controlnet" post={lookup("/blog/cartosketch-vs-flux-stable-diffusion-controlnet")} label={copy.textReadComparison[lang]}/>
+          <ArticleCard {lang} path="/blog/cartosketch-vs-doubao" post={lookup("/blog/cartosketch-vs-doubao")} label={copy.textReadComparison[lang]}/>
+        </section>
+      </section>
+      <section class="space-y-4">
+        <div class="space-y-1">
+          <h3 class="font-heading text-xl font-bold text-foreground">{copy.textDesignAndCreativeSuites[lang]}</h3>
+          <p class="text-sm text-muted-foreground">{copy.textGreatForLayoutTypographyMockups[lang]}</p>
+        </div>
+        <section class="grid gap-4 md:grid-cols-2">
+          <ArticleCard {lang} path="/blog/cartosketch-vs-adobe-firefly-canva" post={lookup("/blog/cartosketch-vs-adobe-firefly-canva")} label={copy.textReadComparison[lang]}/>
+          <ArticleCard {lang} path="/blog/cartosketch-vs-ideogram" post={lookup("/blog/cartosketch-vs-ideogram")} label={copy.textReadComparison[lang]}/>
+          <ArticleCard {lang} path="/blog/cartosketch-vs-recraft" post={lookup("/blog/cartosketch-vs-recraft")} label={copy.textReadComparison[lang]}/>
+          <ArticleCard {lang} path="/blog/cartosketch-vs-freepik-magnific" post={lookup("/blog/cartosketch-vs-freepik-magnific")} label={copy.textReadComparison[lang]}/>
+        </section>
+      </section>
+      <section class="space-y-4">
+        <div class="space-y-1">
+          <h3 class="font-heading text-xl font-bold text-foreground">{copy.textCustomMapPosterTools[lang]}</h3>
+          <p class="text-sm text-muted-foreground">{copy.textTraditionalMapGiftProductsCompared[lang]}</p>
+        </div>
+        <section class="grid gap-4 md:grid-cols-2">
+          <ArticleCard {lang} path="/blog/cartosketch-vs-mapiful" post={lookup("/blog/cartosketch-vs-mapiful")} label={copy.textReadComparison[lang]}/>
+          <ArticleCard {lang} path="/blog/cartosketch-vs-grafomap" post={lookup("/blog/cartosketch-vs-grafomap")} label={copy.textReadComparison[lang]}/>
+          <ArticleCard {lang} path="/blog/cartosketch-vs-positive-prints" post={lookup("/blog/cartosketch-vs-positive-prints")} label={copy.textReadComparison[lang]}/>
+          <ArticleCard {lang} path="/blog/cartosketch-vs-etsy-custom-map-art" post={lookup("/blog/cartosketch-vs-etsy-custom-map-art")} label={copy.textReadComparison[lang]}/>
+        </section>
+      </section>
+      <section class="space-y-4">
+        <div class="space-y-1">
+          <h3 class="font-heading text-xl font-bold text-foreground">{copy.textRouteAndSportsTools[lang]}</h3>
+          <p class="text-sm text-muted-foreground">{copy.textToolsThatUnderstandActivitiesAnd[lang]}</p>
+        </div>
+        <section class="grid gap-4 md:grid-cols-2">
+          <ArticleCard {lang} path="/blog/cartosketch-vs-strava-art-relive" post={lookup("/blog/cartosketch-vs-strava-art-relive")} label={copy.textReadComparison[lang]}/>
+          <ArticleCard {lang} path="/blog/cartosketch-vs-sportymaps" post={lookup("/blog/cartosketch-vs-sportymaps")} label={copy.textReadComparison[lang]}/>
+        </section>
+      </section>
+      <section class="space-y-4">
+        <div class="space-y-1">
+          <h3 class="font-heading text-xl font-bold text-foreground">{copy.textMapMakingTools[lang]}</h3>
+          <p class="text-sm text-muted-foreground">{copy.textCartographyAndMapStylingTools[lang]}</p>
+        </div>
+        <section class="grid gap-4 md:grid-cols-2">
+          <ArticleCard {lang} path="/blog/cartosketch-vs-snazzy-maps" post={lookup("/blog/cartosketch-vs-snazzy-maps")} label={copy.textReadComparison[lang]}/>
+          <ArticleCard {lang} path="/blog/cartosketch-vs-mapchart" post={lookup("/blog/cartosketch-vs-mapchart")} label={copy.textReadComparison[lang]}/>
+          <ArticleCard {lang} path="/blog/cartosketch-vs-wonderdraft" post={lookup("/blog/cartosketch-vs-wonderdraft")} label={copy.textReadComparison[lang]}/>
+        </section>
+      </section>
+      <section class="space-y-4">
+        <div class="space-y-1">
+          <h3 class="font-heading text-xl font-bold text-foreground"><a href={localize(lang,worldGuide)} class="hover:underline">{worldContent(lang).t.title}</a></h3>
+          <p class="text-sm text-muted-foreground">{worldContent(lang).t.intro}</p>
+        </div>
+        <section class="grid gap-4 md:grid-cols-2">
+          <ArticleCard {lang} path="/blog/cartosketch-vs-mapsmith" post={lookup("/blog/cartosketch-vs-mapsmith")} label={copy.textReadComparison[lang]}/>
+          <ArticleCard {lang} path="/blog/cartosketch-vs-worldpainter" post={lookup("/blog/cartosketch-vs-worldpainter")} label={copy.textReadComparison[lang]}/>
+          <ArticleCard {lang} path="/blog/cartosketch-vs-buildtheearth" post={lookup("/blog/cartosketch-vs-buildtheearth")} label={copy.textReadComparison[lang]}/>
+        </section>
+      </section>
+    </section>
+  </div>
+</main>

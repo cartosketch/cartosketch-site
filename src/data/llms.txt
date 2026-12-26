@@ -1,0 +1,54 @@
+# Cartosketch
+
+> Cartosketch turns photos, maps and GPS routes into hand-drawn-style artwork.
+
+For maps and routes, choose one of 26 art styles including Watercolor, Ink Wash, Oil Painting, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Blueprint, Minecraft, Vintage Map, Cyberpunk, Ukiyo-e, Mecha, Aussie Impressionism, Stained Glass, Pencil Sketch, LEGO, Synthwave, Topographic, Islamic Geometric, Mexican Folk Art, Azulejo, and Bauhaus. The marketing site is localized into 10 languages (ar, de, en, es, fr, it, ja, ko, pt, zh). The product console is in English.
+
+## Product
+
+- [Cartosketch home](https://cartosketch.com/): Turn photos, maps and GPS routes into illustrations.
+- [Photo editor](https://cartosketch.com/dash/photos/new): Sign in, crop a photo and choose from 6 illustration styles. Photos and their versions are private.
+- [AI Map Art Generator](https://cartosketch.com/ai-map-art-generator): Search for a place and frame the map view.
+- [Diorama](https://cartosketch.com/guides/create-a-3d-city-diorama) creates a private 3D miniature of a selected square. Check the area for free. Delivery includes the GLB, preview and ZIP.
+- [World](https://cartosketch.com/real-world-minecraft-generator): Turn the visible map into a Minecraft Java Edition 1.20.4 world. Preview the surface in 3D and download a Creative mode ZIP. A 256 × 256 m world costs 5 credits and a 512 × 512 m world costs 8 credits. Only successful deliveries are charged. [Create a world](https://cartosketch.com/dash/worlds/new).
+- [GPX Route Art Generator](https://cartosketch.com/gpx-route-art-generator): Upload a GPX or FIT activity to create a route poster with optional stats.
+- [Pricing](https://cartosketch.com/pricing): Plans and credits — free, Plus, Pro, and one-off credit packs.
+- [Gallery](https://cartosketch.com/gallery): Every built-in AI art style (watercolor, blueprint, Ghibli, cyberpunk, and more), each with an example.
+
+## Use cases
+
+- [A 3D keepsake of your old neighbourhood](https://cartosketch.com/use-cases/neighborhood-diorama): Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn.
+- [A travel illustration that keeps the little details](https://cartosketch.com/use-cases/travel-photo-illustration): Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge.
+- [Cartosketch for Marathon Route Posters](https://cartosketch.com/use-cases/marathon-posters): Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file.
+- [Cartosketch for Cycling Route Posters](https://cartosketch.com/use-cases/cycling-posters): Turn a cycling GPX or FIT into art for a favourite climb, a Grand Tour stage, or your own ride. Create a matching set or a single keepsake, then check the file before printing.
+- [Formula Race Circuit Map Art Posters](https://cartosketch.com/use-cases/f1-circuit-posters): Turn a racing circuit GeoJSON into map art with the dedicated Map editor. Match the style to the venue and review the generated circuit before publishing or printing.
+- [Create a Personal Map Art Gift](https://cartosketch.com/use-cases/custom-map-gifts): Make a digital keepsake of a first home, a memorable trip or the place you met. Choose the place and atmosphere together, then prepare the file for your own printer.
+- [Recreate a neighbourhood](https://cartosketch.com/use-cases/minecraft-neighborhoods)
+- [Build around a landmark](https://cartosketch.com/use-cases/minecraft-landmark-builds)
+- [Explore real terrain](https://cartosketch.com/use-cases/minecraft-real-terrain)
+- [All use cases](https://cartosketch.com/use-cases): Index of every Cartosketch use case.
+
+## Blog
+
+{{Blog}}
+- [All articles](https://cartosketch.com/blog): How Cartosketch compares to other map-art and AI image tools.
+
+## Style guides
+
+{{Style guides}}
+- [All styles](https://cartosketch.com/gallery): Every built-in AI art style, each with an example.
+
+## Guides
+
+{{Guides}}
+- [All guides](https://cartosketch.com/guides): How-to guides for turning maps and routes into art.
+
+## About
+
+- [About Cartosketch](https://cartosketch.com/about): Background on the product.
+
+## Optional
+
+- [Privacy Policy](https://cartosketch.com/privacy)
+- [Terms of Service](https://cartosketch.com/terms)
+- [Refund Policy](https://cartosketch.com/refund)

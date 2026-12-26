@@ -1,0 +1,28 @@
+---
+import WorldIntro from "./WorldIntro.astro"
+import Hero from "./home/Hero.astro"
+import Dioramas from "./home/Dioramas.astro"
+import Showcase from "./home/Showcase.astro"
+import Features from "./home/Features.astro"
+import Steps from "./home/Steps.astro"
+import Plans from "./home/Plans.astro"
+import Faq from "./home/Faq.astro"
+import Testimonials from "./home/Testimonials.astro"
+import Resources from "./home/Resources.astro"
+import CallToAction from "./home/CallToAction.astro"
+interface Props {lang:string}
+const {lang}=Astro.props
+---
+<main>
+  <Hero {lang}/>
+  <Dioramas {lang}/>
+  <div class="container mx-auto px-5 pt-20"><WorldIntro {lang}/></div>
+  <Showcase {lang}/>
+  <Features {lang}/>
+  <Steps {lang}/>
+  <Plans {lang}/>
+  <Faq {lang}/>
+  <Testimonials {lang}/>
+  <Resources {lang}/>
+  <CallToAction {lang}/>
+</main>

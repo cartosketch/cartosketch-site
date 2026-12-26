@@ -1,0 +1,7 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "cartosketch-site",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2026-06-01",
+  "send_metrics": false
+}

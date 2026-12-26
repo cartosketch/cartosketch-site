@@ -1,0 +1,15 @@
+/node_modules/
+/.astro/
+/.wrangler/
+/dist/
+/checksums.json
+/worker/generated.json
+/.cache/
+/tmp/
+.env*
+.dev.vars*
+*.local
+*.pem
+*.key
+*.log
+.DS_Store

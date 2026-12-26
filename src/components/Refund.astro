@@ -1,0 +1,174 @@
+---
+import copy from "../i18n/Refund.json"
+import {localize} from "../lib/urls"
+interface Props {lang: string; path: string}
+const { lang } = Astro.props
+---
+<main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">
+  <div class="max-w-4xl mx-auto space-y-8 selection:bg-primary/30">
+    {(lang === "en") && <>
+    <div class="flex items-center gap-4">
+      <a href={localize(lang,"/")} class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground h-9 w-9">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"></path>
+        </svg>
+        <span class="sr-only">Back to Home</span>
+      </a>
+      <h1 class="text-3xl font-bold font-heading text-foreground">Refund Policy</h1>
+    </div>
+    <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs">
+      <div class="p-6 md:p-8">
+        <h2 class="font-heading text-2xl font-bold mb-6 text-foreground">Last Updated: April 12, 2026</h2>
+        <div class="space-y-6 text-muted-foreground leading-relaxed text-sm md:text-base">
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">1. General Overview</h3>
+            <p>Cartosketch provides digital AI-powered artwork generation services. Due to the nature of digital goods and the immediate costs associated with AI processing, refunds are handled according to the specific cases below.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">2. Credits (Pay-as-you-go)</h3>
+            <ul class="list-disc ps-5 space-y-2">
+              <li>
+                <strong class="text-foreground">Used Credits:</strong>
+                Once a credit is consumed to generate or edit a map, it is considered a completed service and is
+                <span class="font-medium text-foreground">non-refundable</span>
+                .
+              </li>
+              <li>
+                <strong class="text-foreground">Unused Credits:</strong>
+                You may request a full refund for any unused credit packages within
+                <span class="font-medium text-foreground">14 days</span>
+                of purchase, provided that
+                <span class="font-medium text-foreground">none</span>
+                of the credits from that specific package have been used.
+              </li>
+            </ul>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">3. Plus &amp; Pro Subscriptions</h3>
+            <ul class="list-disc ps-5 space-y-2">
+              <li>
+                <strong class="text-foreground">Refund Window:</strong>
+                You are eligible for a full refund of your subscription fee within
+                <span class="font-medium text-foreground">14 days</span>
+                of the initial purchase or renewal date, provided that you have
+                <span class="font-medium text-foreground">not used any credits</span>
+                included in that billing cycle.
+              </li>
+              <li>
+                <strong class="text-foreground">Cancellation:</strong>
+                You can cancel your subscription at any time. After cancellation, you will continue to have access to your subscription benefits until the end of the current billing period. No partial refunds are provided for the remaining days of a month.
+              </li>
+            </ul>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">4. Technical Issues</h3>
+            <p>If a technical error on our part (e.g., system crash, API failure) results in a credit being deducted without a map being generated, please contact us. We will either:</p>
+            <ul class="list-disc ps-5 space-y-1">
+              <li>Restore the deducted credits to your account.</li>
+              <li>Provide a manual refund if the issue cannot be resolved.</li>
+            </ul>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">5. How to Request a Refund</h3>
+            <p>
+              To request a refund, please email
+              <a href="mailto:support@cartosketch.com" class="text-primary hover:underline">support@cartosketch.com</a>
+              with your account email and transaction ID. We aim to process all requests within 3-5 business days.
+            </p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">6. Policy Changes</h3>
+            <p>Cartosketch reserves the right to modify this policy. Any changes will be posted on this page with an updated &quot;Last Updated&quot; date.</p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </>}
+    {(lang === "ar" || lang === "de" || lang === "es" || lang === "fr" || lang === "it" || lang === "ja" || lang === "ko" || lang === "pt" || lang === "zh") && <>
+    <div class="flex items-center gap-4">
+      <a href="/" class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground h-9 w-9">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"></path>
+        </svg>
+        <span class="sr-only">{copy.textLabel[lang]}</span>
+      </a>
+      <h1 class="text-3xl font-bold font-heading text-foreground">{copy.textLabel2[lang]}</h1>
+    </div>
+    <div class="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-sm text-foreground flex items-start gap-3">
+      <svg class="mt-0.5 h-5 w-5 shrink-0 text-amber-600" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z"></path>
+      </svg>
+      <div class="space-y-0.5">
+        <p class="font-semibold">{copy.textLabel3[lang]}</p>
+        <p class="text-muted-foreground">{copy.textLabel4[lang]}</p>
+      </div>
+    </div>
+    <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs">
+      <div class="p-6 md:p-8">
+        <h2 class="font-heading text-2xl font-bold mb-6 text-foreground">Last Updated: April 12, 2026</h2>
+        <div class="space-y-6 text-muted-foreground leading-relaxed text-sm md:text-base">
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">1. General Overview</h3>
+            <p>Cartosketch provides digital AI-powered artwork generation services. Due to the nature of digital goods and the immediate costs associated with AI processing, refunds are handled according to the specific cases below.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">2. Credits (Pay-as-you-go)</h3>
+            <ul class="list-disc ps-5 space-y-2">
+              <li>
+                <strong class="text-foreground">Used Credits:</strong>
+                Once a credit is consumed to generate or edit a map, it is considered a completed service and is
+                <span class="font-medium text-foreground">non-refundable</span>
+                .
+              </li>
+              <li>
+                <strong class="text-foreground">Unused Credits:</strong>
+                You may request a full refund for any unused credit packages within
+                <span class="font-medium text-foreground">14 days</span>
+                of purchase, provided that
+                <span class="font-medium text-foreground">none</span>
+                of the credits from that specific package have been used.
+              </li>
+            </ul>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">3. Plus &amp; Pro Subscriptions</h3>
+            <ul class="list-disc ps-5 space-y-2">
+              <li>
+                <strong class="text-foreground">Refund Window:</strong>
+                You are eligible for a full refund of your subscription fee within
+                <span class="font-medium text-foreground">14 days</span>
+                of the initial purchase or renewal date, provided that you have
+                <span class="font-medium text-foreground">not used any credits</span>
+                included in that billing cycle.
+              </li>
+              <li>
+                <strong class="text-foreground">Cancellation:</strong>
+                You can cancel your subscription at any time. After cancellation, you will continue to have access to your subscription benefits until the end of the current billing period. No partial refunds are provided for the remaining days of a month.
+              </li>
+            </ul>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">4. Technical Issues</h3>
+            <p>If a technical error on our part (e.g., system crash, API failure) results in a credit being deducted without a map being generated, please contact us. We will either:</p>
+            <ul class="list-disc ps-5 space-y-1">
+              <li>Restore the deducted credits to your account.</li>
+              <li>Provide a manual refund if the issue cannot be resolved.</li>
+            </ul>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">5. How to Request a Refund</h3>
+            <p>
+              To request a refund, please email
+              <a href="mailto:support@cartosketch.com" class="text-primary hover:underline">support@cartosketch.com</a>
+              with your account email and transaction ID. We aim to process all requests within 3-5 business days.
+            </p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">6. Policy Changes</h3>
+            <p>Cartosketch reserves the right to modify this policy. Any changes will be posted on this page with an updated &quot;Last Updated&quot; date.</p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </>}</div>
+</main>

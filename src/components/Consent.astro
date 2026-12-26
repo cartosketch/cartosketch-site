@@ -1,0 +1,19 @@
+---
+import copy from "../i18n/Consent.json"
+import {localize} from "../lib/urls"
+interface Props {lang: string; path: string}
+const { lang } = Astro.props
+---
+<div id="cookie-consent" role="dialog" aria-live="polite" aria-label={copy.arialabelCookieConsent[lang]} class="hidden fixed inset-x-0 bottom-0 z-50 border-t border-border bg-background/95 backdrop-blur px-4 py-4 sm:px-6">
+  <div class="mx-auto flex max-w-4xl flex-col gap-3 text-sm sm:flex-row sm:items-center sm:justify-between">
+    <p class="text-muted-foreground">
+      {copy.textWeUseAnalyticsCookiesGoogle[lang]}
+      <a href={localize(lang,"/privacy")} class="underline hover:text-foreground">{copy.textPrivacyPolicy[lang]}</a>
+      .
+    </p>
+    <div class="flex shrink-0 gap-2">
+      <button type="button" data-consent="denied" class="cookie-consent-btn px-3 py-1.5 rounded-md hover:bg-muted transition-colors">{copy.textDecline[lang]}</button>
+      <button type="button" data-consent="granted" class="cookie-consent-btn px-3 py-1.5 rounded-md bg-primary text-primary-foreground hover:bg-primary/90 transition-colors">{copy.textAccept[lang]}</button>
+    </div>
+  </div>
+</div>

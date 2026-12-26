@@ -1,0 +1,128 @@
+---
+import {worldContent, createWorld, worldGuide} from "../lib/world"
+import copy from "../i18n/Footer.json"
+import {localize} from "../lib/urls"
+interface Props {lang: string; path: string}
+const { lang } = Astro.props
+---
+<footer class="py-12 border-t border-border bg-background">
+  <div class="container mx-auto px-4">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+      <div class="space-y-4">
+        <div class="flex items-center gap-2">
+          <div class="relative w-6 h-6">
+            <img src="/logo.png" alt="Cartosketch" class="w-6 h-6 object-contain" />
+          </div>
+          <span class="text-lg font-bold font-heading text-foreground">Cartosketch</span>
+        </div>
+        <p class="text-sm text-muted-foreground">{copy.textExploreAPlaceIn3D[lang]}</p>
+      </div>
+      <div>
+        <h3 class="font-semibold font-heading mb-4 text-foreground">{copy.textProduct[lang]}</h3>
+        <ul class="space-y-2 text-sm text-muted-foreground">
+          <li>
+            <a href={localize(lang,"/guides/create-a-3d-city-diorama")} class="hover:text-foreground">{copy.textCreateYourFirstDiorama[lang]}</a>
+          </li>
+          <li class="flex flex-wrap gap-x-2">
+            <a href={createWorld} class="hover:text-foreground">{worldContent(lang).t.create}</a>
+            <a href={localize(lang,worldGuide)} class="underline underline-offset-4 hover:text-foreground">{worldContent(lang).t.guide}</a>
+          </li>
+          <li>
+            <a href={localize(lang,"/ai-map-art-generator")} class="hover:text-foreground transition-colors">{copy.textAIMapArt[lang]}</a>
+          </li>
+          <li>
+            <a href={localize(lang,"/gpx-route-art-generator")} class="hover:text-foreground transition-colors">{copy.textGPXRouteArt[lang]}</a>
+          </li>
+          <li class="flex flex-wrap gap-x-2">
+            <a href="/dash/photos/new" class="hover:text-foreground">{copy.textStartWithAPhoto[lang]}</a>
+            <a href={localize(lang,"/guides/turn-a-travel-photo-into-art")} class="underline underline-offset-4 hover:text-foreground">{copy.textReadGuide[lang]}</a>
+          </li>
+          <li>
+            <a href={localize(lang,"/gallery")} class="hover:text-foreground transition-colors">{copy.textGallery[lang]}</a>
+          </li>
+          <li>
+            <a href={localize(lang,"/use-cases")} class="hover:text-foreground transition-colors">{copy.textUseCases[lang]}</a>
+          </li>
+          <li>
+            <a href={localize(lang,"/guides")} class="hover:text-foreground transition-colors">{copy.textGuides[lang]}</a>
+          </li>
+          <li>
+            <a href={localize(lang,"/blog")} class="hover:text-foreground transition-colors">{copy.textBlog[lang]}</a>
+          </li>
+          <li>
+            <a href={localize(lang,"/about")} class="hover:text-foreground transition-colors">{copy.textAbout[lang]}</a>
+          </li>
+          <li>
+            <a href={localize(lang,"/pricing")} class="hover:text-foreground transition-colors">{copy.textPricing[lang]}</a>
+          </li>
+          <li>
+            <a href={localize(lang,"/changelog")} class="hover:text-foreground transition-colors">{copy.textChangelog[lang]}</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-semibold font-heading mb-4 text-foreground">{copy.textLegal[lang]}</h3>
+        <ul class="space-y-2 text-sm text-muted-foreground">
+          <li>
+            <a href={localize(lang,"/terms")} class="hover:text-foreground transition-colors">{copy.textTerms[lang]}</a>
+          </li>
+          <li>
+            <a href={localize(lang,"/privacy")} class="hover:text-foreground transition-colors">{copy.textPrivacy[lang]}</a>
+          </li>
+          <li>
+            <a href={localize(lang,"/refund")} class="hover:text-foreground transition-colors">{copy.textRefundPolicy[lang]}</a>
+          </li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="font-semibold font-heading mb-4 text-foreground">{copy.textConnect[lang]}</h3>
+        <ul class="space-y-2 text-sm text-muted-foreground">
+          <li>
+            <a href="https://www.pinterest.com/cartosketch/" rel="noopener noreferrer" target="_blank" class="flex items-center gap-2 hover:text-foreground transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2a10 10 0 0 0-3.65 19.31c-.09-.79-.17-2 .04-2.87l1.17-4.96s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.27.64 1.27 1.41 0 .86-.55 2.15-.83 3.35-.24 1 .5 1.82 1.48 1.82 1.78 0 3.14-1.87 3.14-4.58 0-2.4-1.72-4.07-4.18-4.07-2.85 0-4.52 2.14-4.52 4.35 0 .86.33 1.79.75 2.29.08.1.09.18.07.29l-.28 1.14c-.04.18-.15.22-.34.13-1.25-.58-2.03-2.4-2.03-3.86 0-3.14 2.28-6.03 6.58-6.03 3.46 0 6.14 2.46 6.14 5.75 0 3.43-2.16 6.2-5.16 6.2-1.01 0-1.96-.52-2.28-1.14l-.62 2.36c-.23.86-.83 1.94-1.24 2.6A10 10 0 1 0 12 2Z"></path>
+              </svg>
+              <span>Pinterest</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.instagram.com/cartosketch/" rel="noopener noreferrer" target="_blank" class="flex items-center gap-2 hover:text-foreground transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5ZM17.5 5.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"></path>
+              </svg>
+              <span>Instagram</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://youtu.be/YZxatXWDf-A" rel="noopener noreferrer" target="_blank" class="flex items-center gap-2 hover:text-foreground transition-colors">
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path fill-rule="evenodd" d="M2 6q1-2 10-2t10 2q1 2 1 6t-1 6q-1 2-10 2T2 18q-1-2-1-6t1-6m8 2v8l6-4z"></path>
+              </svg>
+              <span>{copy.textYouTubeNottingHillLondon[lang]}</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/cartosketch" rel="noopener noreferrer" target="_blank" class="flex items-center gap-2 hover:text-foreground transition-colors">
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="pt-8 border-t border-border text-center text-muted-foreground text-sm">
+      <p>
+        {copy.text2026CartosketchAllRightsReserved[lang].replace('{year}',String(new Date().getUTCFullYear()))}
+        <span class="mx-2 text-muted-foreground/40">·</span>
+        <button type="button" class="cookie-preferences-link hover:text-foreground transition-colors underline underline-offset-2">{copy.textCookiePreferences[lang]}</button>
+      </p>
+      <p class="mt-2 text-xs text-muted-foreground/70">
+        {copy.textBuiltBy[lang]}
+        <a href={localize(lang,"/about")} class="hover:text-foreground transition-colors underline underline-offset-2">Jack Pan</a>
+        {copy.textDeveloperDesignerAndMapNerd[lang]}
+      </p>
+    </div>
+  </div>
+</footer>

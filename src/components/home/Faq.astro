@@ -1,0 +1,85 @@
+---
+import copy from "../../i18n/Home.json"
+interface Props { lang:string }
+const {lang}=Astro.props
+---
+<section id="faq" class="py-20 bg-background border-t border-border">
+  <div class="container mx-auto px-4">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl md:text-4xl font-bold font-heading mb-4 text-foreground">{copy.textFrequentlyAskedQuestions[lang]}</h2>
+      <p class="text-muted-foreground max-w-2xl mx-auto">{copy.textEverythingYouNeedToKnow[lang]}</p>
+    </div>
+    <div class="max-w-3xl mx-auto space-y-4">
+      <details class="group rounded-xl border border-border bg-card/50 backdrop-blur-sm overflow-hidden open:bg-card/80 transition-colors">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 md:p-6 font-heading font-semibold text-foreground text-base md:text-lg hover:text-primary transition-colors">
+          <span>{copy.textWhatIsCartosketch[lang]}</span>
+          <span aria-hidden="true" class="shrink-0 text-primary transition-transform duration-200 group-open:rotate-45 text-2xl leading-none">+</span>
+        </summary>
+        <div class="px-5 md:px-6 pb-5 md:pb-6 -mt-1 text-muted-foreground leading-relaxed text-sm">{copy.textCartosketchIsAnAIPowered[lang]}</div>
+      </details>
+      <details class="group rounded-xl border border-border bg-card/50 backdrop-blur-sm overflow-hidden open:bg-card/80 transition-colors">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 md:p-6 font-heading font-semibold text-foreground text-base md:text-lg hover:text-primary transition-colors">
+          <span>{copy.textHowIsCartosketchDifferentFrom[lang]}</span>
+          <span aria-hidden="true" class="shrink-0 text-primary transition-transform duration-200 group-open:rotate-45 text-2xl leading-none">+</span>
+        </summary>
+        <div class="px-5 md:px-6 pb-5 md:pb-6 -mt-1 text-muted-foreground leading-relaxed text-sm">{copy.textMostAIMapGeneratorsCreate[lang]}</div>
+      </details>
+      <details class="group rounded-xl border border-border bg-card/50 backdrop-blur-sm overflow-hidden open:bg-card/80 transition-colors">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 md:p-6 font-heading font-semibold text-foreground text-base md:text-lg hover:text-primary transition-colors">
+          <span>{copy.textWhatMapStylesDoesCartosketch[lang]}</span>
+          <span aria-hidden="true" class="shrink-0 text-primary transition-transform duration-200 group-open:rotate-45 text-2xl leading-none">+</span>
+        </summary>
+        <div class="px-5 md:px-6 pb-5 md:pb-6 -mt-1 text-muted-foreground leading-relaxed text-sm">{copy.textCartosketchOffersBuiltInAI[lang]}</div>
+      </details>
+      <details class="group rounded-xl border border-border bg-card/50 backdrop-blur-sm overflow-hidden open:bg-card/80 transition-colors">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 md:p-6 font-heading font-semibold text-foreground text-base md:text-lg hover:text-primary transition-colors">
+          <span>{copy.textCanIUseCartosketchMaps[lang]}</span>
+          <span aria-hidden="true" class="shrink-0 text-primary transition-transform duration-200 group-open:rotate-45 text-2xl leading-none">+</span>
+        </summary>
+        <div class="px-5 md:px-6 pb-5 md:pb-6 -mt-1 text-muted-foreground leading-relaxed text-sm">{copy.textYesMapsYouCreateWith[lang]}</div>
+      </details>
+      <details class="group rounded-xl border border-border bg-card/50 backdrop-blur-sm overflow-hidden open:bg-card/80 transition-colors">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 md:p-6 font-heading font-semibold text-foreground text-base md:text-lg hover:text-primary transition-colors">
+          <span>{copy.textWhatResolutionCanIExport[lang]}</span>
+          <span aria-hidden="true" class="shrink-0 text-primary transition-transform duration-200 group-open:rotate-45 text-2xl leading-none">+</span>
+        </summary>
+        <div class="px-5 md:px-6 pb-5 md:pb-6 -mt-1 text-muted-foreground leading-relaxed text-sm">{copy.text1K2KImagesCost1[lang]}</div>
+      </details>
+      <details class="group rounded-xl border border-border bg-card/50 backdrop-blur-sm overflow-hidden open:bg-card/80 transition-colors">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 md:p-6 font-heading font-semibold text-foreground text-base md:text-lg hover:text-primary transition-colors">
+          <span>{copy.textShouldIPickPlusOr[lang]}</span>
+          <span aria-hidden="true" class="shrink-0 text-primary transition-transform duration-200 group-open:rotate-45 text-2xl leading-none">+</span>
+        </summary>
+        <div class="px-5 md:px-6 pb-5 md:pb-6 -mt-1 text-muted-foreground leading-relaxed text-sm">{copy.textPlus10MonthIncludes30[lang]}</div>
+      </details>
+      <details class="group rounded-xl border border-border bg-card/50 backdrop-blur-sm overflow-hidden open:bg-card/80 transition-colors">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 md:p-6 font-heading font-semibold text-foreground text-base md:text-lg hover:text-primary transition-colors">
+          <span>{copy.textWhoIsCartosketchBuiltFor[lang]}</span>
+          <span aria-hidden="true" class="shrink-0 text-primary transition-transform duration-200 group-open:rotate-45 text-2xl leading-none">+</span>
+        </summary>
+        <div class="px-5 md:px-6 pb-5 md:pb-6 -mt-1 text-muted-foreground leading-relaxed text-sm">{copy.textCartosketchIsBuiltForGame[lang]}</div>
+      </details>
+      <details class="group rounded-xl border border-border bg-card/50 backdrop-blur-sm overflow-hidden open:bg-card/80 transition-colors">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 md:p-6 font-heading font-semibold text-foreground text-base md:text-lg hover:text-primary transition-colors">
+          <span>{copy.textHowIsCartosketchDifferentFrom2[lang]}</span>
+          <span aria-hidden="true" class="shrink-0 text-primary transition-transform duration-200 group-open:rotate-45 text-2xl leading-none">+</span>
+        </summary>
+        <div class="px-5 md:px-6 pb-5 md:pb-6 -mt-1 text-muted-foreground leading-relaxed text-sm">{copy.textMapifulAndGrafomapArePrint[lang]}</div>
+      </details>
+      <details class="group rounded-xl border border-border bg-card/50 backdrop-blur-sm overflow-hidden open:bg-card/80 transition-colors">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 md:p-6 font-heading font-semibold text-foreground text-base md:text-lg hover:text-primary transition-colors">
+          <span>{copy.textDoINeedAnyDesign[lang]}</span>
+          <span aria-hidden="true" class="shrink-0 text-primary transition-transform duration-200 group-open:rotate-45 text-2xl leading-none">+</span>
+        </summary>
+        <div class="px-5 md:px-6 pb-5 md:pb-6 -mt-1 text-muted-foreground leading-relaxed text-sm">{copy.textStartInChatReviewThe[lang]}</div>
+      </details>
+      <details class="group rounded-xl border border-border bg-card/50 backdrop-blur-sm overflow-hidden open:bg-card/80 transition-colors">
+        <summary class="flex items-center justify-between gap-4 cursor-pointer list-none p-5 md:p-6 font-heading font-semibold text-foreground text-base md:text-lg hover:text-primary transition-colors">
+          <span>{copy.textIsCartosketchFreeToTry[lang]}</span>
+          <span aria-hidden="true" class="shrink-0 text-primary transition-transform duration-200 group-open:rotate-45 text-2xl leading-none">+</span>
+        </summary>
+        <div class="px-5 md:px-6 pb-5 md:pb-6 -mt-1 text-muted-foreground leading-relaxed text-sm">{copy.textYesEveryNewAccountGets[lang]}</div>
+      </details>
+    </div>
+  </div>
+</section>

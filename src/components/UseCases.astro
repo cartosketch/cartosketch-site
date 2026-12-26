@@ -1,0 +1,131 @@
+---
+import WorldCases from "./WorldCases.astro"
+import {worldContent, worldGuide, createWorld} from "../lib/world"
+import copy from "../i18n/UseCases.json"
+import {localize} from "../lib/urls"
+interface Props {lang: string; path: string}
+const { lang } = Astro.props
+---
+<main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">
+  <div class="max-w-4xl mx-auto space-y-10 selection:bg-primary/30">
+    <header class="space-y-4">
+      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors border-border bg-card text-foreground">{copy.textUseCases[lang]}</div>
+      <h1 class="text-4xl md:text-5xl font-bold font-heading tracking-tight text-foreground">{copy.textWhatWouldYouLikeTo[lang]}</h1>
+      <p class="text-lg text-muted-foreground max-w-2xl leading-relaxed">{copy.textTurnAFamiliarBlockInto[lang]}</p>
+    </header>
+    <section class="space-y-4">
+      <h2 class="font-heading text-2xl font-bold"><a href={localize(lang,worldGuide)} class="hover:underline">{worldContent(lang).t.title}</a></h2>
+      <WorldCases {lang}/>
+      <a class="inline-flex rounded-full bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground" href={createWorld}>{worldContent(lang).t.create}</a>
+    </section>
+    <section class="grid gap-4 md:grid-cols-2">
+      <a href={localize(lang,"/use-cases/neighborhood-diorama")} class="group block">
+        <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs transition-colors hover:border-primary/50 h-full p-6 space-y-4">
+          <img class="aspect-[16/9] w-full rounded-lg bg-muted object-contain" loading="lazy" alt={copy.altACurvedRowOfLondon[lang]} src="/content-examples/2026-12/diorama/london/0.webp" />
+          <div class="space-y-2">
+            <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors border-border/40 bg-muted text-foreground w-fit">{copy.textMovingAwayOrMakingA[lang]}</span>
+            <h2 class="font-heading text-xl font-bold leading-snug group-hover:text-primary transition-colors text-foreground">{copy.textA3DKeepsakeOfYour[lang]}</h2>
+          </div>
+          <div class="space-y-3">
+            <p class="text-sm text-muted-foreground leading-relaxed">{copy.textKeepTheBendInYour[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium">
+              <span>{copy.textSeeTheUseCase[lang]}</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </div>
+      </a>
+      <a href={localize(lang,"/use-cases/travel-photo-illustration")} class="group block">
+        <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs transition-colors hover:border-primary/50 h-full p-6 space-y-4">
+          <img class="aspect-[16/9] w-full rounded-lg bg-muted object-contain" loading="lazy" alt={copy.altTwoCropsOfAFlorence[lang]} src="/content-examples/2026-12/photo-frame.png" />
+          <div class="space-y-2">
+            <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors border-border/40 bg-muted text-foreground w-fit">{copy.textTravellersAndScrapbookMakers[lang]}</span>
+            <h2 class="font-heading text-xl font-bold leading-snug group-hover:text-primary transition-colors text-foreground">{copy.textATravelIllustrationThatKeeps[lang]}</h2>
+          </div>
+          <div class="space-y-3">
+            <p class="text-sm text-muted-foreground leading-relaxed">{copy.textStartWithAPictureYou[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium">
+              <span>{copy.textSeeTheUseCase[lang]}</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </div>
+      </a>
+      <a href={localize(lang,"/use-cases/marathon-posters")} class="group block">
+        <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs transition-colors hover:border-primary/50 h-full p-6 space-y-4">
+          <img class="aspect-[16/9] w-full rounded-lg bg-muted object-contain" loading="lazy" alt={copy.altNewYorkCityMarathonRoute[lang]} src="https://cdn.cartosketch.com/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" />
+          <div class="space-y-2">
+            <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors border-border/40 bg-muted text-foreground w-fit">{copy.textMarathonRunnersRunClubsRace[lang]}</span>
+            <h2 class="font-heading text-xl font-bold leading-snug group-hover:text-primary transition-colors text-foreground">{copy.textCartosketchForMarathonRoutePosters[lang]}</h2>
+          </div>
+          <div class="space-y-3">
+            <p class="text-sm text-muted-foreground leading-relaxed">{copy.textTurnYourMarathonGPXOr[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium">
+              <span>{copy.textSeeTheUseCase[lang]}</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </div>
+      </a>
+      <a href={localize(lang,"/use-cases/cycling-posters")} class="group block">
+        <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs transition-colors hover:border-primary/50 h-full p-6 space-y-4">
+          <img class="aspect-[16/9] w-full rounded-lg bg-muted object-contain" loading="lazy" alt={copy.altTourDeFrance2026Stage[lang]} src="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/comic-stage07-bordeaux-sketch.jpg" />
+          <div class="space-y-2">
+            <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors border-border/40 bg-muted text-foreground w-fit">{copy.textCyclistsSportiveRidersCyclingClubs[lang]}</span>
+            <h2 class="font-heading text-xl font-bold leading-snug group-hover:text-primary transition-colors text-foreground">{copy.textCartosketchForCyclingRoutePosters[lang]}</h2>
+          </div>
+          <div class="space-y-3">
+            <p class="text-sm text-muted-foreground leading-relaxed">{copy.textTurnACyclingGPXOr[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium">
+              <span>{copy.textSeeTheUseCase[lang]}</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </div>
+      </a>
+      <a href={localize(lang,"/use-cases/f1-circuit-posters")} class="group block">
+        <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs transition-colors hover:border-primary/50 h-full p-6 space-y-4">
+          <div class="space-y-2">
+            <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors border-border/40 bg-muted text-foreground w-fit">{copy.textMotorsportFansCircuitPosterSellers[lang]}</span>
+            <h2 class="font-heading text-xl font-bold leading-snug group-hover:text-primary transition-colors text-foreground">{copy.textFormulaRaceCircuitMapArt[lang]}</h2>
+          </div>
+          <div class="space-y-3">
+            <p class="text-sm text-muted-foreground leading-relaxed">{copy.textTurnARacingCircuitGeoJSON[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium">
+              <span>{copy.textSeeTheUseCase[lang]}</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </div>
+      </a>
+      <a href={localize(lang,"/use-cases/custom-map-gifts")} class="group block">
+        <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs transition-colors hover:border-primary/50 h-full p-6 space-y-4">
+          <img class="aspect-[16/9] w-full rounded-lg bg-muted object-contain" loading="lazy" alt={copy.altCreateAPersonalMapArt[lang]} src="/content-examples/2026-10/eiffel-comic-snow.jpg" />
+          <div class="space-y-2">
+            <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors border-border/40 bg-muted text-foreground w-fit">{copy.textGiftMakersCouplesAndTravelers[lang]}</span>
+            <h2 class="font-heading text-xl font-bold leading-snug group-hover:text-primary transition-colors text-foreground">{copy.altCreateAPersonalMapArt[lang]}</h2>
+          </div>
+          <div class="space-y-3">
+            <p class="text-sm text-muted-foreground leading-relaxed">{copy.textMakeADigitalKeepsakeOf[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium">
+              <span>{copy.textSeeTheUseCase[lang]}</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </div>
+      </a>
+    </section>
+  </div>
+</main>

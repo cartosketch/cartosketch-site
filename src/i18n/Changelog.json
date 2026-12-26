@@ -1,0 +1,101 @@
+{
+  "textLabel": {
+    "ar": "ملاحظات الإصدار",
+    "de": "Versionshinweise",
+    "es": "Notas de la versión",
+    "fr": "Notes de version",
+    "it": "Note di rilascio",
+    "ja": "リリースノート",
+    "ko": "릴리스 노트",
+    "pt": "Notas da versão",
+    "zh": "版本说明"
+  },
+  "textLabel2": {
+    "ar": "ما الجديد",
+    "de": "Was ist neu",
+    "es": "Novedades",
+    "fr": "Quoi de neuf",
+    "it": "Novità",
+    "ja": "新着情報",
+    "ko": "새로운 기능",
+    "pt": "O que há de novo",
+    "zh": "最新动态"
+  },
+  "textCartosketch": {
+    "ar": "كل تغيير مهم في Cartosketch — أنماط وميزات وإصلاحات جديدة، الأحدث أولًا.",
+    "de": "Jede wichtige Änderung an Cartosketch – neue Stile, Funktionen und Korrekturen, die neuesten zuerst.",
+    "es": "Todos los cambios importantes de Cartosketch: nuevos estilos, funciones y correcciones, los más recientes primero.",
+    "fr": "Chaque changement notable de Cartosketch — nouveaux styles, fonctionnalités et corrections, du plus récent au plus ancien.",
+    "it": "Ogni modifica importante a Cartosketch – nuovi stili, funzionalità e correzioni, le più recenti per prime.",
+    "ja": "Cartosketch のすべての主要な変更点 — 新しいスタイル、機能、修正を新しい順に掲載しています。",
+    "ko": "Cartosketch의 모든 주요 변경 사항 — 새로운 스타일, 기능, 수정 사항을 최신순으로 확인하세요.",
+    "pt": "Todas as mudanças importantes do Cartosketch — novos estilos, recursos e correções, das mais recentes para as mais antigas.",
+    "zh": "Cartosketch 的所有重要更新——新增风格、新功能与问题修复，按时间倒序排列。"
+  },
+  "textLabel3": {
+    "ar": "هذه الصفحة متاحة بالإنجليزية فقط.",
+    "de": "Diese Seite ist nur auf Englisch verfügbar.",
+    "es": "Esta página solo está disponible en inglés.",
+    "fr": "Cette page est disponible uniquement en anglais.",
+    "it": "Questa pagina è disponibile solo in inglese.",
+    "ja": "このページは英語のみでご利用いただけます。",
+    "ko": "이 페이지는 영어로만 제공됩니다.",
+    "pt": "Esta página está disponível apenas em inglês.",
+    "zh": "本页面仅提供英文版本。"
+  },
+  "textLabel4": {
+    "ar": "ميزة",
+    "de": "Feature",
+    "es": "Función",
+    "fr": "Fonctionnalité",
+    "it": "Funzionalità",
+    "ja": "機能",
+    "ko": "기능",
+    "pt": "Recurso",
+    "zh": "功能"
+  },
+  "textLabel5": {
+    "ar": "إصلاح خلل",
+    "de": "Fehlerbehebung",
+    "es": "Error corregido",
+    "fr": "Bug corrigé",
+    "it": "Bug risolto",
+    "ja": "バグ修正",
+    "ko": "버그 수정",
+    "pt": "Bug corrigido",
+    "zh": "问题修复"
+  },
+  "textLabel6": {
+    "ar": "مستعد لإنشاء نسختك؟",
+    "de": "Bereit, dein eigenes zu gestalten?",
+    "es": "¿Listo para crear el tuyo?",
+    "fr": "Prêt à créer le vôtre ?",
+    "it": "Pronto a creare il tuo?",
+    "ja": "あなたも作ってみませんか？",
+    "ko": "직접 만들어 볼 준비가 되셨나요?",
+    "pt": "Pronto para criar o seu?",
+    "zh": "准备好创作你自己的作品了吗？"
+  },
+  "textGPXFIT": {
+    "ar": "أنشئ فنًا من عرض خريطة حقيقية أو مسار GPX/FIT ترفعه.",
+    "de": "Erstelle Kunst aus einer echten Kartenansicht oder einer hochgeladenen GPX-/FIT-Route.",
+    "es": "Crea arte a partir de una vista real del mapa o de una ruta GPX/FIT subida.",
+    "fr": "Créez une illustration à partir d’une vue cartographique réelle ou d’un itinéraire GPX/FIT importé.",
+    "it": "Crea illustrazioni da una vista reale della mappa o da un percorso GPX/FIT caricato.",
+    "ja": "実際の地図表示やアップロードしたGPX/FITルートからアートを作成できます。",
+    "ko": "실제 지도 뷰나 업로드한 GPX/FIT 경로로 작품을 만드세요.",
+    "pt": "Crie arte a partir de uma vista real do mapa ou de uma rota GPX/FIT enviada.",
+    "zh": "将真实地图取景或上传的 GPX/FIT 路线转为艺术作品。"
+  },
+  "textLabel7": {
+    "ar": "ابدأ الإنشاء",
+    "de": "Jetzt loslegen",
+    "es": "Empezar a crear",
+    "fr": "Commencer à créer",
+    "it": "Inizia ora",
+    "ja": "作成を始める",
+    "ko": "만들기 시작",
+    "pt": "Começar a criar",
+    "zh": "开始创作"
+  }
+}

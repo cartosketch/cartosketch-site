@@ -1,0 +1,71 @@
+---
+import Header from '../components/Header.astro'
+import Footer from '../components/Footer.astro'
+import Consent from '../components/Consent.astro'
+import { canonical, og, languages, structured } from '../lib/urls'
+import '../styles/global.css'
+interface Props {
+  lang:string; path:string; meta:{title:string; description:string; canonical:string; image:string; alt:string; schemas:unknown[]; alternates:boolean};
+  translated?:string[]
+}
+const { lang, path, meta, translated }=Astro.props
+const variants=meta.alternates?(translated||languages):[]
+const title=/cartosketch/i.test(meta.title)?meta.title:meta.title+' | Cartosketch'
+const ga=import.meta.env.PUBLIC_GA_ID || ''
+if(ga && !/^G-[A-Z0-9]{6,15}$/.test(ga))throw Error('Invalid GA identifier')
+---
+<!doctype html>
+<html lang={lang} dir={lang==='ar'?'rtl':'ltr'} class="dark">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>{title}</title>
+<meta name="description" content={meta.description}/>
+<link rel="canonical" href={meta.canonical}/>
+{variants.map(l=><link rel="alternate" hreflang={l} href={canonical(l,path)}/>)}
+{variants.length>0 && <link rel="alternate" hreflang="x-default" href={canonical('en',path)}/>}
+<meta name="p:domain_verify" content="d981fe4900e30aab5f7731a2b2742ff0"/>
+<meta property="og:site_name" content="Cartosketch"/>
+<meta property="og:type" content={translated?'article':'website'}/>
+<meta property="og:locale" content={og[lang]}/>
+{variants.filter(l=>l!==lang).map(l=><meta property="og:locale:alternate" content={og[l]}/>)}
+<meta property="og:title" content={meta.title}/>
+<meta property="og:description" content={meta.description}/>
+<meta property="og:url" content={meta.canonical}/>
+<meta property="og:image" content={meta.image}/>
+<meta property="og:image:secure_url" content={meta.image}/>
+<meta property="og:image:type" content={meta.image.endsWith('.png')?'image/png':meta.image.endsWith('.webp')?'image/webp':'image/jpeg'}/>
+{meta.image.endsWith('/og/cartosketch.jpg') && <><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/></>}
+<meta property="og:image:alt" content={meta.alt}/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content={meta.title}/>
+<meta name="twitter:description" content={meta.description}/>
+<meta name="twitter:image" content={meta.image}/>
+<meta name="twitter:image:alt" content={meta.alt}/>
+<link rel="alternate" type="application/rss+xml" title="Cartosketch Blog" href="/blog/feed"/>
+<link rel="alternate" type="application/rss+xml" title="Cartosketch Gallery" href="/gallery/feed.xml"/>
+<link rel="preconnect" href="https://cdn.cartosketch.com" crossorigin/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Noto+Sans+SC:wght@100..900&family=Noto+Sans+JP:wght@100..900&family=Noto+Sans+KR:wght@100..900&display=swap" rel="stylesheet"/>
+{lang==='ar' && <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400..700&family=Noto+Kufi+Arabic:wght@100..900&display=swap" rel="stylesheet"/>}
+<link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96">
+<link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
+<link rel="shortcut icon" href="/favicon/favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Cartosketch">
+<link rel="manifest" href="/favicon/site.webmanifest">
+<script is:inline>try {document.documentElement.classList.toggle('dark',(localStorage.getItem('theme') || 'dark')==='dark')}catch{}</script>
+<script is:inline define:vars={{ga}}>window.__CS_GA_ID=ga</script>
+{meta.schemas.map(schema=><script type="application/ld+json" is:inline set:html={structured(schema)}/>)}
+<script src="../scripts/application.js"></script>
+</head>
+<body class="bg-background text-foreground antialiased selection:bg-primary/30">
+<div class="min-h-screen bg-background text-foreground selection:bg-primary/30">
+<Header lang={lang} path={path}/>
+<slot/>
+<Footer lang={lang} path={path}/>
+</div>
+<Consent lang={lang} path={path}/>
+</body>
+</html>

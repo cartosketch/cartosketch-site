@@ -1,0 +1,54 @@
+---
+import {worldContent, createWorld} from "../../lib/world"
+import copy from "../../i18n/Home.json"
+import {localize} from "../../lib/urls"
+interface Props { lang:string }
+const {lang}=Astro.props
+---
+<section class="container mx-auto grid items-center gap-10 px-5 pt-32 pb-16 lg:grid-cols-2 lg:py-32">
+  <div class="space-y-6">
+    <h1 class="font-heading text-5xl font-bold leading-tight tracking-tight sm:text-6xl">{copy.textMakeAMiniatureOrIllustrate[lang]}</h1>
+    <p class="max-w-xl text-lg leading-relaxed text-muted-foreground">{copy.textExploreACityBlockIn[lang]}</p>
+    <div class="flex flex-wrap items-center gap-3">
+      <a href="/dash/dioramas/new" class="rounded-full bg-primary px-6 py-4 font-semibold text-primary-foreground hover:bg-primary/90">{copy.textCreateA3DMiniatureWith[lang]}</a>
+      <a href={createWorld} class="rounded-full border px-5 py-4 font-medium hover:bg-muted">{worldContent(lang).t.create}</a>
+      <a href="/dash/maps/new" class="rounded-full border px-5 py-4 font-medium hover:bg-muted">{copy.textMap[lang]}</a>
+      <a href="/dash/routes/new" class="rounded-full border px-5 py-4 font-medium hover:bg-muted">{copy.textRoute[lang]}</a>
+      <a href="/dash/photos/new" class="rounded-full border px-5 py-4 font-medium hover:bg-muted">{copy.textStartWithAPhoto[lang]}</a>
+    </div>
+    <p class="text-sm text-muted-foreground">
+      {copy.text2D1KCosts1Credit[lang]}
+      <a class="underline underline-offset-4" href={localize(lang,"/pricing")}>{copy.textHowMuchDoesADiorama[lang]}</a>
+      · <a class="underline underline-offset-4" href="#world">{worldContent(lang).t.guide}</a>
+    </p>
+  </div>
+  <div>
+    <h2 class="mb-3 text-sm font-semibold text-muted-foreground">{copy.textArtStyles[lang]}</h2>
+    <div class="grid grid-cols-3 gap-3">
+      <a href="/dash/photos/new?style=watercolor" class="group relative isolate overflow-hidden rounded-2xl bg-muted shadow-sm">
+        <img class="aspect-square h-full w-full object-cover transition-transform group-hover:scale-105" src="https://cdn.cartosketch.com/examples/map/styles/watercolor-santorini-sketch.jpg" alt="" />
+        <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-2 pt-8 pb-3 text-center text-xs font-semibold text-white sm:text-sm">{copy.textWatercolor[lang]}</span>
+      </a>
+      <a href="/dash/photos/new?style=ink_wash" class="group relative isolate overflow-hidden rounded-2xl bg-muted shadow-sm">
+        <img class="aspect-square h-full w-full object-cover transition-transform group-hover:scale-105" src="https://cdn.cartosketch.com/examples/map/styles/ink-wash-guilin-sketch.jpg" alt="" />
+        <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-2 pt-8 pb-3 text-center text-xs font-semibold text-white sm:text-sm">{copy.textInkWash[lang]}</span>
+      </a>
+      <a href="/dash/photos/new?style=oil_painting" class="group relative isolate overflow-hidden rounded-2xl bg-muted shadow-sm">
+        <img class="aspect-square h-full w-full object-cover transition-transform group-hover:scale-105" src="https://cdn.cartosketch.com/examples/map/styles/oil-painting-central-park-sketch.jpg" alt="" />
+        <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-2 pt-8 pb-3 text-center text-xs font-semibold text-white sm:text-sm">{copy.textOilPainting[lang]}</span>
+      </a>
+      <a href="/dash/photos/new?style=pencil_sketch" class="group relative isolate overflow-hidden rounded-2xl bg-muted shadow-sm">
+        <img class="aspect-square h-full w-full object-cover transition-transform group-hover:scale-105" src="https://cdn.cartosketch.com/examples/map/styles/pencil-sketch-prague-old-town-sketch.jpg" alt="" />
+        <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-2 pt-8 pb-3 text-center text-xs font-semibold text-white sm:text-sm">{copy.textPencilSketch[lang]}</span>
+      </a>
+      <a href="/dash/photos/new?style=comic" class="group relative isolate overflow-hidden rounded-2xl bg-muted shadow-sm">
+        <img class="aspect-square h-full w-full object-cover transition-transform group-hover:scale-105" src="https://cdn.cartosketch.com/examples/map/styles/comic-chicago-sketch.jpg" alt="" />
+        <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-2 pt-8 pb-3 text-center text-xs font-semibold text-white sm:text-sm">{copy.textComic[lang]}</span>
+      </a>
+      <a href="/dash/photos/new?style=minecraft" class="group relative isolate overflow-hidden rounded-2xl bg-muted shadow-sm">
+        <img class="aspect-square h-full w-full object-cover transition-transform group-hover:scale-105" src="https://cdn.cartosketch.com/examples/map/styles/minecraft-grand-canyon-sketch.jpg" alt="" />
+        <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent px-2 pt-8 pb-3 text-center text-xs font-semibold text-white sm:text-sm">{copy.textMinecraft[lang]}</span>
+      </a>
+    </div>
+  </div>
+</section>

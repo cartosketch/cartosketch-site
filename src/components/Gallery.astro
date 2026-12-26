@@ -1,0 +1,628 @@
+---
+import WorldIntro from "./WorldIntro.astro"
+import copy from "../i18n/Gallery.json"
+import {localize} from "../lib/urls"
+interface Props {lang: string; path: string}
+const { lang } = Astro.props
+---
+<main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">
+  <div class="max-w-5xl mx-auto space-y-10 selection:bg-primary/30">
+    <header class="space-y-4">
+      <div class="flex flex-wrap items-center gap-3">
+        <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors border-border bg-card text-foreground">{copy.textArtStyles[lang]}</div>
+        <a href="/gallery/feed.xml" class="inline-flex items-center gap-1.5 rounded-full border border-border bg-card px-2.5 py-0.5 text-xs font-semibold text-muted-foreground transition-colors hover:border-primary/50 hover:text-primary" aria-label={copy.arialabelSubscribeToGalleryRSSFeed[lang]}>
+          <svg class="h-3.5 w-3.5" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 11a9 9 0 0 1 9 9"></path>
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 4a16 16 0 0 1 16 16"></path>
+            <circle cx="5" cy="19" r="1" fill="currentColor" stroke="none"></circle>
+          </svg>
+          <span>RSS</span>
+        </a>
+      </div>
+      <h1 class="text-4xl md:text-5xl font-bold font-heading tracking-tight text-foreground">{copy.textCityMiniaturesAndIllustrationStyles[lang]}</h1>
+      <p class="text-lg text-muted-foreground max-w-2xl leading-relaxed">{copy.textTurnThreeCityModelsTo[lang]}</p>
+    </header>
+    <section id="diorama-examples" class="scroll-mt-24 space-y-6" data-guides-search-section aria-labelledby="diorama-heading">
+      <header class="max-w-2xl space-y-2">
+        <p class="text-xs font-semibold uppercase tracking-widest text-primary">Diorama</p>
+        <h2 id="diorama-heading" class="font-heading text-3xl font-bold tracking-tight">{copy.textExploreACityBlockIn[lang]}</h2>
+        <p class="text-muted-foreground">{copy.textTurnTheModelToSee[lang]}</p>
+      </header>
+      <div class="grid gap-5 md:grid-cols-3">
+        <article class="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-border bg-card" data-city-views data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DLondonNottingHill[lang]}>
+          <button type="button" class="relative cursor-zoom-in" data-marketing-lightbox-trigger data-src="/content-examples/2026-12/diorama/london/0.webp" data-alt={copy.dataaltNottingHillLondon[lang]} data-caption={copy.datacaptionFollowTheTerracesAroundThe[lang]} aria-label={copy.arialabelPreviewNottingHillLondon[lang]}>
+            <img class="aspect-[4/3] w-full" width="1080" height="810" loading="lazy" src="/content-examples/2026-12/diorama/london/0.webp" alt={copy.altNottingHillLondonDiorama[lang]} />
+            <span class="absolute end-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-slate-800">{copy.textPreview[lang]}</span>
+          </button>
+          <div class="flex flex-1 flex-col gap-3 p-5">
+            <div class="hidden items-center justify-between gap-2" data-angle-controls dir="ltr">
+              <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelPreviousViewNottingHillLondon[lang]} data-step="-1">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="">
+                  <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+                </svg>
+              </button>
+              <output class="text-xs font-medium tabular-nums text-muted-foreground">1 / 8</output>
+              <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelNextViewNottingHillLondon[lang]} data-step="1">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="-scale-x-100">
+                  <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+                </svg>
+              </button>
+            </div>
+            <h3 class="text-lg font-semibold tracking-tight">{copy.dataaltNottingHillLondon[lang]}</h3>
+            <p class="grow text-sm text-muted-foreground">{copy.datacaptionFollowTheTerracesAroundThe[lang]}</p>
+            <p class="text-sm font-medium">{copy.text256256M5Credits[lang]}</p>
+            <a class="rounded-full bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground hover:bg-primary/90" href="/dash/dioramas/new?sample=london" aria-label={copy.arialabelUseThisAreaNottingHill[lang]}>{copy.textUseThisArea[lang]}</a>
+          </div>
+        </article>
+        <article class="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-border bg-card" data-city-views data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DChicagoTheLoop[lang]}>
+          <button type="button" class="relative cursor-zoom-in" data-marketing-lightbox-trigger data-src="/content-examples/2026-12/diorama/chicago/0.webp" data-alt={copy.dataaltTheLoopChicago[lang]} data-caption={copy.datacaptionFindTheStreetHiddenBehind[lang]} aria-label={copy.arialabelPreviewTheLoopChicago[lang]}>
+            <img class="aspect-[4/3] w-full" width="1080" height="810" loading="lazy" src="/content-examples/2026-12/diorama/chicago/0.webp" alt={copy.altTheLoopChicagoDiorama[lang]} />
+            <span class="absolute end-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-slate-800">{copy.textPreview[lang]}</span>
+          </button>
+          <div class="flex flex-1 flex-col gap-3 p-5">
+            <div class="hidden items-center justify-between gap-2" data-angle-controls dir="ltr">
+              <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelPreviousViewTheLoopChicago[lang]} data-step="-1">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="">
+                  <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+                </svg>
+              </button>
+              <output class="text-xs font-medium tabular-nums text-muted-foreground">1 / 8</output>
+              <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelNextViewTheLoopChicago[lang]} data-step="1">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="-scale-x-100">
+                  <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+                </svg>
+              </button>
+            </div>
+            <h3 class="text-lg font-semibold tracking-tight">{copy.dataaltTheLoopChicago[lang]}</h3>
+            <p class="grow text-sm text-muted-foreground">{copy.datacaptionFindTheStreetHiddenBehind[lang]}</p>
+            <p class="text-sm font-medium">{copy.text512512M8Credits[lang]}</p>
+            <a class="rounded-full bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground hover:bg-primary/90" href="/dash/dioramas/new?sample=chicago" aria-label={copy.arialabelUseThisAreaTheLoop[lang]}>{copy.textUseThisArea[lang]}</a>
+          </div>
+        </article>
+        <article class="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-border bg-card" data-city-views data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DFlorencePonteVecchio[lang]}>
+          <button type="button" class="relative cursor-zoom-in" data-marketing-lightbox-trigger data-src="/content-examples/2026-12/diorama/florence/0.webp" data-alt={copy.dataaltPonteVecchioFlorence[lang]} data-caption={copy.datacaptionTraceTheShopsAcrossThe[lang]} aria-label={copy.arialabelPreviewPonteVecchioFlorence[lang]}>
+            <img class="aspect-[4/3] w-full" width="1080" height="810" loading="lazy" src="/content-examples/2026-12/diorama/florence/0.webp" alt={copy.altPonteVecchioFlorenceDiorama[lang]} />
+            <span class="absolute end-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-slate-800">{copy.textPreview[lang]}</span>
+          </button>
+          <div class="flex flex-1 flex-col gap-3 p-5">
+            <div class="hidden items-center justify-between gap-2" data-angle-controls dir="ltr">
+              <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelPreviousViewPonteVecchioFlorence[lang]} data-step="-1">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="">
+                  <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+                </svg>
+              </button>
+              <output class="text-xs font-medium tabular-nums text-muted-foreground">1 / 8</output>
+              <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelNextViewPonteVecchioFlorence[lang]} data-step="1">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="-scale-x-100">
+                  <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+                </svg>
+              </button>
+            </div>
+            <h3 class="text-lg font-semibold tracking-tight">{copy.dataaltPonteVecchioFlorence[lang]}</h3>
+            <p class="grow text-sm text-muted-foreground">{copy.datacaptionTraceTheShopsAcrossThe[lang]}</p>
+            <p class="text-sm font-medium">{copy.text512512M8Credits[lang]}</p>
+            <a class="rounded-full bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground hover:bg-primary/90" href="/dash/dioramas/new?sample=florence" aria-label={copy.arialabelUseThisAreaPonteVecchio[lang]}>{copy.textUseThisArea[lang]}</a>
+          </div>
+        </article>
+      </div>
+      <div class="flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium">
+        <a class="underline underline-offset-4" href={localize(lang,"/guides/create-a-3d-city-diorama")}>{copy.textCreateYourFirstDiorama[lang]}</a>
+        <a class="underline underline-offset-4" href={localize(lang,"/blog/map-art-diorama-comparison")}>{copy.text2DMapOr3DModel[lang]}</a>
+        <a class="underline underline-offset-4" href={localize(lang,"/blog/diorama-view-comparison")}>{copy.textBudapestAndBrusselsFromTwo[lang]}</a>
+      </div>
+      <p class="text-xs leading-relaxed text-muted-foreground">
+        {copy.textAIAddsDetailsHeightsMay[lang]}
+        <a class="underline" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+        ·
+        <a class="underline" href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen</a>
+      </p>
+    </section>
+    <WorldIntro {lang}/>
+    <div class="flex flex-wrap items-center gap-3">
+      <a href={localize(lang,"/guides/turn-a-travel-photo-into-art")} class="font-semibold underline underline-offset-4">Photo · Read the guide</a>
+      <a class="rounded-full bg-primary px-5 py-3 font-semibold text-primary-foreground" href="/dash/photos/new">{copy.textStartWithAPhoto[lang]}</a>
+      <a class="rounded-full border px-3 py-2 text-sm hover:border-primary" href="/dash/photos/new?style=watercolor">{copy.textWatercolor[lang]}</a>
+      <a class="rounded-full border px-3 py-2 text-sm hover:border-primary" href="/dash/photos/new?style=ink_wash">{copy.textInkWash[lang]}</a>
+      <a class="rounded-full border px-3 py-2 text-sm hover:border-primary" href="/dash/photos/new?style=oil_painting">{copy.textOilPainting[lang]}</a>
+      <a class="rounded-full border px-3 py-2 text-sm hover:border-primary" href="/dash/photos/new?style=pencil_sketch">{copy.textPencilSketch[lang]}</a>
+      <a class="rounded-full border px-3 py-2 text-sm hover:border-primary" href="/dash/photos/new?style=comic">{copy.textComic[lang]}</a>
+      <a class="rounded-full border px-3 py-2 text-sm hover:border-primary" href="/dash/photos/new?style=minecraft">{copy.textMinecraft[lang]}</a>
+    </div>
+    <section class="space-y-5" data-style-group="painterly">
+      <h2 class="text-xs font-bold uppercase tracking-widest text-muted-foreground">{copy.textPainterly[lang]}</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <a href={localize(lang,"/gallery/watercolor-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/watercolor-santorini-sketch.jpg" alt={copy.altWatercolorMapArtStyleExample[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">💧</span>
+              {copy.textWatercolor[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textSoftWashesPaperTextureGentle[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/ink-wash-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/ink-wash-guilin-sketch.jpg" alt={copy.altInkWashMapArtStyle[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🖋️</span>
+              {copy.textInkWash[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textMonochromeInkGradientsMinimalistTraditional[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/oil-painting-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/oil-painting-central-park-sketch.jpg" alt={copy.altOilPaintingMapArtStyle[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🎨</span>
+              {copy.textOilPainting[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textRichImpastoBrushstrokesLayeredDepth[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/aussie-impressionism-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/aussie-impressionism-sydney-opera-house-sketch.jpg" alt={copy.altAussieImpressionismMapArtStyle[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🇦🇺</span>
+              {copy.textAussieImpressionism[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textHeidelbergSchoolPleinAirLight[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/van-gogh-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/van-gogh-arles-sketch.jpg" alt={copy.altVanGoghMapArtStyle[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🌀</span>
+              {copy.textVanGogh[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textSwirlingBrushstrokesStarrySkiesExpressive[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/pencil-sketch-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/pencil-sketch-prague-old-town-sketch.jpg" alt={copy.altPencilSketchMapArtStyle[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">✏️</span>
+              {copy.textPencilSketch[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textHandDrawnGraphiteSoftShading[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section class="space-y-5" data-style-group="anime_comic">
+      <h2 class="text-xs font-bold uppercase tracking-widest text-muted-foreground">{copy.textAnimeComic[lang]}</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <a href={localize(lang,"/gallery/comic-book-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/comic-chicago-sketch.jpg" alt={copy.altComicMapArtStyleExample[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🖍️</span>
+              {copy.textComic[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textWesternComicStyleBoldColors[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/ligne-claire-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/ligne-claire-eiffel-tower-sketch.jpg" alt={copy.altLigneClaireMapArtStyle[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">📖</span>
+              {copy.textLigneClaire[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textHergTintinRetroAdventureAlbum[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/ghibli-style-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/ghibli-mont-saint-michel-sketch.jpg" alt={copy.altGhibliMapArtStyleExample[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🌿</span>
+              {copy.textGhibli[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textStudioGhibliAnimationLushGreens[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/shinkai-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/shinkai-shinjuku-sketch.jpg" alt={copy.altShinkaiMapArtStyleExample[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">✨</span>
+              {copy.textShinkai[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textCinematicSkyRealisticReflectionsDramatic[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section class="space-y-5" data-style-group="three_d_game">
+      <h2 class="text-xs font-bold uppercase tracking-widest text-muted-foreground">{copy.text3DGame[lang]}</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <a href={localize(lang,"/gallery/pixar-style-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/pixar-burano-sketch.jpg" alt={copy.altPixarMapArtStyleExample[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🧸</span>
+              {copy.textPixar[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textStylized3DAnimatedFilmRender[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/minecraft-style-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/minecraft-grand-canyon-sketch.jpg" alt={copy.altMinecraftMapArtStyleExample[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">⛏️</span>
+              {copy.textMinecraft[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.text3DBlockyVoxelWorldRetro[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/mecha-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/mecha-tokyo-tower-sketch.jpg" alt={copy.altMechaMapArtStyleExample[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🤖</span>
+              {copy.textMecha[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textGundamStyleHardSurfaceMecha[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/lego-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/lego-amsterdam-jordaan-sketch.jpg" alt={copy.altLEGOMapArtStyleExample[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🧱</span>
+              {copy.textLEGO[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textStuddedBrickBuildCleanModular[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section class="space-y-5" data-style-group="classic_culture">
+      <h2 class="text-xs font-bold uppercase tracking-widest text-muted-foreground">{copy.textClassicCultural[lang]}</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <a href={localize(lang,"/gallery/da-vinci-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/da-vinci-florence-sketch.jpg" alt={copy.altDaVinciMapArtStyle[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">📜</span>
+              {copy.textDaVinci[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textLeonardoDaVinciJournalSketch[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/ukiyo-e-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/ukiyo-e-mount-fuji-sketch.jpg" alt={copy.altUkiyoEMapArtStyle[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🌊</span>
+              {copy.textUkiyoE[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textJapaneseWoodblockPrintFlatPigments[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/vintage-style-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/vintage-map-venice-sketch.jpg" alt={copy.altVintageMapMapArtStyle[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🗺️</span>
+              {copy.textVintageMap[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textAgedParchmentTextureAntiqueCartography[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/stained-glass-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/stained-glass-sainte-chapelle-sketch.jpg" alt={copy.altStainedGlassMapArtStyle[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🪟</span>
+              {copy.textStainedGlass[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textLeadedGlassPanelsGlowingTranslucent[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/islamic-geometric-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/islamic-geometric-isfahan-sketch.jpg" alt={copy.altIslamicGeometricMapArtStyle[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">✴️</span>
+              {copy.textIslamicGeometric[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textArabesqueTileworkInterlockingStarTessellations[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/mexican-folk-art-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/mexican-folk-paseo-juarez-sketch.jpg" alt={copy.altMexicanFolkArtMapArt[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🌺</span>
+              {copy.textMexicanFolkArt[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textTalaveraTileworkPapelPicadoFestive[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/azulejo-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/azulejo-porto-ribeira-sketch.jpg" alt={copy.altAzulejoMapArtStyleExample[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🔷</span>
+              {copy.textAzulejo[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textPortugueseBlueAndWhiteGlazed[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/bauhaus-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/bauhaus-dessau-sketch.jpg" alt={copy.altBauhausMapArtStyleExample[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🔺</span>
+              {copy.textBauhaus[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textGermanBauhausModernismPrimaryColor[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <section class="space-y-5" data-style-group="technical_future">
+      <h2 class="text-xs font-bold uppercase tracking-widest text-muted-foreground">{copy.textTechnicalFuturistic[lang]}</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <a href={localize(lang,"/gallery/blueprint-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/blueprint-cape-coral-sketch.jpg" alt={copy.altBlueprintMapArtStyleExample[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">📐</span>
+              {copy.textBlueprint[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textDeepBlueBackgroundWhiteTechnical[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/cyberpunk-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/cyberpunk-mong-kok-sketch.jpg" alt={copy.altCyberpunkMapArtStyleExample[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🌃</span>
+              {copy.textCyberpunk[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textNeonGlowOnDarkCityscape[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/synthwave-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/synthwave-miami-beach-sketch.jpg" alt={copy.altSynthwaveMapArtStyleExample[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🌅</span>
+              {copy.textSynthwave[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.text80sRetroNeonGridSunset[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+        <a href={localize(lang,"/gallery/topographic-map-art")} class="group rounded-xl border border-border bg-card text-card-foreground shadow-xs overflow-hidden transition-all hover:border-primary/50 hover:-translate-y-0.5 hover:shadow-lg flex flex-col">
+          <div class="relative aspect-[4/3] overflow-hidden bg-muted">
+            <img src="https://cdn.cartosketch.com/examples/map/styles/topographic-matterhorn-sketch.jpg" alt={copy.altTopographicMapArtStyleExample[lang]} class="object-cover w-full h-full transition-transform duration-300 group-hover:scale-105" loading="lazy" />
+          </div>
+          <div class="p-5 flex flex-col flex-1 space-y-1.5">
+            <h3 class="font-heading text-lg font-bold leading-snug text-foreground group-hover:text-primary transition-colors">
+              <span class="me-1.5" aria-hidden="true">🏔️</span>
+              {copy.textTopographic[lang]}
+            </h3>
+            <p class="text-sm text-muted-foreground leading-relaxed flex-1">{copy.textContourLinesHypsometricTintsHillshade[lang]}</p>
+            <span class="inline-flex items-center gap-1 text-sm text-primary font-medium pt-1">
+              <span>Read the guide</span>
+              <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+              </svg>
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+    <div class="text-center pt-2">
+      <a href="/dash/maps/new" class="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-8 h-12 text-sm font-semibold font-heading hover:bg-primary/90 transition-colors">{copy.textStartCreating[lang]}</a>
+    </div>
+  </div>
+</main>

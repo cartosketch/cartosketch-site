@@ -1,0 +1,1073 @@
+{
+  "/": {
+    "title": "Cartosketch — 写真をアートに",
+    "description": "写真を選び、構図を整えて、6種類の画風をお試しください。地図やGPSルートからも作品を作れます。",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/ja",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Cartosketch",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+        "inLanguage": "ja",
+        "description": "写真を選び、構図を整えて、6種類の画風をお試しください。地図やGPSルートからも作品を作れます。",
+        "featureList": [
+          "組み込みAIアートスタイル",
+          "水彩スタイル",
+          "水墨スタイル",
+          "油絵スタイル",
+          "コミックスタイル",
+          "ピクサースタイル",
+          "リーニュ・クレールスタイル",
+          "ジブリスタイル",
+          "新海スタイル",
+          "ゴッホスタイル",
+          "ダ・ヴィンチスタイル",
+          "ブループリントスタイル",
+          "マインクラフトスタイル",
+          "ヴィンテージ地図スタイル",
+          "サイバーパンクスタイル",
+          "浮世絵スタイル",
+          "メカスタイル",
+          "オーストラリア印象派スタイル",
+          "ステンドグラススタイル",
+          "鉛筆スケッチスタイル",
+          "LEGOスタイル",
+          "シンセウェーブスタイル",
+          "地形図スタイル",
+          "イスラム幾何学スタイル",
+          "メキシコ民俗芸術スタイル",
+          "アズレージョスタイル",
+          "バウハウススタイル",
+          "実在のMapbox地理データ",
+          "GPXルートの地図スタイリング",
+          "ルート統計カードのオーバーレイ（距離と獲得標高）",
+          "カスタムプロンプトのサポート",
+          "部分的な微調整のためのAIインペインティング",
+          "より1K/2Kで1/2クレジット",
+          "無料ダウンロードは透かし付きJPEGです。Plus/Pro、パック残高、またはバージョンごとの永続的なダウンロード権がある場合は、透かしなしPNGを利用できます。そのバージョンの権利は残高を使い切った後も維持されます。",
+          "Diorama 3D",
+          "写真を選び、構図を整えて、6種類の画風をお試しください。地図やGPSルートからも作品を作れます。"
+        ],
+        "url": "https://cartosketch.com",
+        "image": "https://cartosketch.com/og/cartosketch.jpg",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Credit Pack",
+            "description": "5クレジット / パック",
+            "price": "5",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Plus",
+            "description": "30クレジット / 月",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "10.00",
+              "priceCurrency": "USD",
+              "unitText": "MONTH",
+              "referenceQuantity": {
+                "@type": "QuantitativeValue",
+                "value": "1",
+                "unitCode": "MON"
+              }
+            }
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "description": "100クレジット / 月",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "20.00",
+              "priceCurrency": "USD",
+              "unitText": "MONTH",
+              "referenceQuantity": {
+                "@type": "QuantitativeValue",
+                "value": "1",
+                "unitCode": "MON"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Cartosketch",
+        "url": "https://cartosketch.com",
+        "logo": "https://cartosketch.com/logo.png",
+        "sameAs": [
+          "https://www.pinterest.com/cartosketch/",
+          "https://github.com/cartosketch"
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "email": "support@cartosketch.com",
+          "contactType": "customer service",
+          "availableLanguage": [
+            "German",
+            "English",
+            "Spanish",
+            "French",
+            "Japanese",
+            "Korean",
+            "Portuguese",
+            "Chinese"
+          ]
+        },
+        "founder": {
+          "@type": "Person",
+          "name": "Jack Pan"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Cartosketch",
+        "url": "https://cartosketch.com",
+        "inLanguage": "ja"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "inLanguage": "ja",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Cartosketch とは？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cartosketch は AI による地図スタイリングツールで、Mapbox の実在する地図データを水彩・油絵・サイバーパンクのネオン地図・ピクセルアート・ブループリントなどのアート素材に変換します。空想世界を生成する AI ファンタジー地図ツールと異なり、Cartosketch は実際の地理データを扱うため、実在の場所のスタイリッシュな地図が必要なゲームデザイナー、プレゼン制作者、ビジュアルストーリーテラーに最適です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cartosketch は AI ファンタジー地図ジェネレーターとどう違う？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ほとんどの AI 地図ジェネレーターは、現実の地理とつながりのない、プロンプトベースの空想ファンタジー地図を生成します。Cartosketch は違います——Mapbox から取得した実在の地図データを起点とするため、スタイリングする街路・海岸線・ランドマークは地球上に実際にある場所です。ランダムな空想世界ではなく、位置精度の高いアート風地図が手に入ります。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cartosketch はどんな地図スタイルをサポートしている？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cartosketch には多彩な AI アートスタイルが組み込まれています：カートゥーン、水彩、水墨、ヴィンテージ地図、ピクセルアート、油絵、ブループリント、サイバーパンク。それぞれが Mapbox の地理データを独自の美学に——柔らかな水彩から、時を経た羊皮紙の地図、ネオンが輝くサイバーパンクまで——変換します。どんなスタイルでも実在のあらゆる場所に適用でき、AI インペインティングで局所的に微調整も可能です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cartosketch の地図は商用利用できますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。現在加入中のプランの規約の範囲内で、Cartosketch で作成した地図はゲーム・プレゼン・マーケティング素材・書籍・クライアントワークなど商用プロジェクトで使用できます。詳細なライセンス条件は利用規約をご覧ください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "どの解像度で地図をエクスポートできる？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "1K/2K画像はそれぞれ1/2クレジットです。無料アカウントは1K、Plus/Proまたはパック残高がある場合は2Kも利用できます。ピクセル寸法は比率によって異なります。 無料ダウンロードは透かし付きJPEGです。Plus/Pro、パック残高、またはバージョンごとの永続的なダウンロード権がある場合は、透かしなしPNGを利用できます。そのバージョンの権利は残高を使い切った後も維持されます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Plus と Pro はどちらを選べばいい？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Plus（$10/月）は毎月30クレジット、Pro（$20/月）は毎月100クレジットです。どちらも1K/2Kを1/2クレジットで生成でき、透かしなしでダウンロードできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cartosketch は誰のために作られている？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cartosketch は次のような方々のために作られています：実在の場所のスタイリッシュな地図が必要なゲームデザイナー、目を引くビジュアルを求めるコンテンツクリエイター・プレゼンター、実在の都市でキャンペーンを構築する TRPG ゲームマスター、地理を視覚で伝える教育者、そして位置精度の高い美しいスタイリッシュ地図が必要なすべてのビジュアルストーリーテラー。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cartosketch は Mapiful や Grafomap とどう違う？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mapiful と Grafomap はオンデマンド印刷のポスターサービス——都市のミニマルラインアート地図をカスタマイズして物理的なプリントを注文します。Cartosketch は AI クリエイティブツールです：任意の場所を選び、多彩なアートスタイル（カートゥーン、水彩、ヴィンテージ地図、サイバーパンク、ブループリントなど）から選ぶと、完全な AI 生成イラストが手に入り、ダウンロードしてゲーム・プレゼン・書籍・印刷物などあらゆる用途に使えます。Cartosketch はポスターサービスには真似できない創作の自由と AI のオリジナリティを提供します。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cartosketch を使うのにデザインスキルは必要？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "チャットで提案された設定を確認し、生成を確定します。生成済みの地図・ルート画像では変更内容を説明し、編集案を確認してから新しい生成を開始できます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cartosketch は無料で試せますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。新規アカウントには登録時に1クレジット無料——カード登録は不要です。スタイルとフレーミングを試してアップグレードを判断するのに十分な量です。さらに必要な場合は、Credit Pack は $5 で 5 クレジット、または $10〜$20/月のサブスクリプションで毎月 30〜100 クレジットが利用できます。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/pricing": {
+    "title": "料金 — Cartosketch",
+    "description": "Cartosketch は $5 から。Credit Pack（5クレジット、最大 2K、無期限）、Plus（$10/月、30クレジット、最大 2K）、Pro（$20/月、100クレジット、最大 2K)。新規アカウントは1クレジット付き、カード登録不要。",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/ja/pricing",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Cartosketch Pricing",
+        "url": "https://cartosketch.com/pricing",
+        "inLanguage": "ja",
+        "description": "Cartosketch は $5 から。Credit Pack（5クレジット、最大 2K、無期限）、Plus（$10/月、30クレジット、最大 2K）、Pro（$20/月、100クレジット、最大 2K)。新規アカウントは1クレジット付き、カード登録不要。",
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "USD",
+          "lowPrice": "5",
+          "highPrice": "20.00",
+          "offerCount": "3",
+          "offers": [
+            {
+              "@type": "Offer",
+              "name": "Credit Pack",
+              "description": "5クレジット / パック",
+              "price": "5",
+              "priceCurrency": "USD",
+              "url": "https://cartosketch.com/pricing"
+            },
+            {
+              "@type": "Offer",
+              "name": "Plus",
+              "description": "30クレジット / 月",
+              "price": "10.00",
+              "priceCurrency": "USD",
+              "url": "https://cartosketch.com/pricing"
+            },
+            {
+              "@type": "Offer",
+              "name": "Pro",
+              "description": "100クレジット / 月",
+              "price": "20.00",
+              "priceCurrency": "USD",
+              "url": "https://cartosketch.com/pricing"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "/privacy": {
+    "title": "プライバシーポリシー",
+    "description": "How Cartosketch collects, uses, and protects your data when you turn photos, maps and GPS routes into AI art.",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/privacy",
+    "alternates": false,
+    "schemas": []
+  },
+  "/terms": {
+    "title": "利用規約",
+    "description": "The terms that govern your use of Cartosketch, including licensing of the art you generate.",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/terms",
+    "alternates": false,
+    "schemas": []
+  },
+  "/refund": {
+    "title": "返金ポリシー",
+    "description": "Cartosketch&#39;s refund policy for subscriptions and one-off credit packs.",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/refund",
+    "alternates": false,
+    "schemas": []
+  },
+  "/about": {
+    "title": "Cartosketchについて — Jack Panが制作しました",
+    "description": "Cartosketchの誕生秘話 — Jack Panが個人で開発したAI地図スタイリングツールです。",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/ja/about",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "@id": "https://cartosketch.com/#jack-pan",
+        "name": "Jack Pan",
+        "url": "https://cartosketch.com/about",
+        "jobTitle": "Founder",
+        "description": "インディー開発者、デザイナー、そして地図オタク。実世界のMapboxデータをアートワークへと変換するAI地図スタイリングツール「Cartosketch」の創設者です。",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Cartosketch",
+          "url": "https://cartosketch.com"
+        },
+        "knowsAbout": [
+          "AI map generation",
+          "Cartography",
+          "Generative AI",
+          "Mapbox",
+          "SaaS",
+          "Product design"
+        ],
+        "sameAs": [
+          "https://www.pinterest.com/cartosketch/",
+          "https://www.instagram.com/cartosketch/",
+          "https://github.com/cartosketch"
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "AboutPage",
+        "@id": "https://cartosketch.com/about#aboutpage",
+        "url": "https://cartosketch.com/about",
+        "name": "About Cartosketch",
+        "description": "Cartosketchの誕生秘話 — Jack Panが個人で開発したAI地図スタイリングツールです。",
+        "inLanguage": "ja",
+        "mainEntity": {
+          "@id": "https://cartosketch.com/#jack-pan"
+        },
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Cartosketch",
+          "url": "https://cartosketch.com"
+        }
+      }
+    ]
+  },
+  "/changelog": {
+    "title": "更新情報 — Cartosketch",
+    "description": "Cartosketch のすべての主要な変更点 — 新しいスタイル、機能、修正を新しい順に掲載しています。",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/changelog",
+    "alternates": false,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "@id": "https://cartosketch.com/changelog#changelog",
+        "url": "https://cartosketch.com/changelog",
+        "name": "Cartosketch Changelog",
+        "description": "Cartosketch のすべての主要な変更点 — 新しいスタイル、機能、修正を新しい順に掲載しています。",
+        "inLanguage": "ja",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Cartosketch",
+          "url": "https://cartosketch.com"
+        }
+      }
+    ]
+  },
+  "/gallery": {
+    "title": "マップアートスタイル — 地図とルート向け AI スタイル 26 種",
+    "description": "水彩、Blueprint、Ghibli、Cyberpunk などから選び、地図上の場所や GPS ルートを印刷可能なアートに変換できます。",
+    "image": "https://cdn.cartosketch.com/examples/map/styles/watercolor-santorini-sketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/ja/gallery",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Cartosketch の全アートスタイル",
+        "description": "水彩、Blueprint、Ghibli、Cyberpunk などから選び、地図上の場所や GPS ルートを印刷可能なアートに変換できます。",
+        "url": "https://cartosketch.com/gallery",
+        "inLanguage": "ja",
+        "mainEntity": {
+          "@type": "ItemList",
+          "numberOfItems": 26,
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "水彩"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "水墨"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "油絵"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "コミック"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "ピクサー"
+            },
+            {
+              "@type": "ListItem",
+              "position": 6,
+              "name": "リーニュ・クレール"
+            },
+            {
+              "@type": "ListItem",
+              "position": 7,
+              "name": "ジブリ"
+            },
+            {
+              "@type": "ListItem",
+              "position": 8,
+              "name": "新海"
+            },
+            {
+              "@type": "ListItem",
+              "position": 9,
+              "name": "ゴッホ"
+            },
+            {
+              "@type": "ListItem",
+              "position": 10,
+              "name": "ダ・ヴィンチ"
+            },
+            {
+              "@type": "ListItem",
+              "position": 11,
+              "name": "ブループリント"
+            },
+            {
+              "@type": "ListItem",
+              "position": 12,
+              "name": "マインクラフト"
+            },
+            {
+              "@type": "ListItem",
+              "position": 13,
+              "name": "ヴィンテージ地図"
+            },
+            {
+              "@type": "ListItem",
+              "position": 14,
+              "name": "サイバーパンク"
+            },
+            {
+              "@type": "ListItem",
+              "position": 15,
+              "name": "浮世絵"
+            },
+            {
+              "@type": "ListItem",
+              "position": 16,
+              "name": "メカ"
+            },
+            {
+              "@type": "ListItem",
+              "position": 17,
+              "name": "オーストラリア印象派"
+            },
+            {
+              "@type": "ListItem",
+              "position": 18,
+              "name": "ステンドグラス"
+            },
+            {
+              "@type": "ListItem",
+              "position": 19,
+              "name": "鉛筆スケッチ"
+            },
+            {
+              "@type": "ListItem",
+              "position": 20,
+              "name": "LEGO"
+            },
+            {
+              "@type": "ListItem",
+              "position": 21,
+              "name": "シンセウェーブ"
+            },
+            {
+              "@type": "ListItem",
+              "position": 22,
+              "name": "地形図"
+            },
+            {
+              "@type": "ListItem",
+              "position": 23,
+              "name": "イスラム幾何学"
+            },
+            {
+              "@type": "ListItem",
+              "position": 24,
+              "name": "メキシコ民俗芸術"
+            },
+            {
+              "@type": "ListItem",
+              "position": 25,
+              "name": "アズレージョ"
+            },
+            {
+              "@type": "ListItem",
+              "position": 26,
+              "name": "バウハウス"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "/use-cases": {
+    "title": "活用シーン — 誰がどのようにCartosketchを使っているか",
+    "description": "Cartosketchは実在の地図やGPSルートをアートに変換します。ここでは、多くの人々に最も愛されている活用方法の一つである、マラソンルートを印刷対応のポスターに変換する機能について詳しくご紹介します。",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/ja/use-cases",
+    "alternates": true,
+    "schemas": []
+  },
+  "/use-cases/neighborhood-diorama": {
+    "title": "A 3D keepsake of your old neighbourhood",
+    "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn.",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/ja/use-cases/neighborhood-diorama",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cartosketch.com/ja"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "活用シーン",
+            "item": "https://cartosketch.com/ja/use-cases"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "A 3D keepsake of your old neighbourhood",
+            "item": "https://cartosketch.com/ja/use-cases/neighborhood-diorama"
+          }
+        ]
+      }
+    ]
+  },
+  "/use-cases/travel-photo-illustration": {
+    "title": "A travel illustration that keeps the little details",
+    "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge.",
+    "image": "https://cartosketch.com/content-examples/2026-12/photo-frame.png",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/ja/use-cases/travel-photo-illustration",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cartosketch.com/ja"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "活用シーン",
+            "item": "https://cartosketch.com/ja/use-cases"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "A travel illustration that keeps the little details",
+            "item": "https://cartosketch.com/ja/use-cases/travel-photo-illustration"
+          }
+        ]
+      }
+    ]
+  },
+  "/use-cases/marathon-posters": {
+    "title": "マラソンのルートポスター向けCartosketch",
+    "description": "マラソンのGPXやFITを、自分だけのルートアートに。初完走やお気に入りの都市レースを記念し、スタイルを選んで仕上がりを確認してから、ダウンロードした画像に合わせて印刷サイズを決められます。",
+    "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/ja/use-cases/marathon-posters",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cartosketch.com/ja"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "活用シーン",
+            "item": "https://cartosketch.com/ja/use-cases"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "マラソンのルートポスター向けCartosketch",
+            "item": "https://cartosketch.com/ja/use-cases/marathon-posters"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "マラソンのGPXファイルはどこで入手できますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "走行後、StravaやGarmin Connect、またはその他のGPSウォッチアプリからエクスポートしてください。ウォッチを着用せずに走ったレースの場合でも、ほとんどの主要なマラソン大会で公式コースのGPXファイルが公開されているほか、goandraceなどのまとめサイトからダウンロードすることも可能です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cartosketchは正確なルートをそのまま維持しますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "アップロードした座標から描くルート線を、AI生成の背景地図に重ねます。GPSデータには誤差があり、アート化された背景では地理的な細部が変わる場合があります。印刷前に仕上がりを確認してください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ポスター用にはどのサイズで生成すればよいですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2:3や3:4などの比率を選び、ダウンロードした画像の実際のピクセル数を確認してください。印刷サイズ（インチ）= ピクセル数 ÷ 目標PPI。3000ピクセルを300 PPIで印刷すると10インチ（25.4 cm）です。最大2KでもA2/A3の画質は保証されません。印刷業者とサイズを確認してください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "レースルートの印刷物を販売することはできますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。いずれの有料プラン（クレジットパック、Plus、Pro）でも、フィニッシャープリント、ランニングクラブのグッズ、およびオンデマンド印刷製品の完全な商用利用権が含まれています。ただし、レース名やロゴは主催者の商標であるため、ブランド名ではなく、ルートのアート作品として販売するようご注意ください。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/use-cases/cycling-posters": {
+    "title": "サイクリングのルートポスター向けCartosketch",
+    "description": "サイクリングのGPXやFITを、お気に入りの登坂、グランツールのステージ、自分のライドを記念するアートに。シリーズにも一枚の記念作品にもでき、印刷前にファイルを確認できます。",
+    "image": "https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/comic-stage07-bordeaux-sketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/ja/use-cases/cycling-posters",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cartosketch.com/ja"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "活用シーン",
+            "item": "https://cartosketch.com/ja/use-cases"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "サイクリングのルートポスター向けCartosketch",
+            "item": "https://cartosketch.com/ja/use-cases/cycling-posters"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "サイクリングステージのGPXファイルはどこで入手できますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ライド後、StravaやGarmin Connect、またはその他のサイクルコンピュータからエクスポートしてください。プロレースの場合、ほとんどの主催者が公式ステージのGPXを公開しているほか、cyclingstageなどのサイトでツール・ド・フランス、ジロ、ブエルタ、クラシックレースのファイルを無料でダウンロードできます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Cartosketchは正確なルートをそのまま維持しますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "アップロードした座標から描くルート線を、AI生成の背景地図に重ねます。GPSデータには誤差があり、アート化された背景では地理的な細部が変わる場合があります。印刷前に仕上がりを確認してください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "グランツール1大会まるごとの揃いの作品を作れますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。同じスタイルで全ステージを統一したり、異なるスタイルで複数枚の作品を組み合わせたりできます。印刷前に各ステージのルート線と生成された背景を確認してください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "レースルートの印刷物を販売することはできますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。いずれの有料プラン（クレジットパック、Plus、Pro）でも、完走記念プリント、クラブグッズ、およびオンデマンド印刷製品の完全な商用利用権が含まれています。ただし、レース名やロゴは主催者の商標であるため、ブランド名ではなく、ルートのアート作品として販売するようご注意ください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ポスター用にはどのサイズで生成すればよいですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2:3や3:4などの比率を選び、ダウンロードした画像の実際のピクセル数を確認してください。印刷サイズ（インチ）= ピクセル数 ÷ 目標PPI。3000ピクセルを300 PPIで印刷すると10インチ（25.4 cm）です。最大2KでもA2/A3の画質は保証されません。印刷業者とサイズを確認してください。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/use-cases/f1-circuit-posters": {
+    "title": "レーシングサーキットの地図アートポスター",
+    "description": "専用のMapエディターで、サーキットのGeoJSONを地図アートに変換。開催地に合うスタイルを選び、公開や印刷の前に生成されたコースを確認してください。",
+    "image": "https://cdn.cartosketch.com/examples/circuits/f1-2026/aussie-impressionism-melbourne.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/ja/use-cases/f1-circuit-posters",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cartosketch.com/ja"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "活用シーン",
+            "item": "https://cartosketch.com/ja/use-cases"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "レーシングサーキットの地図アートポスター",
+            "item": "https://cartosketch.com/ja/use-cases/f1-circuit-posters"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Route と Map のどちらのワークフローですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Map ワークフローです。サーキットは GeoJSON オーバーレイとして読み込み、GPS矢印や統計カードのない閉じた線として表示します。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "入力スクリーンショットは必要ですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "不要です。公開ページでは完成した sketch だけを表示します。Mapbox canvas は生成工程の一部です。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "シーズン全体のセットを作れますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "はい。各サーキットを開催地に合うスタイルで制作し、完成画像をダウンロードして、シーズン全体のポスターコレクションにまとめられます。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "サーキットポスターを販売できますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "有料プランには生成画像の商用利用が含まれますが、シリーズ名、チーム名、ロゴ、イベントマークは保護される場合があります。無許可ブランドを避けた地理的サーキットアートとして販売してください。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "ポスター用にはどのサイズで生成すればよいですか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2:3や3:4などの比率を選び、ダウンロードした画像の実際のピクセル数を確認してください。印刷サイズ（インチ）= ピクセル数 ÷ 目標PPI。3000ピクセルを300 PPIで印刷すると10インチ（25.4 cm）です。最大2KでもA2/A3の画質は保証されません。印刷業者とサイズを確認してください。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/use-cases/minecraft-neighborhoods": {
+    "title": "身近な街並みを再現 · Minecraft World",
+    "description": "いつもの交差点から始めましょう。通りを中心にするなら256メートル、周辺の街区まで含めるなら512メートルを選びます。",
+    "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
+    "alt": "World · Prague · 3D",
+    "canonical": "https://cartosketch.com/ja/use-cases/minecraft-neighborhoods",
+    "alternates": true,
+    "schemas": []
+  },
+  "/use-cases/custom-map-gifts": {
+    "title": "思い出の地図をギフトに",
+    "description": "初めての家、旅先、出会った場所をデジタル作品にして、自分で印刷を手配できます。",
+    "image": "https://cartosketch.com/content-examples/2026-10/eiffel-comic-snow.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/ja/use-cases/custom-map-gifts",
+    "alternates": true,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://cartosketch.com/ja"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "活用シーン",
+            "item": "https://cartosketch.com/ja/use-cases"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "思い出の地図をギフトに",
+            "item": "https://cartosketch.com/ja/use-cases/custom-map-gifts"
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "額入りポスターは届きますか？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "いいえ、デジタルファイルを提供します。注文前にトリミング、文字、場所、試し刷りを確認してください。"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/use-cases/minecraft-landmark-builds": {
+    "title": "名所を中心に街を作る · Minecraft World",
+    "description": "橋や広場を中心に、そこに続く道も含めましょう。建物の形は地図データに左右されます。",
+    "image": "https://cartosketch.com/content-examples/2026-12/world/nyc.webp",
+    "alt": "World · New York · 3D",
+    "canonical": "https://cartosketch.com/ja/use-cases/minecraft-landmark-builds",
+    "alternates": true,
+    "schemas": []
+  },
+  "/use-cases/minecraft-real-terrain": {
+    "title": "地形をたどる · Minecraft World",
+    "description": "川の両岸を収めて3Dプレビューを回すと、水辺から坂道が続く様子を確認できます。",
+    "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
+    "alt": "World · Lucerne · 3D",
+    "canonical": "https://cartosketch.com/ja/use-cases/minecraft-real-terrain",
+    "alternates": true,
+    "schemas": []
+  },
+  "/gpx-route-art-generator": {
+    "title": "GPX ルートアートジェネレーター | Cartosketch",
+    "description": "GPX または FIT ファイルをアップロードし、距離・時間・標高情報付きの正確なルートを印刷用 AI アートに変換します。",
+    "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/gpx-route-art-generator",
+    "alternates": false,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "GPX ルートアートジェネレーター | Cartosketch",
+        "description": "GPX または FIT ファイルをアップロードし、距離・時間・標高情報付きの正確なルートを印刷用 AI アートに変換します。",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+        "url": "https://cartosketch.com/gpx-route-art-generator",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "登録時に無料クレジット1個"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does Cartosketch change my route shape?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The uploaded coordinates define a separate route overlay, drawn after the AI styles the basemap. The route geometry is preserved; the artistic background can differ from the source map."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which file formats are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can upload GPX and FIT files. The browser reads the route coordinates and available distance, duration and elevation data."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use a route exported from Strava or Garmin?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Export the activity as GPX or FIT, then upload that file to Cartosketch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is running or cycling handled differently?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No separate product is required. Runs, rides, hikes and race courses all use the same GPX Route Art workflow."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/ai-map-art-generator": {
+    "title": "AI マップアートジェネレーター | Cartosketch",
+    "description": "実在する場所を検索し、道路、海岸線、ランドマークを印刷用 AI マップアートに変換します。",
+    "image": "https://cdn.cartosketch.com/examples/map/landmarks/sketch/ligne-claire-eiffel-tower-sketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/ai-map-art-generator",
+    "alternates": false,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "AI マップアートジェネレーター | Cartosketch",
+        "description": "実在する場所を検索し、道路、海岸線、ランドマークを印刷用 AI マップアートに変換します。",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Web",
+        "url": "https://cartosketch.com/ai-map-art-generator",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "登録時に無料クレジット1個"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this a fantasy map generator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cartosketch starts from a real Mapbox view. AI interprets that view as art, so individual streets, buildings and labels may change. The result is an illustration, not a navigation or survey map."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I search for an address or landmark?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Search for a place, then pan and zoom the map until the composition is right."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What resolution can I download?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Free access generates 1K with a watermarked JPEG download. Plus, Pro or a remaining Credit Pack balance unlocks 1K/2K at 1/2 credits per successful generation or edit. Clean PNG downloads require paid access or an existing artwork entitlement. Print size depends on actual pixels and print density."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use the result commercially?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cartosketch outputs include commercial usage rights, subject to the Terms of Service."
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "/real-world-minecraft-generator": {
+    "title": "実在の場所を Minecraft のワールドに",
+    "description": "実際の地図データから街路や建物、地形をブロックで再現。ブラウザで地表を3D表示し、Java Edition のセーブデータを ZIP でダウンロードできます。",
+    "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
+    "alt": "World · Lucerne · 3D",
+    "canonical": "https://cartosketch.com/ja/real-world-minecraft-generator",
+    "alternates": true,
+    "schemas": []
+  },
+  "/blog": {
+    "title": "Cartosketch ブログ — 地図とルートのアートガイド",
+    "description": "実在の地図や GPS ルートを印刷可能なアートに変えるためのガイド・チュートリアル・アイデア。",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/ja/blog",
+    "alternates": true,
+    "schemas": []
+  },
+  "/guides": {
+    "title": "Cartosketch ヘルプセンター — ガイド、チュートリアル、FAQ",
+    "description": "Cartosketchで実在の場所やGPSルートを印刷向けの地図アートに変えるためのガイド、チュートリアル、回答。",
+    "image": "https://cartosketch.com/og/cartosketch.jpg",
+    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "canonical": "https://cartosketch.com/ja/guides",
+    "alternates": true,
+    "schemas": []
+  }
+}

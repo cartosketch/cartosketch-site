@@ -1,0 +1,118 @@
+---
+import copy from "../i18n/About.json"
+interface Props {lang: string; path: string}
+const { lang } = Astro.props
+---
+<main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">
+  <div class="max-w-3xl mx-auto space-y-10 selection:bg-primary/30">
+    <header class="space-y-4">
+      <div class="inline-flex items-center rounded-full border px-2.5 py-0.5 text-xs font-semibold transition-colors border-border bg-card text-foreground">{copy.textAbout[lang]}</div>
+      <h1 class="text-4xl md:text-5xl font-bold font-heading tracking-tight text-foreground">{copy.textBuiltByOnePersonWho[lang]}</h1>
+      <p class="text-lg text-muted-foreground max-w-2xl leading-relaxed">{copy.textCartosketchIsASoloProject[lang]}</p>
+    </header>
+    <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs">
+      <div class="p-6 md:p-8">
+        <div class="flex flex-col sm:flex-row items-start gap-6">
+          <div class="shrink-0 w-20 h-20 rounded-2xl bg-linear-to-br from-primary/30 to-primary/10 flex items-center justify-center border border-primary/20">
+            <span class="text-2xl font-bold font-heading text-primary">JP</span>
+          </div>
+          <div class="space-y-3">
+            <div>
+              <h2 class="text-xl font-bold font-heading text-foreground">Jack Pan</h2>
+              <p class="text-sm text-muted-foreground">{copy.textFounderSoleMaintainerOfCartosketch[lang]}</p>
+            </div>
+            <p class="text-sm text-muted-foreground leading-relaxed">{copy.textIndieDeveloperAndDesignerWorking[lang]}</p>
+            <div class="flex flex-wrap items-center gap-2 pt-1">
+              <a href="https://www.pinterest.com/cartosketch/" rel="noopener noreferrer me" target="_blank" class="inline-flex items-center justify-center rounded-full border border-input bg-background h-8 px-3 text-xs font-medium hover:bg-accent hover:text-accent-foreground gap-2 transition-colors">
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 2a10 10 0 0 0-3.65 19.31c-.09-.79-.17-2 .04-2.87l1.17-4.96s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.27.64 1.27 1.41 0 .86-.55 2.15-.83 3.35-.24 1 .5 1.82 1.48 1.82 1.78 0 3.14-1.87 3.14-4.58 0-2.4-1.72-4.07-4.18-4.07-2.85 0-4.52 2.14-4.52 4.35 0 .86.33 1.79.75 2.29.08.1.09.18.07.29l-.28 1.14c-.04.18-.15.22-.34.13-1.25-.58-2.03-2.4-2.03-3.86 0-3.14 2.28-6.03 6.58-6.03 3.46 0 6.14 2.46 6.14 5.75 0 3.43-2.16 6.2-5.16 6.2-1.01 0-1.96-.52-2.28-1.14l-.62 2.36c-.23.86-.83 1.94-1.24 2.6A10 10 0 1 0 12 2Z"></path>
+                </svg>
+                <span>Pinterest</span>
+              </a>
+              <a href="https://www.instagram.com/cartosketch/" rel="noopener noreferrer me" target="_blank" class="inline-flex items-center justify-center rounded-full border border-input bg-background h-8 px-3 text-xs font-medium hover:bg-accent hover:text-accent-foreground gap-2 transition-colors">
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5ZM17.5 5.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"></path>
+                </svg>
+                <span>Instagram</span>
+              </a>
+              <a href="https://github.com/cartosketch" rel="noopener noreferrer me" target="_blank" class="inline-flex items-center justify-center rounded-full border border-input bg-background h-8 px-3 text-xs font-medium hover:bg-accent hover:text-accent-foreground gap-2 transition-colors">
+                <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z"></path>
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a href="mailto:support@cartosketch.com" class="inline-flex items-center justify-center rounded-full border border-input bg-background h-8 px-3 text-xs font-medium hover:bg-accent hover:text-accent-foreground gap-2 transition-colors">
+                <svg class="w-3.5 h-3.5 text-muted-foreground" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"></path>
+                </svg>
+                <span>support@cartosketch.com</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <section class="space-y-4">
+      <h2 class="text-2xl md:text-3xl font-bold font-heading text-foreground">{copy.textWhyCartosketchExists[lang]}</h2>
+      <p class="text-muted-foreground leading-relaxed">
+        {(lang === "en" || lang === "ar" || lang === "de" || lang === "es" || lang === "fr" || lang === "it" || lang === "ja" || lang === "ko" || lang === "pt") && <>
+        {copy.textEveryAIMapToolI[lang]}
+        <em>{copy.textReal[lang]}</em>
+        {copy.textPlacesTheStreetWhereI[lang]}
+      </>}
+        {(lang === "zh") && <>我在 2025 年试过的每一款 AI 地图工具都在做同一件事：根据一段文字提示词生成一个虚构的世界。但我真正想要的，是“真实”地点的地图——我长大的街道、朋友即将搬去的社区、或者我写的一篇短篇小说里那段特定的海岸线。那些奇幻地图生成器根本做不到，因为它们都不基于真实的地理数据。</>}</p>
+      <p class="text-muted-foreground leading-relaxed">{copy.textCartosketchIsTheVersionI[lang]}</p>
+    </section>
+    <section class="space-y-4">
+      <h2 class="text-2xl md:text-3xl font-bold font-heading text-foreground">{copy.textWhatICareAbout[lang]}</h2>
+      <ul class="space-y-3 text-muted-foreground leading-relaxed">
+        <li class="flex items-start gap-3">
+          <svg class="w-4 h-4 text-primary shrink-0 mt-1.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 21l-.813-5.096L3 15l5.187-.813L9 9l.813 5.187L15 15l-5.187.813ZM18.251 5.25 18 7l-.25-1.75L16 5l1.75-.25L18 3l.25 1.75L20 5l-1.749.25Z"></path>
+          </svg>
+          <span>
+            <strong class="text-foreground">{copy.textRealPlacesNotFakeOnes[lang]}</strong>
+            {copy.textBasedOnRealGeographicData[lang]}
+          </span>
+        </li>
+        <li class="flex items-start gap-3">
+          <svg class="w-4 h-4 text-primary shrink-0 mt-1.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 21l-.813-5.096L3 15l5.187-.813L9 9l.813 5.187L15 15l-5.187.813ZM18.251 5.25 18 7l-.25-1.75L16 5l1.75-.25L18 3l.25 1.75L20 5l-1.749.25Z"></path>
+          </svg>
+          <span>
+            <strong class="text-foreground">{copy.textHonestPricing[lang]}</strong>
+            {copy.textCreditsNeverExpireOnPacks[lang]}
+          </span>
+        </li>
+        <li class="flex items-start gap-3">
+          <svg class="w-4 h-4 text-primary shrink-0 mt-1.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 21l-.813-5.096L3 15l5.187-.813L9 9l.813 5.187L15 15l-5.187.813ZM18.251 5.25 18 7l-.25-1.75L16 5l1.75-.25L18 3l.25 1.75L20 5l-1.749.25Z"></path>
+          </svg>
+          <span>
+            <strong class="text-foreground">{copy.textUsableOutput[lang]}</strong>
+            {copy.textFreeDownloadsAreWatermarkedJPEGs[lang]}
+          </span>
+        </li>
+        <li class="flex items-start gap-3">
+          <svg class="w-4 h-4 text-primary shrink-0 mt-1.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904 9 21l-.813-5.096L3 15l5.187-.813L9 9l.813 5.187L15 15l-5.187.813ZM18.251 5.25 18 7l-.25-1.75L16 5l1.75-.25L18 3l.25 1.75L20 5l-1.749.25Z"></path>
+          </svg>
+          <span>
+            <strong class="text-foreground">{copy.textSmallByDesign[lang]}</strong>
+            {copy.textIAnswerSupportEmailI[lang]}
+          </span>
+        </li>
+      </ul>
+    </section>
+    <section class="rounded-xl border border-primary/20 bg-primary/5 p-6 md:p-8 text-center space-y-4">
+      <h2 class="text-2xl font-bold font-heading text-foreground">{copy.textTryItFree[lang]}</h2>
+      <p class="text-muted-foreground leading-relaxed max-w-xl mx-auto">{copy.textEveryNewAccountGets1[lang]}</p>
+      <a href="/dash/maps/new" class="inline-flex items-center justify-center px-8 h-12 bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-semibold text-base shadow-xs gap-2 transition-all">
+        <span>{copy.textStartCreating[lang]}</span>
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+        </svg>
+      </a>
+    </section>
+  </div>
+</main>

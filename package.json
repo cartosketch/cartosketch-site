@@ -1,0 +1,32 @@
+{
+  "name": "cartosketch-site",
+  "type": "module",
+  "private": true,
+  "packageManager": "bun@1.5.0",
+  "scripts": {
+    "build:pages": "bun run check && bun run lint && bun run format:check && bun run build && bun run verify",
+    "dev": "astro dev",
+    "build": "astro build && bun tools/package.ts",
+    "preview": "wrangler pages dev dist",
+    "check": "astro check",
+    "lint": "bun lint astro.config.mjs src/content.config.ts src/lib src/scripts tools tests/*.ts tests/*.mjs worker/index.ts",
+    "fmt": "bun fmt astro.config.mjs src/content.config.ts src/lib src/scripts tools tests/*.ts tests/*.mjs worker/index.ts",
+    "verify": "bun tests/site.ts && bun tests/worker.ts dist",
+    "format:check": "bun run fmt --check"
+  },
+  "dependencies": {
+    "astro": "7.5.3",
+    "yaml": "^2.8.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "tw-animate-css": "^1.4.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "latest",
+    "@types/bun": "latest",
+    "cheerio": "^1.1.2",
+    "playwright-core": "latest",
+    "typescript": "5.9.3",
+    "wrangler": "4.177.0"
+  }
+}

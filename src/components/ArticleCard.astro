@@ -1,0 +1,27 @@
+---
+import {localize} from '../lib/urls'
+import type {Post} from '../lib/articles'
+interface Props { path:string; lang:string; label:string; post?:Post }
+const {path,lang,label,post}=Astro.props
+if (!post) throw new Error('Missing article: '+path)
+const {category,title,description,date}=post.data
+const guide=path.startsWith('/guides/')
+const Heading=guide?'h3':'h2'
+---
+<a href={localize(lang,path)} class="group block" data-guides-search-item={guide||undefined} data-guides-search-text={guide?[title,description,category].join(' '):undefined}>
+  <article class="flex h-full flex-col justify-between rounded-xl border border-border bg-card p-6 text-card-foreground shadow-xs transition-colors hover:border-primary/50 space-y-3">
+    <div class="space-y-2">
+      <div class="flex items-center gap-2 text-xs text-muted-foreground">
+        {category && <span class="inline-flex items-center rounded-full border px-2.5 py-0.5 font-semibold border-border/40 bg-muted text-foreground">{category}</span>}
+        {date && <time datetime={date}>{date}</time>}
+      </div>
+      <Heading class="font-heading text-xl font-bold leading-snug group-hover:text-primary transition-colors text-foreground">{title}</Heading>
+    </div>
+    <div class="space-y-3">
+      <p class="text-sm text-muted-foreground leading-relaxed">{description}</p>
+      <span class="inline-flex items-center gap-1 text-sm text-primary font-medium">{label}
+        <svg class="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5 rtl:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+      </span>
+    </div>
+  </article>
+</a>

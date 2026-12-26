@@ -1,0 +1,29 @@
+---
+import Site from '../layouts/Site.astro'
+import Article from '../components/Article.astro'
+import pages from '../data/pages.json'
+import {languages,localize} from '../lib/urls'
+import {catalogue,type Post} from '../lib/articles'
+interface Props {lang:string;path:string;name?:string;post?:Post;translated?:string[]}
+export async function getStaticPaths(){
+ const routes:{params:{route:string|undefined};props:Props}[]=[]
+ const posts=await catalogue()
+ for(const lang of languages){
+   for(const [path,name] of Object.entries(pages)){
+     routes.push({params:{route:localize(lang,path).slice(1)||undefined},props:{lang,path,name}})
+   }
+   for(const [path,versions] of posts){
+     routes.push({params:{route:localize(lang,path).slice(1)},props:{
+       lang,path,post:versions.get(lang)||versions.get('en'),translated:languages.filter(l=>versions.has(l))
+     }})
+   }
+ }
+ return routes
+}
+const { lang,path,name,post,translated }=Astro.props
+const components=import.meta.glob('../components/*.astro',{eager:true,import:'default'})
+const Page=components['../components/'+name+'.astro'] as typeof Site
+const seo=import.meta.glob('../i18n/seo/*.json',{eager:true,import:'default'})
+const meta=seo['../i18n/seo/'+lang+'.json'][path]
+---
+{post?<Article {lang} {path} {post} {translated}/>:<Site {lang} {path} {meta}><Page {lang} {path} {meta}/></Site>}

@@ -1,0 +1,46 @@
+{
+  "textLabel": {
+    "ar": "العودة إلى الرئيسية",
+    "de": "Zurück zur Startseite",
+    "es": "Volver al inicio",
+    "fr": "Retour à l'accueil",
+    "it": "Torna alla home page",
+    "ja": "ホームに戻る",
+    "ko": "홈으로 돌아가기",
+    "pt": "Voltar para o início",
+    "zh": "返回首页"
+  },
+  "textLabel2": {
+    "ar": "سياسة الاسترداد",
+    "de": "Rückerstattungsrichtlinie",
+    "es": "Política de reembolso",
+    "fr": "Politique de remboursement",
+    "it": "Politica di rimborso",
+    "ja": "返金ポリシー",
+    "ko": "환불 정책",
+    "pt": "Política de reembolso",
+    "zh": "退款政策"
+  },
+  "textLabel3": {
+    "ar": "النسخة الإنجليزية هي المرجع",
+    "de": "Die englische Fassung ist maßgeblich",
+    "es": "Prevalece la versión en inglés",
+    "fr": "La version anglaise prévaut",
+    "it": "La versione inglese fa fede",
+    "ja": "英語版が正",
+    "ko": "영문판이 우선합니다",
+    "pt": "A versão em inglês prevalece",
+    "zh": "以英文版为准"
+  },
+  "textLabel4": {
+    "ar": "هذه الصفحة متاحة بالإنجليزية فقط. النسخة الإنجليزية الأصلية هي النسخة الملزمة قانونيًا.",
+    "de": "Diese Seite ist nur auf Englisch verfügbar. Das englische Original ist die rechtsverbindliche Fassung.",
+    "es": "Esta página solo está disponible en inglés. El original en inglés es la versión legalmente vinculante.",
+    "fr": "Cette page n'est disponible qu'en anglais. L'original anglais constitue la version juridiquement contraignante.",
+    "it": "Questa pagina è disponibile solo in inglese. L'originale inglese è la versione giuridicamente vincolante.",
+    "ja": "本ページは英語版のみ提供しています。法的拘束力を持つのは英語原文のみで、翻訳がある場合も参考用です。",
+    "ko": "이 페이지는 영어로만 제공됩니다. 법적 효력은 영문 원문에만 있으며, 번역이 있더라도 참고용입니다.",
+    "pt": "Esta página está disponível apenas em inglês. O original em inglês é a versão juridicamente vinculante.",
+    "zh": "本页面仅提供英文版本。英文原版具有法律效力，中文译文（如有）仅作参考。"
+  }
+}

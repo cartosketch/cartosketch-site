@@ -1,0 +1,48 @@
+---
+import copy from "../../i18n/Home.json"
+interface Props { lang:string }
+const {lang}=Astro.props
+---
+<section class="py-16 bg-background border-t border-border">
+  <div class="container mx-auto px-4">
+    <div class="max-w-3xl mx-auto text-center">
+      <p class="text-base md:text-lg text-muted-foreground leading-relaxed">{copy.textDescribeAPlaceAndWhat[lang]}</p>
+    </div>
+    <div class="max-w-4xl mx-auto mt-12">
+      <h3 class="text-center text-sm text-muted-foreground font-semibold">{copy.textHowDoesCartosketchCompareTo[lang]}</h3>
+      <div class="mt-4 overflow-x-auto">
+        <table class="w-full text-sm text-start border-collapse border border-border/50">
+          <thead>
+            <tr class="border-b border-border bg-muted/50">
+              <th class="py-3 px-4 font-heading font-semibold text-foreground">{copy.textDimension[lang]}</th>
+              <th class="py-3 px-4 font-heading font-semibold text-foreground text-center">Cartosketch</th>
+              <th class="py-3 px-4 font-heading font-semibold text-foreground text-center">{copy.textAIFantasyMapGenerators[lang]}</th>
+            </tr>
+          </thead>
+          <tbody class="text-muted-foreground text-xs md:text-sm">
+            <tr class="border-b border-border/50">
+              <td class="py-3 px-4 font-medium">{copy.textDataSource[lang]}</td>
+              <td class="py-3 px-4 text-center">{copy.textRealMapboxViewsAndGPX[lang]}</td>
+              <td class="py-3 px-4 text-center">{copy.textAIGeneratedFictionalTerrain[lang]}</td>
+            </tr>
+            <tr class="border-b border-border/50">
+              <td class="py-3 px-4 font-medium">{copy.textGeographicAccuracy[lang]}</td>
+              <td class="py-3 px-4 text-center">{copy.textBasedOnRealGeographicData[lang]}</td>
+              <td class="py-3 px-4 text-center">{copy.textNoRealWorldCorrespondence[lang]}</td>
+            </tr>
+            <tr class="border-b border-border/50">
+              <td class="py-3 px-4 font-medium">{copy.textUseCases[lang]}</td>
+              <td class="py-3 px-4 text-center">{copy.textMapPostersRouteArtGames[lang]}</td>
+              <td class="py-3 px-4 text-center">{copy.textFantasyWorldBuilding[lang]}</td>
+            </tr>
+            <tr>
+              <td class="py-3 px-4 font-medium">{copy.textStylingMethod[lang]}</td>
+              <td class="py-3 px-4 text-center">{copy.textAIAppliesArtisticStylesTo[lang]}</td>
+              <td class="py-3 px-4 text-center">{copy.textGeneratesEntireMapFromText[lang]}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>

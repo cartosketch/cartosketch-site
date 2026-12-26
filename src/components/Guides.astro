@@ -1,0 +1,481 @@
+---
+import WorldIntro from "./WorldIntro.astro"
+import ArticleCard from "./ArticleCard.astro"
+import {catalogue} from "../lib/articles"
+import copy from "../i18n/Guides.json"
+import {localize} from "../lib/urls"
+interface Props {lang: string; path: string}
+const { lang } = Astro.props
+const articles = await catalogue()
+const lookup = (path:string) => articles.get(path)?.get(lang) || articles.get(path)?.get('en')
+const curated = new Set(["/guides/choose-a-diorama-area", "/guides/choose-map-art-resolution-for-printing", "/guides/choose-your-first-project", "/guides/create-a-3d-city-diorama", "/guides/create-with-ai-chat", "/guides/edit-map-art-with-ai-chat", "/guides/export-gpx-from-garmin-to-map-art", "/guides/famous-landmarks-as-map-art", "/guides/how-to-read-a-3d-city-diorama", "/guides/inspect-bridges-in-a-diorama", "/guides/turn-a-travel-photo-into-art", "/guides/turn-alltrails-route-into-map-art", "/guides/turn-komoot-route-into-map-art", "/guides/turn-your-marathon-gpx-into-wall-art"])
+const recent=[...articles.keys()].filter(path=>path.startsWith('/guides/')&&!curated.has(path)&&!path.match(/minecraft|world/))
+---
+<main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">
+  <div class="mx-auto max-w-6xl space-y-12 selection:bg-primary/30" data-guides-search-root>
+    <header class="grid gap-8 lg:grid-cols-[minmax(0,1.15fr)_minmax(20rem,0.85fr)] lg:items-end">
+      <div class="space-y-5">
+        <div class="inline-flex items-center rounded-full border border-border bg-card px-2.5 py-0.5 text-xs font-semibold text-foreground">{copy.textGuides[lang]}</div>
+        <div class="space-y-4">
+          <h1 class="font-heading text-4xl font-bold tracking-tight text-foreground md:text-6xl">{copy.textCartosketchHelpCenter[lang]}</h1>
+          <p class="max-w-3xl text-lg leading-relaxed text-muted-foreground">{copy.textFrameACityBlockIn[lang]}</p>
+        </div>
+        <div class="flex flex-wrap gap-3">
+          <a href="/dash/dioramas/new" class="inline-flex min-h-10 items-center rounded-md bg-primary px-4 py-2 text-sm font-semibold text-primary-foreground hover:bg-primary/90">{copy.textCreateA3DMiniatureWith[lang]}</a>
+          <a href="#world" class="inline-flex min-h-10 items-center rounded-md border border-border px-4 py-2 text-sm font-medium hover:bg-muted">World</a>
+          <a href="/dash/maps/new" class="inline-flex h-10 items-center justify-center rounded-md border border-border bg-background px-4 text-sm font-semibold text-foreground transition-colors hover:bg-muted">{copy.textCreateMapArt[lang]}</a>
+          <a href="/dash/routes/new" class="inline-flex h-10 items-center justify-center rounded-md border border-border bg-background px-4 text-sm font-semibold text-foreground transition-colors hover:bg-muted">{copy.textUploadARoute[lang]}</a>
+        </div>
+      </div>
+      <aside class="rounded-lg border border-border bg-card p-5 shadow-xs">
+        <label for="guides-search" class="text-sm font-semibold text-foreground">{copy.textSearchGuidesAndAnswers[lang]}</label>
+        <div class="mt-3 flex h-11 items-center gap-2 rounded-md border border-input bg-background px-3">
+          <svg class="h-4 w-4 shrink-0 text-muted-foreground" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m21 21-4.35-4.35M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"></path>
+          </svg>
+          <input id="guides-search" type="search" data-guides-search-input class="h-full min-w-0 flex-1 bg-transparent text-sm text-foreground outline-none placeholder:text-muted-foreground" placeholder={copy.placeholderSearchGPXCreditsPrinting[lang]} />
+        </div>
+        <div class="mt-4 flex flex-wrap gap-2">
+          <a href="#diorama-examples" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textExploreACityBlockIn[lang]}</a>
+          <a href="/dash/photos/new" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textStartWithAPhoto[lang]}</a>
+          <a href="/dash/chats" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textStartWithALocation[lang]}</a>
+          <a href="/dash/routes/new" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textUploadARoute2[lang]}</a>
+          <a href={localize(lang,"/gallery")} class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textChooseAStyle[lang]}</a>
+          <a href={localize(lang,"/pricing")} class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textHowCreditsWork[lang]}</a>
+          <a href={localize(lang,"/guides/choose-map-art-resolution-for-printing")} class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textDownloadPrint[lang]}</a>
+          <a href="#troubleshooting" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textTroubleshooting[lang]}</a>
+        </div>
+      </aside>
+    </header>
+    {recent.length>0 && <section class="grid gap-4 md:grid-cols-2" data-guides-search-section>
+      {recent.map(path=><ArticleCard {lang} {path} post={lookup(path)} label={copy.textReadGuide[lang]}/>)}
+    </section>}
+
+    <section id="diorama-examples" class="scroll-mt-24 space-y-6" data-guides-search-section aria-labelledby="diorama-heading">
+      <header class="max-w-2xl space-y-2">
+        <p class="text-xs font-semibold uppercase tracking-widest text-primary">Diorama</p>
+        <h2 id="diorama-heading" class="font-heading text-3xl font-bold tracking-tight">{copy.textExploreACityBlockIn[lang]}</h2>
+        <p class="text-muted-foreground">{copy.textTurnTheModelToSee[lang]}</p>
+      </header>
+      <div class="grid gap-5 md:grid-cols-3">
+        <article class="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-border bg-card" data-city-views data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DLondonNottingHill[lang]}>
+          <button type="button" class="relative cursor-zoom-in" data-marketing-lightbox-trigger data-src="/content-examples/2026-12/diorama/london/0.webp" data-alt={copy.dataaltNottingHillLondon[lang]} data-caption={copy.datacaptionFollowTheTerracesAroundThe[lang]} aria-label={copy.arialabelPreviewNottingHillLondon[lang]}>
+            <img class="aspect-[4/3] w-full" width="1080" height="810" loading="lazy" src="/content-examples/2026-12/diorama/london/0.webp" alt={copy.altNottingHillLondonDiorama[lang]} />
+            <span class="absolute end-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-slate-800">{copy.textPreview[lang]}</span>
+          </button>
+          <div class="flex flex-1 flex-col gap-3 p-5">
+            <div class="hidden items-center justify-between gap-2" data-angle-controls dir="ltr">
+              <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelPreviousViewNottingHillLondon[lang]} data-step="-1">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="">
+                  <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+                </svg>
+              </button>
+              <output class="text-xs font-medium tabular-nums text-muted-foreground">1 / 8</output>
+              <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelNextViewNottingHillLondon[lang]} data-step="1">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="-scale-x-100">
+                  <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+                </svg>
+              </button>
+            </div>
+            <h3 class="text-lg font-semibold tracking-tight">{copy.dataaltNottingHillLondon[lang]}</h3>
+            <p class="grow text-sm text-muted-foreground">{copy.datacaptionFollowTheTerracesAroundThe[lang]}</p>
+            <p class="text-sm font-medium">{copy.text256256M5Credits[lang]}</p>
+            <a class="rounded-full bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground hover:bg-primary/90" href="/dash/dioramas/new?sample=london" aria-label={copy.arialabelUseThisAreaNottingHill[lang]}>{copy.textUseThisArea[lang]}</a>
+          </div>
+        </article>
+        <article class="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-border bg-card" data-city-views data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DChicagoTheLoop[lang]}>
+          <button type="button" class="relative cursor-zoom-in" data-marketing-lightbox-trigger data-src="/content-examples/2026-12/diorama/chicago/0.webp" data-alt={copy.dataaltTheLoopChicago[lang]} data-caption={copy.datacaptionFindTheStreetHiddenBehind[lang]} aria-label={copy.arialabelPreviewTheLoopChicago[lang]}>
+            <img class="aspect-[4/3] w-full" width="1080" height="810" loading="lazy" src="/content-examples/2026-12/diorama/chicago/0.webp" alt={copy.altTheLoopChicagoDiorama[lang]} />
+            <span class="absolute end-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-slate-800">{copy.textPreview[lang]}</span>
+          </button>
+          <div class="flex flex-1 flex-col gap-3 p-5">
+            <div class="hidden items-center justify-between gap-2" data-angle-controls dir="ltr">
+              <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelPreviousViewTheLoopChicago[lang]} data-step="-1">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="">
+                  <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+                </svg>
+              </button>
+              <output class="text-xs font-medium tabular-nums text-muted-foreground">1 / 8</output>
+              <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelNextViewTheLoopChicago[lang]} data-step="1">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="-scale-x-100">
+                  <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+                </svg>
+              </button>
+            </div>
+            <h3 class="text-lg font-semibold tracking-tight">{copy.dataaltTheLoopChicago[lang]}</h3>
+            <p class="grow text-sm text-muted-foreground">{copy.datacaptionFindTheStreetHiddenBehind[lang]}</p>
+            <p class="text-sm font-medium">{copy.text512512M8Credits[lang]}</p>
+            <a class="rounded-full bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground hover:bg-primary/90" href="/dash/dioramas/new?sample=chicago" aria-label={copy.arialabelUseThisAreaTheLoop[lang]}>{copy.textUseThisArea[lang]}</a>
+          </div>
+        </article>
+        <article class="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-border bg-card" data-city-views data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DFlorencePonteVecchio[lang]}>
+          <button type="button" class="relative cursor-zoom-in" data-marketing-lightbox-trigger data-src="/content-examples/2026-12/diorama/florence/0.webp" data-alt={copy.dataaltPonteVecchioFlorence[lang]} data-caption={copy.datacaptionTraceTheShopsAcrossThe[lang]} aria-label={copy.arialabelPreviewPonteVecchioFlorence[lang]}>
+            <img class="aspect-[4/3] w-full" width="1080" height="810" loading="lazy" src="/content-examples/2026-12/diorama/florence/0.webp" alt={copy.altPonteVecchioFlorenceDiorama[lang]} />
+            <span class="absolute end-3 top-3 rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-slate-800">{copy.textPreview[lang]}</span>
+          </button>
+          <div class="flex flex-1 flex-col gap-3 p-5">
+            <div class="hidden items-center justify-between gap-2" data-angle-controls dir="ltr">
+              <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelPreviousViewPonteVecchioFlorence[lang]} data-step="-1">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="">
+                  <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+                </svg>
+              </button>
+              <output class="text-xs font-medium tabular-nums text-muted-foreground">1 / 8</output>
+              <button type="button" class="grid size-11 place-items-center rounded-full border border-border hover:bg-muted" aria-label={copy.arialabelNextViewPonteVecchioFlorence[lang]} data-step="1">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="-scale-x-100">
+                  <path d="M3 11a9 9 0 1 1 2.7 7.45M3 4v7h7"></path>
+                </svg>
+              </button>
+            </div>
+            <h3 class="text-lg font-semibold tracking-tight">{copy.dataaltPonteVecchioFlorence[lang]}</h3>
+            <p class="grow text-sm text-muted-foreground">{copy.datacaptionTraceTheShopsAcrossThe[lang]}</p>
+            <p class="text-sm font-medium">{copy.text512512M8Credits[lang]}</p>
+            <a class="rounded-full bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground hover:bg-primary/90" href="/dash/dioramas/new?sample=florence" aria-label={copy.arialabelUseThisAreaPonteVecchio[lang]}>{copy.textUseThisArea[lang]}</a>
+          </div>
+        </article>
+      </div>
+      <div class="flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium">
+        <a class="underline underline-offset-4" href={localize(lang,"/guides/create-a-3d-city-diorama")}>{copy.textCreateYourFirstDiorama[lang]}</a>
+        <a class="underline underline-offset-4" href={localize(lang,"/blog/map-art-diorama-comparison")}>{copy.text2DMapOr3DModel[lang]}</a>
+        <a class="underline underline-offset-4" href={localize(lang,"/blog/diorama-view-comparison")}>{copy.textBudapestAndBrusselsFromTwo[lang]}</a>
+      </div>
+      <p class="text-xs leading-relaxed text-muted-foreground">
+        {copy.textAIAddsDetailsHeightsMay[lang]}
+        <a class="underline" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+        ·
+        <a class="underline" href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen</a>
+      </p>
+    </section>
+    <WorldIntro {lang}/>
+    <section class="space-y-4" data-guides-search-section>
+      <div class="flex items-end justify-between gap-4">
+        <div>
+          <h2 class="font-heading text-2xl font-bold text-foreground">{copy.textFeaturedGuides[lang]}</h2>
+          <p class="mt-1 text-sm text-muted-foreground">{copy.textStartWithACityModel[lang]}</p>
+        </div>
+      </div>
+      <div class="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+        <ArticleCard {lang} path="/guides/choose-your-first-project" post={lookup("/guides/choose-your-first-project")} label={copy.textReadGuide[lang]}/>
+        <ArticleCard {lang} path="/guides/create-a-3d-city-diorama" post={lookup("/guides/create-a-3d-city-diorama")} label={copy.textReadGuide[lang]}/>
+        <ArticleCard {lang} path="/guides/how-to-read-a-3d-city-diorama" post={lookup("/guides/how-to-read-a-3d-city-diorama")} label={copy.textReadGuide[lang]}/>
+        <ArticleCard {lang} path="/guides/inspect-bridges-in-a-diorama" post={lookup("/guides/inspect-bridges-in-a-diorama")} label={copy.textReadGuide[lang]}/>
+        <ArticleCard {lang} path="/guides/turn-a-travel-photo-into-art" post={lookup("/guides/turn-a-travel-photo-into-art")} label={copy.textReadGuide[lang]}/>
+        <ArticleCard {lang} path="/guides/create-with-ai-chat" post={lookup("/guides/create-with-ai-chat")} label={copy.textReadGuide[lang]}/>
+        <ArticleCard {lang} path="/guides/edit-map-art-with-ai-chat" post={lookup("/guides/edit-map-art-with-ai-chat")} label={copy.textReadGuide[lang]}/>
+        <ArticleCard {lang} path="/guides/choose-map-art-resolution-for-printing" post={lookup("/guides/choose-map-art-resolution-for-printing")} label={copy.textReadGuide[lang]}/>
+        <ArticleCard {lang} path="/guides/famous-landmarks-as-map-art" post={lookup("/guides/famous-landmarks-as-map-art")} label={copy.textReadGuide[lang]}/>
+        <ArticleCard {lang} path="/guides/turn-your-marathon-gpx-into-wall-art" post={lookup("/guides/turn-your-marathon-gpx-into-wall-art")} label={copy.textReadGuide[lang]}/>
+        <ArticleCard {lang} path="/guides/export-gpx-from-garmin-to-map-art" post={lookup("/guides/export-gpx-from-garmin-to-map-art")} label={copy.textReadGuide[lang]}/>
+        <ArticleCard {lang} path="/guides/turn-komoot-route-into-map-art" post={lookup("/guides/turn-komoot-route-into-map-art")} label={copy.textReadGuide[lang]}/>
+        <ArticleCard {lang} path="/guides/turn-alltrails-route-into-map-art" post={lookup("/guides/turn-alltrails-route-into-map-art")} label={copy.textReadGuide[lang]}/>
+      </div>
+    </section>
+    <section class="space-y-4">
+      <div>
+        <h2 class="font-heading text-2xl font-bold text-foreground">{copy.textBrowseByTopic[lang]}</h2>
+        <p class="mt-1 text-sm text-muted-foreground">{copy.textGuidesAndHelpLinksGrouped[lang]}</p>
+      </div>
+      <div class="grid gap-4 lg:grid-cols-2">
+        <section id="getting-started" class="rounded-lg border border-border bg-card p-5 shadow-xs" data-guides-search-section>
+          <div class="space-y-1">
+            <h3 class="font-heading text-xl font-bold text-foreground">{copy.textGettingStarted3[lang]}</h3>
+            <p class="text-sm leading-relaxed text-muted-foreground">{copy.textCreateYourFirstMapArtwork[lang]}</p>
+          </div>
+          <div class="mt-5 space-y-3">
+            <a href={localize(lang,"/guides/choose-your-first-project")} class="group block rounded-md border border-border/60 bg-background p-3 transition-colors hover:border-primary/50" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextGettingStartedWhatDoYou[lang]}>
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0 space-y-1">
+                  <h4 class="text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{copy.textWhatDoYouWantTo[lang]}</h4>
+                  <p class="line-clamp-2 text-xs leading-relaxed text-muted-foreground">{copy.textChoosePhotoMapRouteOr[lang]}</p>
+                </div>
+                <svg class="mt-1 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </div>
+            </a>
+            <a href={localize(lang,"/guides/edit-map-art-with-ai-chat")} class="group block rounded-md border border-border/60 bg-background p-3 transition-colors hover:border-primary/50" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextGettingStartedEditYourMap[lang]}>
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0 space-y-1">
+                  <h4 class="text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{copy.textEditYourMapAndRoute[lang]}</h4>
+                  <p class="line-clamp-2 text-xs leading-relaxed text-muted-foreground">{copy.textAskForAChangeTo[lang]}</p>
+                </div>
+                <svg class="mt-1 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </div>
+            </a>
+            <a href={localize(lang,"/guides/create-with-ai-chat")} class="group block rounded-md border border-border/60 bg-background p-3 transition-colors hover:border-primary/50" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextGettingStartedCreateYourFirst[lang]}>
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0 space-y-1">
+                  <h4 class="text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{copy.textCreateYourFirstMapRoute[lang]}</h4>
+                  <p class="line-clamp-2 text-xs leading-relaxed text-muted-foreground">{copy.textDescribeAPlaceOrUpload[lang]}</p>
+                </div>
+                <svg class="mt-1 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </div>
+            </a>
+            <a href={localize(lang,"/guides/famous-landmarks-as-map-art")} class="group block rounded-md border border-border/60 bg-background p-3 transition-colors hover:border-primary/50" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextGettingStartedTurnTheWorld[lang]}>
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0 space-y-1">
+                  <h4 class="text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{copy.textTurnTheWorldSFamous[lang]}</h4>
+                  <p class="line-clamp-2 text-xs leading-relaxed text-muted-foreground">{copy.textFromTheEiffelTowerTo[lang]}</p>
+                </div>
+                <svg class="mt-1 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </div>
+            </a>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <a href="/dash/chats" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextGettingStartedStartWithA[lang]}>{copy.textStartWithALocation[lang]}</a>
+            <a href={localize(lang,"/gallery")} class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextGettingStartedChooseAStyle[lang]}>{copy.textChooseAStyle[lang]}</a>
+            <a href={localize(lang,"/pricing")} class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextGettingStartedComparePlansAnd[lang]}>{copy.textComparePlansAndCredits[lang]}</a>
+          </div>
+        </section>
+        <section id="diorama" class="rounded-lg border border-border bg-card p-5 shadow-xs" data-guides-search-section>
+          <div class="space-y-1">
+            <h3 class="font-heading text-xl font-bold text-foreground">Diorama · 3D</h3>
+            <p class="text-sm leading-relaxed text-muted-foreground">{copy.textTurnTheModelToSee[lang]}</p>
+          </div>
+          <div class="mt-5 space-y-3">
+            <a href={localize(lang,"/guides/inspect-bridges-in-a-diorama")} class="group block rounded-md border border-border/60 bg-background p-3 transition-colors hover:border-primary/50" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DWhyABridge[lang]}>
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0 space-y-1">
+                  <h4 class="text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{copy.textWhyABridgeCanLook[lang]}</h4>
+                  <p class="line-clamp-2 text-xs leading-relaxed text-muted-foreground">{copy.textFollowPonteVecchioFromAbove[lang]}</p>
+                </div>
+                <svg class="mt-1 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </div>
+            </a>
+            <a href={localize(lang,"/guides/create-a-3d-city-diorama")} class="group block rounded-md border border-border/60 bg-background p-3 transition-colors hover:border-primary/50" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DMakeYourFirst[lang]}>
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0 space-y-1">
+                  <h4 class="text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{copy.textMakeYourFirst3DCity[lang]}</h4>
+                  <p class="line-clamp-2 text-xs leading-relaxed text-muted-foreground">{copy.textTryALondonStreetRead[lang]}</p>
+                </div>
+                <svg class="mt-1 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </div>
+            </a>
+            <a href={localize(lang,"/guides/choose-a-diorama-area")} class="group block rounded-md border border-border/60 bg-background p-3 transition-colors hover:border-primary/50" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3D256MOr[lang]}>
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0 space-y-1">
+                  <h4 class="text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{copy.text256MOr512M[lang]}</h4>
+                  <p class="line-clamp-2 text-xs leading-relaxed text-muted-foreground">{copy.textUseASingleCentrePoint[lang]}</p>
+                </div>
+                <svg class="mt-1 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </div>
+            </a>
+            <a href={localize(lang,"/guides/how-to-read-a-3d-city-diorama")} class="group block rounded-md border border-border/60 bg-background p-3 transition-colors hover:border-primary/50" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DHowToRead[lang]}>
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0 space-y-1">
+                  <h4 class="text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{copy.textHowToReadA3D[lang]}</h4>
+                  <p class="line-clamp-2 text-xs leading-relaxed text-muted-foreground">{copy.textDragFourSlidersToSee[lang]}</p>
+                </div>
+                <svg class="mt-1 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </div>
+            </a>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <a href="/dash/dioramas/new" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DCreateA3D[lang]}>{copy.textCreateA3DMiniatureWith[lang]}</a>
+            <a href={localize(lang,"/blog/map-art-diorama-comparison")} class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3D2DMapOr[lang]}>{copy.text2DMapOr3DModel[lang]}</a>
+            <a href="https://youtu.be/YZxatXWDf-A" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DNottingHillLondon[lang]}>{copy.textNottingHillLondonYouTube[lang]}</a>
+          </div>
+        </section>
+        <section id="routes" class="rounded-lg border border-border bg-card p-5 shadow-xs" data-guides-search-section>
+          <div class="space-y-1">
+            <h3 class="font-heading text-xl font-bold text-foreground">{copy.textRoutesActivities[lang]}</h3>
+            <p class="text-sm leading-relaxed text-muted-foreground">{copy.textTurnGPXFITRunningCycling[lang]}</p>
+          </div>
+          <div class="mt-5 space-y-3">
+            <a href={localize(lang,"/guides/turn-komoot-route-into-map-art")} class="group block rounded-md border border-border/60 bg-background p-3 transition-colors hover:border-primary/50" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextRoutesActivitiesTurnAKomoot[lang]}>
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0 space-y-1">
+                  <h4 class="text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{copy.textTurnAKomootRouteInto[lang]}</h4>
+                  <p class="line-clamp-2 text-xs leading-relaxed text-muted-foreground">{copy.textExportAKomootTourOr[lang]}</p>
+                </div>
+                <svg class="mt-1 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </div>
+            </a>
+            <a href={localize(lang,"/guides/turn-alltrails-route-into-map-art")} class="group block rounded-md border border-border/60 bg-background p-3 transition-colors hover:border-primary/50" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextRoutesActivitiesTurnAnAllTrails[lang]}>
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0 space-y-1">
+                  <h4 class="text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{copy.textTurnAnAllTrailsRouteInto[lang]}</h4>
+                  <p class="line-clamp-2 text-xs leading-relaxed text-muted-foreground">{copy.textDownloadAGPXRouteFrom[lang]}</p>
+                </div>
+                <svg class="mt-1 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </div>
+            </a>
+            <a href={localize(lang,"/guides/export-gpx-from-garmin-to-map-art")} class="group block rounded-md border border-border/60 bg-background p-3 transition-colors hover:border-primary/50" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextRoutesActivitiesHowToExport[lang]}>
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0 space-y-1">
+                  <h4 class="text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{copy.textHowToExportAGarmin[lang]}</h4>
+                  <p class="line-clamp-2 text-xs leading-relaxed text-muted-foreground">{copy.textExportARunRideHike[lang]}</p>
+                </div>
+                <svg class="mt-1 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </div>
+            </a>
+            <a href={localize(lang,"/guides/turn-your-marathon-gpx-into-wall-art")} class="group block rounded-md border border-border/60 bg-background p-3 transition-colors hover:border-primary/50" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextRoutesActivitiesTurnYourMarathon[lang]}>
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0 space-y-1">
+                  <h4 class="text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{copy.textTurnYourMarathonGPXInto[lang]}</h4>
+                  <p class="line-clamp-2 text-xs leading-relaxed text-muted-foreground">{copy.textTurnYourMarathonGPXInto2[lang]}</p>
+                </div>
+                <svg class="mt-1 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </div>
+            </a>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <a href="/dash/chats" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextRoutesActivitiesUploadARoute[lang]}>{copy.textUploadARoute2[lang]}</a>
+            <a href={localize(lang,"/guides/choose-map-art-resolution-for-printing")} class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextRoutesActivitiesDownloadPrint[lang]}>{copy.textDownloadPrint[lang]}</a>
+          </div>
+        </section>
+        <section id="photo" class="rounded-lg border border-border bg-card p-5 shadow-xs" data-guides-search-section>
+          <div class="space-y-1">
+            <h3 class="font-heading text-xl font-bold text-foreground">Photo</h3>
+            <p class="text-sm leading-relaxed text-muted-foreground">{copy.textFrameYourShotInPhoto[lang]}</p>
+          </div>
+          <div class="mt-5 space-y-3">
+            <a href={localize(lang,"/guides/turn-a-travel-photo-into-art")} class="group block rounded-md border border-border/60 bg-background p-3 transition-colors hover:border-primary/50" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextPhotoTurnATravelPhoto[lang]}>
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0 space-y-1">
+                  <h4 class="text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{copy.textTurnATravelPhotoInto[lang]}</h4>
+                  <p class="line-clamp-2 text-xs leading-relaxed text-muted-foreground">{copy.textFrameYourShotInPhoto[lang]}</p>
+                </div>
+                <svg class="mt-1 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </div>
+            </a>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <a href="/dash/photos/new" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextPhotoStartWithAPhoto[lang]}>{copy.textStartWithAPhoto[lang]}</a>
+          </div>
+        </section>
+        <section id="billing" class="rounded-lg border border-border bg-card p-5 shadow-xs" data-guides-search-section>
+          <div class="space-y-1">
+            <h3 class="font-heading text-xl font-bold text-foreground">{copy.textBillingCredits[lang]}</h3>
+            <p class="text-sm leading-relaxed text-muted-foreground">{copy.textUnderstandCreditsPaidFeaturesResolution[lang]}</p>
+          </div>
+          <div class="mt-5 space-y-3">
+            <a href={localize(lang,"/guides/choose-map-art-resolution-for-printing")} class="group block rounded-md border border-border/60 bg-background p-3 transition-colors hover:border-primary/50" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextBillingCreditsChooseTheRight[lang]}>
+              <div class="flex items-start justify-between gap-3">
+                <div class="min-w-0 space-y-1">
+                  <h4 class="text-sm font-semibold leading-snug text-foreground transition-colors group-hover:text-primary">{copy.textChooseTheRightResolutionFor[lang]}</h4>
+                  <p class="line-clamp-2 text-xs leading-relaxed text-muted-foreground">{copy.textCompare1KAnd2KCredits[lang]}</p>
+                </div>
+                <svg class="mt-1 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-hover:translate-x-0.5 rtl:group-hover:-translate-x-0.5 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
+                </svg>
+              </div>
+            </a>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <a href="#faq" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextBillingCreditsHowCreditsWork[lang]}>{copy.textHowCreditsWork[lang]}</a>
+            <a href={localize(lang,"/refund")} class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextBillingCreditsRefundPolicy[lang]}>{copy.textRefundPolicy[lang]}</a>
+            <a href={localize(lang,"/pricing")} class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextBillingCreditsCancelOrManage[lang]}>{copy.textCancelOrManageBilling[lang]}</a>
+          </div>
+        </section>
+        <section id="troubleshooting" class="rounded-lg border border-border bg-card p-5 shadow-xs" data-guides-search-section>
+          <div class="space-y-1">
+            <h3 class="font-heading text-xl font-bold text-foreground">{copy.textTroubleshooting[lang]}</h3>
+            <p class="text-sm leading-relaxed text-muted-foreground">{copy.textFixCommonRouteUploadGeneration[lang]}</p>
+          </div>
+          <div class="mt-5 flex flex-wrap gap-2">
+            <a href="#faq" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextTroubleshootingRouteUploadFailed[lang]}>{copy.textRouteUploadFailed[lang]}</a>
+            <a href="#faq" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextTroubleshootingGenerationFailed[lang]}>{copy.textGenerationFailed[lang]}</a>
+            <a href={localize(lang,"/login")} class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextTroubleshootingLoginHelp[lang]}>{copy.textLoginHelp[lang]}</a>
+          </div>
+        </section>
+      </div>
+    </section>
+    <section id="faq" class="space-y-4" data-guides-search-section>
+      <div>
+        <h2 class="font-heading text-2xl font-bold text-foreground">{copy.textFrequentlyAskedQuestions[lang]}</h2>
+        <p class="mt-1 text-sm text-muted-foreground">{copy.textShortAnswersForCommonCartosketch[lang]}</p>
+      </div>
+      <div class="grid gap-3 md:grid-cols-2">
+        <details class="group rounded-lg border border-border bg-card p-4 shadow-xs" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextHowMuchDoesADiorama[lang]}>
+          <summary class="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-foreground">
+            <span>{copy.textHowMuchDoesADiorama[lang]}</span>
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"></path>
+            </svg>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">{copy.text256256M5Credits2[lang]}</p>
+        </details>
+        <details class="group rounded-lg border border-border bg-card p-4 shadow-xs" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextHowDoCartosketchCreditsWork[lang]}>
+          <summary class="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-foreground">
+            <span>{copy.textHowDoCartosketchCreditsWork[lang]}</span>
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"></path>
+            </svg>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">{copy.text1KCosts1Credit2K[lang]}</p>
+        </details>
+        <details class="group rounded-lg border border-border bg-card p-4 shadow-xs" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextCanITryCartosketchFor[lang]}>
+          <summary class="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-foreground">
+            <span>{copy.textCanITryCartosketchFor[lang]}</span>
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"></path>
+            </svg>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">{copy.textNewAccountsReceive1Free[lang]}</p>
+        </details>
+        <details class="group rounded-lg border border-border bg-card p-4 shadow-xs" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextWhichRouteFilesCanI[lang]}>
+          <summary class="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-foreground">
+            <span>{copy.textWhichRouteFilesCanI[lang]}</span>
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"></path>
+            </svg>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">{copy.textDescribeThePlaceInChat[lang]}</p>
+        </details>
+        <details class="group rounded-lg border border-border bg-card p-4 shadow-xs" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextWillTheRouteGeometryStay[lang]}>
+          <summary class="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-foreground">
+            <span>{copy.textWillTheRouteGeometryStay[lang]}</span>
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"></path>
+            </svg>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">{copy.textUploadAGPXOrFIT[lang]}</p>
+        </details>
+        <details class="group rounded-lg border border-border bg-card p-4 shadow-xs" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextWhatResolutionShouldIUse[lang]}>
+          <summary class="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-foreground">
+            <span>{copy.textWhatResolutionShouldIUse[lang]}</span>
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"></path>
+            </svg>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">{copy.textForPrintingCheckTheDownloaded[lang]}</p>
+        </details>
+        <details class="group rounded-lg border border-border bg-card p-4 shadow-xs" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextCanIUseTheArtwork[lang]}>
+          <summary class="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-foreground">
+            <span>{copy.textCanIUseTheArtwork[lang]}</span>
+            <svg class="mt-0.5 h-4 w-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"></path>
+            </svg>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">{copy.textCommercialUseIsIncludedAvoid[lang]}</p>
+        </details>
+      </div>
+    </section>
+    <p class="hidden rounded-lg border border-border bg-card p-5 text-sm text-muted-foreground" data-guides-search-empty>{copy.textNoMatchingGuidesYetTry[lang]}</p>
+  </div>
+</main>

@@ -1,0 +1,170 @@
+---
+import copy from "../i18n/Privacy.json"
+import {localize} from "../lib/urls"
+interface Props {lang: string; path: string}
+const { lang } = Astro.props
+---
+<main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">
+  <div class="max-w-4xl mx-auto space-y-8 selection:bg-primary/30">
+    {(lang === "en") && <>
+    <div class="flex items-center gap-4">
+      <a href={localize(lang,"/")} class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground h-9 w-9">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"></path>
+        </svg>
+        <span class="sr-only">Back to Home</span>
+      </a>
+      <h1 class="text-3xl font-bold font-heading text-foreground">Privacy Policy</h1>
+    </div>
+    <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs">
+      <div class="p-6 md:p-8">
+        <h2 class="font-heading text-2xl font-bold mb-6 text-foreground">Last Updated: December 15, 2026</h2>
+        <div class="space-y-6 text-muted-foreground leading-relaxed text-sm md:text-base">
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">1. Information We Collect</h3>
+            <p>Cartosketch (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;), collects information you provide directly to us, such as when you create an account, generate maps, or contact support. This may include your name, email address, and usage data. We also store the referring URL and any marketing campaign parameters (utm_source, utm_medium, utm_campaign, utm_term, utm_content) that were present when you first arrived at the site, so we can understand which channels bring users to the product. This attribution data is recorded in our own database at the moment you create your account and is not shared with third-party analytics providers.</p>
+            <p>When you generate artwork from a photo, we store a private copy with metadata removed. We send the selected crop or the artwork you edit and your instructions to OpenAI. You can delete a photo and its versions in Photos. Access ends immediately and files are removed after pending work ends. Inactive drafts without artwork expire after 24 hours. Billing records are retained separately.</p>
+            <p>When you check a Diorama area, even if you choose not to create a model, we send the center coordinates and size to an OpenAI-hosted environment. It requests map and elevation data for the area from OpenStreetMap data services and Mapzen terrain storage. After you confirm, OpenAI processes the local scene and any building you selected to produce your model.</p>
+            <p>We store the selected area and your private files with your Diorama. Quotes expire after 15 minutes. If you need more credits at delivery, we hold your files for up to 24 hours. We schedule temporary data and hosted sessions for cleanup. Deleting a finished Diorama ends access immediately and schedules its files for removal. Billing records are kept separately.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">2. How We Use Your Information</h3>
+            <p>We use your information to provide, maintain, and improve our services, process transactions, and communicate with you about updates and offers.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">3. Data Sharing</h3>
+            <p>We do not sell your personal data. We may share your information with third-party service providers (e.g., payment processors, AI providers) solely for the purpose of operating our service.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">4. Data Security</h3>
+            <p>We implement reasonable security measures to protect your personal information. However, no method of transmission over the Internet is 100% secure.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">5. Analytics &amp; Session Recording</h3>
+            <p>With your consent, we use two analytics providers. Google Analytics (GA4) measures traffic and acquisition — page views, referrers, and campaign attribution — across the site. Mixpanel collects product-behavior events (feature-usage actions such as map creation and sketch generation) and records anonymized sessions of your interactions with the interface (e.g., mouse movement, navigation). Together this helps us understand how visitors find the product and how it is used. All text typed into input fields, textareas, and editable elements is masked in session recordings before leaving your browser.</p>
+            <p>
+              <strong>Legal basis (EU/UK users):</strong>
+              we process this data based on your consent (GDPR Art. 6(1)(a)). You can grant or withdraw consent at any time. Until consent is granted no analytics provider is loaded; once withdrawn, the providers are not loaded on subsequent visits.
+            </p>
+            <p>
+              More information about these providers' data practices is available in the
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer noopener" class="underline hover:text-foreground">Google Privacy Policy</a>
+              and the
+              <a href="https://mixpanel.com/legal/privacy-policy/" target="_blank" rel="noreferrer noopener" class="underline hover:text-foreground">Mixpanel Privacy Policy</a>
+              .
+            </p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">6. Third-Party Services</h3>
+            <p>Our service integrates with third-party providers, including Mapbox (map rendering), Google and GitHub (sign-in), Polar (payments), Google Gemini (chat), Google Places (place search), OpenAI (image generation, editing and 3D processing), an S3-compatible object storage provider (hosting uploaded photos and generated images and 3D models), Google Analytics (traffic analytics — only with your consent), and Mixpanel (product analytics and session recording — only with your consent). Your use of these features is subject to their respective privacy policies.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">7. Your Rights (EU/UK/EEA)</h3>
+            <p>
+              If you are located in the European Economic Area, the United Kingdom, or Switzerland, you have the right to access, rectify, erase, restrict, or port your personal data, and to object to processing. To exercise these rights, contact us at
+              <a href="mailto:privacy@cartosketch.com" class="text-primary hover:underline">privacy@cartosketch.com</a>
+              .
+            </p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">8. Changes to This Privacy Policy</h3>
+            <p>We may update this Privacy Policy from time to time. We will notify you of any material changes by posting the new policy on this page.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">9. Contact Us</h3>
+            <p>
+              If you have any questions about this Privacy Policy, please contact us at
+              <a href="mailto:privacy@cartosketch.com" class="text-primary hover:underline">privacy@cartosketch.com</a>
+              .
+            </p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </>}
+    {(lang === "ar" || lang === "de" || lang === "es" || lang === "fr" || lang === "it" || lang === "ja" || lang === "ko" || lang === "pt" || lang === "zh") && <>
+    <div class="flex items-center gap-4">
+      <a href="/" class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground h-9 w-9">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"></path>
+        </svg>
+        <span class="sr-only">{copy.textLabel[lang]}</span>
+      </a>
+      <h1 class="text-3xl font-bold font-heading text-foreground">{copy.textLabel2[lang]}</h1>
+    </div>
+    <div class="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-sm text-foreground flex items-start gap-3">
+      <svg class="mt-0.5 h-5 w-5 shrink-0 text-amber-600" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z"></path>
+      </svg>
+      <div class="space-y-0.5">
+        <p class="font-semibold">{copy.textLabel3[lang]}</p>
+        <p class="text-muted-foreground">{copy.textLabel4[lang]}</p>
+      </div>
+    </div>
+    <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs">
+      <div class="p-6 md:p-8">
+        <h2 class="font-heading text-2xl font-bold mb-6 text-foreground">Last Updated: December 15, 2026</h2>
+        <div class="space-y-6 text-muted-foreground leading-relaxed text-sm md:text-base">
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">1. Information We Collect</h3>
+            <p>Cartosketch (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;), collects information you provide directly to us, such as when you create an account, generate maps, or contact support. This may include your name, email address, and usage data. We also store the referring URL and any marketing campaign parameters (utm_source, utm_medium, utm_campaign, utm_term, utm_content) that were present when you first arrived at the site, so we can understand which channels bring users to the product. This attribution data is recorded in our own database at the moment you create your account and is not shared with third-party analytics providers.</p>
+            <p>When you generate artwork from a photo, we store a private copy with metadata removed. We send the selected crop or the artwork you edit and your instructions to OpenAI. You can delete a photo and its versions in Photos. Access ends immediately and files are removed after pending work ends. Inactive drafts without artwork expire after 24 hours. Billing records are retained separately.</p>
+            <p>When you check a Diorama area, even if you choose not to create a model, we send the center coordinates and size to an OpenAI-hosted environment. It requests map and elevation data for the area from OpenStreetMap data services and Mapzen terrain storage. After you confirm, OpenAI processes the local scene and any building you selected to produce your model.</p>
+            <p>We store the selected area and your private files with your Diorama. Quotes expire after 15 minutes. If you need more credits at delivery, we hold your files for up to 24 hours. We schedule temporary data and hosted sessions for cleanup. Deleting a finished Diorama ends access immediately and schedules its files for removal. Billing records are kept separately.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">2. How We Use Your Information</h3>
+            <p>We use your information to provide, maintain, and improve our services, process transactions, and communicate with you about updates and offers.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">3. Data Sharing</h3>
+            <p>We do not sell your personal data. We may share your information with third-party service providers (e.g., payment processors, AI providers) solely for the purpose of operating our service.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">4. Data Security</h3>
+            <p>We implement reasonable security measures to protect your personal information. However, no method of transmission over the Internet is 100% secure.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">5. Analytics &amp; Session Recording</h3>
+            <p>With your consent, we use two analytics providers. Google Analytics (GA4) measures traffic and acquisition — page views, referrers, and campaign attribution — across the site. Mixpanel collects product-behavior events (feature-usage actions such as map creation and sketch generation) and records anonymized sessions of your interactions with the interface (e.g., mouse movement, navigation). Together this helps us understand how visitors find the product and how it is used. All text typed into input fields, textareas, and editable elements is masked in session recordings before leaving your browser.</p>
+            <p>
+              <strong>Legal basis (EU/UK users):</strong>
+              we process this data based on your consent (GDPR Art. 6(1)(a)). You can grant or withdraw consent at any time. Until consent is granted no analytics provider is loaded; once withdrawn, the providers are not loaded on subsequent visits.
+            </p>
+            <p>
+              More information about these providers' data practices is available in the
+              <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer noopener" class="underline hover:text-foreground">Google Privacy Policy</a>
+              and the
+              <a href="https://mixpanel.com/legal/privacy-policy/" target="_blank" rel="noreferrer noopener" class="underline hover:text-foreground">Mixpanel Privacy Policy</a>
+              .
+            </p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">6. Third-Party Services</h3>
+            <p>Our service integrates with third-party providers, including Mapbox (map rendering), Google and GitHub (sign-in), Polar (payments), Google Gemini (chat), Google Places (place search), OpenAI (image generation, editing and 3D processing), an S3-compatible object storage provider (hosting uploaded photos and generated images and 3D models), Google Analytics (traffic analytics — only with your consent), and Mixpanel (product analytics and session recording — only with your consent). Your use of these features is subject to their respective privacy policies.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">7. Your Rights (EU/UK/EEA)</h3>
+            <p>
+              If you are located in the European Economic Area, the United Kingdom, or Switzerland, you have the right to access, rectify, erase, restrict, or port your personal data, and to object to processing. To exercise these rights, contact us at
+              <a href="mailto:privacy@cartosketch.com" class="text-primary hover:underline">privacy@cartosketch.com</a>
+              .
+            </p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">8. Changes to This Privacy Policy</h3>
+            <p>We may update this Privacy Policy from time to time. We will notify you of any material changes by posting the new policy on this page.</p>
+          </section>
+          <section class="space-y-2">
+            <h3 class="text-xl font-semibold font-heading text-foreground">9. Contact Us</h3>
+            <p>
+              If you have any questions about this Privacy Policy, please contact us at
+              <a href="mailto:privacy@cartosketch.com" class="text-primary hover:underline">privacy@cartosketch.com</a>
+              .
+            </p>
+          </section>
+        </div>
+      </div>
+    </div>
+  </>}</div>
+</main>

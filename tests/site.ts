@@ -1,0 +1,141 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { load } from "cheerio";
+import { article } from "../src/lib/markdown";
+import { languages, localize, origin } from "../src/lib/urls";
+import baseline from "./baseline.json";
+import { worldContent, worldGuide } from "../src/lib/world";
+import routes from "../worker/generated.json";
+
+const read = (file: string) => readFileSync("dist/" + file, "utf8");
+for (const path of baseline.paths)
+  assert(Object.hasOwn(routes.files, path), "Lost route " + path);
+const sitemap = new Set(
+  [...read("sitemap.xml").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]),
+);
+for (const url of baseline.sitemap)
+  assert(sitemap.has(url), "Lost sitemap entry " + url);
+for (const url of sitemap) {
+  const path = new URL(url).pathname;
+  assert.equal(new URL(url).origin, origin);
+  assert(routes.files[path]?.file.endsWith(".html"), url);
+  assert(!routes.files[path].headers["x-robots-tag"], url);
+}
+for (const lang of languages) {
+  const { t, cases } = worldContent(lang);
+  for (const path of [
+    "/",
+    "/pricing",
+    "/gallery",
+    "/guides",
+    worldGuide,
+    ...cases.map((c) => c.path),
+    "/guides/turn-any-location-into-a-minecraft-world",
+  ]) {
+    const key = localize(lang, path);
+    const $ = load(read(routes.files[key].file));
+    const price = $("main [data-world-pricing]");
+    assert.equal(price.length, 1, key);
+    assert.equal(
+      price.find('a[href="/dash/worlds/new"]').text(),
+      t.create,
+      key,
+    );
+    assert.match(
+      price.find('[data-world-size="256"]').text(),
+      /256 × 256.*5/,
+      key,
+    );
+    assert.match(
+      price.find('[data-world-size="512"]').text(),
+      /512 × 512.*8/,
+      key,
+    );
+    assert(price.text().includes(t.billing), key);
+    if (path === worldGuide || cases.some((c) => c.path === path)) {
+      assert(sitemap.has(origin + key), key);
+      assert.equal($("main h1").length, 1, key);
+      assert($("main").text().includes("1.20.4"), key);
+      assert.equal($("link[hreflang]").length, languages.length + 1, key);
+      assert.equal($("main a[href='/dash/dioramas/new']").length, 0, key);
+    }
+  }
+}
+const missing = new Set();
+let pages = 0;
+for (const [key, entry] of Object.entries(routes.files)) {
+  if (!entry.file.endsWith(".html")) continue;
+  const html = read(entry.file);
+  assert(
+    !/csrf-token|translation missing|localhost:|<%[=#]|\{year\}|\/@vite\/client|x-(?:[a-z0-9]+-)*origin-key/i.test(
+      html,
+    ),
+    key,
+  );
+  const $ = load(html);
+  const locale = $("html").attr("lang");
+  assert(languages.includes(locale!), key);
+  assert.equal($("html").attr("dir"), locale === "ar" ? "rtl" : "ltr", key);
+  assert(
+    $("title").text() &&
+      $("h1").length &&
+      $("meta[name=description]").attr("content"),
+    key,
+  );
+  const canonical = $("link[rel=canonical]").attr("href");
+  assert.equal($("link[rel=canonical]").length, 1, key);
+  assert.equal(canonical, $('meta[property="og:url"]').attr("content"), key);
+  assert(
+    canonical?.startsWith(origin + "/") &&
+      routes.files[new URL(canonical).pathname],
+    key,
+  );
+  if (sitemap.has(origin + key)) assert.equal(canonical, origin + key);
+  for (const script of $('script[type="application/ld+json"]'))
+    assert(JSON.parse($(script).text())["@type"], key);
+  for (const el of $(
+    'link[hreflang],link[rel="stylesheet"],script[src],img[src],source[src],video[src],a[href]',
+  )) {
+    const link = $(el).attr("href") || $(el).attr("src") || "";
+    assert(!/^\s*(javascript|data):/i.test(link), key);
+    if (!link.startsWith("/") && !link.startsWith(origin + "/")) continue;
+    const url = new URL(link, origin);
+    const path = url.pathname.replace(/\/$/, "") || "/";
+    if (
+      url.origin !== origin ||
+      routes.files[path] ||
+      routes.redirects[path] ||
+      routes.dynamic.some((d) => path === d || path.startsWith(d + "/"))
+    )
+      continue;
+    missing.add(path);
+  }
+  pages++;
+}
+assert.deepEqual([...missing], []);
+for (const feed of ["blog/feed.rss", "gallery/feed.xml"]) {
+  const $ = load(read(feed), { xml: true });
+  assert($("item").length > 0);
+  for (const item of $("item")) {
+    assert(!$(item).find("pubDate").text().includes("Invalid"));
+    assert(routes.files[new URL($(item).find("link").text()).pathname]);
+  }
+}
+const safe = article(
+  "<script>bad()</script> [foo](javascript:bad) [test](//external.invalid) [price](/pricing)",
+  "zh",
+).html;
+assert(
+  !safe.includes("<script>") &&
+    !safe.includes('href="javascript') &&
+    !safe.includes('href="//'),
+);
+assert(safe.includes('href="/zh/pricing"'));
+assert.throws(() => article(":::invalid\n:::", "en"));
+console.log(
+  "PASS",
+  pages,
+  "HTML pages,",
+  sitemap.size,
+  "sitemap entries, feeds, structured data, links and safe Markdown",
+);

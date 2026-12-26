@@ -1,0 +1,6 @@
+---
+import Site from '../layouts/Site.astro'
+import home from '../i18n/seo/en.json'
+const meta={...home['/'],title:'Not found',canonical:'https://cartosketch.com/404',alternates:false,schemas:[]}
+---
+<Site lang="en" path="/404" {meta}><main class="container mx-auto px-6 py-24"><h1 class="text-4xl font-bold">Page not found</h1><a href="/" class="underline">Return to Cartosketch</a></main></Site>
