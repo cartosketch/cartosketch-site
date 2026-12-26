@@ -1,10 +1,11 @@
 ---
+import type { Language } from '../lib/urls'
 import WorldIntro from "./WorldIntro.astro"
 import ArticleCard from "./ArticleCard.astro"
 import {catalogue} from "../lib/articles"
 import copy from "../i18n/Guides.json"
 import {localize} from "../lib/urls"
-interface Props {lang: string; path: string}
+interface Props {lang: Language; path: string}
 const { lang } = Astro.props
 const articles = await catalogue()
 const lookup = (path:string) => articles.get(path)?.get(lang) || articles.get(path)?.get('en')

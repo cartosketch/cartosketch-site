@@ -1,4 +1,5 @@
 ---
+import type { Language } from '../lib/urls'
 import {worldContent,createWorld,worldGuide} from "../lib/world"
 import WorldPrice from "./WorldPrice.astro"
 import Site from '../layouts/Site.astro'
@@ -6,7 +7,7 @@ import {article} from '../lib/markdown'
 import type {Post} from '../lib/articles'
 import {absolute,canonical,origin,localize} from '../lib/urls'
 import labels from '../i18n/articles.json'
-interface Props{lang:string;path:string;post:Post;translated:string[]}
+interface Props{lang:Language;path:string;post:Post;translated:Language[]}
 const {post,path,lang,translated}=Astro.props
 const [section,slug,language]=post.id.split('/')
 const t=labels[lang]
@@ -14,8 +15,9 @@ const data=post.data
 const result=article(post.body||'',lang)
 const image=data.coverImage||result.image
 const url=canonical(language,path)
-const back=t[{blog:'blog_page.allArticles',guides:'guides_page.allGuides',gallery:'styles_page.allStyles'}[section]]
-const related=t.cases[data.useCaseSlug]
+if (section !== 'blog' && section !== 'gallery' && section !== 'guides') throw new Error('Unexpected article section: ' + section)
+const back={blog:t['blog_page.allArticles'],guides:t['guides_page.allGuides'],gallery:t['styles_page.allStyles']}[section]
+const related=data.useCaseSlug ? Object.entries(t.cases).find(([key]) => key === data.useCaseSlug)?.[1] : undefined
 const historical=/^cartosketch-vs-(worldpainter|mapsmith|buildtheearth)$/.test(slug) || (section==='guides' && slug.includes('minecraft'))
 const showWorldGuide = historical || slug==='create-with-ai-chat' || slug==='minecraft-style-map-art'
 const world=worldContent(lang).t
@@ -25,7 +27,7 @@ const detail=target===createWorld?worldGuide:city||target.startsWith('/dash/phot
 const description=historical ? worldContent(language).t.intro : data.description
 const schemas:unknown[]=[
  {'@context':'https://schema.org','@type':'BlogPosting',headline:data.title,description,image:image?absolute(image):undefined,datePublished:data.date,dateModified:data.updated||data.date,inLanguage:language,author:{'@type':'Person',name:data.author||'Jack Pan'},publisher:{'@type':'Organization',name:'Cartosketch',logo:{'@type':'ImageObject',url:origin+'/logo.png'}},mainEntityOfPage:url,url},
- {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[['Home',canonical(lang,'/')],[t['common.nav.'+section],canonical(lang,'/'+section)],[data.title,url]].map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))}
+ {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[['Home',canonical(lang,'/')],[t[`common.nav.${section}`],canonical(lang,'/'+section)],[data.title,url]].map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))}
 ]
 if(!historical&&result.faq.length)schemas.push({'@context':'https://schema.org','@type':'FAQPage',mainEntity:result.faq.map(({question,answer})=>({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answer}}))})
 const meta={title:data.title, description,canonical:url,image:absolute(image||'/og/cartosketch.jpg'),alt:data.coverImage?data.title:t['metadata.ogAlt'],alternates:true,schemas}

@@ -1,7 +1,8 @@
 ---
+import type { Language } from '../lib/urls'
 import { worldContent } from "../lib/world"
 import { localize } from "../lib/urls"
-interface Props {lang:string; path?:string}
+interface Props {lang:Language; path?:string}
 const {lang,path}=Astro.props
 const {cases}=worldContent(lang)
 const cards=cases.filter(c=>c.path!==path)

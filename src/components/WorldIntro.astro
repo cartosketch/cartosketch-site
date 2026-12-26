@@ -1,7 +1,8 @@
 ---
+import type { Language } from '../lib/urls'
 import { worldContent, worldGuide } from "../lib/world"
 import WorldPrice from "./WorldPrice.astro"
-interface Props {lang: string; path?: string}
+interface Props {lang: Language; path?: string}
 const {lang, path} = Astro.props
 const {t,cases} = worldContent(lang)
 const example = cases.find(c=>c.path===path)

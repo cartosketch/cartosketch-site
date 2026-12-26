@@ -1,8 +1,9 @@
 ---
+import type { Language } from '../../lib/urls'
 import prices from "../../i18n/Pricing.json"
 import copy from "../../i18n/Home.json"
 import {localize} from "../../lib/urls"
-interface Props { lang:string }
+interface Props { lang:Language }
 const {lang}=Astro.props
 ---
 <section id="pricing" class="py-20 bg-muted/30 border-t border-border">
