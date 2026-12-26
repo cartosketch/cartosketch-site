@@ -26,7 +26,7 @@
     "@types/bun": "latest",
     "cheerio": "^1.1.2",
     "playwright-core": "latest",
-    "typescript": "5.9.3",
+    "typescript": "7.1.2",
     "wrangler": "4.177.0"
   }
 }
