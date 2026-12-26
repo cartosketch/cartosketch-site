@@ -5,7 +5,7 @@ category: "Diorama 实验手记"
 date: "2026-12-15"
 author: "Jack Pan"
 readingTime: "3 分钟阅读"
-ctaHref: "/dash/dioramas/new?lat=43.768&lng=11.2531"
+ctaHref: "/dash/dioramas/new?lat=43.768&lng=11.2531&size=512"
 coverImage: "/content-examples/2026-12/diorama/ponte-vecchio-top.jpg"
 aiDisclosure: "图片使用三个早期实验模型的第一版增强结果，重新选择相机角度渲染。文中数字只描述模型内部的几何关系。"
 updated: '2026-12-26'
@@ -15,7 +15,7 @@ updated: '2026-12-26'
 能沿着街道从桥上走到对岸吗？能看见水从桥下穿过去吗？把相机降到水面，你就会发现这两个问题的答案可能完全不同。
 :::
 
-以下早期渲染图用于讲解模型细节。当前新建模型固定为 256 × 256 米。
+以下早期渲染图用于讲解模型细节。自己制作时，拍一个街角可选 256 米，想纳入周边街区可选 512 米。
 
 ## 佛罗伦萨 · 看完屋顶，再看水面
 
@@ -41,6 +41,6 @@ updated: '2026-12-26'
 
 这条桥线的五个读数都是 3.95 米。每个点测到的是水面上方碰到的第一个表面，可能是桥墩、船只或装饰物。即使看到了开口，也不能用模型读数判断现实中的通行高度。
 
-可以先看看[选区尺寸怎么选](/guides/choose-a-diorama-area)。自己做[水岸模型](/dash/dioramas/new?lat=43.768&lng=11.2531)时，给桥两侧都留出一段水面。先从上方找路，再降低视角，绕到能看见对岸的位置。若想在纸上看清过桥路线，可以[比较地图画与模型](/blog/map-art-diorama-comparison)。
+可以先看看[选区尺寸怎么选](/guides/choose-a-diorama-area)。自己做[水岸模型](/dash/dioramas/new?lat=43.768&lng=11.2531&size=512)时，给桥两侧都留出一段水面。先从上方找路，再降低视角，绕到能看见对岸的位置。若想在纸上看清过桥路线，可以[比较地图画与模型](/blog/map-art-diorama-comparison)。
 
 地图数据 © [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)，采用 ODbL 许可。高程数据见 [Mapzen 地形署名](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)。

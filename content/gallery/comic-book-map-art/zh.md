@@ -36,12 +36,10 @@ ctaHref: "/dash/maps/new"
 
 在漫画图上选一个街口，数数从这里到河边要过几条街。换成下面的立体视角，近处的塔楼遮住了哪几段路？
 
-早期样例 · 新建模型范围为 256 × 256 米。
-
 :::image src="/content-examples/2026-12/diorama/chicago/0.webp" alt="芝加哥高楼之间的道路从斜上方看去，部分被前排建筑遮住" caption="同一座城，两处不同的取景。这里是边长 512 米的芝加哥微缩模型。[转动视角看楼间的街道](/guides#diorama-examples)。"
 :::
 
-[Map](/dash/maps/new) · [Diorama](/dash/dioramas/new?lat=41.8816&lng=-87.6318) · 平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。
+[Map](/dash/maps/new) · [Diorama](/dash/dioramas/new?lat=41.8816&lng=-87.6318&size=512) · 平移地图，整张可见地图就是模型范围。256 × 256 米需要 5 积分，512 × 512 米需要 8 积分。报价免费，成功交付才扣点。
 
 地图数据 © [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)。[Mapzen 地形署名](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)。
 

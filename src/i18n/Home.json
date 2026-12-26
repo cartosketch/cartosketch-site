@@ -192,16 +192,16 @@
     "zh": "从八个角度看城市街区"
   },
   "textTurnTheModelToSee": {
-    "en": "Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.",
-    "ar": "حرّك الخريطة. يتحول المشهد المرئي كاملًا بحجم 256 × 256 م إلى مجسم. Get quote مجاني. أكّد تكلفة 5 أرصدة لبدء البناء ويُخصم المبلغ عند التسليم.",
-    "de": "Verschiebe die Karte. Die gesamte sichtbare Fläche von 256 × 256 m wird zum Modell. Get quote ist kostenlos. Bestätige 5 Credits für den Bau. Die Abbuchung erfolgt bei Lieferung.",
-    "es": "Desplaza el mapa. Toda la vista de 256 × 256 m se convierte en el modelo. Get quote es gratis. Confirma 5 créditos para iniciar la creación. Se cobran al entregar el modelo.",
-    "fr": "Déplacez la carte. Toute la vue de 256 × 256 m devient le modèle. Get quote est gratuit. Confirmez les 5 crédits pour lancer la création. Ils sont débités à la livraison.",
-    "it": "Sposta la mappa. L’intera vista di 256 × 256 m diventa il modello. Get quote è gratuito. Conferma 5 crediti per iniziare. L’addebito avviene alla consegna.",
-    "ja": "地図を動かして構図を決めます。表示中の 256 × 256 m 全体が模型になります。Get quote は無料です。5 クレジットの見積もりを承認すると作成が始まり、納品時に課金されます。",
-    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 256 × 256 m 전체가 모델이 됩니다. Get quote는 무료입니다. 5크레딧 견적을 확인하면 제작을 시작하고 전달 시 차감합니다.",
-    "pt": "Mova o mapa. Toda a vista de 256 × 256 m vira o modelo. Get quote é gratuito. Confirme 5 créditos para iniciar. A cobrança ocorre na entrega.",
-    "zh": "平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。"
+    "en": "Pan the map to frame the whole model. Choose 256 × 256 m for 5 credits or 512 × 512 m for 8 credits. Quotes are free. Pay only on delivery.",
+    "ar": "حرّك الخريطة لتأطير النموذج بأكمله. اختر 256 × 256 م مقابل 5 أرصدة أو 512 × 512 م مقابل 8 أرصدة. عرض السعر مجاني والدفع عند التسليم فقط.",
+    "de": "Verschiebe die Karte, bis der Ausschnitt passt. Die gesamte Ansicht wird zum Modell. 256 × 256 m kosten 5 Credits, 512 × 512 m kosten 8 Credits. Das Angebot ist kostenlos. Du zahlst erst bei Lieferung.",
+    "es": "Mueve el mapa para encuadrar el modelo completo. Elige 256 × 256 m por 5 créditos o 512 × 512 m por 8 créditos. El presupuesto es gratis. Solo pagas al recibir el modelo.",
+    "fr": "Déplacez la carte pour cadrer le modèle entier. Choisissez 256 × 256 m pour 5 crédits ou 512 × 512 m pour 8 crédits. Le devis est gratuit. Vous payez uniquement à la livraison.",
+    "it": "Sposta la mappa per inquadrare l’intero modello. Scegli 256 × 256 m per 5 crediti o 512 × 512 m per 8 crediti. Il preventivo è gratuito. Paghi solo alla consegna.",
+    "ja": "地図を動かして構図を決めると、表示範囲全体が模型になります。256 × 256 m は 5 クレジット、512 × 512 m は 8 クレジットです。見積もりは無料で、完成時にのみ課金されます。",
+    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 지도 전체가 모델이 됩니다. 256 × 256 m는 5크레딧, 512 × 512 m는 8크레딧입니다. 견적은 무료이며 완성된 모델을 받을 때만 결제합니다.",
+    "pt": "Mova o mapa para enquadrar o modelo inteiro. Escolha 256 × 256 m por 5 créditos ou 512 × 512 m por 8 créditos. O orçamento é grátis. Você só paga na entrega.",
+    "zh": "平移地图，整张可见地图就是模型范围。256 × 256 米需要 5 积分，512 × 512 米需要 8 积分。报价免费，成功交付才扣点。"
   },
   "dataguidessearchtextDiorama3DLondonNottingHill": {
     "en": "Diorama 3D london Notting Hill, London Follow the terraces around the bend. 256",
@@ -336,16 +336,16 @@
     "zh": "打开此地点"
   },
   "dataguidessearchtextDiorama3DChicagoTheLoop": {
-    "en": "Diorama 3D chicago The Loop, Chicago Find the street hidden behind the towers. 256",
-    "ar": "Diorama 3D chicago ذا لوب، شيكاغو ابحث عن الشارع خلف الأبراج. 256",
-    "de": "Diorama 3D chicago The Loop, Chicago Finde die Straße hinter den Hochhäusern. 256",
-    "es": "Diorama 3D chicago The Loop, Chicago Encuentra la calle oculta por las torres. 256",
-    "fr": "Diorama 3D chicago The Loop, Chicago Repérez la rue cachée derrière les tours. 256",
-    "it": "Diorama 3D chicago The Loop, Chicago Trova la strada nascosta dalle torri. 256",
-    "ja": "Diorama 3D chicago シカゴ・ループ 高層ビルに隠れた通りを探してみましょう。 256",
-    "ko": "Diorama 3D chicago 시카고 루프 빌딩 뒤에 가려진 거리를 찾아보세요. 256",
-    "pt": "Diorama 3D chicago The Loop, Chicago Encontre a rua escondida pelas torres. 256",
-    "zh": "Diorama 3D chicago 芝加哥 · 卢普区 转个方向，看看高楼挡住了哪条街。 256"
+    "en": "Diorama 3D chicago The Loop, Chicago Find the street hidden behind the towers. 512",
+    "ar": "Diorama 3D chicago ذا لوب، شيكاغو ابحث عن الشارع خلف الأبراج. 512",
+    "de": "Diorama 3D chicago The Loop, Chicago Finde die Straße hinter den Hochhäusern. 512",
+    "es": "Diorama 3D chicago The Loop, Chicago Encuentra la calle oculta por las torres. 512",
+    "fr": "Diorama 3D chicago The Loop, Chicago Repérez la rue cachée derrière les tours. 512",
+    "it": "Diorama 3D chicago The Loop, Chicago Trova la strada nascosta dalle torri. 512",
+    "ja": "Diorama 3D chicago シカゴ・ループ 高層ビルに隠れた通りを探してみましょう。 512",
+    "ko": "Diorama 3D chicago 시카고 루프 빌딩 뒤에 가려진 거리를 찾아보세요. 512",
+    "pt": "Diorama 3D chicago The Loop, Chicago Encontre a rua escondida pelas torres. 512",
+    "zh": "Diorama 3D chicago 芝加哥 · 卢普区 转个方向，看看高楼挡住了哪条街。 512"
   },
   "dataaltTheLoopChicago": {
     "en": "The Loop, Chicago",
@@ -432,16 +432,16 @@
     "zh": "打开此地点 · 卢普区"
   },
   "dataguidessearchtextDiorama3DFlorencePonteVecchio": {
-    "en": "Diorama 3D florence Ponte Vecchio, Florence Trace the shops across the river. 256",
-    "ar": "Diorama 3D florence بونتي فيكيو، فلورنسا تتبّع المتاجر من ضفة إلى أخرى. 256",
-    "de": "Diorama 3D florence Ponte Vecchio, Florenz Folge den Läden über den Fluss. 256",
-    "es": "Diorama 3D florence Ponte Vecchio, Florencia Sigue las tiendas de una orilla a otra. 256",
-    "fr": "Diorama 3D florence Ponte Vecchio, Florence Suivez les boutiques d’une rive à l’autre. 256",
-    "it": "Diorama 3D florence Ponte Vecchio, Firenze Segui le botteghe da una riva all’altra. 256",
-    "ja": "Diorama 3D florence フィレンツェ・ヴェッキオ橋 対岸まで続く橋の上の店をたどってみましょう。 256",
-    "ko": "Diorama 3D florence 피렌체 베키오 다리 강 건너편까지 늘어선 상점을 따라가 보세요. 256",
-    "pt": "Diorama 3D florence Ponte Vecchio, Florença Siga as lojas de uma margem à outra. 256",
-    "zh": "Diorama 3D florence 佛罗伦萨 · 老桥 顺着桥上的商铺，从河岸走到对岸。 256"
+    "en": "Diorama 3D florence Ponte Vecchio, Florence Trace the shops across the river. 512",
+    "ar": "Diorama 3D florence بونتي فيكيو، فلورنسا تتبّع المتاجر من ضفة إلى أخرى. 512",
+    "de": "Diorama 3D florence Ponte Vecchio, Florenz Folge den Läden über den Fluss. 512",
+    "es": "Diorama 3D florence Ponte Vecchio, Florencia Sigue las tiendas de una orilla a otra. 512",
+    "fr": "Diorama 3D florence Ponte Vecchio, Florence Suivez les boutiques d’une rive à l’autre. 512",
+    "it": "Diorama 3D florence Ponte Vecchio, Firenze Segui le botteghe da una riva all’altra. 512",
+    "ja": "Diorama 3D florence フィレンツェ・ヴェッキオ橋 対岸まで続く橋の上の店をたどってみましょう。 512",
+    "ko": "Diorama 3D florence 피렌체 베키오 다리 강 건너편까지 늘어선 상점을 따라가 보세요. 512",
+    "pt": "Diorama 3D florence Ponte Vecchio, Florença Siga as lojas de uma margem à outra. 512",
+    "zh": "Diorama 3D florence 佛罗伦萨 · 老桥 顺着桥上的商铺，从河岸走到对岸。 512"
   },
   "dataaltPonteVecchioFlorence": {
     "en": "Ponte Vecchio, Florence",
@@ -946,18 +946,6 @@
     "ko": "2D · 1K는 1크레딧, 2K는 2크레딧입니다.",
     "pt": "2D · 1K custa 1 crédito e 2K custa 2 créditos.",
     "zh": "2D · 1K 每张 1 积分，2K 每张 2 积分。"
-  },
-  "textDiorama256256M5": {
-    "en": "Diorama · 256 × 256 m · 5 credits",
-    "ar": "Diorama · 256 × 256 م · 5 نقاط",
-    "de": "Diorama · 256 × 256 m · 5 Credits",
-    "es": "Diorama · 256 × 256 m · 5 créditos",
-    "fr": "Diorama · 256 × 256 m · 5 crédits",
-    "it": "Diorama · 256 × 256 m · 5 crediti",
-    "ja": "Diorama · 256 × 256 m · 5 クレジット",
-    "ko": "Diorama · 256 × 256m · 5크레딧",
-    "pt": "Diorama · 256 × 256 m · 5 créditos",
-    "zh": "Diorama · 256 × 256 米 · 5 积分"
   },
   "textStartFreeEveryNewAccount": {
     "en": "Start free — every new account gets",
@@ -1846,17 +1834,5 @@
     "ko": "가입 시 무료 크레딧 1개, 카드 등록 불필요",
     "pt": "1 crédito grátis no cadastro — sem cartão de crédito",
     "zh": "注册即送 1 积分，无需信用卡"
-  },
-  "textEarlierSample": {
-    "en": "Earlier sample · New builds cover 256 × 256 m.",
-    "ar": "مثال سابق · مساحة النماذج الجديدة 256 × 256 م.",
-    "de": "Früheres Beispiel · Neue Modelle umfassen 256 × 256 m.",
-    "es": "Ejemplo anterior · Los modelos nuevos cubren 256 × 256 m.",
-    "fr": "Ancien exemple · Les nouveaux modèles couvrent 256 × 256 m.",
-    "it": "Esempio precedente · I nuovi modelli coprono 256 × 256 m.",
-    "ja": "以前の作例 · 新規作成は 256 × 256 m です。",
-    "ko": "이전 예시 · 새 모델은 256 × 256 m입니다.",
-    "pt": "Exemplo anterior · Novos modelos cobrem 256 × 256 m.",
-    "zh": "早期样例 · 新建模型范围为 256 × 256 米。"
   }
 }

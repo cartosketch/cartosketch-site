@@ -1,28 +1,33 @@
 ---
-title: "Frame a 256 m street scene"
-description: "Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery."
+title: "256 m or 512 m? Frame a street before you build"
+description: "Pan the map to frame the whole model. Choose 256 × 256 m for 5 credits or 512 × 512 m for 8 credits. Quotes are free. Pay only on delivery."
 category: "Diorama guide"
 date: "2026-12-15"
 author: "Jack Pan"
-ctaHref: "/dash/dioramas/new?lat=51.5129&lng=-0.2026"
+ctaHref: "/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256"
 coverImage: "/content-examples/2026-12/diorama/london/2.webp"
 updated: '2026-12-26'
 ---
 
-Open [Notting Hill, London](/dash/dioramas/new?lat=51.5129&lng=-0.2026) or choose **Diorama** in [New](/dash/chats) and try London. Centre the bend in the street near 51.51290, −0.20260. Leave room behind the roofs and check the green on the opposite side.
+Open [Notting Hill, London](/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256) or choose **Diorama** in [New](/dash/chats) and try London. Centre the bend in the street near 51.51290, −0.20260. Leave room behind the roofs and check the green on the opposite side.
 
-Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.
+Pan the map to frame the whole model. Choose 256 × 256 m for 5 credits or 512 × 512 m for 8 credits. Quotes are free. Pay only on delivery.
 
 :::image src="/content-examples/2026-12/diorama/london/2.webp" alt="A second angle on the short streets and gardens of Notting Hill" caption="London, 256 m. Pick out a corner and one nearby green space."
 :::
 
 ## When a building crosses the edge
 
-Move the map until the main roof and its nearest intersection both fit. If the whole street is too long, prioritise one corner. For a wider scene, try a [2D map](/dash/maps/new).
+Move the map until the main roof and its nearest intersection both fit. If the whole street is too long, prioritise one corner. To include the next block, keep the same centre and switch to **512 m**. Doubling the side length covers four times the area for 3 more credits. [Try the wider London view](/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=512).
 
-Select **Get quote**. Check the centre and the edges. The quote is valid for 15 minutes. Use **Change view** to move the map and get a fresh quote. When the scene looks right, select **Confirm 5 credits**.
+Select **Get quote** for free. Check the centre and all four edges. You have 15 minutes to confirm once the quote is ready. To pan or switch sizes, choose **Change view** and get a fresh quote.
 
-:::image src="/content-examples/2026-12/studio/quote.png" alt="Diorama · 256 × 256 m · Get quote" caption="Example balance"
+At either size, the buildings in view determine whether the model uses procedural modeling or Astra. To bring out a landmark, highlight a building that fits entirely in view. This selects Astra at the same price. Changing the highlight keeps the original countdown.
+
+:::image src="/content-examples/2026-12/studio/quote-256.png" alt="Quote for a 256 m model with a 5-credit confirmation button" caption="For this 256 m street scene, choose Confirm 5 credits after reviewing the quote."
+:::
+
+:::image src="/content-examples/2026-12/studio/quote-512.png" alt="Quote for a 512 m model using Astra with an 8-credit confirmation button" caption="For this 512 m neighbourhood, choose Confirm 8 credits. Both screenshots show an example balance and building count."
 :::
 
 Return to **Dioramas** to check progress. Once delivered, rotate the model in the browser and use **Download ZIP** to keep the GLB, preview and attribution together. A share link can include an interactive 3D preview. Keep the source credits with the model.

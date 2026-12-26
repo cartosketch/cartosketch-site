@@ -117,7 +117,7 @@ for (const lang of languages) {
     }
   }
 }
-// Hosted Diorama accepts 256 m only. World has a separate two-size price list.
+// Diorama examples must open at the size advertised on each card.
 const studioImages = "/content-examples/2026-12/studio/";
 for (const lang of languages) {
   const page = (path: string) =>
@@ -125,12 +125,13 @@ for (const lang of languages) {
   const prices = page("/pricing");
   const model = prices("[data-diorama-pricing]");
   assert.match(model.text(), /256 × 256.*5/s, lang);
-  assert.doesNotMatch(model.text(), /512/, lang);
+  assert.match(model.text(), /512 × 512.*8/s, lang);
+  assert.match(model.text(), /Astra/, lang);
   assert.deepEqual(
     prices("[data-diorama-size]")
       .map((_, el) => prices(el).attr("data-diorama-size"))
       .get(),
-    ["256"],
+    ["256", "512"],
   );
   assert.match(prices('[data-world-allowance="512"]').text(), /World.*512.*8/s);
   for (const path of ["/", "/gallery", "/guides"]) {
@@ -138,10 +139,16 @@ for (const lang of languages) {
     const examples = $("[data-city-views]");
     assert.equal(examples.length, 3, lang + path);
     for (const card of examples) {
-      assert.doesNotMatch($(card).text(), /512/, lang + path);
       const link = $(card).find('a[href^="/dash/dioramas/new"]').attr("href");
       assert(link, lang + path);
       const url = new URL(link, origin);
+      const small = url.searchParams.get("lat") === "51.5129";
+      assert.equal(url.searchParams.get("size"), small ? "256" : "512", link);
+      assert.match(
+        $(card).text(),
+        small ? /256 × 256.*5/ : /512 × 512.*8/,
+        lang + path,
+      );
       for (const key of ["lat", "lng"])
         assert(
           url.searchParams.has(key) &&
@@ -157,8 +164,8 @@ for (const lang of languages) {
     lang,
   );
   for (const [path, image] of [
-    ["/guides/create-a-3d-city-diorama", "quote"],
-    ["/guides/choose-a-diorama-area", "quote"],
+    ["/guides/create-a-3d-city-diorama", "quote-256"],
+    ["/guides/choose-a-diorama-area", "quote-256"],
     ["/guides/create-with-ai-chat", "map"],
     ["/guides/edit-map-art-with-ai-chat", "edit"],
     ["/guides/turn-your-marathon-gpx-into-wall-art", "route"],
@@ -171,15 +178,20 @@ for (const lang of languages) {
       lang + path,
     );
     const text = $("main").text();
-    if (image === "quote") {
+    if (image === "quote-256") {
       for (const label of [
         "Get quote",
         "Change view",
         "Confirm 5 credits",
+        "Confirm 8 credits",
+        "Astra",
         "Download ZIP",
       ])
         assert(text.includes(label), lang + path + label);
-      assert.doesNotMatch(text, /512 *[m米×]/, lang + path);
+      assert(
+        $('main img[src="' + studioImages + 'quote-512.png"]').length,
+        lang + path,
+      );
     }
     if (image === "edit")
       assert(

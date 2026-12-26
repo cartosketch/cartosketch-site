@@ -6,7 +6,7 @@ date: "2026-12-15"
 author: "Jack Pan"
 readingTime: "4 min read"
 coverImage: "/content-examples/2026-12/diorama/chicago/0.webp"
-ctaHref: "/dash/dioramas/new?lat=41.8816&lng=-87.6318"
+ctaHref: "/dash/dioramas/new?lat=41.8816&lng=-87.6318&size=512"
 aiDisclosure: "Map illustrations and 3D details are AI-assisted. The pairs show the same city at different scales. They compare uses, not positional accuracy."
 updated: '2026-12-26'
 ---
@@ -24,9 +24,9 @@ Drag the divider across the river. In the comic illustration the bends and stree
 
 Now look at a smaller square in the Loop. Pick a narrow street between two towers. A roof can hide the whole street when viewed from one side. Rotate the model and that street comes back into view.
 
-These earlier renders illustrate how to read the model. New builds use a fixed 256 × 256 m view.
+These early renders show how to read the model. For your own scene, try 256 m for a street corner or 512 m for the surrounding blocks.
 
-:::image src="/content-examples/2026-12/diorama/chicago/0.webp" alt="A block of tall towers and narrow streets in Chicago’s Loop" caption="The Loop, 512 m. The flat faces at the edge are cuts through buildings. [Turn this example](/guides#diorama-examples) or [use this square](/dash/dioramas/new?lat=41.8816&lng=-87.6318)."
+:::image src="/content-examples/2026-12/diorama/chicago/0.webp" alt="A block of tall towers and narrow streets in Chicago’s Loop" caption="The Loop, 512 m. The flat faces at the edge are cuts through buildings. [Turn this example](/guides#diorama-examples) or [use this square](/dash/dioramas/new?lat=41.8816&lng=-87.6318&size=512)."
 :::
 
 ## Florence, from the Arno to the shops on the bridge
@@ -36,7 +36,7 @@ A print can give the river room to cross the page. In this drawing, the colour o
 :::image src="/examples/map/styles/da-vinci-florence-sketch.jpg" alt="Florence illustrated with fine ink lines on warm paper" caption="[See the Florence source map and illustration together](/gallery/da-vinci-map-art)."
 :::
 
-:::image src="/content-examples/2026-12/diorama/florence/0.webp" alt="Ponte Vecchio between two clusters of terracotta roofs" caption="Ponte Vecchio, 512 m. Follow the roofs from one bank to the other. [Use the Florence square](/dash/dioramas/new?lat=43.768&lng=11.2531)."
+:::image src="/content-examples/2026-12/diorama/florence/0.webp" alt="Ponte Vecchio between two clusters of terracotta roofs" caption="Ponte Vecchio, 512 m. Follow the roofs from one bank to the other. [Use the Florence square](/dash/dioramas/new?lat=43.768&lng=11.2531&size=512)."
 :::
 
 For the miniature, the little roofs on the bridge are the point of the story. You can see how a row of buildings carries on over water. You still need a lower view to [inspect what happens under a bridge](/guides/inspect-bridges-in-a-diorama).
@@ -46,8 +46,8 @@ For the miniature, the little roofs on the bridge are the point of the story. Yo
 | Decision | Map | Diorama |
 | --- | --- | --- |
 | Best fit | Frame a print or send an image | Turn a neighbourhood around and explore it |
-| Set up | Frame a view, choose an art style and ratio | Pan the 256 m map and get a quote |
-| Price on delivery | 1K costs 1 credit, paid 2K costs 2 | 256 × 256 m costs 5 credits |
+| Set up | Frame a view, choose an art style and ratio | Pan the map and get a free quote |
+| Price on delivery | 1K costs 1 credit, paid 2K costs 2 | 256 × 256 m costs 5 credits, 512 × 512 m costs 8 credits |
 | Files | Watermarked JPEG or eligible clean PNG | ZIP with GLB, preview and credits |
 | Next change | Edit an existing illustration or reframe and regenerate | Rotate freely, or confirm a new order for another build |
 

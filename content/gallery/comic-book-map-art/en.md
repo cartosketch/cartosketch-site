@@ -37,12 +37,10 @@ Chicago’s street grid and river fork give you two shapes to look for when the 
 
 Pick an intersection in the comic and count the blocks to the river. Now look between the towers below. Which stretches of street disappear behind the nearest buildings?
 
-Earlier sample · New builds cover 256 × 256 m.
-
 :::image src="/content-examples/2026-12/diorama/chicago/0.webp" alt="An oblique view of Chicago with streets disappearing behind the nearest towers" caption="Same city, different frames. This miniature spans 512 m. [Change angles to look between the towers](/guides#diorama-examples)."
 :::
 
-[Map](/dash/maps/new) · [Diorama](/dash/dioramas/new?lat=41.8816&lng=-87.6318) · Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.
+[Map](/dash/maps/new) · [Diorama](/dash/dioramas/new?lat=41.8816&lng=-87.6318&size=512) · Pan the map to frame the whole model. Choose 256 × 256 m for 5 credits or 512 × 512 m for 8 credits. Quotes are free. Pay only on delivery.
 
 Miniature map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). [Mapzen terrain credits](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
 

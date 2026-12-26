@@ -138,6 +138,7 @@ try {
       await page.setViewportSize({ width, height: 844 });
       for (const guide of [
         "create-a-3d-city-diorama",
+        "choose-a-diorama-area",
         "turn-a-travel-photo-into-art",
         "create-with-ai-chat",
         "turn-your-marathon-gpx-into-wall-art",

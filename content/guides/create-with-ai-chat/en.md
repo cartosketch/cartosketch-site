@@ -19,6 +19,7 @@ Start a map with a place, a route with your recorded track or a world with a lan
 | --- | --- | --- |
 | A digital illustration of a place | Map artwork | A landmark or address, plus its city and country |
 | Artwork of a run, ride or hike | Route artwork | Your GPX or FIT file |
+| A 3D model to rotate or download | Diorama | A street or landmark and its city |
 | A playable save | World | A landmark or street, plus its city and country |
 
 A Minecraft-style picture is Map artwork. World V3 creates a playable save for Minecraft Java Edition 1.20.4 in Creative mode. If that distinction matters, say “playable world” or “2D artwork” in your first message.
@@ -35,6 +36,8 @@ A Minecraft-style picture is Map artwork. World V3 creates a playable save for M
 ## What to check before confirming
 
 For Map and Route artwork, choose the style and composition first. Free access generates at 1K. Plus/Pro or a remaining credit-pack balance unlocks 2K; 1K and 2K cost 1 and 2 credits per successful image generation respectively. Every account can select the supported regular aspect ratios.
+
+For a [Diorama](/guides/create-a-3d-city-diorama), ask for a 3D model of a street. Pan the map to frame the whole model. Choose 256 × 256 m for 5 credits or 512 × 512 m for 8 credits. Quotes are free. Pay only on delivery. The price is the same for procedural modeling and Astra.
 
 For World V3, pan the map to frame your location. The entire map you see becomes your world. A **256 × 256 m** world costs **5 credits**. Choose **512 × 512 m** for **8 credits** to include more of the surrounding streets. Check the view again after changing the size.
 

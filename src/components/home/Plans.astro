@@ -13,7 +13,7 @@ const {lang}=Astro.props
       <p class="text-muted-foreground max-w-2xl mx-auto">
         {copy.textFreeAccountsGenerate1KImages[lang]}
         <span class="block">{copy.text2D1KCosts1Credit2[lang]}</span>
-        <a href={localize(lang,"/pricing#diorama-allowance")} class="block font-medium underline underline-offset-4">{copy.textDiorama256256M5[lang]}</a>
+        <a href={localize(lang,"/pricing#diorama-allowance")} class="block font-medium underline underline-offset-4">Diorama · {prices.text256256M5Credits[lang]} / {prices.text512512M8Credits[lang]}</a>
         <a href={localize(lang,"/pricing#world-pricing")} class="block font-medium underline underline-offset-4">World · {prices.text256256M5Credits[lang]} / {prices.text512512M8Credits[lang]}</a>
       </p>
     </div>

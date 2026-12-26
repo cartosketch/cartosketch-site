@@ -15,7 +15,7 @@ updated: '2026-12-26'
 You have room for one picture on a postcard. Would you show the shape of a square or the skyline above it? Drag each divider all the way across before you decide.
 :::
 
-These earlier renders illustrate how to read the model. New builds use a fixed 256 × 256 m view.
+These early renders show how to read the model. For your own scene, try 256 m for a street corner or 512 m for the surrounding blocks.
 
 ## Budapest · Follow the roof to its centre
 

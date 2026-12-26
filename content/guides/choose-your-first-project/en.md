@@ -22,7 +22,7 @@ One afternoon in Florence could leave you with a photograph, a favourite street 
 | The view from your camera | [Photo](/dash/photos/new) | Which details must stay inside the crop? |
 | The shape of a neighbourhood | [Map](/dash/maps/new) | Where should the edges of the print fall? |
 | The exact path you took | [Route](/dash/routes/new) | Does the recorded track include the whole walk? |
-| The height and spacing of buildings | [Diorama](/dash/dioramas/new?lat=43.768&lng=11.2531) | Can you fit the subject and its surroundings in one square? |
+| The height and spacing of buildings | [Diorama](/dash/dioramas/new?lat=43.768&lng=11.2531&size=512) | Can you fit the subject and its surroundings in one square? |
 
 ## Make an illustration
 
@@ -32,12 +32,10 @@ If your favourite detail is already in a photo, [frame the original shot](/guide
 
 ## Explore the rooftops
 
-Earlier sample · New builds cover 256 × 256 m.
-
 :::image src="/content-examples/2026-12/diorama/florence/0.webp" alt="The Arno and a roofed crossing in the Florence model" caption="[Try the eight views](/guides#diorama-examples) to see how the bridge sits between the riverbanks."
 :::
 
-Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.
+Pan the map to frame the whole model. Choose 256 × 256 m for 5 credits or 512 × 512 m for 8 credits. Quotes are free. Pay only on delivery.
 
 ## Read the price before you confirm
 

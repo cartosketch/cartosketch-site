@@ -156,16 +156,16 @@
     "zh": "把转角完整留在画面里"
   },
   "textTryTheLondonExampleBelow": {
-    "en": "Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.",
-    "ar": "حرّك الخريطة. يتحول المشهد المرئي كاملًا بحجم 256 × 256 م إلى مجسم. Get quote مجاني. أكّد تكلفة 5 أرصدة لبدء البناء ويُخصم المبلغ عند التسليم.",
-    "de": "Verschiebe die Karte. Die gesamte sichtbare Fläche von 256 × 256 m wird zum Modell. Get quote ist kostenlos. Bestätige 5 Credits für den Bau. Die Abbuchung erfolgt bei Lieferung.",
-    "es": "Desplaza el mapa. Toda la vista de 256 × 256 m se convierte en el modelo. Get quote es gratis. Confirma 5 créditos para iniciar la creación. Se cobran al entregar el modelo.",
-    "fr": "Déplacez la carte. Toute la vue de 256 × 256 m devient le modèle. Get quote est gratuit. Confirmez les 5 crédits pour lancer la création. Ils sont débités à la livraison.",
-    "it": "Sposta la mappa. L’intera vista di 256 × 256 m diventa il modello. Get quote è gratuito. Conferma 5 crediti per iniziare. L’addebito avviene alla consegna.",
-    "ja": "地図を動かして構図を決めます。表示中の 256 × 256 m 全体が模型になります。Get quote は無料です。5 クレジットの見積もりを承認すると作成が始まり、納品時に課金されます。",
-    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 256 × 256 m 전체가 모델이 됩니다. Get quote는 무료입니다. 5크레딧 견적을 확인하면 제작을 시작하고 전달 시 차감합니다.",
-    "pt": "Mova o mapa. Toda a vista de 256 × 256 m vira o modelo. Get quote é gratuito. Confirme 5 créditos para iniciar. A cobrança ocorre na entrega.",
-    "zh": "平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。"
+    "en": "Pan the map to frame the whole model. Choose 256 × 256 m for 5 credits or 512 × 512 m for 8 credits. Quotes are free. Pay only on delivery.",
+    "ar": "حرّك الخريطة لتأطير النموذج بأكمله. اختر 256 × 256 م مقابل 5 أرصدة أو 512 × 512 م مقابل 8 أرصدة. عرض السعر مجاني والدفع عند التسليم فقط.",
+    "de": "Verschiebe die Karte, bis der Ausschnitt passt. Die gesamte Ansicht wird zum Modell. 256 × 256 m kosten 5 Credits, 512 × 512 m kosten 8 Credits. Das Angebot ist kostenlos. Du zahlst erst bei Lieferung.",
+    "es": "Mueve el mapa para encuadrar el modelo completo. Elige 256 × 256 m por 5 créditos o 512 × 512 m por 8 créditos. El presupuesto es gratis. Solo pagas al recibir el modelo.",
+    "fr": "Déplacez la carte pour cadrer le modèle entier. Choisissez 256 × 256 m pour 5 crédits ou 512 × 512 m pour 8 crédits. Le devis est gratuit. Vous payez uniquement à la livraison.",
+    "it": "Sposta la mappa per inquadrare l’intero modello. Scegli 256 × 256 m per 5 crediti o 512 × 512 m per 8 crediti. Il preventivo è gratuito. Paghi solo alla consegna.",
+    "ja": "地図を動かして構図を決めると、表示範囲全体が模型になります。256 × 256 m は 5 クレジット、512 × 512 m は 8 クレジットです。見積もりは無料で、完成時にのみ課金されます。",
+    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 지도 전체가 모델이 됩니다. 256 × 256 m는 5크레딧, 512 × 512 m는 8크레딧입니다. 견적은 무료이며 완성된 모델을 받을 때만 결제합니다.",
+    "pt": "Mova o mapa para enquadrar o modelo inteiro. Escolha 256 × 256 m por 5 créditos ou 512 × 512 m por 8 créditos. O orçamento é grátis. Você só paga na entrega.",
+    "zh": "平移地图，整张可见地图就是模型范围。256 × 256 米需要 5 积分，512 × 512 米需要 8 积分。报价免费，成功交付才扣点。"
   },
   "textWhenTheModelIsReady": {
     "en": "When the model is ready, try to find your turn from the other side. Send the preview with a note about the walk. Save the ZIP with the model and attribution.",

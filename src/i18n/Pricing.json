@@ -60,16 +60,16 @@
     "zh": "512 × 512 米 · 8 积分"
   },
   "textCheckAnAreaForFree": {
-    "en": "Pan the map to fit the street. The entire 256 × 256 m view becomes the model. Get quote is free. Confirm 5 credits to build, charged on delivery.",
-    "zh": "平移地图，让街道完整入镜。整张 256 × 256 米的可见地图就是模型范围。点击 Get quote 免费获取报价，确认 5 积分后开始构建，交付时扣点。",
-    "de": "Verschiebe die Karte. Die gesamte sichtbare Fläche von 256 × 256 m wird zum Modell. Get quote ist kostenlos. Bestätige 5 Credits für den Bau. Die Abbuchung erfolgt bei Lieferung.",
-    "es": "Desplaza el mapa. Toda la vista de 256 × 256 m se convierte en el modelo. Get quote es gratis. Confirma 5 créditos para iniciar la creación. Se cobran al entregar el modelo.",
-    "fr": "Déplacez la carte. Toute la vue de 256 × 256 m devient le modèle. Get quote est gratuit. Confirmez les 5 crédits pour lancer la création. Ils sont débités à la livraison.",
-    "it": "Sposta la mappa. L’intera vista di 256 × 256 m diventa il modello. Get quote è gratuito. Conferma 5 crediti per iniziare. L’addebito avviene alla consegna.",
-    "pt": "Mova o mapa. Toda a vista de 256 × 256 m vira o modelo. Get quote é gratuito. Confirme 5 créditos para iniciar. A cobrança ocorre na entrega.",
-    "ja": "地図を動かして構図を決めます。表示中の 256 × 256 m 全体が模型になります。Get quote は無料です。5 クレジットの見積もりを承認すると作成が始まり、納品時に課金されます。",
-    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 256 × 256 m 전체가 모델이 됩니다. Get quote는 무료입니다. 5크레딧 견적을 확인하면 제작을 시작하고 전달 시 차감합니다.",
-    "ar": "حرّك الخريطة. يتحول المشهد المرئي كاملًا بحجم 256 × 256 م إلى مجسم. Get quote مجاني. أكّد تكلفة 5 أرصدة لبدء البناء ويُخصم المبلغ عند التسليم."
+    "en": "Both sizes use procedural modeling or Astra depending on the buildings in view. Highlight a complete building to use Astra at no extra cost. Quotes are free. Pay only on delivery.",
+    "ar": "يُختار أسلوب النمذجة الإجرائية أو Astra تلقائيًا حسب المباني في كلا المقاسين. حدّد مبنى كاملًا لاستخدام Astra بلا تكلفة إضافية. عرض السعر مجاني والدفع عند التسليم فقط.",
+    "de": "Bei beiden Größen bestimmen die Gebäude, ob das Modell prozedural oder mit Astra erstellt wird. Markiere ein vollständiges Gebäude für Astra ohne Aufpreis. Das Angebot ist kostenlos, du zahlst erst bei Lieferung.",
+    "es": "En ambos tamaños, los edificios determinan si se usa el modelado procedural o Astra. Destaca un edificio completo para usar Astra sin coste adicional. El presupuesto es gratis y solo pagas al recibir el modelo.",
+    "fr": "Pour les deux formats, le choix entre modélisation procédurale et Astra dépend des bâtiments visibles. Mettez en avant un bâtiment entier pour utiliser Astra sans supplément. Devis gratuit, paiement à la livraison.",
+    "it": "Per entrambi i formati, gli edifici determinano la scelta tra modellazione procedurale e Astra. Evidenzia un edificio intero per usare Astra senza sovrapprezzo. Preventivo gratuito, pagamento alla consegna.",
+    "ja": "どちらのサイズでも建物に応じて自動生成方式と Astra が切り替わります。全体が収まる建物を指定すると追加料金なしで Astra を使えます。見積もりは無料で、完成時にのみ課金されます。",
+    "ko": "두 크기 모두 건물에 따라 절차적 모델링 또는 Astra를 자동으로 사용합니다. 건물 전체가 보이는 대상을 강조하면 추가 비용 없이 Astra를 사용합니다. 견적은 무료이며 완성된 모델을 받을 때만 결제합니다.",
+    "pt": "Nos dois tamanhos, os edifícios determinam a escolha entre modelagem procedural e Astra. Destaque um edifício inteiro para usar Astra sem custo extra. O orçamento é grátis e você só paga na entrega.",
+    "zh": "两档尺寸都会根据建筑情况自动选择程序化建模或 Astra。指定一栋完整入镜的重点建筑即可使用 Astra，无需加价。报价免费，成功交付才扣点。"
   },
   "textCompareAllPlansSideBy": {
     "en": "Compare all plans side by side",
