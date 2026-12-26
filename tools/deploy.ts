@@ -68,6 +68,11 @@ assert(
 const origin = checkBindings(branch, result.deployment_configs);
 if (branch === "main") {
   assert(origin);
+  assert(
+    createHash("sha256").update(origin).digest("hex") ===
+      env.RUST_ORIGIN_SHA256,
+    "Unexpected Pages origin",
+  );
   console.log("::add-mask::" + origin);
   // Keep the existing Pages binding out of the repository and the CI artifact.
   const config = JSON.parse(readFileSync("wrangler.jsonc", "utf8"));
@@ -117,7 +122,11 @@ assert.match(
 );
 appendFileSync(
   env.GITHUB_OUTPUT!,
-  "url=" + details.url + "\npreview=" + (branch !== "main") + "\n",
+  "url=" +
+    (branch === "main" ? "https://cartosketch.com" : details.url) +
+    "\npreview=" +
+    (branch !== "main") +
+    "\n",
 );
 appendFileSync(
   env.GITHUB_STEP_SUMMARY!,

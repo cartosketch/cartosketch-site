@@ -27,6 +27,15 @@ bun tests/preview.ts
 node tests/browser.mjs
 ```
 
-构建命令执行检查、打包与路由校验。输出目录为 `dist`。在 Cloudflare Pages 的 Git 集成中可设置 `NODE_VERSION=24`、`BUN_VERSION=1.5.0`、`SKIP_DEPENDENCY_INSTALL=1`，以 `bun install --frozen-lockfile --ignore-scripts && bun run build:pages` 构建。
+构建命令执行检查、打包与路由校验，产物位于 `dist`。本地及 Pages 预览禁止索引，登录、控制台与 API 等动态入口返回 503。预览和本地测试无需正式凭据。
 
-预览仅支持本机和 Pages 预览域，禁止索引。登录、控制台与 API 等动态入口返回 503。此仓库不包含正式回源配置，不应直接绑定正式域名。GitHub Actions 只执行测试，仓库公开时以及公开后的 main 推送和 PR 自动运行，也可手动触发。测试不需要部署凭据。
+## 自动发布
+
+[Astro CI](.github/workflows/ci.yml) 验证 PR 和 main，也可以手动执行。main 推送额外校验兼容期内的公开静态资源。每次构建的 Pages 产物与摘要保留七天。
+
+[Cloudflare Pages](.github/workflows/cd.yml) 只在本站仓库的 CI 成功后发布。它从 main 读取部署工具，复核提交、目标环境、项目与文件摘要，用 Wrangler Direct Upload 上传同一份产物。无需再开启 Pages Git 集成。
+
+- 外部 PR 和手动 CI 只运行检查。同仓库 PR 发布隔离预览。
+- main 推送在 `PAGES_PRODUCTION_ENABLED=true` 时发布正式站，关闭时只更新预览。改变开关后需要新的推送。关闭开关不会撤回现有版本。
+- `pages-preview` 和 `pages-production` 两个 GitHub 环境都只允许 main 分支。部署令牌仅在发布步骤注入。正式回源地址沿用现有 Pages 配置，不进入源码或构建产物。
+- 预览自动核验静态文件、动态隔离和浏览器交互。正式发布后核验站点地图、首页、健康检查和匿名登录跳转。若需回退，先暂停生产发布，在 Pages 中回滚到上一份通过验收的生产部署，复核正式域名。
