@@ -4,7 +4,13 @@ updates:
     directory: /
     schedule:
       interval: weekly
+      day: tuesday
+      time: "04:00"
+      timezone: Asia/Shanghai
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
+      day: tuesday
+      time: "04:00"
+      timezone: Asia/Shanghai
