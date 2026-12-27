@@ -1,3 +1,4 @@
+import { digest, fileResponse } from "./files";
 import { touch } from "./touch.js";
 import routes from "./generated.json";
 
@@ -24,6 +25,9 @@ async function dynamic(request, env) {
   headers.delete("host");
   headers.set("X-CS-Origin-Key", env.ORIGIN_KEY);
   for (const name of [
+    "X-CS-Delivery",
+    "X-CS-R2-Get",
+    "X-CS-R2-Size",
     "X-Preview-Key",
     "X-CS-Landing",
     "X-P1-Case",
@@ -32,6 +36,15 @@ async function dynamic(request, env) {
   ])
     headers.delete(name);
   try {
+    if (
+      ["GET", "HEAD"].includes(request.method) &&
+      /^\/(dash|r|api\/v1\/shares)\//.test(url.pathname)
+    ) {
+      headers.set(
+        "X-CS-Delivery",
+        await digest("cartosketch-files-v1:" + env.ORIGIN_KEY),
+      );
+    }
     const upstream = new Request(
       env.RUST_ORIGIN + url.pathname + url.search,
       request,
@@ -46,7 +59,14 @@ async function dynamic(request, env) {
       origin.body?.cancel().catch(() => {});
       return empty(503, { "Retry-After": "5" });
     }
+    if (
+      origin.headers.has("X-CS-R2-Get") ||
+      origin.headers.has("X-CS-R2-Size")
+    ) {
+      return await fileResponse(request, origin);
+    }
     const response = new Response(origin.body, origin);
+    response.headers.delete("X-CS-Delivery");
     response.headers.delete("X-CS-Origin-Key");
     for (const [key, value] of Object.entries(privateHeaders))
       response.headers.set(key, value);

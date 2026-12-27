@@ -27,6 +27,12 @@ bun run preview --ip 127.0.0.1 --port 8907
 
 [打包器](../tools/package.ts)产出 `dist/`、`worker/generated.json` 与 `checksums.json`。静态 HTML 和动态请求禁止共享缓存。发布时保留[兼容资产清单](../tools/compat.ts)中的旧地址，移除前检查兼容期和实际访问。
 
+## 作品文件传输
+
+[文件处理](../worker/files.ts)沿用动态页面的同源路径。每次请求先由 App 校验权限并选择文件，Worker 只对已授权的单个对象发起短时 GET。预览环境不接入私有存储。禁止记录内部响应头、签名地址和分享令牌，禁止把浏览器凭据带到对象存储。
+
+下载和预览支持单段 Range。使用上次的 ETag 作为 If-Range，文件变化时重新取完整内容。响应禁止共享缓存。[交付测试](../tests/files.ts)检查分段重组、越界、撤销、文件替换和凭据隔离。与 App 配套变更时先部署兼容的 App，回退可先恢复旧 Pages。
+
 ## 发布与回退
 
 [CI](../.github/workflows/ci.yml)构建和验证上传包，[CD](../.github/workflows/cd.yml)核对来源、分支、目标项目与当前提交，通过 Wrangler 发布同一份产物。内部 PR 使用预览，外部 PR 不接触部署凭据。生产开关和回退流程见 [README](../README.md)。

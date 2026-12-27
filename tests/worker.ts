@@ -1,3 +1,4 @@
+import { files } from "./files";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
@@ -241,3 +242,4 @@ console.log(
   Object.keys(sums).length,
   "checksums, all routes, redirects, maintenance, first-touch, isolation and fallback",
 );
+await files(visit, backend, originKey);

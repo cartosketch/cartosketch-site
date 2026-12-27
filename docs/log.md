@@ -17,3 +17,7 @@
 ## [2026-12-27] update | 优先使用 Markdown
 
 [文档索引](index.md)明确默认交付 Markdown，仅在 Markdown 无法呈现所需效果时使用 ChatGPT Sites。
+
+## [2026-12-27] update | 作品文件同源交付
+
+[Pages 指南](astro_pages.md)补充 Worker 文件读取、续传、凭据隔离和回退顺序。
