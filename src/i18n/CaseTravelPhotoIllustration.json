@@ -202,5 +202,17 @@
     "ko": "나만의 지도 선물 만들기",
     "pt": "Crie um presente com um mapa pessoal",
     "zh": "制作有纪念意义的地图礼物"
+  },
+  "pan": {
+    "en": "Slide to move the two crops across the Florence model. Watch the riverbanks at the ends of the bridge. Both views show the input before illustration.",
+    "ar": "حرّك شريط التمرير لتغيير موضع الإطارين على نموذج فلورنسا. راقب ضفتي النهر عند طرفي الجسر. الصورتان تعرضان الأصل قبل الرسم.",
+    "de": "Verschiebe beide Ausschnitte im Florenz-Modell. Achte auf die Ufer an den Brückenenden. Beide Ansichten zeigen die Vorlage vor der Illustration.",
+    "es": "Desliza para mover ambos encuadres sobre la maqueta de Florencia. Fíjate en las orillas a ambos lados del puente. Ambos muestran la imagen antes de ilustrarla.",
+    "fr": "Déplacez les deux cadrages sur la maquette de Florence. Observez les rives aux extrémités du pont. Les deux vues montrent l’image avant illustration.",
+    "it": "Sposta le due inquadrature sul modello di Firenze. Osserva le rive alle estremità del ponte. Entrambe mostrano l’immagine prima dell’illustrazione.",
+    "ja": "スライダーでフィレンツェ模型の二つの構図を動かし、橋の両端の岸に注目してください。どちらもイラスト生成前の画像です。",
+    "ko": "슬라이더로 피렌체 모형의 두 구도를 옮기면서 다리 양쪽 강변을 살펴보세요. 둘 다 일러스트를 만들기 전의 원본입니다.",
+    "pt": "Deslize para mover os dois enquadramentos na maquete de Florença. Observe as margens nas pontas da ponte. Ambos mostram a imagem antes da ilustração.",
+    "zh": "拖动滑块，移动佛罗伦萨模型的两种取景。留意桥头两边的河岸。两幅图都展示生成插画前的输入画面。"
   }
 }

@@ -25,6 +25,8 @@ const articles=await catalogue()
         <p class="leading-relaxed text-muted-foreground">{t.install}</p>
       </div>
     </div>
+    {path === "/use-cases/minecraft-neighborhoods" &&
+      <p class="border-s-2 border-primary ps-4 leading-relaxed">{t.pragueWalk}</p>}
     <ul class="space-y-2">
       {worldGuides.map(guide=><li><a class="text-primary underline underline-offset-4" href={localize(lang,guide)}>{articles.get(guide)?.get(lang)?.data.title}</a></li>)}
     </ul>

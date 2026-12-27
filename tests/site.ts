@@ -153,6 +153,29 @@ const studioImages = "/content-examples/2026-12/studio/";
 for (const lang of languages) {
   const page = (path: string) =>
     load(read(routes.files[localize(lang, path)].file));
+  const choices = page("/use-cases");
+  const guide = page("/guides/choose-your-first-project");
+  for (const kind of ["dioramas", "worlds", "maps", "routes", "photos"]) {
+    const selector = 'a[href^="/dash/' + kind + '/new"]';
+    assert(choices("main " + selector).length, lang + kind);
+    assert(guide("table " + selector).length, lang + kind);
+  }
+  assert.equal(guide('figure img[src*="lucerne"]').length, 2, lang);
+  for (const sport of ["cycling", "marathon"]) {
+    const poster = page("/use-cases/" + sport + "-posters");
+    assert.equal(poster("#paris").length, 1, lang + sport);
+    for (const path of ["/dash/routes/new", "/dash/chats"]) {
+      assert(poster('main a[href="' + path + '"]').length, lang + sport + path);
+    }
+  }
+  const changes = page("/changelog");
+  assert.equal(
+    changes('time[datetime="2026-12-26"]')
+      .closest("li")
+      .find("[data-world-pricing]").length,
+    1,
+    lang,
+  );
   const prices = page("/pricing");
   const model = prices("[data-diorama-pricing]");
   assert.match(model.text(), /256 × 256.*5/s, lang);

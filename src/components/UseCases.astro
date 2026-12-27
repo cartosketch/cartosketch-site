@@ -15,6 +15,23 @@ const { lang } = Astro.props
       <p class="text-lg text-muted-foreground max-w-2xl leading-relaxed">{copy.textTurnAFamiliarBlockInto[lang]}</p>
     </header>
     <section class="space-y-4">
+      <h2 class="font-heading text-xl font-bold">{copy.files[lang]}</h2>
+      <div class="grid gap-3 sm:grid-cols-3">
+        {[
+          {format:"GLB · ZIP", actions:[["Diorama","/dash/dioramas/new"]]},
+          {format:"Minecraft Java 1.20.4 · ZIP", actions:[["World",createWorld]]},
+          {format:copy.images[lang]+" · JPEG / PNG", actions:[["Map","/dash/maps/new"],["Route","/dash/routes/new"],["Photo","/dash/photos/new"]]},
+        ].map(({format,actions})=>
+          <div class="flex flex-col justify-between gap-2 rounded-xl border bg-card p-4">
+            <p dir="auto" class="text-sm text-muted-foreground">{format}</p>
+            <div class="flex flex-wrap gap-x-4">{actions.map(([name,href])=>
+              <a href={href} class="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">{name}</a>)}</div>
+          </div>
+        )}
+      </div>
+      <a href={localize(lang,"/guides/choose-your-first-project")} class="inline-block text-sm underline underline-offset-4">{copy.guide[lang]}</a>
+    </section>
+    <section class="space-y-4">
       <h2 class="font-heading text-2xl font-bold"><a href={localize(lang,worldGuide)} class="hover:underline">{worldContent(lang).t.title}</a></h2>
       <WorldCases {lang}/>
       <a class="inline-flex rounded-full bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground" href={createWorld}>{worldContent(lang).t.create}</a>

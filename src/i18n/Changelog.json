@@ -97,5 +97,17 @@
     "ko": "만들기 시작",
     "pt": "Começar a criar",
     "zh": "开始创作"
+  },
+  "reopened": {
+    "en": "Create new worlds again. Older saves remain available for download only.",
+    "ar": "يمكنك إنشاء عوالم جديدة مجددًا. تظل العوالم القديمة متاحة للتنزيل فقط.",
+    "de": "Du kannst wieder Welten erstellen. Ältere Spielstände bleiben nur zum Download verfügbar.",
+    "es": "Ya puedes volver a crear mundos. Las partidas anteriores solo se pueden descargar.",
+    "fr": "Vous pouvez à nouveau créer des mondes. Les anciennes sauvegardes restent disponibles uniquement au téléchargement.",
+    "it": "Puoi di nuovo creare mondi. I vecchi salvataggi restano disponibili solo per il download.",
+    "ja": "ワールドの新規作成を再開しました。以前のセーブデータはダウンロードのみ可能です。",
+    "ko": "다시 새 월드를 만들 수 있습니다. 이전 저장 파일은 다운로드만 가능합니다.",
+    "pt": "Já pode voltar a criar mundos. Os mundos antigos continuam disponíveis apenas para download.",
+    "zh": "World 恢复创建。旧版存档仍可下载，无法编辑。"
   }
 }

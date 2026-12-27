@@ -166,5 +166,41 @@
     "ko": "자주 묻는 질문",
     "pt": "Perguntas frequentes",
     "zh": "常见问题"
+  },
+  "importTrack": {
+    "en": "Import GPX or FIT",
+    "ar": "استيراد GPX أو FIT",
+    "de": "GPX oder FIT importieren",
+    "es": "Importar GPX o FIT",
+    "fr": "Importer un GPX ou un FIT",
+    "it": "Importa GPX o FIT",
+    "ja": "GPX または FIT を読み込む",
+    "ko": "GPX 또는 FIT 가져오기",
+    "pt": "Importar GPX ou FIT",
+    "zh": "导入 GPX 或 FIT"
+  },
+  "cycling": {
+    "en": "In the Paris finish of the 2026 Tour, follow stage 21 into its final loops. Several passes can look like a single line. Check the approach before counting laps. Compare with the separate Paris Marathon course.",
+    "ar": "في ختام طواف فرنسا 2026 بباريس، تتبّع لفات المرحلة 21. قد تتداخل عدة لفات في خط واحد. قارنها بمسار ماراثون باريس المنفصل.",
+    "de": "Folge den Schlussrunden der 21. Etappe der Tour 2026 in Paris. Mehrere Runden können wie eine Linie aussehen. Vergleiche die Strecke mit dem Paris-Marathon.",
+    "es": "Sigue las vueltas finales de la etapa 21 del Tour de 2026 en París. Varias pasadas pueden parecer una sola línea. Compara con el recorrido del Maratón de París.",
+    "fr": "Suivez les derniers tours de la 21ᵉ étape du Tour 2026 à Paris. Plusieurs passages peuvent se confondre en un seul trait. Comparez avec le parcours du marathon de Paris.",
+    "it": "Segui i giri finali della tappa 21 del Tour 2026 a Parigi. Più passaggi possono sembrare una linea sola. Confronta il percorso con quello della maratona di Parigi.",
+    "ja": "2026 年ツール第 21 ステージのパリでの周回に注目。同じ道を何度通っても線は重なります。パリマラソンのコースと比べてみましょう。",
+    "ko": "2026 투르 21구간의 파리 마지막 바퀴를 따라가 보세요. 여러 번 지나간 길이 한 줄로 보일 수 있어요. 파리 마라톤 코스와 비교해 보세요.",
+    "pt": "Siga as voltas finais da etapa 21 do Tour de 2026 em Paris. Várias passagens podem parecer uma só linha. Compare com o percurso da Maratona de Paris.",
+    "zh": "沿着 2026 年环法第 21 赛段进入巴黎终点回环。同一路段经过几次，画上可能只有一条线。先找进入回环的路，再与巴黎马拉松的独立赛道对照。"
+  },
+  "marathon": {
+    "en": "Trace the Paris Marathon from the start to the finish. Compare its course with the overlapping laps of the Tour’s final stage in the same city.",
+    "ar": "تتبّع ماراثون باريس من البداية إلى النهاية وقارنه باللفات المتداخلة في المرحلة الأخيرة من طواف فرنسا.",
+    "de": "Verfolge den Paris-Marathon vom Start bis zum Ziel. Vergleiche die Strecke mit den überlappenden Runden des Tour-Finales in Paris.",
+    "es": "Sigue el Maratón de París de principio a fin y compáralo con las vueltas superpuestas de la última etapa del Tour.",
+    "fr": "Suivez le marathon de Paris du départ à l’arrivée. Comparez avec les boucles superposées de la dernière étape du Tour.",
+    "it": "Segui la maratona di Parigi dalla partenza al traguardo. Confrontala con i giri sovrapposti dell’ultima tappa del Tour.",
+    "ja": "パリマラソンをスタートからゴールまでたどり、ツール最終ステージで重なる周回と比べてみましょう。",
+    "ko": "파리 마라톤의 출발점부터 결승점까지 따라가며 투르 마지막 구간의 겹치는 길과 비교해 보세요.",
+    "pt": "Siga a Maratona de Paris da largada à chegada. Compare com as voltas sobrepostas da etapa final do Tour.",
+    "zh": "从起点沿巴黎马拉松赛道找到终点，再对照环法最后一站反复经过的路段。同一座城市，两场赛事的轨迹各有走法。"
   }
 }

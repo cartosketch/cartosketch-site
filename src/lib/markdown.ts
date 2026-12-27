@@ -269,6 +269,25 @@ export function article(body: string, lang: string) {
               "</ul></aside>",
           );
           break;
+        case "pair": {
+          const panel = (side: "left" | "right") =>
+            '<div><img loading="lazy" class="w-full rounded-lg aspect-[8/5] object-contain bg-muted" src="' +
+            url(side) +
+            '" alt="' +
+            a(side + "Alt") +
+            '"><p class="mt-2 text-center text-sm font-semibold">' +
+            a(side + "Label") +
+            "</p></div>";
+          html.push(
+            '<figure><div class="grid gap-4 sm:grid-cols-2">' +
+              panel("left") +
+              panel("right") +
+              "</div>" +
+              caption +
+              "</figure>",
+          );
+          break;
+        }
         case "compare": {
           if (!image) image = raw.after;
           const before =

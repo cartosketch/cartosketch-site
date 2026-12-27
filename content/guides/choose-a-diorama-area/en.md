@@ -6,7 +6,7 @@ date: "2026-12-15"
 author: "Jack Pan"
 ctaHref: "/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256"
 coverImage: "/content-examples/2026-12/diorama/london/2.webp"
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 
 Open [Notting Hill, London](/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256) or choose **Diorama** in [New](/dash/chats) and try London. Centre the bend in the street near 51.51290, −0.20260. Leave room behind the roofs and check the green on the opposite side.
@@ -15,6 +15,17 @@ Pan the map to frame the whole model. Choose 256 × 256 m for 5 credits or 512 �
 
 :::image src="/content-examples/2026-12/diorama/london/2.webp" alt="A second angle on the short streets and gardens of Notting Hill" caption="London, 256 m. Pick out a corner and one nearby green space."
 :::
+
+## What do the extra 3 credits buy?
+
+Keep the centre in Notting Hill. Pick a house on the bend and look for the next junction. Both quotes are free, so you can compare the full views before ordering one model.
+
+| View | Centre to each edge | What to check | Delivery credits |
+| --- | --- | --- | --- |
+| [256 m](/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256) | 128 m | Can you see the house, bend and green together? | 5 |
+| [512 m](/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=512) | 256 m | Does the extra 128 m on each side bring in the junction? | 8 |
+
+If you remember the bend, start small. If you remember how you got there, look for the approach street in the wider view. The screenshots below illustrate the confirmation step. Check your own quote for building counts.
 
 ## When a building crosses the edge
 

@@ -1,5 +1,6 @@
 ---
 import type { Language } from '../lib/urls'
+import RouteImport from "./RouteImport.astro"
 import copy from "../i18n/CaseCyclingPosters.json"
 import {localize} from "../lib/urls"
 interface Props {lang: Language; path: string}
@@ -35,6 +36,7 @@ const { lang } = Astro.props
         </div>
       </div>
     </header>
+    <RouteImport {lang} sport="cycling"/>
     <div class="space-y-6">
       <p class="text-lg leading-relaxed text-foreground/90 border-s-2 border-primary/60 ps-4">{copy.textAGrandTourIsThree[lang]}</p>
       <aside class="rounded-lg border border-border bg-muted/30 p-5">
@@ -182,7 +184,7 @@ const { lang } = Astro.props
         </div>
         <figcaption class="mt-2 text-xs text-center text-muted-foreground">{copy.textStage1TheOpeningGrand[lang]}</figcaption>
       </figure>
-      <figure class="my-2">
+      <figure id="paris" style="scroll-margin-top:6rem" class="my-2">
         <div dir="ltr" class="image-comparison relative w-full touch-none select-none overflow-hidden rounded-xl border border-border bg-muted" data-image-comparison style="--comparison-position: 50%;">
           <img src="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/cyberpunk-stage21-paris-input.png" alt={copy.altTourDeFrance2026Stage15[lang]} class="block h-auto w-full" loading="lazy" />
           <span class="pointer-events-none absolute end-2 top-2 rounded-full border border-border/50 bg-background/85 px-2 py-0.5 text-[11px] font-semibold text-foreground backdrop-blur">{copy.textRouteMap[lang]}</span>
@@ -313,6 +315,7 @@ const { lang } = Astro.props
         </div>
       </div>
     </header>
+    <RouteImport {lang} sport="cycling"/>
     <div class="space-y-6">
       <p class="text-lg leading-relaxed text-foreground/90 border-s-2 border-primary/60 ps-4">{copy.textEineGrandTourSindDrei[lang]}</p>
       <aside class="rounded-lg border border-border bg-muted/30 p-5">
@@ -460,7 +463,7 @@ const { lang } = Astro.props
         </div>
         <figcaption class="mt-2 text-xs text-center text-muted-foreground">{copy.textEtappe1DasErFfnende[lang]}</figcaption>
       </figure>
-      <figure class="my-2">
+      <figure id="paris" style="scroll-margin-top:6rem" class="my-2">
         <div dir="ltr" class="image-comparison relative w-full touch-none select-none overflow-hidden rounded-xl border border-border bg-muted" data-image-comparison style="--comparison-position: 50%;">
           <img src="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/cyberpunk-stage21-paris-input.png" alt={copy.altRouteDer21EtappeDer[lang]} class="block h-auto w-full" loading="lazy" />
           <span class="pointer-events-none absolute end-2 top-2 rounded-full border border-border/50 bg-background/85 px-2 py-0.5 text-[11px] font-semibold text-foreground backdrop-blur">{copy.textRoutenkarte[lang]}</span>

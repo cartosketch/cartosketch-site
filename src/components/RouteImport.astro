@@ -1,0 +1,17 @@
+---
+import type { Language } from "../lib/urls"
+import {localize} from "../lib/urls"
+import copy from "../i18n/GpxRouteArtGenerator.json"
+interface Props { lang: Language; sport: "cycling" | "marathon" }
+const {lang,sport}=Astro.props
+const cycling=sport==="cycling"
+const other=cycling ? "/use-cases/marathon-posters" : "/use-cases/cycling-posters"
+---
+<aside class="space-y-3 rounded-xl border bg-card p-5">
+  <p class="leading-relaxed">{copy[sport][lang]}</p>
+  <div class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold">
+    <a class="rounded-full bg-primary px-5 py-3 text-primary-foreground" href="/dash/routes/new">{copy.importTrack[lang]}</a>
+    <a class="underline underline-offset-4" href={localize(lang,other)+"#paris"}>{cycling ? "Marathon de Paris" : "Tour de France 2026"}</a>
+    <a class="underline underline-offset-4" href={localize(lang,"/gpx-route-art-generator")}>GPX / FIT</a>
+  </div>
+</aside>

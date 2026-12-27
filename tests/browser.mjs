@@ -198,6 +198,33 @@ try {
       ["/ar", 390],
     ]) {
       await page.setViewportSize({ width, height: 844 });
+      for (const path of [
+        "/guides/choose-your-first-project",
+        "/use-cases",
+        "/use-cases/travel-photo-illustration",
+      ]) {
+        await page.goto(base + prefix + path);
+        assert(
+          await page.evaluate(
+            () => document.documentElement.scrollWidth <= innerWidth,
+          ),
+          prefix + path,
+        );
+      }
+      const pan = page.locator('[aria-labelledby="florence-framing"]');
+      await pan.press("End");
+      const frames = page.locator("figure:has(#florence-framing) img");
+      assert.equal(await frames.count(), 2);
+      for (const [index, img] of (await frames.all()).entries()) {
+        await img.scrollIntoViewIfNeeded();
+        await img.evaluate((el) => el.decode());
+        const box = await img.boundingBox();
+        assert(Math.abs(box.width / box.height - (index ? 0.8 : 1)) < 0.01);
+        assert.match(
+          await img.evaluate((el) => getComputedStyle(el).objectPosition),
+          /^100%/,
+        );
+      }
       for (const guide of [
         "create-a-3d-city-diorama",
         "choose-a-diorama-area",

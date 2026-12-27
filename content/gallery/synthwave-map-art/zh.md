@@ -6,7 +6,7 @@ date: '2026-06-30'
 author: Jack Pan
 readingTime: 约 4 分钟阅读
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 
 :::lead
@@ -27,6 +27,10 @@ updated: '2026-12-26'
 蒸汽波钟爱地平线，而一幅海岸地图恰好免费奉上一条。街道的网格化为发光的霓虹网格；陆海相接的那条线成为条带状落日的地平线；而饱和的紫红与品红色调、辅以青色高光，把整个地点浸入复古辉光之中。它尤其适合海滨、海岸线、临水街区与平坦的网格城市——任何拥有一道长边、视野开阔、能在背后放一轮太阳的地方。
 
 :::compare before="/examples/map/styles/synthwave-miami-beach-input.png" after="/examples/map/styles/synthwave-miami-beach-sketch.jpg" alt="蒸汽波风格的迈阿密海滩" caption="迈阿密海滩——Ocean Drive 与海岸线沐浴在品红与青色的网格中，下方是一轮条带状的复古太阳。" beforeLabel="Mapbox"
+:::
+
+:::callout title="霓虹网格延伸到了哪里？"
+在迈阿密海滩的底图中，从一条街走向沙滩，记住道路结束的位置。拖动滑块，看看霓虹线条有没有越过海岸。再去[桂林](/gallery/ink-wash-map-art)找一段用留白画出的河岸。两次练习用的是不同城市。
 :::
 
 ## 如何制作自己的作品

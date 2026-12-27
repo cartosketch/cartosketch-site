@@ -8,20 +8,20 @@ interface Props {lang:Language}
 const {lang}=Astro.props
 const {t}=worldContent(lang)
 ---
-<aside class="mb-10 space-y-3 rounded-xl border bg-card p-6">
-  <h2 class="font-heading text-xl font-bold">World V3 · Minecraft Java Edition 1.20.4</h2>
-  <p>{t.intro}</p>
-  <p>{t.install}</p>
-  <WorldPrice {lang}/>
-</aside>
 <ol class="relative space-y-10 border-s border-border ps-6 md:ps-8">
       {releases.map(release=><li class="relative">
         <span class="absolute -left-[31px] md:-left-[39px] top-8 flex h-4 w-4 rounded-full border-4 border-background bg-primary"></span>
         <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs p-6 md:p-8 space-y-6">
           <div>
-            <h2 class="text-2xl font-bold font-heading">{release.title} <span class="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs text-primary">v{release.version}</span></h2>
-            <time datetime={release.date} class="text-sm text-muted-foreground">{new Date(release.date).toLocaleDateString("en-US",{dateStyle:"long",timeZone:"UTC"})}</time>
+            <h2 class="text-2xl font-bold font-heading">{release.title} {release.version && <span class="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs text-primary">v{release.version}</span>}</h2>
+            <time datetime={release.date} class="text-sm text-muted-foreground">{new Date(release.date).toLocaleDateString(lang,{dateStyle:"long",timeZone:"UTC"})}</time>
           </div>
+          {release.world && <div class="space-y-3">
+            <p>{copy.reopened[lang]}</p>
+            <p>{t.intro}</p>
+            <p>{t.install}</p>
+            <WorldPrice {lang}/>
+          </div>}
           {release.summary && <p class="text-muted-foreground leading-relaxed">{release.summary}</p>}
           {release.sections.map(section=><div class="space-y-3">
             <span class="rounded-full border px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wide">{section.tag==="feature"?(lang === "en" ? "Feature" : copy.textLabel4[lang]):(lang === "en" ? "Bug fixed" : copy.textLabel5[lang])}</span>

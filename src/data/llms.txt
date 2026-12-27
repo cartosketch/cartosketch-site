@@ -1,12 +1,12 @@
 # Cartosketch
 
-> Cartosketch turns photos, maps and GPS routes into hand-drawn-style artwork.
+> Turn a place into a 3D miniature or a playable Minecraft Java world, or make an illustration from a map, GPS route or photo.
 
 For maps and routes, choose one of 26 art styles including Watercolor, Ink Wash, Oil Painting, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Blueprint, Minecraft, Vintage Map, Cyberpunk, Ukiyo-e, Mecha, Aussie Impressionism, Stained Glass, Pencil Sketch, LEGO, Synthwave, Topographic, Islamic Geometric, Mexican Folk Art, Azulejo, and Bauhaus. The marketing site is localized into 10 languages (ar, de, en, es, fr, it, ja, ko, pt, zh). The product console is in English.
 
 ## Product
 
-- [Cartosketch home](https://cartosketch.com/): Turn photos, maps and GPS routes into illustrations.
+- [Cartosketch home](https://cartosketch.com/): Choose Diorama for a GLB model, World for a Minecraft Java save, or Map, Route or Photo for an illustration.
 - [Photo editor](https://cartosketch.com/dash/photos/new): Privately upload a JPEG, PNG or WebP up to 10 MB and 20 megapixels. Compose it in one of 26 styles. Only the selected illustration can be shared.
 - [AI Map Art Generator](https://cartosketch.com/ai-map-art-generator): Search for a place and frame the map view.
 - [Diorama](https://cartosketch.com/guides/create-a-3d-city-diorama) turns the entire visible square map into a GLB. Get a free quote valid for 15 minutes. Delivery costs 5 credits for 256 × 256 m or 8 credits for 512 × 512 m. Procedural and Astra modeling cost the same. Preview in 3D and download the ZIP.
@@ -41,7 +41,7 @@ For maps and routes, choose one of 26 art styles including Watercolor, Ink Wash,
 ## Guides
 
 {{Guides}}
-- [All guides](https://cartosketch.com/guides): How-to guides for turning maps and routes into art.
+- [All guides](https://cartosketch.com/guides): Guides to 3D miniatures, Minecraft Java saves and illustrations from maps, GPS tracks and photos.
 
 ## About
 

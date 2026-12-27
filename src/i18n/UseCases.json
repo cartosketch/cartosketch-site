@@ -310,5 +310,41 @@
     "ko": "첫 집, 여행지 또는 처음 만난 장소를 디지털 그림으로 남기고 직접 인쇄를 준비하세요.",
     "pt": "Lembre da primeira casa, de uma viagem ou de onde vocês se conheceram com uma arte digital para imprimir por conta própria.",
     "zh": "为第一套家、难忘旅程或相遇地点制作数字纪念画，选好地点与氛围，再为自己的打印服务准备文件。"
+  },
+  "files": {
+    "en": "Choose a gift by file type",
+    "ar": "اختر هدية حسب نوع الملف",
+    "de": "Geschenk nach Dateityp wählen",
+    "es": "Elige un regalo por tipo de archivo",
+    "fr": "Choisir un cadeau selon le format du fichier",
+    "it": "Scegli un regalo per tipo di file",
+    "ja": "ファイル形式からギフトを選ぶ",
+    "ko": "파일 형식으로 선물 고르기",
+    "pt": "Escolha um presente pelo tipo de arquivo",
+    "zh": "按文件类型挑一份礼物"
+  },
+  "guide": {
+    "en": "Compare all five projects",
+    "ar": "قارن بين المشاريع الخمسة",
+    "de": "Alle fünf Projekte vergleichen",
+    "es": "Comparar los cinco proyectos",
+    "fr": "Comparer les cinq projets",
+    "it": "Confronta i cinque progetti",
+    "ja": "5 種類の作品を比較",
+    "ko": "다섯 가지 프로젝트 비교",
+    "pt": "Comparar os cinco projetos",
+    "zh": "比较五种作品"
+  },
+  "images": {
+    "en": "Illustration",
+    "ar": "رسم توضيحي",
+    "de": "Illustration",
+    "es": "Ilustración",
+    "fr": "Illustration",
+    "it": "Illustrazione",
+    "ja": "イラスト",
+    "ko": "일러스트",
+    "pt": "Ilustração",
+    "zh": "插画"
   }
 }

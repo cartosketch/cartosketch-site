@@ -8,7 +8,7 @@ date: '2026-06-11'
 author: Jack Pan
 readingTime: 5 min read
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 
 :::lead
@@ -29,6 +29,10 @@ Ink wash painting — shui-mo in Chinese — grew out of the Tang and Song dynas
 A map is dense with information; ink wash is the art of leaving things out. That tension is exactly why it works. Ridgelines become a few tapering strokes, rivers turn to pale ribbons of unpainted paper, and mist swallows the clutter at the edges so only the essential shapes remain. A monochrome palette — charcoal to silver-grey — reads as calm and timeless on a wall. It suits dramatic natural terrain best: karst peaks, river valleys, misty coastlines, and old towns with mountains behind them.
 
 :::compare before="/examples/map/styles/ink-wash-guilin-input.png" after="/examples/map/styles/ink-wash-guilin-sketch.jpg" alt="Guilin and the Li River, China in ink wash style" caption="Guilin & the Li River, China — the karst peaks and winding river dissolved into soft grey washes and open paper." beforeLabel="Mapbox"
+:::
+
+:::callout title="Where does the ink give way to the river?"
+Slide back to the Guilin map. Pick one bend in the Li River and follow one bank to the edge. Reveal the ink wash. Where could you mistake water for mist? Try finding a coastline by colour in [Miami Beach](/gallery/synthwave-map-art).
 :::
 
 ## How to make your own

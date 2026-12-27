@@ -40,6 +40,19 @@ const { lang } = Astro.props
         </div>
         <figcaption class="mt-2 text-xs text-center text-muted-foreground">{copy.textFindTheBoatOnThe[lang]}</figcaption>
       </figure>
+      <figure class="space-y-3 rounded-xl border bg-card p-4" data-image-comparison>
+        <div class="grid gap-3 text-center text-sm font-semibold" style="grid-template-columns:5fr 4fr">
+          {["1:1","4:5"].map((ratio,i)=><div>
+            <img src="/content-examples/2026-12/diorama/florence/0.webp" alt="" loading="lazy"
+              class="mb-2 block w-full rounded-lg object-cover"
+              style={{aspectRatio:i?"4/5":"1",objectPosition:"var(--comparison-position, 50%) center"}}/>
+            <bdi>{ratio}</bdi>
+          </div>)}
+        </div>
+        <input dir="ltr" type="range" min="0" max="100" value="50" data-image-comparison-slider
+          aria-labelledby="florence-framing" class="block h-10 w-full cursor-ew-resize accent-primary"/>
+        <figcaption id="florence-framing" class="text-sm leading-relaxed text-muted-foreground">{copy.pan[lang]}</figcaption>
+      </figure>
       <p class="leading-relaxed text-muted-foreground">{copy.textOpenAPhotoYouHave[lang]}</p>
       <p class="leading-relaxed text-muted-foreground">
         {copy.textAfterGenerationCompareTheResult[lang]}

@@ -6,7 +6,7 @@ date: '2026-06-30'
 author: Jack Pan
 readingTime: 4 min read
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-27'
 ---
 
 :::lead
@@ -27,6 +27,10 @@ Synthwave is a 2010s revival of 1980s retro-futurism — a look and a sound that
 Synthwave loves a horizon, and a coastal map gives it one for free. The grid of the streets becomes the glowing neon grid; the line where land meets sea becomes the horizon for that banded sunset; and a saturated purple-and-magenta palette with cyan highlights drenches the whole place in retro glow. It works best for beachfronts, coastlines, waterfront strips, and flat grid cities — anywhere with a long edge and an open view to put a sun behind.
 
 :::compare before="/examples/map/styles/synthwave-miami-beach-input.png" after="/examples/map/styles/synthwave-miami-beach-sketch.jpg" alt="Miami Beach in synthwave style" caption="Miami Beach — Ocean Drive and the shoreline bathed in a magenta-and-cyan grid beneath a banded retro sun." beforeLabel="Mapbox"
+:::
+
+:::callout title="Where does the neon grid end?"
+Follow a street towards the sand on the Miami Beach map. Mark its end in your mind, then slide across. Does the neon continue past the shore? Switch cities and [trace a riverbank in Guilin](/gallery/ink-wash-map-art) using the white space.
 :::
 
 ## How to make your own
