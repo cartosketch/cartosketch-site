@@ -2,6 +2,8 @@
 
 [Cartosketch](https://cartosketch.com) 的多语言营销站，使用 Astro 和 Cloudflare Pages。默认英语无语言前缀，其他九种语言使用路径前缀，阿拉伯语为从右向左排版。
 
+[开发文档索引](docs/index.md) · [内容写作](docs/blog_content_and_i18n.md) · [RTL 排版](docs/arabic_rtl_localization.md) · [贡献约定](AGENTS.md)
+
 ## 本地开发
 
 使用 Node.js 24、Bun 1.5.0 和 Chrome。在仓库根目录运行以下命令。

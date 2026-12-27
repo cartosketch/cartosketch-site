@@ -1,0 +1,36 @@
+# Astro 营销站与 Cloudflare Pages
+
+站点使用 Astro 生成静态文件，Pages 入口负责路由、缓存和动态请求分发。开发静态站无需安装其他应用或配置正式凭据。
+
+## 修改页面
+
+| 工作 | 入口 |
+| --- | --- |
+| 固定页与导航 | [页面表](../src/data/pages.json)、[页面组件](../src/components/)和 [UI 翻译](../src/i18n/) |
+| 文章与画廊 | [内容集合](../src/content.config.ts)和[写作规范](blog_content_and_i18n.md) |
+| 语言、搜索摘要与分享卡片 | [页面入口](../src/pages/%5B...route%5D.astro)、[布局](../src/layouts/Site.astro)和 [URL 工具](../src/lib/urls.ts) |
+| 旧地址与退出索引 | [重定向](../worker/routes.json)、[索引例外](../src/data/noindex.json)和[原有地址基线](../tests/baseline.json) |
+
+新增页面时核对页面表、标题、描述、规范网址、站内入口和分享图片。使用站内绝对路径，不把测试域名写入链接。从旧网址跳转时检查参数和语言前缀。不要通过删除基线记录掩盖失效链接。
+
+产品规则以当前创建页与报价为准。更新 World 时同时检查产品、三个案例、三篇指南和对应语言，保留旧存档导入帮助。更新 Diorama 时验收两档尺寸、报价与示例图的对应关系。Map、Route、Photo 的说明图要包含实际操作结果，不要使用已下线界面。
+
+## 构建与验收
+
+```sh
+bun install --frozen-lockfile --ignore-scripts
+bun run build:pages
+bun run preview --ip 127.0.0.1 --port 8907
+```
+
+另开终端执行 `bun tests/preview.ts` 和 `node tests/browser.mjs`。前者检查预览隔离、重定向和文件摘要，后者用 Chrome 检查菜单、同意控制、图片、移动端与 RTL。预览响应带 noindex，动态入口返回 503。不要在预览里尝试真实登录。
+
+[打包器](../tools/package.ts)产出 `dist/`、`worker/generated.json` 与 `checksums.json`。静态 HTML 和动态请求禁止共享缓存。发布时保留[兼容资产清单](../tools/compat.ts)中的旧地址，移除前检查兼容期和实际访问。
+
+## 发布与回退
+
+[CI](../.github/workflows/ci.yml)构建和验证上传包，[CD](../.github/workflows/cd.yml)核对来源、分支、目标项目与当前提交，通过 Wrangler 发布同一份产物。内部 PR 使用预览，外部 PR 不接触部署凭据。生产开关和回退流程见 [README](../README.md)。
+
+发布后按[线上测试](../tests/production.ts)核对站点地图、首页索引、健康检查及匿名创建入口的登录回跳。发现问题时记录出错的 URL、语言、视口和发布版本。回退到上个已验收的 Pages 版本后，再查旧资产和创建入口。
+
+**相关页面**: [索引](index.md) · [贡献约定](../AGENTS.md) · [内容与多语言](blog_content_and_i18n.md)
