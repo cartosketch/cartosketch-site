@@ -1,3 +1,4 @@
+import { setupMarketingMetrics } from "../lib/marketing";
 import { captureAttribution } from "../lib/attribution";
 import {
   CONSENT_EVENT,
@@ -10,6 +11,7 @@ import { suggestLocale } from "../lib/locale-suggestion";
 
 document.addEventListener("DOMContentLoaded", () => {
   captureAttribution();
+  const trackCta = setupMarketingMetrics();
   suggestLocale();
 
   document.querySelectorAll("[data-world-video]").forEach((facade) => {
@@ -91,6 +93,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 ? "photo"
                 : "dashboard";
 
+      trackCta(subjectType);
       trackGA("marketing_cta_click", {
         source_path: window.location.pathname,
         destination: `${destination.pathname}${destination.search}`,

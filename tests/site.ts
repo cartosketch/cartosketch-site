@@ -34,6 +34,19 @@ for (const path of [...worldArticles, chatGuide]) {
 }
 for (const lang of languages) {
   const { t, cases } = worldContent(lang);
+  const searchRoutes = [
+    worldGuide,
+    ...worldGuides,
+    ...cases.map((c) => c.path),
+  ];
+  assert.equal(new Set(searchRoutes).size, 7);
+  const links = new Set<string>();
+  for (const path of ["/", "/guides", "/use-cases"]) {
+    const $ = load(read(routes.files[localize(lang, path)].file));
+    $("a[href]").each((_, a) => {
+      links.add($(a).attr("href")!);
+    });
+  }
   for (const path of [
     "/",
     "/pricing",
@@ -48,6 +61,24 @@ for (const lang of languages) {
   ]) {
     const key = localize(lang, path);
     const $ = load(read(routes.files[key].file));
+    if (searchRoutes.includes(path)) {
+      assert(links.has(key), "Missing localized entry " + key);
+      assert(sitemap.has(origin + key), key);
+      assert.equal($("link[rel=canonical]").attr("href"), origin + key, key);
+      for (const locale of languages)
+        assert.equal(
+          $('link[hreflang="' + locale + '"]').attr("href"),
+          origin + localize(locale, path),
+          key,
+        );
+      $('meta[name="robots" i],meta[name="googlebot" i]').each((_, tag) => {
+        assert.doesNotMatch(
+          $(tag).attr("content") || "",
+          /\b(noindex|none)\b/i,
+          key,
+        );
+      });
+    }
     const price = $("main [data-world-pricing]");
     assert.equal(price.length, 1, key);
     assert.equal(

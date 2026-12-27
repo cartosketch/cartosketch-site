@@ -12,16 +12,16 @@
     "zh": "Cookie 同意"
   },
   "textWeUseAnalyticsCookiesGoogle": {
-    "en": "We use analytics cookies (Google Analytics for traffic, Mixpanel for product usage and anonymized session recordings) to improve the service. See our",
-    "ar": "نستخدم ملفات تعريف ارتباط تحليلية (Google Analytics لحركة الزيارات وMixpanel لاستخدام المنتج وتسجيلات الجلسات المجهّلة) لتحسين الخدمة. راجع",
-    "de": "Wir verwenden Analyse-Cookies (Google Analytics für den Traffic, Mixpanel für die Produktnutzung und anonymisierte Sitzungsaufzeichnungen), um den Dienst zu verbessern. Siehe unsere",
-    "es": "Usamos cookies de análisis (Google Analytics para el tráfico, Mixpanel para el uso del producto y grabaciones de sesión anonimizadas) para mejorar el servicio. Consulta nuestra",
-    "fr": "Nous utilisons des cookies d'analyse (Google Analytics pour le trafic, Mixpanel pour l'utilisation du produit et des enregistrements de session anonymisés) afin d'améliorer le service. Consultez notre",
-    "it": "Utilizziamo cookie analitici (Google Analytics per il traffico, Mixpanel per l'utilizzo del prodotto e registrazioni di sessione anonimizzate) per migliorare il servizio. Consulta la nostra",
-    "ja": "サービス改善のため、分析 Cookie（トラフィック計測の Google Analytics、製品利用状況と匿名化されたセッション記録の Mixpanel）を使用しています。詳しくは",
-    "ko": "서비스 개선을 위해 분석 쿠키(트래픽 측정용 Google Analytics, 제품 사용 분석 및 익명화된 세션 기록용 Mixpanel)를 사용합니다. 자세한 내용은",
-    "pt": "Usamos cookies de análise (Google Analytics para tráfego, Mixpanel para uso do produto e gravações de sessão anonimizadas) para melhorar o serviço. Consulte nossa",
-    "zh": "我们使用分析 Cookie（Google Analytics 统计流量，Mixpanel 分析产品使用情况及匿名会话录制）来改进服务。详见我们的"
+    "en": "We use analytics cookies (Google Analytics for traffic, Mixpanel for product usage) to improve the service. See our",
+    "ar": "نستخدم ملفات تعريف ارتباط تحليلية (Google Analytics لحركة الزيارات وMixpanel لاستخدام المنتج) لتحسين الخدمة. راجع",
+    "de": "Wir verwenden Analyse-Cookies (Google Analytics für den Traffic, Mixpanel für die Produktnutzung), um den Dienst zu verbessern. Siehe unsere",
+    "es": "Usamos cookies de análisis (Google Analytics para el tráfico, Mixpanel para el uso del producto) para mejorar el servicio. Consulta nuestra",
+    "fr": "Nous utilisons des cookies d'analyse (Google Analytics pour le trafic, Mixpanel pour l'utilisation du produit) afin d'améliorer le service. Consultez notre",
+    "it": "Utilizziamo cookie analitici (Google Analytics per il traffico, Mixpanel per l'utilizzo del prodotto) per migliorare il servizio. Consulta la nostra",
+    "ja": "サービス改善のため、分析 Cookie（トラフィック計測の Google Analytics、製品利用状況の Mixpanel）を使用しています。詳しくは",
+    "ko": "서비스 개선을 위해 분석 쿠키(트래픽 측정용 Google Analytics, 제품 사용 분석용 Mixpanel)를 사용합니다. 자세한 내용은",
+    "pt": "Usamos cookies de análise (Google Analytics para tráfego, Mixpanel para uso do produto) para melhorar o serviço. Consulte nossa",
+    "zh": "我们使用分析 Cookie（Google Analytics 统计流量，Mixpanel 分析产品使用情况）来改进服务。详见我们的"
   },
   "textPrivacyPolicy": {
     "en": "Privacy Policy",

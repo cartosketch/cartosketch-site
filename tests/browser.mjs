@@ -10,6 +10,7 @@ assert(
 const browser = await chromium.launch({ channel: "chrome", headless: true });
 try {
   const page = await browser.newPage({ locale: "en-US" });
+  const metrics = [];
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
   const critical = ["document", "script", "stylesheet"];
@@ -24,6 +25,12 @@ try {
   await page.route("**/*", async (route) => {
     const req = route.request();
     if (!req.url().startsWith(base + "/")) return route.abort();
+    if (new URL(req.url()).pathname === "/api/v1/analytics/site") {
+      assert.equal(req.method(), "POST");
+      assert(!req.headers().referer);
+      metrics.push(req.postDataJSON());
+      return route.fulfill({ status: 204 });
+    }
     if (
       base === local ||
       !critical.includes(req.resourceType()) ||
@@ -44,9 +51,64 @@ try {
       await new Promise((resolve) => setTimeout(resolve, 2000));
     }
   });
+  await page.goto(base + "/zh/pricing?utm_source=private-marker");
+  assert.equal(metrics.length, 0);
+  await page.locator("button[data-consent=granted]").click();
+  await page.waitForFunction(() => !!sessionStorage.getItem("cs-visit"));
+  const id = await page.evaluate(() => sessionStorage.getItem("cs-visit"));
+  const clicked = page.waitForResponse(
+    (r) =>
+      r.url().endsWith("/api/v1/analytics/site") &&
+      r.request().postDataJSON().event === "marketing_cta_click",
+  );
+  await page.evaluate(() => {
+    const a = document.querySelector('a[href^="/dash/dioramas/new"]');
+    a.addEventListener("click", (e) => e.preventDefault());
+    a.click();
+  });
+  await clicked;
+  assert.deepEqual(metrics.map((x) => x.event).sort(), [
+    "Marketing Page Viewed",
+    "marketing_cta_click",
+    "pricing_page_view",
+  ]);
+  assert(
+    metrics.every(
+      (x) => x.locale === "zh" && x.visit === id && x.page === "pricing",
+    ),
+  );
+  assert.equal(
+    metrics.find((x) => x.event === "marketing_cta_click").subject,
+    "diorama",
+  );
+  const view = page.waitForResponse(
+    (r) =>
+      r.url().endsWith("/api/v1/analytics/site") &&
+      r.request().postDataJSON().landing === "world_product",
+  );
+  await page.goto(
+    base + "/real-world-minecraft-generator?query=private-marker",
+    { referer: "https://www.google.com/search?q=private-marker" },
+  );
+  await view;
+  assert.equal(metrics.at(-1).source, "google.com");
+  assert.equal(metrics.at(-1).visit, id);
+  assert(!JSON.stringify(metrics).includes("private-marker"));
+  await page.evaluate(() =>
+    document.querySelector(".cookie-preferences-link").click(),
+  );
+  assert.equal(
+    await page.evaluate(() => sessionStorage.getItem("cs-visit")),
+    null,
+  );
   await page.goto(base + "/?utm_source=preview");
   assert.deepEqual(errors, []);
   await page.locator("button[data-consent=denied]").click({ timeout: 5000 });
+  await page.waitForTimeout(100);
+  assert.equal(metrics.length, 4);
+  console.log(
+    "PASS anonymous Mixpanel consent, pricing, CTA, withdrawal and payload minimization",
+  );
   assert.equal(
     await page.evaluate(() => localStorage.getItem("cs-analytics-consent")),
     "denied",
