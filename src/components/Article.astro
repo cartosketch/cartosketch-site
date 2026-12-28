@@ -1,4 +1,5 @@
 ---
+import common from "../i18n/Common.json"
 import type { Language } from '../lib/urls'
 import {worldContent,createWorld,worldGuide} from "../lib/world"
 import WorldPreview from "./WorldPreview.astro"
@@ -30,7 +31,7 @@ const detail=target===createWorld?worldGuide:city||photo?'':target.startsWith('/
 const description=data.description
 const schemas:unknown[]=[
  {'@context':'https://schema.org','@type':'BlogPosting',headline:data.title,description,image:image?absolute(image):undefined,datePublished:data.date,dateModified:data.updated||data.date,inLanguage:language,author:{'@type':'Person',name:data.author||'Jack Pan'},publisher:{'@type':'Organization',name:'Cartosketch',logo:{'@type':'ImageObject',url:origin+'/logo.png'}},mainEntityOfPage:url,url},
- {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[['Home',canonical(lang,'/')],[t[`common.nav.${section}`],canonical(lang,'/'+section)],[data.title,url]].map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))}
+ {'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[[common[lang].home,canonical(lang,'/')],[t[`common.nav.${section}`],canonical(lang,'/'+section)],[data.title,url]].map(([name,item],i)=>({'@type':'ListItem',position:i+1,name,item}))}
 ]
 if(result.faq.length)schemas.push({'@context':'https://schema.org','@type':'FAQPage',mainEntity:result.faq.map(({question,answer})=>({'@type':'Question',name:question,acceptedAnswer:{'@type':'Answer',text:answer}}))})
 const meta={title:data.title, description,canonical:url,image:absolute(image||'/og/cartosketch.jpg'),alt:data.coverImage?data.title:t['metadata.ogAlt'],alternates:true,schemas}
@@ -71,7 +72,7 @@ const meta={title:data.title, description,canonical:url,image:absolute(image||'/
     <div class="pt-6 flex flex-col sm:flex-row gap-3 items-start sm:items-center border-t border-border">
       <a href={target} class="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-8 h-12 text-sm font-semibold font-heading hover:bg-primary/90 transition-colors">{target===createWorld?world.create:city?t['photo.diorama']:photo?'Photo':t['blog_page.tryFree']}</a>
       <p class="text-sm text-muted-foreground">{target===createWorld?world.billing:city?t['diorama_pricing.details']:t['blog_page.noCardRequired']}
-        {detail&&<a href={localize(lang,detail)} class="ms-1 font-medium text-primary hover:underline">{target===createWorld?world.guide:'Product details'}</a>}
+        {detail&&<a href={localize(lang,detail)} class="ms-1 font-medium text-primary hover:underline">{target===createWorld?world.guide:common[lang].details}</a>}
       </p>
     </div>
     {related&&<section class="pt-6 space-y-3 border-t border-border">

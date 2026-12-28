@@ -53,7 +53,7 @@ Cartosketch 从地理开始。你选择一个真实地图地点，或上传一�
 
 如果情绪价值绑定在“那条精确路径”上，Cartosketch 的优势更明显。
 
-:::compare before="/examples/route/marathon/input/watercolor-annecy-marathon.png" after="/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg" alt="安纳西湖马拉松路线重绘为水彩艺术" caption="安纳西湖马拉松——精确 GPX 轨迹是主体，不是附属装饰。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/watercolor-annecy-marathon.png" after="/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg" alt="安纳西湖马拉松路线重绘为水彩艺术" caption="安纳西湖马拉松——精确 GPX 轨迹是主体，不是附属装饰。" beforeLabel="Mapbox 上的 GPX 轨迹"
 :::
 
 ## 礼品平台 vs 生成工具
@@ -79,7 +79,7 @@ Caption: Positive Prints 赢在场景礼品。Cartosketch 赢在路线或真实�
 
 ## 相关对比
 
-更多礼品和海报替代方案，可以看 [Cartosketch vs. Mapiful](/blog/cartosketch-vs-mapiful)、[Cartosketch vs. Etsy custom map art](/blog/cartosketch-vs-etsy-custom-map-art)，以及 [Cartosketch vs. Strava Art + Relive](/blog/cartosketch-vs-strava-art-relive)。
+更多礼品和海报替代方案，可以看 [Cartosketch vs. Mapiful](/blog/cartosketch-vs-mapiful)、[Cartosketch 与 Etsy 定制地图对比](/blog/cartosketch-vs-etsy-custom-map-art)，以及 [Cartosketch vs. Strava Art + Relive](/blog/cartosketch-vs-strava-art-relive)。
 
 :::faq
 ### Cartosketch 比 Positive Prints 更好吗？

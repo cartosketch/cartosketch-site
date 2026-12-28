@@ -34,7 +34,7 @@ Strava وRelive كلاهما يفعل شيئًا بمساراتك بالفعل �
 
 لا Strava ولا Relive مبني للطباعة. صور الخرائط التي يمكنك تصديرها محجّمة لخلاصة، والتنميق للمنصة لا لك. يأخذ Cartosketch ملف GPX نفسه الموجود لديك على Strava أو Garmin ويحوّله إلى قطعة جاهزة للتأطير بأحد 26 نمطًا فنيًا — ألوان مائية، كوميك، جيبلي، مخطط أزرق، حبر صيني والمزيد — حتى 2K. الخط على الجدار هو الخط الذي ركضته.
 
-:::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="مسار ماراثون يونغفراو بنمط جيبلي" caption="ماراثون يونغفراو — المسلك الألبي الدقيق، مُعاد تنميقه إلى ريفية جيبلي. يستطيع Strava عرضه، ويستطيع Relive الطيران فوقه، ويتيح لك Cartosketch تأطيره." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="مسار ماراثون يونغفراو بنمط جيبلي" caption="ماراثون يونغفراو — المسلك الألبي الدقيق، مُعاد تنميقه إلى ريفية جيبلي. يستطيع Strava عرضه، ويستطيع Relive الطيران فوقه، ويتيح لك Cartosketch تأطيره." beforeLabel="مسار GPX على Mapbox"
 :::
 
 ## وعلى الخرائط دون مسار

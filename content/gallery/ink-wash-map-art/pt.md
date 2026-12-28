@@ -7,7 +7,7 @@ date: '2026-06-11'
 author: Jack Pan
 readingTime: 5 min de leitura
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -28,6 +28,9 @@ A pintura em tinta — shui-mo em chinês — surgiu nas dinastias Tang e Song. 
 Um mapa é denso de informação; o nanquim é a arte de retirar. É justamente essa tensão que funciona. As cristas viram poucos traços afilados, os rios pálidas fitas de papel não pintado, e a névoa engole a confusão das bordas até restarem só as formas essenciais. Uma paleta monocromática — do preto carvão ao cinza prata — fica calma e atemporal na parede. Combina sobretudo com relevos dramáticos: picos cársticos, vales de rios, litorais enevoados e cidades antigas com montanhas ao fundo.
 
 :::compare before="/examples/map/styles/ink-wash-guilin-input.png" after="/examples/map/styles/ink-wash-guilin-sketch.jpg" alt="Guilin e o rio Li, China, em estilo nanquim" caption="Guilin e o rio Li, China — os picos cársticos e o rio sinuoso dissolvidos em suaves aguadas cinza e papel aberto." beforeLabel="Mapbox"
+:::
+
+:::youtube key="ink"
 :::
 
 ## Como criar o seu

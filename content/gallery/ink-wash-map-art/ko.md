@@ -6,7 +6,7 @@ date: '2026-06-11'
 author: Jack Pan
 readingTime: 5분 읽기
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -27,6 +27,9 @@ updated: '2026-12-26'
 지도는 정보로 빽빽하지만 수묵은 덜어 내는 예술입니다. 이 긴장이 바로 효과를 만듭니다. 능선은 가늘어지는 몇 개의 붓질이 되고, 강은 칠하지 않은 옅은 띠가 되며, 안개가 가장자리의 번잡함을 삼켜 본질적인 형태만 남깁니다. 짙은 먹빛에서 은회색에 이르는 단색은 벽 위에서 차분하고 시대를 초월한 느낌을 줍니다. 카르스트 봉우리, 강 계곡, 안개 낀 해안, 산을 등진 오래된 마을 같은 극적인 자연 지형에 특히 잘 어울립니다.
 
 :::compare before="/examples/map/styles/ink-wash-guilin-input.png" after="/examples/map/styles/ink-wash-guilin-sketch.jpg" alt="수묵 스타일의 중국 구이린과 리강" caption="중국 구이린·리강 — 카르스트 봉우리와 굽이치는 강이 부드러운 회색 번짐과 여백으로 녹아든다." beforeLabel="Mapbox"
+:::
+
+:::youtube key="ink"
 :::
 
 ## 직접 만드는 방법

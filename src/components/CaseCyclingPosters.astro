@@ -1,4 +1,5 @@
 ---
+import {videoCard} from "../lib/videos"
 import type { Language } from '../lib/urls'
 import RouteImport from "./RouteImport.astro"
 import copy from "../i18n/CaseCyclingPosters.json"
@@ -108,6 +109,7 @@ const { lang } = Astro.props
         </div>
         <figcaption class="mt-2 text-xs text-center text-muted-foreground">{copy.textStage2TheCoastalHills[lang]}</figcaption>
       </figure>
+      <Fragment set:html={videoCard("cycling",lang)}/>
       <figure class="my-2">
         <div dir="ltr" class="image-comparison relative w-full touch-none select-none overflow-hidden rounded-xl border border-border bg-muted" data-image-comparison style="--comparison-position: 50%;">
           <img src="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/oil-painting-stage03-les-angles-input.png" alt={copy.altTourDeFrance2026Stage7[lang]} class="block h-auto w-full" loading="lazy" />
@@ -387,6 +389,7 @@ const { lang } = Astro.props
         </div>
         <figcaption class="mt-2 text-xs text-center text-muted-foreground">{copy.textEtappe2DieKStenh[lang]}</figcaption>
       </figure>
+      <Fragment set:html={videoCard("cycling",lang)}/>
       <figure class="my-2">
         <div dir="ltr" class="image-comparison relative w-full touch-none select-none overflow-hidden rounded-xl border border-border bg-muted" data-image-comparison style="--comparison-position: 50%;">
           <img src="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/oil-painting-stage03-les-angles-input.png" alt={copy.altRouteDer3EtappeDer[lang]} class="block h-auto w-full" loading="lazy" />

@@ -234,8 +234,8 @@
       {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "name": "Cartosketch Pricing",
-        "url": "https://cartosketch.com/pricing",
+        "name": "Cartosketch-Preise",
+        "url": "https://cartosketch.com/de/pricing",
         "inLanguage": "de",
         "description": "Cartosketch-Pläne starten bei 5 $. Credit Pack (5 Credits, bis zu 2K, ohne Ablauf), Plus (10 $/Monat, 30 Credits, bis zu 2K), Pro (20 $/Monat, 100 Credits, bis zu 2K). Jedes Konto bekommt 1 Gratis-Credit — keine Karte nötig.",
         "offers": {
@@ -251,7 +251,7 @@
               "description": "5 Credits pro Pack",
               "price": "5",
               "priceCurrency": "USD",
-              "url": "https://cartosketch.com/pricing"
+              "url": "https://cartosketch.com/de/pricing"
             },
             {
               "@type": "Offer",
@@ -259,7 +259,7 @@
               "description": "30 Credits / Monat",
               "price": "10.00",
               "priceCurrency": "USD",
-              "url": "https://cartosketch.com/pricing"
+              "url": "https://cartosketch.com/de/pricing"
             },
             {
               "@type": "Offer",
@@ -267,7 +267,7 @@
               "description": "100 Credits / Monat",
               "price": "20.00",
               "priceCurrency": "USD",
-              "url": "https://cartosketch.com/pricing"
+              "url": "https://cartosketch.com/de/pricing"
             }
           ]
         }
@@ -276,29 +276,29 @@
   },
   "/privacy": {
     "title": "Datenschutzerklärung",
-    "description": "How Cartosketch collects, uses, and protects your data when you turn photos, maps and GPS routes into AI art.",
+    "description": "Wie Cartosketch Ihre Daten sammelt, verwendet und schützt, wenn Sie Fotos, Karten und GPS-Routen in KI-Kunst verwandeln.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
-    "canonical": "https://cartosketch.com/privacy",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/de/privacy",
+    "alternates": true,
     "schemas": []
   },
   "/terms": {
     "title": "Nutzungsbedingungen",
-    "description": "The terms that govern your use of Cartosketch, including licensing of the art you generate.",
+    "description": "Die Bedingungen, die Ihre Verwendung von Cartosketch regeln, einschließlich der Lizenzierung der von Ihnen generierten Kunst.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
-    "canonical": "https://cartosketch.com/terms",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/de/terms",
+    "alternates": true,
     "schemas": []
   },
   "/refund": {
     "title": "Rückerstattungsrichtlinie",
-    "description": "Cartosketch&#39;s refund policy for subscriptions and one-off credit packs.",
+    "description": "Die Rückerstattungsrichtlinie von Cartosketch für Abonnements und einmalige Kreditpakete.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
-    "canonical": "https://cartosketch.com/refund",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/de/refund",
+    "alternates": true,
     "schemas": []
   },
   "/about": {
@@ -314,7 +314,7 @@
         "@type": "Person",
         "@id": "https://cartosketch.com/#jack-pan",
         "name": "Jack Pan",
-        "url": "https://cartosketch.com/about",
+        "url": "https://cartosketch.com/de/about",
         "jobTitle": "Founder",
         "description": "Indie-Entwickler, Designer und Karten-Enthusiast. Gründer von Cartosketch, einem KI-Karten-Styling-Tool, das echte Mapbox-Daten in Kunstwerke verwandelt.",
         "worksFor": {
@@ -340,8 +340,8 @@
         "@context": "https://schema.org",
         "@type": "AboutPage",
         "@id": "https://cartosketch.com/about#aboutpage",
-        "url": "https://cartosketch.com/about",
-        "name": "About Cartosketch",
+        "url": "https://cartosketch.com/de/about",
+        "name": "Über Cartosketch",
         "description": "Die Geschichte hinter Cartosketch — ein von Jack Pan im Alleingang entwickeltes KI-Karten-Styling-Tool.",
         "inLanguage": "de",
         "mainEntity": {
@@ -356,18 +356,18 @@
     ]
   },
   "/changelog": {
-    "title": "Changelog — Cartosketch",
+    "title": "Changelog - Cartosketch",
     "description": "Jede wichtige Änderung an Cartosketch – neue Stile, Funktionen und Korrekturen, die neuesten zuerst.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
-    "canonical": "https://cartosketch.com/changelog",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/de/changelog",
+    "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "@id": "https://cartosketch.com/changelog#changelog",
-        "url": "https://cartosketch.com/changelog",
+        "url": "https://cartosketch.com/de/changelog",
         "name": "Cartosketch Changelog",
         "description": "Jede wichtige Änderung an Cartosketch – neue Stile, Funktionen und Korrekturen, die neuesten zuerst.",
         "inLanguage": "de",
@@ -380,7 +380,7 @@
     ]
   },
   "/gallery": {
-    "title": "Kartenkunst-Stile — 26 KI-Stile für Karten &amp; Routen",
+    "title": "Kartenkunst-Stile — 26 KI-Stile für Karten & Routen",
     "description": "Aquarell, Blaupause, Ghibli, Cyberpunk und mehr — wähle einen Stil und verwandle jeden Ort oder jede GPS-Route in druckfertige Kunst.",
     "image": "https://cdn.cartosketch.com/examples/map/styles/watercolor-santorini-sketch.jpg",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
@@ -392,7 +392,7 @@
         "@type": "CollectionPage",
         "name": "Alle Cartosketch-Kunststile",
         "description": "Aquarell, Blaupause, Ghibli, Cyberpunk und mehr — wähle einen Stil und verwandle jeden Ort oder jede GPS-Route in druckfertige Kunst.",
-        "url": "https://cartosketch.com/gallery",
+        "url": "https://cartosketch.com/de/gallery",
         "inLanguage": "de",
         "mainEntity": {
           "@type": "ItemList",
@@ -543,8 +543,8 @@
     "schemas": []
   },
   "/use-cases/neighborhood-diorama": {
-    "title": "A 3D keepsake of your old neighbourhood",
-    "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn.",
+    "title": "Ein 3D-Andenken Ihrer alten Nachbarschaft",
+    "description": "Halten Sie die Kurve in Ihrer Straße, den Eckladen und das Grün auf der anderen Straßenseite in einer Miniatur, die Sie drehen können.",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
     "canonical": "https://cartosketch.com/de/use-cases/neighborhood-diorama",
@@ -557,7 +557,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "Zuhause",
             "item": "https://cartosketch.com/de"
           },
           {
@@ -569,7 +569,7 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "A 3D keepsake of your old neighbourhood",
+            "name": "Ein 3D-Andenken Ihrer alten Nachbarschaft",
             "item": "https://cartosketch.com/de/use-cases/neighborhood-diorama"
           }
         ]
@@ -577,8 +577,8 @@
     ]
   },
   "/use-cases/travel-photo-illustration": {
-    "title": "A travel illustration that keeps the little details",
-    "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge.",
+    "title": "Eine Reiseillustration, die die kleinen Details bewahrt",
+    "description": "Beginnen Sie mit einem Bild, das Sie gemacht haben. Wählen Sie einen Rahmen, der das kleine Ding, an das Sie sich erinnern, wie ein Boot neben einer Brücke hält.",
     "image": "https://cartosketch.com/content-examples/2026-12/studio/square.png",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
     "canonical": "https://cartosketch.com/de/use-cases/travel-photo-illustration",
@@ -591,7 +591,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "Zuhause",
             "item": "https://cartosketch.com/de"
           },
           {
@@ -603,7 +603,7 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "A travel illustration that keeps the little details",
+            "name": "Eine Reiseillustration, die die kleinen Details bewahrt",
             "item": "https://cartosketch.com/de/use-cases/travel-photo-illustration"
           }
         ]
@@ -611,8 +611,8 @@
     ]
   },
   "/use-cases/marathon-posters": {
-    "title": "Cartosketch for Marathon Route Posters",
-    "description": "Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file.",
+    "title": "Cartosketch für Marathon Route Poster",
+    "description": "Verwandeln Sie Ihren Marathon GPX oder FIT in persönliche Routenkunst, vom ersten Ziel bis zu einem Lieblingsrennen der Stadt. Wählen Sie einen Stil, überprüfen Sie das Ergebnis und planen Sie Ihren Druck aus der heruntergeladenen Datei.",
     "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
     "canonical": "https://cartosketch.com/de/use-cases/marathon-posters",
@@ -625,7 +625,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "Zuhause",
             "item": "https://cartosketch.com/de"
           },
           {
@@ -637,7 +637,7 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "Cartosketch for Marathon Route Posters",
+            "name": "Cartosketch für Marathon Route Poster",
             "item": "https://cartosketch.com/de/use-cases/marathon-posters"
           }
         ]
@@ -648,34 +648,34 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Where do I get my marathon's GPX file?",
+            "name": "Woher bekomme ich die GPX-Datei meines Marathons?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Export it from Strava, Garmin Connect, or any GPS watch app after your run. For races you didn't run with a watch, most major marathons publish an official course GPX, and aggregator sites like goandrace offer downloadable tracks."
+              "text": "Exportieren Sie es nach dem Lauf aus Strava, Garmin Connect oder einer anderen GPS-Watch-App. Für Rennen, die Sie nicht mit einer Uhr gefahren sind, veröffentlichen die meisten großen Marathons einen offiziellen Kurs GPX, und Aggregator-Sites wie GoandRace bieten herunterladbare Tracks an."
             }
           },
           {
             "@type": "Question",
-            "name": "Does Cartosketch keep my exact route?",
+            "name": "Hält Cartosketch meine genaue Route?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The route line is overlaid from your uploaded coordinates on an AI-generated basemap. GPS data can contain errors, and the artistic background may change geographic details; review the result before printing."
+              "text": "Die Routenlinie wird von Ihren hochgeladenen Koordinaten auf einer KI-generierten Grundkarte überlagert. GPS-Daten können Fehler enthalten, und der künstlerische Hintergrund kann geografische Details ändern. Überprüfen Sie das Ergebnis vor dem Drucken."
             }
           },
           {
             "@type": "Question",
-            "name": "What size should I generate for a poster?",
+            "name": "Welche Größe sollte ich für ein Poster generieren?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Choose a ratio such as 2:3 or 3:4 and check the downloaded image’s actual pixels. Print size in inches = pixels ÷ target PPI; 3000 pixels at 300 PPI gives 10 inches (25.4 cm). Up to 2K does not guarantee A2/A3 quality; confirm sizing with your printer."
+              "text": "Wählen Sie ein Verhältnis wie 2:3 oder 3:4 und überprüfen Sie die tatsächlichen Pixel des heruntergeladenen Bildes. Druckgröße in Zoll = Pixel ÷ Ziel PPI; 3000 Pixel bei 300 PPI ergeben 10 Zoll (25.4 cm). Bis 2K garantiert keine A2/A3-Qualität; Bestätigen Sie die Größe mit Ihrem Drucker."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I sell prints of race routes?",
+            "name": "Kann ich Abzüge von Rennstrecken verkaufen?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Any paid plan (Credit Pack, Plus, Pro) includes full commercial rights for finisher prints, run-club merch, and print-on-demand products. Note that race names and logos are trademarks of their organizers — sell the route art, not the branding."
+              "text": "Ja. Jeder kostenpflichtige Plan (Credit Pack, Plus, Pro) enthält die vollständigen kommerziellen Rechte für Finisher-Drucke, Run-Club-Merch und Print-on-Demand-Produkte. Beachten Sie, dass Rennnamen und Logos Warenzeichen ihrer Organisatoren sind - verkaufen Sie die Route Art und nicht das Branding."
             }
           }
         ]
@@ -697,7 +697,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "Zuhause",
             "item": "https://cartosketch.com/de"
           },
           {
@@ -777,7 +777,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "Zuhause",
             "item": "https://cartosketch.com/de"
           },
           {
@@ -846,7 +846,7 @@
     "title": "Dein Viertel aus Blöcken · Minecraft World",
     "description": "Beginne an einer vertrauten Kreuzung. Mit 256 m siehst du deine Straße, mit 512 m auch die umliegenden Häuserblocks.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
-    "alt": "World · Prague · 3D",
+    "alt": "World · Prag · 3D",
     "canonical": "https://cartosketch.com/de/use-cases/minecraft-neighborhoods",
     "alternates": true,
     "schemas": []
@@ -866,7 +866,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "Zuhause",
             "item": "https://cartosketch.com/de"
           },
           {
@@ -912,7 +912,7 @@
     "title": "Dem Gelände folgen · Minecraft World",
     "description": "Nimm beide Flussufer ins Bild. Drehe die 3D-Vorschau, um zu sehen, wie die Straßen vom Wasser aus ansteigen.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
-    "alt": "World · Lucerne · 3D",
+    "alt": "World · Luzern · 3D",
     "canonical": "https://cartosketch.com/de/use-cases/minecraft-real-terrain",
     "alternates": true,
     "schemas": []
@@ -922,8 +922,8 @@
     "description": "Importiere in Route eine GPX- oder FIT-Datei bis 25 MB. Speichere das Projekt und prüfe die Strecke in Adjust map. Die Linie folgt den Koordinaten. Ergänze Wettkampfdaten separat.",
     "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
-    "canonical": "https://cartosketch.com/gpx-route-art-generator",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/de/gpx-route-art-generator",
+    "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
@@ -932,7 +932,7 @@
         "description": "Importiere in Route eine GPX- oder FIT-Datei bis 25 MB. Speichere das Projekt und prüfe die Strecke in Adjust map. Die Linie folgt den Koordinaten. Ergänze Wettkampfdaten separat.",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
-        "url": "https://cartosketch.com/gpx-route-art-generator",
+        "url": "https://cartosketch.com/de/gpx-route-art-generator",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -946,15 +946,15 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Does Cartosketch change my route shape?",
+            "name": "Ändert Cartosketch meine Routenform?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The uploaded coordinates define a separate route overlay, drawn after the AI styles the basemap. The route geometry is preserved; the artistic background can differ from the source map."
+              "text": "Die hochgeladenen Koordinaten definieren eine separate Routenüberlagerung, die nach der KI gezeichnet wird. Die Routengeometrie bleibt erhalten; Der künstlerische Hintergrund kann von der Quellkarte abweichen."
             }
           },
           {
             "@type": "Question",
-            "name": "Which file formats are supported?",
+            "name": "Welche Dateiformate werden unterstützt?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Importiere in Route eine GPX- oder FIT-Datei bis 25 MB. Speichere das Projekt und prüfe die Strecke in Adjust map. Die Linie folgt den Koordinaten. Ergänze Wettkampfdaten separat."
@@ -962,18 +962,18 @@
           },
           {
             "@type": "Question",
-            "name": "Can I use a route exported from Strava or Garmin?",
+            "name": "Kann ich eine aus Strava oder Garmin exportierte Route verwenden?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Export the activity as GPX or FIT, then upload that file to Cartosketch."
+              "text": "Ja. Exportieren Sie die Aktivität als GPX oder FIT und laden Sie diese Datei dann auf Cartosketch hoch."
             }
           },
           {
             "@type": "Question",
-            "name": "Is running or cycling handled differently?",
+            "name": "Wird Laufen oder Radfahren anders gehandhabt?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No separate product is required. Runs, rides, hikes and race courses all use the same GPX Route Art workflow."
+              "text": "Es wird kein separates Produkt benötigt. Läufe, Fahrten, Wanderungen und Rennstrecken verwenden alle den gleichen GPX Route Art Workflow."
             }
           }
         ]
@@ -985,8 +985,8 @@
     "description": "Suche einen realen Ort und verwandle Straßen, Küsten und Wahrzeichen in druckfertige KI-Kartenkunst.",
     "image": "https://cdn.cartosketch.com/examples/map/landmarks/sketch/ligne-claire-eiffel-tower-sketch.jpg",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
-    "canonical": "https://cartosketch.com/ai-map-art-generator",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/de/ai-map-art-generator",
+    "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
@@ -995,7 +995,7 @@
         "description": "Suche einen realen Ort und verwandle Straßen, Küsten und Wahrzeichen in druckfertige KI-Kartenkunst.",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
-        "url": "https://cartosketch.com/ai-map-art-generator",
+        "url": "https://cartosketch.com/de/ai-map-art-generator",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -1009,34 +1009,34 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Is this a fantasy map generator?",
+            "name": "Ist das ein Fantasy-Kartengenerator?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch starts from a real Mapbox view. AI interprets that view as art, so individual streets, buildings and labels may change. The result is an illustration, not a navigation or survey map."
+              "text": "Cartosketch startet mit einer echten Mapbox-Ansicht. KI interpretiert diese Ansicht als Kunst, so dass sich einzelne Straßen, Gebäude und Etiketten ändern können. Das Ergebnis ist eine Illustration, keine Navigations- oder Umfragekarte."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I search for an address or landmark?",
+            "name": "Kann ich nach einer Adresse oder einem Wahrzeichen suchen?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Search for a place, then pan and zoom the map until the composition is right."
+              "text": "Ja. Suchen Sie nach einem Ort und schwenken Sie die Karte und zoomen Sie sie, bis die Komposition richtig ist."
             }
           },
           {
             "@type": "Question",
-            "name": "What resolution can I download?",
+            "name": "Welche Auflösung kann ich herunterladen?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Free access generates 1K with a watermarked JPEG download. Plus, Pro or a remaining Credit Pack balance unlocks 1K/2K at 1/2 credits per successful generation or edit. Clean PNG downloads require paid access or an existing artwork entitlement. Print size depends on actual pixels and print density."
+              "text": "Freier Zugriff erzeugt 1K mit einem Wasserzeichen-Download JPEG. Plus, Pro oder ein verbleibendes Credit Pack-Guthaben entsperrt 1K / 2K mit 1/2 Credits pro erfolgreicher Generierung oder Bearbeitung. Clean PNG-Downloads erfordern kostenpflichtigen Zugriff oder eine vorhandene Grafikberechtigung. Die Druckgröße hängt von den tatsächlichen Pixeln und der Druckdichte ab."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I use the result commercially?",
+            "name": "Kann ich das Ergebnis kommerziell verwenden?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch outputs include commercial usage rights, subject to the Terms of Service."
+              "text": "Cartosketch-Ausgaben umfassen gewerbliche Nutzungsrechte, vorbehaltlich der Nutzungsbedingungen."
             }
           }
         ]
@@ -1047,13 +1047,13 @@
     "title": "Ein echter Ort als Minecraft-Welt",
     "description": "Aus echten Kartendaten entstehen Straßen, Gebäude und Gelände aus Blöcken. Erkunde die Oberfläche im Browser in 3D und lade den Spielstand für die Java Edition als ZIP herunter.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
-    "alt": "World · Lucerne · 3D",
+    "alt": "World · Luzern · 3D",
     "canonical": "https://cartosketch.com/de/real-world-minecraft-generator",
     "alternates": true,
     "schemas": []
   },
   "/blog": {
-    "title": "Cartosketch Blog — Anleitungen für Karten- &amp; Routenkunst",
+    "title": "Cartosketch Blog — Anleitungen für Karten- & Routenkunst",
     "description": "Anleitungen, Tutorials und Ideen, um echte Karten und GPS-Routen in druckfertige Kunst zu verwandeln.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
@@ -1062,7 +1062,7 @@
     "schemas": []
   },
   "/guides": {
-    "title": "Cartosketch Hilfezentrum — Anleitungen, Tutorials &amp; FAQ",
+    "title": "Cartosketch Hilfezentrum — Anleitungen, Tutorials & FAQ",
     "description": "Anleitungen, Tutorials und Antworten, um echte Orte und GPS-Routen mit Cartosketch in druckfertige Kartenkunst zu verwandeln.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",

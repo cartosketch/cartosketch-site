@@ -3,7 +3,7 @@ import type { Language } from '../lib/urls'
 import Header from '../components/Header.astro'
 import Footer from '../components/Footer.astro'
 import Consent from '../components/Consent.astro'
-import { canonical, og, languages, structured } from '../lib/urls'
+import { canonical, og, languages, structured, channelTitle, localize } from '../lib/urls'
 import '../styles/global.css'
 interface Props {
   lang:Language; path:string; meta:{title:string; description:string; canonical:string; image:string; alt:string; schemas:unknown[]; alternates:boolean};
@@ -43,8 +43,8 @@ if(ga && !/^G-[A-Z0-9]{6,15}$/.test(ga))throw Error('Invalid GA identifier')
 <meta name="twitter:description" content={meta.description}/>
 <meta name="twitter:image" content={meta.image}/>
 <meta name="twitter:image:alt" content={meta.alt}/>
-<link rel="alternate" type="application/rss+xml" title="Cartosketch Blog" href="/blog/feed"/>
-<link rel="alternate" type="application/rss+xml" title="Cartosketch Gallery" href="/gallery/feed.xml"/>
+<link rel="alternate" type="application/rss+xml" title={channelTitle("blog",lang)} href={localize(lang,"/blog/feed")}/>
+<link rel="alternate" type="application/rss+xml" title={channelTitle("gallery",lang)} href={localize(lang,"/gallery/feed.xml")}/>
 <link rel="preconnect" href="https://cdn.cartosketch.com" crossorigin/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>

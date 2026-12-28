@@ -1,5 +1,7 @@
 ---
 import type { Language } from '../../lib/urls'
+import styles from "../../i18n/Gallery.json"
+import common from "../../i18n/Common.json"
 import copy from "../../i18n/Home.json"
 interface Props { lang:Language }
 const {lang}=Astro.props
@@ -15,10 +17,10 @@ const {lang}=Astro.props
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div class="lg:col-span-7 flex flex-col items-center">
           <div dir="ltr" class="image-comparison relative w-full touch-none select-none overflow-hidden rounded-xl border border-border bg-muted shadow-inner" data-image-comparison id="homepage-comparison-box" style="--comparison-position: 50%;">
-            <img id="comparison-before-img" src="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/shinkai-stage01-barcelona-ttt-input.png" alt="Map / Route source view" class="block w-full h-auto transition-opacity duration-300" loading="lazy" />
+            <img id="comparison-before-img" src="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/shinkai-stage01-barcelona-ttt-input.png" alt={copy.textMapInput[lang]} class="block w-full h-auto transition-opacity duration-300" loading="lazy" />
             <span id="comparison-before-label" class="pointer-events-none absolute end-3 top-3 rounded-full border border-border/50 bg-background/85 px-2.5 py-1 text-[10px] font-bold text-foreground backdrop-blur tracking-wider shadow-xs">{copy.textMapInput[lang]}</span>
             <div id="comparison-after-container" class="pointer-events-none absolute inset-0 z-10" style="clip-path: inset(0 calc(100% - var(--comparison-position)) 0 0);">
-              <img id="comparison-after-img" src="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/shinkai-stage01-barcelona-ttt-sketch.jpg" alt="Cartosketch AI Art output" class="w-full h-full object-cover transition-opacity duration-300" loading="lazy" />
+              <img id="comparison-after-img" src="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/shinkai-stage01-barcelona-ttt-sketch.jpg" alt={copy.textCartosketchArt[lang]} class="w-full h-full object-cover transition-opacity duration-300" loading="lazy" />
               <span id="comparison-after-label" class="absolute start-3 top-3 rounded-full bg-primary/95 px-2.5 py-1 text-[10px] font-bold text-primary-foreground tracking-wider shadow-sm">{copy.textCartosketchArt[lang]}</span>
             </div>
             <div id="comparison-divider" class="pointer-events-none absolute inset-y-0 z-20 w-0.5 -translate-x-1/2 bg-white shadow-[0_0_10px_rgba(0,0,0,0.5)]" style="left: var(--comparison-position);">
@@ -28,7 +30,7 @@ const {lang}=Astro.props
                 </svg>
               </span>
             </div>
-            <input type="range" min="0" max="100" value="50" id="homepage-comparison-slider" aria-label="Before / After map styles comparison" class="absolute inset-0 z-30 h-full w-full cursor-ew-resize opacity-0" data-image-comparison-slider />
+            <input type="range" min="0" max="100" value="50" id="homepage-comparison-slider" aria-label={common[lang].comparison} class="absolute inset-0 z-30 h-full w-full cursor-ew-resize opacity-0" data-image-comparison-slider />
           </div>
           <p class="text-xs text-muted-foreground/80 mt-3 flex items-center gap-1.5">
             <svg class="w-3.5 h-3.5 text-primary" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
@@ -46,36 +48,36 @@ const {lang}=Astro.props
           <div class="space-y-3">
             <p class="text-xs font-semibold text-muted-foreground uppercase tracking-wider">{copy.textSelectAnExampleStyle[lang]}</p>
             <div class="grid grid-cols-2 gap-2">
-              <button type="button" class="comparison-selector-btn text-start p-3 rounded-xl border border-border hover:border-primary/50 transition-all flex items-center justify-between group bg-primary/5 border-primary/50 text-foreground ring-1 ring-primary/30" data-comp-id="shinkai-barcelona" data-before="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/shinkai-stage01-barcelona-ttt-input.png" data-after="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/shinkai-stage01-barcelona-ttt-sketch.jpg" data-title-zh="第一赛段：巴塞罗那（新海诚风格）" data-title-en="Stage 1: Barcelona (Shinkai)" data-desc-zh="巴塞罗那开幕的团队计时赛段，笼罩在新海诚式唯美且高对比度的电影质感天空下。" data-desc-en="The Grand Départ team time trial in Barcelona, bathed in cinematic sky glow." data-style-id="shinkai">
+              <button type="button" class="comparison-selector-btn text-start p-3 rounded-xl border border-border hover:border-primary/50 transition-all flex items-center justify-between group bg-primary/5 border-primary/50 text-foreground ring-1 ring-primary/30" data-comp-id="shinkai-barcelona" data-before="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/shinkai-stage01-barcelona-ttt-input.png" data-after="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/shinkai-stage01-barcelona-ttt-sketch.jpg" data-title={copy.textStage1BarcelonaShinkai[lang]} data-desc={copy.textTheGrandDPartTeam[lang]} data-style-id="shinkai">
                 <div class="truncate">
-                  <span class="block text-xs font-bold text-foreground truncate">Shinkai</span>
+                  <span class="block text-xs font-bold text-foreground truncate">{styles.textShinkai[lang]}</span>
                   <span class="block text-[10px] text-muted-foreground truncate">BARCELONA</span>
                 </div>
                 <svg class="w-4 h-4 text-muted-foreground group-hover:text-primary transition-colors shrink-0 ms-1 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"></path>
                 </svg>
               </button>
-              <button type="button" class="comparison-selector-btn text-start p-3 rounded-xl border border-border hover:border-primary/50 transition-all flex items-center justify-between group bg-card text-muted-foreground" data-comp-id="watercolor-barcelona" data-before="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/watercolor-stage02-tarragona-barcelona-input.png" data-after="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/watercolor-stage02-tarragona-barcelona-sketch.jpg" data-title-zh="第二赛段：塔拉戈纳至巴塞罗那（水彩风格）" data-title-en="Stage 2: Tarragona to Barcelona (Watercolor)" data-desc-zh="地中海海岸起伏的丘陵赛段，晕染在柔和湿润的唯美水彩中。" data-desc-en="The coastal hills run along the Mediterranean, washed in soft watercolor." data-style-id="watercolor">
+              <button type="button" class="comparison-selector-btn text-start p-3 rounded-xl border border-border hover:border-primary/50 transition-all flex items-center justify-between group bg-card text-muted-foreground" data-comp-id="watercolor-barcelona" data-before="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/watercolor-stage02-tarragona-barcelona-input.png" data-after="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/watercolor-stage02-tarragona-barcelona-sketch.jpg" data-title={copy.textStage2TarragonaToBarcelonaWatercolor[lang]} data-desc={copy.textTheCoastalHillsRunAlongThe[lang]} data-style-id="watercolor">
                 <div class="truncate">
-                  <span class="block text-xs font-bold text-foreground truncate">Watercolor</span>
+                  <span class="block text-xs font-bold text-foreground truncate">{styles.textWatercolor[lang]}</span>
                   <span class="block text-[10px] text-muted-foreground truncate">BARCELONA</span>
                 </div>
                 <svg class="w-4 h-4 text-muted-foreground group-hover:text-primary transition-colors shrink-0 ms-1 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"></path>
                 </svg>
               </button>
-              <button type="button" class="comparison-selector-btn text-start p-3 rounded-xl border border-border hover:border-primary/50 transition-all flex items-center justify-between group bg-card text-muted-foreground" data-comp-id="oil-painting-les-angles" data-before="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/oil-painting-stage03-les-angles-input.png" data-after="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/oil-painting-stage03-les-angles-sketch.jpg" data-title-zh="第三赛段：格拉诺列尔斯至勒昂格莱（油画风格）" data-title-en="Stage 3: Granollers to Les Angles (Oil Painting)" data-desc-zh="直入比利牛斯山脉的漫长爬坡赛段，呈现出笔触饱满、色彩丰富的古典油画质感。" data-desc-en="Climbing into the Pyrenees towards Les Angles with rich, texturized oil painting strokes." data-style-id="oil_painting">
+              <button type="button" class="comparison-selector-btn text-start p-3 rounded-xl border border-border hover:border-primary/50 transition-all flex items-center justify-between group bg-card text-muted-foreground" data-comp-id="oil-painting-les-angles" data-before="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/oil-painting-stage03-les-angles-input.png" data-after="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/oil-painting-stage03-les-angles-sketch.jpg" data-title={copy.textStage3GranollersToLesAngles[lang]} data-desc={copy.textClimbingIntoThePyreneesTowardsLes[lang]} data-style-id="oil_painting">
                 <div class="truncate">
-                  <span class="block text-xs font-bold text-foreground truncate">Oil Painting</span>
+                  <span class="block text-xs font-bold text-foreground truncate">{styles.textOilPainting[lang]}</span>
                   <span class="block text-[10px] text-muted-foreground truncate">LES ANGLES</span>
                 </div>
                 <svg class="w-4 h-4 text-muted-foreground group-hover:text-primary transition-colors shrink-0 ms-1 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"></path>
                 </svg>
               </button>
-              <button type="button" class="comparison-selector-btn text-start p-3 rounded-xl border border-border hover:border-primary/50 transition-all flex items-center justify-between group bg-card text-muted-foreground" data-comp-id="van-gogh-alpe-dhuez" data-before="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/van-gogh-stage19-alpe-dhuez-input.png" data-after="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/van-gogh-stage19-alpe-dhuez-sketch.jpg" data-title-zh="第十九赛段：加普至阿尔普迪埃（梵高风格）" data-title-en="Stage 19: Gap to Alpe d'Huez (Van Gogh)" data-desc-zh="登上阿尔普迪埃经典21个发卡弯的高山赛段，在旋转、奔放的梵高式油画笔触下涌动。" data-desc-en="The iconic 21 hairpin bends climbing to Alpe d'Huez, swirling with emotional brushstrokes." data-style-id="van_gogh">
+              <button type="button" class="comparison-selector-btn text-start p-3 rounded-xl border border-border hover:border-primary/50 transition-all flex items-center justify-between group bg-card text-muted-foreground" data-comp-id="van-gogh-alpe-dhuez" data-before="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/van-gogh-stage19-alpe-dhuez-input.png" data-after="https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/van-gogh-stage19-alpe-dhuez-sketch.jpg" data-title={copy.textStage19GapToAlpeD[lang]} data-desc={copy.textTheIconic21HairpinBendsClimbing[lang]} data-style-id="van_gogh">
                 <div class="truncate">
-                  <span class="block text-xs font-bold text-foreground truncate">Van Gogh</span>
+                  <span class="block text-xs font-bold text-foreground truncate">{styles.textVanGogh[lang]}</span>
                   <span class="block text-[10px] text-muted-foreground truncate">ALPE D'HUEZ</span>
                 </div>
                 <svg class="w-4 h-4 text-muted-foreground group-hover:text-primary transition-colors shrink-0 ms-1 rtl:-scale-x-100" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -110,8 +112,6 @@ const {lang}=Astro.props
     const compBox = document.getElementById('homepage-comparison-box');
     const selectorBtns = document.querySelectorAll('.comparison-selector-btn');
 
-    const currentLocale = 'en';
-
     selectorBtns.forEach(btn => {
       btn.addEventListener('click', () => {
         // Deactivate previous active button
@@ -126,8 +126,8 @@ const {lang}=Astro.props
 
         const beforeUrl = btn.dataset.before;
         const afterUrl = btn.dataset.after;
-        const title = currentLocale === 'zh' ? btn.dataset.titleZh : btn.dataset.titleEn;
-        const desc = currentLocale === 'zh' ? btn.dataset.descZh : btn.dataset.descEn;
+        const title = btn.dataset.title;
+        const desc = btn.dataset.desc;
         const styleId = btn.dataset.styleId;
 
         // Fade out images

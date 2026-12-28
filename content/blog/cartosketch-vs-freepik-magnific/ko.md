@@ -53,7 +53,7 @@ Freepik / Magnific은 일반 창작 제작에 더 적합합니다.
 
 일반 AI 이미지 도구도 아름다운 지도풍 이미지를 만들 수 있습니다. 하지만 보통 지도를 시각적 모티프로 다룹니다. Cartosketch는 지도를 소스 데이터로 다룹니다.
 
-:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="파리 마라톤 경로를 유화 스타일로 다시 스타일링" caption="파리 마라톤 — 경로를 먼저 렌더링한 뒤 다시 스타일링합니다. 코스 형태는 프롬프트에서 추측되지 않습니다." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="파리 마라톤 경로를 유화 스타일로 다시 스타일링" caption="파리 마라톤 — 경로를 먼저 렌더링한 뒤 다시 스타일링합니다. 코스 형태는 프롬프트에서 추측되지 않습니다." beforeLabel="Mapbox 위의 GPX"
 :::
 
 ## 가장 좋은 결합 워크플로
@@ -79,7 +79,7 @@ Caption: Freepik / Magnific은 더 넓습니다. Cartosketch는 실제 지도와
 
 완전한 창작 캠페인을 만들거나, 넓은 에셋 커버리지가 필요하거나, 고급 이미지 향상이 필요하다면 Freepik / Magnific을 선택하세요.
 
-포스터, 썸네일, 선물, 인쇄물이 지도나 경로가 실제여야만 성립한다면 Cartosketch를 선택하세요. 디자인 스위트 비교로는 [Cartosketch vs. Adobe Firefly + Canva](/blog/cartosketch-vs-adobe-firefly-canva), [Cartosketch vs. Recraft](/blog/cartosketch-vs-recraft), [AI map art generator comparison](/blog/best-ai-map-art-generators-2026-comparison)도 참고할 수 있습니다.
+포스터, 썸네일, 선물, 인쇄물이 지도나 경로가 실제여야만 성립한다면 Cartosketch를 선택하세요. 디자인 스위트 비교로는 [Cartosketch vs. Adobe Firefly + Canva](/blog/cartosketch-vs-adobe-firefly-canva), [Cartosketch vs. Recraft](/blog/cartosketch-vs-recraft), [AI 지도 일러스트 생성기 비교](/blog/best-ai-map-art-generators-2026-comparison)도 참고할 수 있습니다.
 
 :::callout title="간단한 규칙"
 지리적으로 올바른 소스 이미지는 Cartosketch로 만드세요. 그 주변에 넓은 창작 마감이 필요하면 Freepik / Magnific을 쓰세요.

@@ -35,7 +35,7 @@ Cartosketch는 '판매자에게 연락, 사양 합의, 대기, 수정, 대기'�
 
 Map에서 장소를 검색하고 프로젝트를 저장하세요. 지도를 움직이고 시점을 조정해 네 가장자리를 확인하세요. 보이는 화면 전체가 사용됩니다. 실제 지도 화면을 바탕으로 합니다. 도로, 건물과 지명은 달라질 수 있습니다.
 
-:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="다빈치 스타일의 피렌체 마라톤 경로" caption="피렌체 마라톤 — Etsy 작가가 따라 그렸을 같은 GPX를 다빈치풍 연구 스케치로 다시 그렸습니다." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="다빈치 스타일의 피렌체 마라톤 경로" caption="피렌체 마라톤 — Etsy 작가가 따라 그렸을 같은 GPX를 다빈치풍 연구 스케치로 다시 그렸습니다." beforeLabel="Mapbox 위의 GPX"
 :::
 
 ## 항목별 비교

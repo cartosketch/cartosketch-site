@@ -38,7 +38,7 @@ Cartosketch zeichnet die Route aus deinen GPX- oder FIT-Koordinaten als separate
 2. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 3. Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Projekt speichern" size="compact"
 :::
 
 :::callout title="Geschenkidee für Finisher"

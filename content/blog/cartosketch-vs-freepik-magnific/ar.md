@@ -53,7 +53,7 @@ Cartosketch أنسب حين تكون الصورة مفيدة فقط إذا بق�
 
 يمكن لأدوات الصور العامة إنتاج صور جميلة تشبه الخرائط، لكنها غالبًا تعامل الخرائط كزخرفة بصرية. يعامل Cartosketch الخريطة كبيانات مصدر.
 
-:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="مسار ماراثون باريس مُعاد تنميقه كلوحة زيتية" caption="ماراثون باريس — يُصيَّر المسار أولًا ثم يُعاد تنميقه. شكل المسلك لا يُخمَّن من أمر نصي." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="مسار ماراثون باريس مُعاد تنميقه كلوحة زيتية" caption="ماراثون باريس — يُصيَّر المسار أولًا ثم يُعاد تنميقه. شكل المسلك لا يُخمَّن من أمر نصي." beforeLabel="مسار GPX على Mapbox"
 :::
 
 ## أفضل سير عمل مشترك

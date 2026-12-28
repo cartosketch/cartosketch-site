@@ -4,7 +4,7 @@ description: 把真实的城市、街区或市中心变成漫画风格的地图�
   2K 打印。
 category: 风格指南
 date: '2026-06-15'
-updated: '2026-12-26'
+updated: '2026-12-28'
 author: Jack Pan
 readingTime: 约 5 分钟阅读
 ctaHref: "/dash/maps/new"
@@ -30,6 +30,9 @@ ctaHref: "/dash/maps/new"
 看芝加哥的漫画地图，可以先找街道网格和河流分叉。对照两张图，先顺着河道看走向，再回头核对最近的一座桥。
 
 :::compare before="/examples/map/styles/comic-chicago-input.png" after="/examples/map/styles/comic-chicago-sketch.jpg" alt="漫画风格的芝加哥" caption="芝加哥——Loop 商业区的网格与河流分叉被勾上粗黑轮廓，配以平涂色彩和 Ben-Day 半调网点。" beforeLabel="Mapbox"
+:::
+
+:::youtube key="comic"
 :::
 
 ### 换个角度看芝加哥

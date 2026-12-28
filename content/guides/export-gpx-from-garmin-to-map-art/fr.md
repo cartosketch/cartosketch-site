@@ -37,12 +37,12 @@ Pour un cadeau, la meilleure source est souvent le GPX officiel de la course ou 
 2. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
 3. Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Enregistrer le projet" size="compact"
 :::
 
 Cartosketch dessine le tracé à partir des coordonnées GPX ou FIT sous forme de calque séparé et déterministe sur le fond artistique généré par IA. L’IA ne redessine ni n’invente la ligne. Les erreurs GPS de la source restent pertinentes ; rues, relief et littoral artistiques peuvent différer de la réalité. Le résultat n’est pas une carte de navigation.
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="Marathon de New York en style blueprint" caption="Un itinéraire GPX devient une affiche blueprint tandis que la géométrie reste fixe." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="Marathon de New York en style blueprint" caption="Un itinéraire GPX devient une affiche blueprint tandis que la géométrie reste fixe." beforeLabel="GPX sur Mapbox"
 :::
 
 ## 4. Choisir le bon style

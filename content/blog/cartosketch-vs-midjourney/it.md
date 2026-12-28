@@ -40,7 +40,7 @@ I percorsi sono ancora più ostici per gli strumenti guidati da prompt. Un tracc
 
 Cartosketch elabora il GPX direttamente. Il browser lo analizza, disegna il tracciato reale su una tela Mapbox, e questa tela — con percorso, distanza e dislivello già impostati — è ciò che l'IA ristilizza. La linea alla parete è la linea che hai corso.
 
-:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="Boston-Marathon-Route im Comic-Stil" caption="Maratona di Boston — il tracciato GPX esatto, ridisegnato in stile comic. La geometria del percorso è reale, non inventata." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="Boston-Marathon-Route im Comic-Stil" caption="Maratona di Boston — il tracciato GPX esatto, ridisegnato in stile comic. La geometria del percorso è reale, non inventata." beforeLabel="GPX su Mapbox"
 :::
 
 ## Pagella: dimensione per dimensione

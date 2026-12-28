@@ -3,7 +3,7 @@ title: "Make your first 3D city diorama from a map"
 description: "Pan the map to frame the whole model. Choose 256 × 256 m for 5 credits or 512 × 512 m for 8 credits. Quotes are free. Pay only on delivery."
 category: "Diorama guide"
 date: "2026-12-15"
-updated: '2026-12-26'
+updated: '2026-12-28'
 author: "Jack Pan"
 useCaseSlug: neighborhood-diorama
 ctaHref: "/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256"
@@ -12,6 +12,9 @@ coverImage: "/content-examples/2026-12/diorama/london/0.webp"
 
 :::lead
 In Notting Hill, London, a row of houses bends around a small green. Start above the rooftops and follow the street to either end. Can you still find the bend when the model tilts?
+:::
+
+:::youtube key="london" note="Follow the roofs around the green. This demo uses a sample account and an experimental model. Follow the steps below for the current controls and ZIP download."
 :::
 
 ## 1. Frame one street

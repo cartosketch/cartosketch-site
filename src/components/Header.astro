@@ -1,4 +1,5 @@
 ---
+import common from "../i18n/Common.json"
 import type { Language } from '../lib/urls'
 import copy from "../i18n/Header.json"
 import {localize} from "../lib/urls"
@@ -22,7 +23,7 @@ const { lang, path } = Astro.props
       <a href={localize(lang,"/pricing")} class={"hover:text-foreground transition-colors " + (path === "/pricing" ? "text-foreground font-semibold" : "")}>{copy.textPricing[lang]}</a>
     </nav>
     <div class="flex items-center gap-2 sm:gap-4">
-      <button class="theme-toggle inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground h-9 w-9" aria-label="Toggle theme">
+      <button class="theme-toggle inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground h-9 w-9" aria-label={common[lang].theme}>
         <svg class="h-4 w-4 hidden dark:block text-foreground" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
           <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m0 13.5V21M4.22 4.22l1.59 1.59m12.38 12.38l1.59 1.59M3 12h2.25m13.5 0H21M4.22 19.78l1.59-1.59m12.38-12.38l1.59-1.59M12 7.5a4.5 4.5 0 1 0 0 9 4.5 4.5 0 0 0 0-9Z"></path>
         </svg>

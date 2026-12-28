@@ -234,8 +234,8 @@
       {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "name": "Cartosketch Pricing",
-        "url": "https://cartosketch.com/pricing",
+        "name": "تسعير Cartosketch",
+        "url": "https://cartosketch.com/ar/pricing",
         "inLanguage": "ar",
         "description": "تبدأ خطط Cartosketch من 5$. حزمة الأرصدة (5 أرصدة، حتى 2K، لا تنتهي صلاحيتها أبدًا)، Plus (10$ شهريًا، 30 رصيدًا، حتى 2K)، Pro (20$ شهريًا، 100 رصيدًا، حتى 2K). كل حساب يحصل على رصيد مجاني واحد — دون الحاجة إلى بطاقة.",
         "offers": {
@@ -251,7 +251,7 @@
               "description": "5 أرصدة لكل حزمة",
               "price": "5",
               "priceCurrency": "USD",
-              "url": "https://cartosketch.com/pricing"
+              "url": "https://cartosketch.com/ar/pricing"
             },
             {
               "@type": "Offer",
@@ -259,7 +259,7 @@
               "description": "30 رصيدًا / شهريًا",
               "price": "10.00",
               "priceCurrency": "USD",
-              "url": "https://cartosketch.com/pricing"
+              "url": "https://cartosketch.com/ar/pricing"
             },
             {
               "@type": "Offer",
@@ -267,7 +267,7 @@
               "description": "100 رصيدًا / شهريًا",
               "price": "20.00",
               "priceCurrency": "USD",
-              "url": "https://cartosketch.com/pricing"
+              "url": "https://cartosketch.com/ar/pricing"
             }
           ]
         }
@@ -276,29 +276,29 @@
   },
   "/privacy": {
     "title": "سياسة الخصوصية",
-    "description": "How Cartosketch collects, uses, and protects your data when you turn photos, maps and GPS routes into AI art.",
+    "description": "كيف تجمع Cartosketch بياناتك وتستخدمها وتحميها عند تحويل الصور والخرائط وطرق GPS إلى فن الذكاء الاصطناعي.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "خريطة فنية من إنشاء Cartosketch",
-    "canonical": "https://cartosketch.com/privacy",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/ar/privacy",
+    "alternates": true,
     "schemas": []
   },
   "/terms": {
     "title": "شروط الخدمة",
-    "description": "The terms that govern your use of Cartosketch, including licensing of the art you generate.",
+    "description": "المصطلحات التي تحكم استخدامك لـ Cartosketch ، بما في ذلك ترخيص الفن الذي تولده.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "خريطة فنية من إنشاء Cartosketch",
-    "canonical": "https://cartosketch.com/terms",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/ar/terms",
+    "alternates": true,
     "schemas": []
   },
   "/refund": {
     "title": "سياسة الاسترداد",
-    "description": "Cartosketch&#39;s refund policy for subscriptions and one-off credit packs.",
+    "description": "سياسة استرداد Cartosketch للاشتراكات وحزم الرصيد لمرة واحدة.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "خريطة فنية من إنشاء Cartosketch",
-    "canonical": "https://cartosketch.com/refund",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/ar/refund",
+    "alternates": true,
     "schemas": []
   },
   "/about": {
@@ -314,7 +314,7 @@
         "@type": "Person",
         "@id": "https://cartosketch.com/#jack-pan",
         "name": "Jack Pan",
-        "url": "https://cartosketch.com/about",
+        "url": "https://cartosketch.com/ar/about",
         "jobTitle": "Founder",
         "description": "مطوّر ومصمم مستقل وعاشق للخرائط. مؤسس Cartosketch، أداة تنميق خرائط بالذكاء الاصطناعي تحوّل بيانات Mapbox الواقعية إلى عمل فني.",
         "worksFor": {
@@ -340,8 +340,8 @@
         "@context": "https://schema.org",
         "@type": "AboutPage",
         "@id": "https://cartosketch.com/about#aboutpage",
-        "url": "https://cartosketch.com/about",
-        "name": "About Cartosketch",
+        "url": "https://cartosketch.com/ar/about",
+        "name": "حول Cartosketch",
         "description": "القصة وراء Cartosketch — أداة تنميق خرائط بالذكاء الاصطناعي بناها Jack Pan بمفرده.",
         "inLanguage": "ar",
         "mainEntity": {
@@ -360,15 +360,15 @@
     "description": "كل تغيير مهم في Cartosketch — أنماط وميزات وإصلاحات جديدة، الأحدث أولًا.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "خريطة فنية من إنشاء Cartosketch",
-    "canonical": "https://cartosketch.com/changelog",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/ar/changelog",
+    "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "@id": "https://cartosketch.com/changelog#changelog",
-        "url": "https://cartosketch.com/changelog",
-        "name": "Cartosketch Changelog",
+        "url": "https://cartosketch.com/ar/changelog",
+        "name": "Cartosketch CHANGELOG",
         "description": "كل تغيير مهم في Cartosketch — أنماط وميزات وإصلاحات جديدة، الأحدث أولًا.",
         "inLanguage": "ar",
         "isPartOf": {
@@ -392,7 +392,7 @@
         "@type": "CollectionPage",
         "name": "كل أنماط Cartosketch الفنية",
         "description": "ألوان مائية، مخطط أزرق، جيبلي، سايبربانك والمزيد — اختر نمطًا وحوّل أي موقع على الخريطة أو مسار GPS إلى فن جاهز للطباعة. اضغط على أحدها لتجربته.",
-        "url": "https://cartosketch.com/gallery",
+        "url": "https://cartosketch.com/ar/gallery",
         "inLanguage": "ar",
         "mainEntity": {
           "@type": "ItemList",
@@ -521,7 +521,7 @@
             {
               "@type": "ListItem",
               "position": 25,
-              "name": "Azulejo"
+              "name": "أزولجو"
             },
             {
               "@type": "ListItem",
@@ -543,8 +543,8 @@
     "schemas": []
   },
   "/use-cases/neighborhood-diorama": {
-    "title": "A 3D keepsake of your old neighbourhood",
-    "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn.",
+    "title": "تذكار 3D لمنطقتك القديمة",
+    "description": "احتفظ بالانحناء في شارعك ومتجر الزاوية والأخضر عبر الطريق معًا في منمنم يمكنك تدويره.",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "خريطة فنية من إنشاء Cartosketch",
     "canonical": "https://cartosketch.com/ar/use-cases/neighborhood-diorama",
@@ -557,7 +557,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "منزل",
             "item": "https://cartosketch.com/ar"
           },
           {
@@ -569,7 +569,7 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "A 3D keepsake of your old neighbourhood",
+            "name": "تذكار 3D لمنطقتك القديمة",
             "item": "https://cartosketch.com/ar/use-cases/neighborhood-diorama"
           }
         ]
@@ -577,8 +577,8 @@
     ]
   },
   "/use-cases/travel-photo-illustration": {
-    "title": "A travel illustration that keeps the little details",
-    "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge.",
+    "title": "رسم توضيحي للسفر يحافظ على التفاصيل الصغيرة",
+    "description": "ابدأ بصورة التقطتها. اختر إطارًا يحتفظ بالشيء الصغير الذي تتذكره ، مثل قارب بجانب جسر.",
     "image": "https://cartosketch.com/content-examples/2026-12/studio/square.png",
     "alt": "خريطة فنية من إنشاء Cartosketch",
     "canonical": "https://cartosketch.com/ar/use-cases/travel-photo-illustration",
@@ -591,7 +591,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "منزل",
             "item": "https://cartosketch.com/ar"
           },
           {
@@ -603,7 +603,7 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "A travel illustration that keeps the little details",
+            "name": "رسم توضيحي للسفر يحافظ على التفاصيل الصغيرة",
             "item": "https://cartosketch.com/ar/use-cases/travel-photo-illustration"
           }
         ]
@@ -625,7 +625,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "منزل",
             "item": "https://cartosketch.com/ar"
           },
           {
@@ -697,7 +697,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "منزل",
             "item": "https://cartosketch.com/ar"
           },
           {
@@ -777,7 +777,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "منزل",
             "item": "https://cartosketch.com/ar"
           },
           {
@@ -846,7 +846,7 @@
     "title": "أعد بناء حيّك · Minecraft World",
     "description": "ابدأ من تقاطع مألوف. اختر 256 مترًا للتركيز على شارعك أو 512 مترًا لتضمين الشوارع المجاورة.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
-    "alt": "World · Prague · 3D",
+    "alt": "World · براغ · 3D",
     "canonical": "https://cartosketch.com/ar/use-cases/minecraft-neighborhoods",
     "alternates": true,
     "schemas": []
@@ -866,7 +866,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "منزل",
             "item": "https://cartosketch.com/ar"
           },
           {
@@ -903,7 +903,7 @@
     "title": "ابنِ حول معلم بارز · Minecraft World",
     "description": "ضع جسرًا أو ساحة في وسط الخريطة واترك مساحة للطرق المؤدية إليه. تعتمد أشكال المباني على بيانات الخريطة المتاحة.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/nyc.webp",
-    "alt": "World · New York · 3D",
+    "alt": "World · نيويورك · 3D",
     "canonical": "https://cartosketch.com/ar/use-cases/minecraft-landmark-builds",
     "alternates": true,
     "schemas": []
@@ -912,7 +912,7 @@
     "title": "تتبّع التضاريس · Minecraft World",
     "description": "اجمع ضفتي النهر في المشهد. أدر المعاينة ثلاثية الأبعاد لترى كيف ترتفع الشوارع بعيدًا عن الماء.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
-    "alt": "World · Lucerne · 3D",
+    "alt": "World · لوسيرن · 3D",
     "canonical": "https://cartosketch.com/ar/use-cases/minecraft-real-terrain",
     "alternates": true,
     "schemas": []
@@ -922,8 +922,8 @@
     "description": "استورد ملف GPX أو FIT حتى 25 ميغابايت في Route. احفظ المشروع وراجع المسار في Adjust map. يتبع الخط الإحداثيات. أضف إحصاءات السباق بشكل منفصل.",
     "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg",
     "alt": "خريطة فنية من إنشاء Cartosketch",
-    "canonical": "https://cartosketch.com/gpx-route-art-generator",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/ar/gpx-route-art-generator",
+    "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
@@ -932,7 +932,7 @@
         "description": "استورد ملف GPX أو FIT حتى 25 ميغابايت في Route. احفظ المشروع وراجع المسار في Adjust map. يتبع الخط الإحداثيات. أضف إحصاءات السباق بشكل منفصل.",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
-        "url": "https://cartosketch.com/gpx-route-art-generator",
+        "url": "https://cartosketch.com/ar/gpx-route-art-generator",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -946,15 +946,15 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Does Cartosketch change my route shape?",
+            "name": "هل يغير Cartosketch شكل مساري؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The uploaded coordinates define a separate route overlay, drawn after the AI styles the basemap. The route geometry is preserved; the artistic background can differ from the source map."
+              "text": "تحدد الإحداثيات التي تم تحميلها تراكب مسار منفصل ، يتم رسمه بعد أنماط الذكاء الاصطناعي في خريطة الأساس. يتم الحفاظ على هندسة المسار ؛ يمكن أن تختلف الخلفية الفنية عن خريطة المصدر."
             }
           },
           {
             "@type": "Question",
-            "name": "Which file formats are supported?",
+            "name": "ما هي تنسيقات الملفات المدعومة؟",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "استورد ملف GPX أو FIT حتى 25 ميغابايت في Route. احفظ المشروع وراجع المسار في Adjust map. يتبع الخط الإحداثيات. أضف إحصاءات السباق بشكل منفصل."
@@ -962,18 +962,18 @@
           },
           {
             "@type": "Question",
-            "name": "Can I use a route exported from Strava or Garmin?",
+            "name": "هل يمكنني استخدام مسار تم تصديره من Strava أو garmin؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Export the activity as GPX or FIT, then upload that file to Cartosketch."
+              "text": "نعم. قم بتصدير النشاط مثل GPX أو FIT ، ثم قم بتحميل هذا الملف إلى Cartosketch."
             }
           },
           {
             "@type": "Question",
-            "name": "Is running or cycling handled differently?",
+            "name": "هل يتم التعامل مع الجري أو ركوب الدراجات بشكل مختلف؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No separate product is required. Runs, rides, hikes and race courses all use the same GPX Route Art workflow."
+              "text": "لا يوجد منتج منفصل مطلوب. تستخدم جميع دورات الجري وركوب الخيل والمشي لمسافات طويلة ودورات السباق نفس سير العمل الفني GPX Route."
             }
           }
         ]
@@ -985,8 +985,8 @@
     "description": "ابحث عن أي مكان حقيقي وحوّل شوارعه وساحله ومعالمه إلى فن خرائط جاهز للطباعة.",
     "image": "https://cdn.cartosketch.com/examples/map/landmarks/sketch/ligne-claire-eiffel-tower-sketch.jpg",
     "alt": "خريطة فنية من إنشاء Cartosketch",
-    "canonical": "https://cartosketch.com/ai-map-art-generator",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/ar/ai-map-art-generator",
+    "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
@@ -995,7 +995,7 @@
         "description": "ابحث عن أي مكان حقيقي وحوّل شوارعه وساحله ومعالمه إلى فن خرائط جاهز للطباعة.",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
-        "url": "https://cartosketch.com/ai-map-art-generator",
+        "url": "https://cartosketch.com/ar/ai-map-art-generator",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -1009,34 +1009,34 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Is this a fantasy map generator?",
+            "name": "هل هذا مولد خرائط خيالي؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch starts from a real Mapbox view. AI interprets that view as art, so individual streets, buildings and labels may change. The result is an illustration, not a navigation or survey map."
+              "text": "يبدأ Cartosketch من عرض Mapbox حقيقي. يفسر AI هذا الرأي على أنه فن ، لذلك قد تتغير الشوارع الفردية والمباني والملصقات. والنتيجة هي توضيح ، وليس خريطة تنقل أو مسح."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I search for an address or landmark?",
+            "name": "هل يمكنني البحث عن عنوان أو معلم؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Search for a place, then pan and zoom the map until the composition is right."
+              "text": "نعم. ابحث عن مكان ، ثم قم بتحريك الخريطة وتكبيرها حتى يصبح التكوين صحيحًا."
             }
           },
           {
             "@type": "Question",
-            "name": "What resolution can I download?",
+            "name": "ما الدقة التي يمكنني تنزيلها؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Free access generates 1K with a watermarked JPEG download. Plus, Pro or a remaining Credit Pack balance unlocks 1K/2K at 1/2 credits per successful generation or edit. Clean PNG downloads require paid access or an existing artwork entitlement. Print size depends on actual pixels and print density."
+              "text": "يولد الوصول المجاني 1K مع تنزيل JPEG بعلامة مائية. بالإضافة إلى ذلك ، فإن رصيد Credit Pack المتبقي أو PRO يفتح 1K / 2K عند 1/2 رصيد لكل جيل أو تحرير ناجح. تتطلب تنزيلات PNG النظيفة وصولاً مدفوعًا أو استحقاقًا فنيًا موجودًا. يعتمد حجم الطباعة على وحدات البكسل الفعلية وكثافة الطباعة."
             }
           },
           {
             "@type": "Question",
-            "name": "Can I use the result commercially?",
+            "name": "هل يمكنني استخدام النتيجة تجاريًا؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch outputs include commercial usage rights, subject to the Terms of Service."
+              "text": "تتضمن مخرجات Cartosketch حقوق الاستخدام التجاري ، وفقًا لشروط الخدمة."
             }
           }
         ]
@@ -1047,7 +1047,7 @@
     "title": "حوّل مكانًا حقيقيًا إلى عالم Minecraft",
     "description": "ابنِ شوارع ومباني وتضاريس من المكعبات اعتمادًا على خرائط حقيقية. استكشف السطح ثلاثي الأبعاد في المتصفح ونزّل ملف حفظ Java Edition بصيغة ZIP.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
-    "alt": "World · Lucerne · 3D",
+    "alt": "World · لوسيرن · 3D",
     "canonical": "https://cartosketch.com/ar/real-world-minecraft-generator",
     "alternates": true,
     "schemas": []

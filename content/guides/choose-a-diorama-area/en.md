@@ -6,7 +6,7 @@ date: "2026-12-15"
 author: "Jack Pan"
 ctaHref: "/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256"
 coverImage: "/content-examples/2026-12/diorama/london/2.webp"
-updated: '2026-12-27'
+updated: '2026-12-28'
 ---
 
 Open [Notting Hill, London](/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256) or choose **Diorama** in [New](/dash/chats) and try London. Centre the bend in the street near 51.51290, −0.20260. Leave room behind the roofs and check the green on the opposite side.
@@ -30,6 +30,9 @@ If you remember the bend, start small. If you remember how you got there, look f
 ## When a building crosses the edge
 
 Move the map until the main roof and its nearest intersection both fit. If the whole street is too long, prioritise one corner. To include the next block, keep the same centre and switch to **512 m**. Doubling the side length covers four times the area for 3 more credits. [Try the wider London view](/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=512).
+
+:::youtube key="skyline" note="Pause at 00:10 to spot the cut face on the edge of Vancouver. Chicago and Vancouver both span 512 m. Use the London example above to compare sizes at one centre."
+:::
 
 Select **Get quote** for free. Check the centre and all four edges. You have 15 minutes to confirm once the quote is ready. To pan or switch sizes, choose **Change view** and get a fresh quote.
 

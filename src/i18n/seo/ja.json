@@ -3,7 +3,7 @@
     "title": "Cartosketch — 写真をアートに",
     "description": "街並みを 3D 模型にしたり、地図や GPS 軌跡、写真を 26 種類のスタイルでイラストにしたりできます。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
     "canonical": "https://cartosketch.com/ja",
     "alternates": true,
     "schemas": [
@@ -227,15 +227,15 @@
     "title": "料金 — Cartosketch",
     "description": "Cartosketch は $5 から。Credit Pack（5クレジット、最大 2K、無期限）、Plus（$10/月、30クレジット、最大 2K）、Pro（$20/月、100クレジット、最大 2K)。新規アカウントは1クレジット付き、カード登録不要。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
     "canonical": "https://cartosketch.com/ja/pricing",
     "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "name": "Cartosketch Pricing",
-        "url": "https://cartosketch.com/pricing",
+        "name": "Cartosketch 価格",
+        "url": "https://cartosketch.com/ja/pricing",
         "inLanguage": "ja",
         "description": "Cartosketch は $5 から。Credit Pack（5クレジット、最大 2K、無期限）、Plus（$10/月、30クレジット、最大 2K）、Pro（$20/月、100クレジット、最大 2K)。新規アカウントは1クレジット付き、カード登録不要。",
         "offers": {
@@ -251,7 +251,7 @@
               "description": "5クレジット / パック",
               "price": "5",
               "priceCurrency": "USD",
-              "url": "https://cartosketch.com/pricing"
+              "url": "https://cartosketch.com/ja/pricing"
             },
             {
               "@type": "Offer",
@@ -259,7 +259,7 @@
               "description": "30クレジット / 月",
               "price": "10.00",
               "priceCurrency": "USD",
-              "url": "https://cartosketch.com/pricing"
+              "url": "https://cartosketch.com/ja/pricing"
             },
             {
               "@type": "Offer",
@@ -267,7 +267,7 @@
               "description": "100クレジット / 月",
               "price": "20.00",
               "priceCurrency": "USD",
-              "url": "https://cartosketch.com/pricing"
+              "url": "https://cartosketch.com/ja/pricing"
             }
           ]
         }
@@ -276,36 +276,36 @@
   },
   "/privacy": {
     "title": "プライバシーポリシー",
-    "description": "How Cartosketch collects, uses, and protects your data when you turn photos, maps and GPS routes into AI art.",
+    "description": "写真、地図、GPS ルートを AI アートに変換するときに、Cartosketch がどのようにデータを収集、使用、保護するか。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
-    "canonical": "https://cartosketch.com/privacy",
-    "alternates": false,
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
+    "canonical": "https://cartosketch.com/ja/privacy",
+    "alternates": true,
     "schemas": []
   },
   "/terms": {
     "title": "利用規約",
-    "description": "The terms that govern your use of Cartosketch, including licensing of the art you generate.",
+    "description": "Cartosketch の使用を管理する用語。これには、生成するアートのライセンスが含まれます。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
-    "canonical": "https://cartosketch.com/terms",
-    "alternates": false,
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
+    "canonical": "https://cartosketch.com/ja/terms",
+    "alternates": true,
     "schemas": []
   },
   "/refund": {
     "title": "返金ポリシー",
-    "description": "Cartosketch&#39;s refund policy for subscriptions and one-off credit packs.",
+    "description": "Cartosketch のサブスクリプションと 1 回限りのクレジット パックの払い戻しポリシー。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
-    "canonical": "https://cartosketch.com/refund",
-    "alternates": false,
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
+    "canonical": "https://cartosketch.com/ja/refund",
+    "alternates": true,
     "schemas": []
   },
   "/about": {
     "title": "Cartosketchについて — Jack Panが制作しました",
     "description": "Cartosketchの誕生秘話 — Jack Panが個人で開発したAI地図スタイリングツールです。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
     "canonical": "https://cartosketch.com/ja/about",
     "alternates": true,
     "schemas": [
@@ -314,7 +314,7 @@
         "@type": "Person",
         "@id": "https://cartosketch.com/#jack-pan",
         "name": "Jack Pan",
-        "url": "https://cartosketch.com/about",
+        "url": "https://cartosketch.com/ja/about",
         "jobTitle": "Founder",
         "description": "インディー開発者、デザイナー、そして地図オタク。実世界のMapboxデータをアートワークへと変換するAI地図スタイリングツール「Cartosketch」の創設者です。",
         "worksFor": {
@@ -340,8 +340,8 @@
         "@context": "https://schema.org",
         "@type": "AboutPage",
         "@id": "https://cartosketch.com/about#aboutpage",
-        "url": "https://cartosketch.com/about",
-        "name": "About Cartosketch",
+        "url": "https://cartosketch.com/ja/about",
+        "name": "Cartosketch について",
         "description": "Cartosketchの誕生秘話 — Jack Panが個人で開発したAI地図スタイリングツールです。",
         "inLanguage": "ja",
         "mainEntity": {
@@ -359,16 +359,16 @@
     "title": "更新情報 — Cartosketch",
     "description": "Cartosketch のすべての主要な変更点 — 新しいスタイル、機能、修正を新しい順に掲載しています。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
-    "canonical": "https://cartosketch.com/changelog",
-    "alternates": false,
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
+    "canonical": "https://cartosketch.com/ja/changelog",
+    "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "@id": "https://cartosketch.com/changelog#changelog",
-        "url": "https://cartosketch.com/changelog",
-        "name": "Cartosketch Changelog",
+        "url": "https://cartosketch.com/ja/changelog",
+        "name": "Cartosketch 変更ログ",
         "description": "Cartosketch のすべての主要な変更点 — 新しいスタイル、機能、修正を新しい順に掲載しています。",
         "inLanguage": "ja",
         "isPartOf": {
@@ -383,7 +383,7 @@
     "title": "マップアートスタイル — 地図とルート向け AI スタイル 26 種",
     "description": "水彩、Blueprint、Ghibli、Cyberpunk などから選び、地図上の場所や GPS ルートを印刷可能なアートに変換できます。",
     "image": "https://cdn.cartosketch.com/examples/map/styles/watercolor-santorini-sketch.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
     "canonical": "https://cartosketch.com/ja/gallery",
     "alternates": true,
     "schemas": [
@@ -392,7 +392,7 @@
         "@type": "CollectionPage",
         "name": "Cartosketch の全アートスタイル",
         "description": "水彩、Blueprint、Ghibli、Cyberpunk などから選び、地図上の場所や GPS ルートを印刷可能なアートに変換できます。",
-        "url": "https://cartosketch.com/gallery",
+        "url": "https://cartosketch.com/ja/gallery",
         "inLanguage": "ja",
         "mainEntity": {
           "@type": "ItemList",
@@ -537,16 +537,16 @@
     "title": "活用シーン — 誰がどのようにCartosketchを使っているか",
     "description": "Cartosketchは実在の地図やGPSルートをアートに変換します。ここでは、多くの人々に最も愛されている活用方法の一つである、マラソンルートを印刷対応のポスターに変換する機能について詳しくご紹介します。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
     "canonical": "https://cartosketch.com/ja/use-cases",
     "alternates": true,
     "schemas": []
   },
   "/use-cases/neighborhood-diorama": {
-    "title": "A 3D keepsake of your old neighbourhood",
-    "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn.",
+    "title": "あなたの古い近所の 3D 記念品",
+    "description": "通りの曲がり角を曲がり、角の店、道路の向こう側にある緑を一緒にひねりながら、回転させることができるミニチュアにしましょう。",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
     "canonical": "https://cartosketch.com/ja/use-cases/neighborhood-diorama",
     "alternates": true,
     "schemas": [
@@ -557,7 +557,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "家",
             "item": "https://cartosketch.com/ja"
           },
           {
@@ -569,7 +569,7 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "A 3D keepsake of your old neighbourhood",
+            "name": "あなたの古い近所の 3D 記念品",
             "item": "https://cartosketch.com/ja/use-cases/neighborhood-diorama"
           }
         ]
@@ -577,10 +577,10 @@
     ]
   },
   "/use-cases/travel-photo-illustration": {
-    "title": "A travel illustration that keeps the little details",
-    "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge.",
+    "title": "細部にまでこだわった旅行イラスト",
+    "description": "撮った写真から始めます。 橋のそばのボートのように、覚えている小さなものを保持するフレームを選択してください。",
     "image": "https://cartosketch.com/content-examples/2026-12/studio/square.png",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
     "canonical": "https://cartosketch.com/ja/use-cases/travel-photo-illustration",
     "alternates": true,
     "schemas": [
@@ -591,7 +591,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "家",
             "item": "https://cartosketch.com/ja"
           },
           {
@@ -603,7 +603,7 @@
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "A travel illustration that keeps the little details",
+            "name": "細部にまでこだわった旅行イラスト",
             "item": "https://cartosketch.com/ja/use-cases/travel-photo-illustration"
           }
         ]
@@ -614,7 +614,7 @@
     "title": "マラソンのルートポスター向けCartosketch",
     "description": "マラソンのGPXやFITを、自分だけのルートアートに。初完走やお気に入りの都市レースを記念し、スタイルを選んで仕上がりを確認してから、ダウンロードした画像に合わせて印刷サイズを決められます。",
     "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
     "canonical": "https://cartosketch.com/ja/use-cases/marathon-posters",
     "alternates": true,
     "schemas": [
@@ -625,7 +625,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "家",
             "item": "https://cartosketch.com/ja"
           },
           {
@@ -686,7 +686,7 @@
     "title": "サイクリングのルートポスター向けCartosketch",
     "description": "サイクリングのGPXやFITを、お気に入りの登坂、グランツールのステージ、自分のライドを記念するアートに。シリーズにも一枚の記念作品にもでき、印刷前にファイルを確認できます。",
     "image": "https://cdn.cartosketch.com/examples/route/cycling/tour-de-france-2026/comic-stage07-bordeaux-sketch.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
     "canonical": "https://cartosketch.com/ja/use-cases/cycling-posters",
     "alternates": true,
     "schemas": [
@@ -697,7 +697,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "家",
             "item": "https://cartosketch.com/ja"
           },
           {
@@ -766,7 +766,7 @@
     "title": "レーシングサーキットの地図アートポスター",
     "description": "専用のMapエディターで、サーキットのGeoJSONを地図アートに変換。開催地に合うスタイルを選び、公開や印刷の前に生成されたコースを確認してください。",
     "image": "https://cdn.cartosketch.com/examples/circuits/f1-2026/aussie-impressionism-melbourne.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
     "canonical": "https://cartosketch.com/ja/use-cases/f1-circuit-posters",
     "alternates": true,
     "schemas": [
@@ -777,7 +777,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "家",
             "item": "https://cartosketch.com/ja"
           },
           {
@@ -846,7 +846,7 @@
     "title": "身近な街並みを再現 · Minecraft World",
     "description": "いつもの交差点から始めましょう。通りを中心にするなら256メートル、周辺の街区まで含めるなら512メートルを選びます。",
     "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
-    "alt": "World · Prague · 3D",
+    "alt": "World · プラハ · 3D",
     "canonical": "https://cartosketch.com/ja/use-cases/minecraft-neighborhoods",
     "alternates": true,
     "schemas": []
@@ -855,7 +855,7 @@
     "title": "思い出の地図をギフトに",
     "description": "初めての家、旅先、出会った場所をデジタル作品にして、自分で印刷を手配できます。",
     "image": "https://cartosketch.com/content-examples/2026-10/eiffel-comic-snow.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
     "canonical": "https://cartosketch.com/ja/use-cases/custom-map-gifts",
     "alternates": true,
     "schemas": [
@@ -866,7 +866,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "家",
             "item": "https://cartosketch.com/ja"
           },
           {
@@ -903,7 +903,7 @@
     "title": "名所を中心に街を作る · Minecraft World",
     "description": "橋や広場を中心に、そこに続く道も含めましょう。建物の形は地図データに左右されます。",
     "image": "https://cartosketch.com/content-examples/2026-12/world/nyc.webp",
-    "alt": "World · New York · 3D",
+    "alt": "World · ニューヨーク · 3D",
     "canonical": "https://cartosketch.com/ja/use-cases/minecraft-landmark-builds",
     "alternates": true,
     "schemas": []
@@ -912,7 +912,7 @@
     "title": "地形をたどる · Minecraft World",
     "description": "川の両岸を収めて3Dプレビューを回すと、水辺から坂道が続く様子を確認できます。",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
-    "alt": "World · Lucerne · 3D",
+    "alt": "World · ルツェルン · 3D",
     "canonical": "https://cartosketch.com/ja/use-cases/minecraft-real-terrain",
     "alternates": true,
     "schemas": []
@@ -921,9 +921,9 @@
     "title": "GPX ルートアートジェネレーター | Cartosketch",
     "description": "Route に 25 MB 以下の GPX または FIT を読み込み、保存して Adjust map で経路を確認します。線は座標に沿って描かれます。レースの記録は別途追加してください。",
     "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
-    "canonical": "https://cartosketch.com/gpx-route-art-generator",
-    "alternates": false,
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
+    "canonical": "https://cartosketch.com/ja/gpx-route-art-generator",
+    "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
@@ -932,7 +932,7 @@
         "description": "Route に 25 MB 以下の GPX または FIT を読み込み、保存して Adjust map で経路を確認します。線は座標に沿って描かれます。レースの記録は別途追加してください。",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
-        "url": "https://cartosketch.com/gpx-route-art-generator",
+        "url": "https://cartosketch.com/ja/gpx-route-art-generator",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -946,15 +946,15 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Does Cartosketch change my route shape?",
+            "name": "Cartosketch はルート形状を変更しますか?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The uploaded coordinates define a separate route overlay, drawn after the AI styles the basemap. The route geometry is preserved; the artistic background can differ from the source map."
+              "text": "アップロードされた座標は、AI がベースマップのスタイルを設定した後に描画された別のルート オーバーレイを定義します。 ルート ジオメトリが保持されます。 芸術的な背景はソース マップとは異なる場合があります。"
             }
           },
           {
             "@type": "Question",
-            "name": "Which file formats are supported?",
+            "name": "どのファイル形式がサポートされていますか?",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Route に 25 MB 以下の GPX または FIT を読み込み、保存して Adjust map で経路を確認します。線は座標に沿って描かれます。レースの記録は別途追加してください。"
@@ -962,18 +962,18 @@
           },
           {
             "@type": "Question",
-            "name": "Can I use a route exported from Strava or Garmin?",
+            "name": "Strava または garmin からエクスポートされたルートを使用できますか?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Export the activity as GPX or FIT, then upload that file to Cartosketch."
+              "text": "はい。 アクティビティを GPX または FIT としてエクスポートし、そのファイルを Cartosketch にアップロードします。"
             }
           },
           {
             "@type": "Question",
-            "name": "Is running or cycling handled differently?",
+            "name": "ランニングとサイクリングの処理は異なりますか?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No separate product is required. Runs, rides, hikes and race courses all use the same GPX Route Art workflow."
+              "text": "別の製品は必要ありません。 ラン、ライド、ハイキング、レース コースはすべて同じ GPX Route アート ワークフローを使用します。"
             }
           }
         ]
@@ -984,9 +984,9 @@
     "title": "AI マップアートジェネレーター | Cartosketch",
     "description": "実在する場所を検索し、道路、海岸線、ランドマークを印刷用 AI マップアートに変換します。",
     "image": "https://cdn.cartosketch.com/examples/map/landmarks/sketch/ligne-claire-eiffel-tower-sketch.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
-    "canonical": "https://cartosketch.com/ai-map-art-generator",
-    "alternates": false,
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
+    "canonical": "https://cartosketch.com/ja/ai-map-art-generator",
+    "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
@@ -995,7 +995,7 @@
         "description": "実在する場所を検索し、道路、海岸線、ランドマークを印刷用 AI マップアートに変換します。",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
-        "url": "https://cartosketch.com/ai-map-art-generator",
+        "url": "https://cartosketch.com/ja/ai-map-art-generator",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -1009,34 +1009,34 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Is this a fantasy map generator?",
+            "name": "これはファンタジーマップジェネレーターですか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch starts from a real Mapbox view. AI interprets that view as art, so individual streets, buildings and labels may change. The result is an illustration, not a navigation or survey map."
+              "text": "Cartosketch は、実際の Mapbox ビューから始まります。 AI はその見方をアートと解釈するため、個々の道路、建物、ラベルが変わる可能性があります。 結果は、ナビゲーションや測量の地図ではなく、イラストです。"
             }
           },
           {
             "@type": "Question",
-            "name": "Can I search for an address or landmark?",
+            "name": "住所やランドマークを検索できますか?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Search for a place, then pan and zoom the map until the composition is right."
+              "text": "はい。 場所を検索し、構成が正しくなるまでマップをパンしてズームします。"
             }
           },
           {
             "@type": "Question",
-            "name": "What resolution can I download?",
+            "name": "どの解像度をダウンロードできますか?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Free access generates 1K with a watermarked JPEG download. Plus, Pro or a remaining Credit Pack balance unlocks 1K/2K at 1/2 credits per successful generation or edit. Clean PNG downloads require paid access or an existing artwork entitlement. Print size depends on actual pixels and print density."
+              "text": "無料アクセスは、透かしの付いた JPEG ダウンロードで 1K を生成します。 さらに、Pro または残りの Credit Pack バランスにより、ジェネレーションまたは編集が成功するごとに 1/2 クレジットで 1K/2K のロックが解除されます。 PNG のクリーン ダウンロードには、有料アクセスまたは既存のアートワークの権利が必要です。 印刷サイズは、実際のピクセルと印刷密度によって異なります。"
             }
           },
           {
             "@type": "Question",
-            "name": "Can I use the result commercially?",
+            "name": "結果を商業的に使用できますか?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch outputs include commercial usage rights, subject to the Terms of Service."
+              "text": "Cartosketch 出力には、サービス条件に準拠した商用利用権が含まれています。"
             }
           }
         ]
@@ -1047,7 +1047,7 @@
     "title": "実在の場所を Minecraft のワールドに",
     "description": "実際の地図データから街路や建物、地形をブロックで再現。ブラウザで地表を3D表示し、Java Edition のセーブデータを ZIP でダウンロードできます。",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
-    "alt": "World · Lucerne · 3D",
+    "alt": "World · ルツェルン · 3D",
     "canonical": "https://cartosketch.com/ja/real-world-minecraft-generator",
     "alternates": true,
     "schemas": []
@@ -1056,7 +1056,7 @@
     "title": "Cartosketch ブログ — 地図とルートのアートガイド",
     "description": "実在の地図や GPS ルートを印刷可能なアートに変えるためのガイド・チュートリアル・アイデア。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
     "canonical": "https://cartosketch.com/ja/blog",
     "alternates": true,
     "schemas": []
@@ -1065,7 +1065,7 @@
     "title": "Cartosketch ヘルプセンター — ガイド、チュートリアル、FAQ",
     "description": "Cartosketchで実在の場所やGPSルートを印刷向けの地図アートに変えるためのガイド、チュートリアル、回答。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
     "canonical": "https://cartosketch.com/ja/guides",
     "alternates": true,
     "schemas": []

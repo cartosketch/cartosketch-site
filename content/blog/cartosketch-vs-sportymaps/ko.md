@@ -28,7 +28,7 @@ Sportymaps는 스포츠 기억을 위해 만들어졌습니다. 매력은 분명
 
 Cartosketch는 그 기억 아래에 있는 경로 이미지에 집중합니다. GPX/FIT 트랙을 실제 지도 위에 렌더링하고, 이후 다시 스타일링해 정확한 선을 중심에 둡니다. 러너, 사이클리스트, 하이커, 트라이애슬리트, 대회 운영자에게 유용합니다. 중요한 것은 기록뿐 아니라 지나간 길 자체이기 때문입니다.
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="뉴욕 마라톤 경로를 Blueprint 스타일로 다시 스타일링" caption="뉴욕 마라톤 — 경로 기하는 정확히 남고, 지도는 Blueprint 스타일 아트가 됩니다." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="뉴욕 마라톤 경로를 Blueprint 스타일로 다시 스타일링" caption="뉴욕 마라톤 — 경로 기하는 정확히 남고, 지도는 Blueprint 스타일 아트가 됩니다." beforeLabel="Mapbox 위의 GPX"
 :::
 
 ## Sportymaps가 더 맞는 경우
@@ -54,7 +54,7 @@ Cartosketch는 그 기억 아래에 있는 경로 이미지에 집중합니다. 
 
 Cartosketch는 디자인 마감 전 단계에도 유용합니다. 먼저 경로 아트를 생성하고, 이후 Canva, Figma, Adobe 같은 도구에서 타이포그래피, 메달 사진, 배번호, 스폰서 로고를 더할 수 있습니다.
 
-:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="파리 마라톤 경로를 유화 스타일로 다시 스타일링" caption="파리 마라톤 — 정확한 코스가 단순한 선 지도 대신 회화적인 경로 기억이 됩니다." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="파리 마라톤 경로를 유화 스타일로 다시 스타일링" caption="파리 마라톤 — 정확한 코스가 단순한 선 지도 대신 회화적인 경로 기억이 됩니다." beforeLabel="Mapbox 위의 GPX"
 :::
 
 ## GPX 디테일이 중요합니다
@@ -76,7 +76,7 @@ Caption: Sportymaps는 스포츠 인쇄 제품입니다. Cartosketch는 경로 �
 
 경로가 하나의 작품처럼 보이길 원한다면 Cartosketch가 더 강합니다. 경로 선을 보존하면서 주변의 시각 언어를 바꿉니다.
 
-가까운 비교로는 [Cartosketch vs. Strava Art & Relive](/blog/cartosketch-vs-strava-art-relive), [turn your marathon GPX into wall art](/blog/turn-your-marathon-gpx-into-wall-art), 더 넓은 [AI map art generator comparison](/blog/best-ai-map-art-generators-2026-comparison)도 참고하세요.
+가까운 비교로는 [Cartosketch vs. Strava Art & Relive](/blog/cartosketch-vs-strava-art-relive), [마라톤 GPX를 포스터로 만들기](/blog/turn-your-marathon-gpx-into-wall-art), 더 넓은 [AI 지도 일러스트 생성기 비교](/blog/best-ai-map-art-generators-2026-comparison)도 참고하세요.
 
 :::callout title="간단한 규칙"
 포스터 형식이 대부분의 일을 해 주길 원한다면 Sportymaps를 쓰세요. 자신의 GPX 경로 자체가 작품이 되길 원한다면 Cartosketch를 쓰세요.

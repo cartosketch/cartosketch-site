@@ -20,7 +20,7 @@ Le style Shinkai transforme la géographie d’une carte standard en une scène 
 
 ## Une brève histoire du style Shinkai
 
-Makoto Shinkai is a Japanese animator, filmmaker, and author, best known for directing record-breaking anime feature films like *Your Name.* (2016) and *Weathering with You* (2019). Throughout his career, Shinkai revolutionized modern anime background art. Rather than relying on simple hand-drawn illustrations, his films feature hyper-detailed backdrops, emotionally charged skies filled with towering cumulus clouds, dramatic lens flares, and a meticulously studied play of light and shadow. The style is deeply evocative, turning ordinary everyday environments into sites of profound emotion and cosmic scale.
+Makoto Shinkai est un animateur, cinéaste et auteur japonais, surtout connu pour avoir réalisé des longs métrages d'anime record comme *Your Name.* (2016) et *Weathering With You* (2019). Tout au long de sa carrière, Shinkai a révolutionné l'art de fond d'anime moderne. Plutôt que de s'appuyer sur de simples illustrations dessinées à la main, ses films présentent des toiles de fond hyper-détaillées, un ciel chargé d'émotion rempli de nuages cumulus imposants, des éclairs dramatiques et un jeu méticuleusement étudié de lumière et d'ombre. Le style est profondément évocateur, transformant les environnements ordinaires du quotidien en sites d'émotion profonde et d'échelle cosmique.
 
 ## Pourquoi le style Shinkai fonctionne sur une carte
 

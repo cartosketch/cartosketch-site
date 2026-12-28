@@ -12,6 +12,7 @@ try {
   const page = await browser.newPage({ locale: "en-US" });
   const metrics = [];
   const errors = [];
+  const videoRequests = [];
   page.on("pageerror", (e) => errors.push(e.message));
   const critical = ["document", "script", "stylesheet"];
   page.on("response", (response) => {
@@ -24,6 +25,18 @@ try {
   });
   await page.route("**/*", async (route) => {
     const req = route.request();
+    if (
+      /^https:\/\/(?:[\w-]+\.)*(?:youtube(?:-nocookie)?|ytimg)\.com\//.test(
+        req.url(),
+      )
+    ) {
+      videoRequests.push(req.url());
+      return route.fulfill({
+        status: 503,
+        contentType: "text/html",
+        body: "Player unavailable",
+      });
+    }
     if (!req.url().startsWith(base + "/")) return route.abort();
     if (new URL(req.url()).pathname === "/api/v1/analytics/site") {
       assert.equal(req.method(), "POST");
@@ -115,6 +128,102 @@ try {
   );
   await page.locator(".theme-toggle").first().click();
   assert.equal(await page.locator("html").getAttribute("class"), "");
+  for (const granted of [false, true]) {
+    await page.goto(
+      base + "/zh/guides/create-a-3d-city-diorama?test=private-marker",
+    );
+    const card = page.locator("#video-london");
+    assert.equal(await card.locator("iframe").count(), 0);
+    assert.equal(videoRequests.length, Number(granted));
+    await page.evaluate((yes) => {
+      if (yes) localStorage.setItem("cs-analytics-consent", "granted");
+      window.videoEvents = [];
+      window.gtag = (...event) => window.videoEvents.push(event);
+    }, granted);
+    const embed = page.waitForRequest((r) =>
+      r.url().includes("youtube-nocookie.com/embed/"),
+    );
+    await card.locator("[data-player]").press("Enter");
+    assert.equal(
+      (await embed).url(),
+      "https://www.youtube-nocookie.com/embed/YZxatXWDf-A?autoplay=1",
+    );
+    assert.equal(await card.locator("iframe").count(), 1);
+    assert(await card.locator("a:not([data-chapter])").isVisible());
+    await card
+      .locator("[data-chapter]")
+      .first()
+      .evaluate((el) => {
+        document.addEventListener("click", (e) => e.preventDefault(), {
+          once: true,
+        });
+        el.click();
+      });
+    const events = await page.evaluate(() => window.videoEvents);
+    assert.deepEqual(
+      events.map((event) => event[1]),
+      granted ? ["video_player_request", "video_link_click"] : [],
+    );
+    assert(!JSON.stringify(events).includes("private-marker"));
+    await page.evaluate(() =>
+      localStorage.setItem("cs-analytics-consent", "denied"),
+    );
+  }
+  for (const path of [
+    "/zh/blog/recognize-a-city-in-three-map-styles",
+    "/ar/gallery/watercolor-map-art",
+    "/zh/blog/lucerne-chapel-bridge-diorama-or-world",
+    "/de/use-cases/cycling-posters",
+    "/use-cases/minecraft-neighborhoods",
+  ]) {
+    await page.setViewportSize({ width: 375, height: 800 });
+    await page.goto(base + path);
+    const cards = page.locator("[data-video]");
+    assert(await cards.count(), path);
+    assert(
+      await cards.evaluateAll((nodes) =>
+        nodes.every(
+          (n) =>
+            n.scrollWidth <= n.clientWidth + 1 &&
+            n.getBoundingClientRect().right <= innerWidth + 1,
+        ),
+      ),
+      path,
+    );
+  }
+  assert.equal(videoRequests.length, 2);
+  console.log(
+    "PASS video consent, keyboard, deferred loading, unavailable player, fallback and mobile RTL",
+  );
+  await page.setViewportSize({ width: 1280, height: 800 });
+  for (const locale of [
+    "en",
+    "zh",
+    "ar",
+    "de",
+    "fr",
+    "es",
+    "it",
+    "pt",
+    "ko",
+    "ja",
+  ]) {
+    await page.goto(base + (locale === "en" ? "/" : "/" + locale));
+    const next = page.locator(".comparison-selector-btn").nth(1);
+    const title = await next.getAttribute("data-title");
+    const description = await next.getAttribute("data-desc");
+    assert(title && description, locale);
+    if (locale !== "en") assert(!title.startsWith("Stage 2:"), locale);
+    await next.evaluate((button) => button.click());
+    await page.waitForFunction(
+      ([title, description]) =>
+        document.querySelector("#comparison-title")?.textContent === title &&
+        document.querySelector("#comparison-desc")?.textContent === description,
+      [title, description],
+      { timeout: 4000 },
+    );
+  }
+  console.log("PASS localized homepage example switching in ten languages");
   await page.goto(base + "/gallery/watercolor-map-art");
   const slider = page.locator("[data-image-comparison-slider]").first();
   await slider.evaluate((e) => {
@@ -129,6 +238,8 @@ try {
     "29%",
   );
   await page.goto(base + "/guides");
+  await page.locator("#guides-search").fill("youtube");
+  assert.equal(await page.locator('a[href*="#video-"]:visible').count(), 5);
   await page.locator("#guides-search").fill("nonexistent-guides-fixture");
   assert.equal(
     await page.locator("[data-guides-search-item]:visible").count(),

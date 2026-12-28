@@ -15,7 +15,7 @@ const { lang } = Astro.props
         </svg>
         <span class="sr-only">Back to Home</span>
       </a>
-      <h1 class="text-3xl font-bold font-heading text-foreground">Terms of Service</h1>
+      <h1 class="min-w-0 hyphens-auto [overflow-wrap:anywhere] text-3xl font-bold font-heading text-foreground">Terms of Service</h1>
     </div>
     <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs">
       <div class="p-6 md:p-8">
@@ -58,15 +58,15 @@ const { lang } = Astro.props
       </div>
     </div>
   </>}
-    {(lang === "ar" || lang === "de" || lang === "es" || lang === "fr" || lang === "it" || lang === "ja" || lang === "ko" || lang === "pt" || lang === "zh") && <>
+    {lang!=="en" && <>
     <div class="flex items-center gap-4">
-      <a href="/" class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground h-9 w-9">
+      <a href={localize(lang,"/")} class="inline-flex items-center justify-center rounded-md text-sm font-medium transition-colors hover:bg-accent hover:text-accent-foreground h-9 w-9">
         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18"></path>
         </svg>
         <span class="sr-only">{copy.textLabel[lang]}</span>
       </a>
-      <h1 class="text-3xl font-bold font-heading text-foreground">{copy.textLabel2[lang]}</h1>
+      <h1 class="min-w-0 hyphens-auto [overflow-wrap:anywhere] text-3xl font-bold font-heading text-foreground">{copy.textLabel2[lang]}</h1>
     </div>
     <div class="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-sm text-foreground flex items-start gap-3">
       <svg class="mt-0.5 h-5 w-5 shrink-0 text-amber-600" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
@@ -74,48 +74,45 @@ const { lang } = Astro.props
       </svg>
       <div class="space-y-0.5">
         <p class="font-semibold">{copy.textLabel3[lang]}</p>
-        <p class="text-muted-foreground">{copy.textLabel4[lang]}</p>
+        <p class="text-muted-foreground">{copy.textLabel4[lang]} <a class="underline" href="/terms">English</a></p>
       </div>
     </div>
     <div class="rounded-xl border border-border bg-card text-card-foreground shadow-xs">
       <div class="p-6 md:p-8">
-        <h2 class="font-heading text-2xl font-bold mb-6 text-foreground">Last Updated: December 15, 2026</h2>
+        <h2 class="font-heading text-2xl font-bold mb-6 text-foreground">{copy.textLastUpdatedDecember152026[lang]}</h2>
         <div class="space-y-6 text-muted-foreground leading-relaxed text-sm md:text-base">
           <section class="space-y-2">
-            <h3 class="text-xl font-semibold font-heading text-foreground">1. Acceptance of Terms</h3>
-            <p>By accessing or using Cartosketch (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;), you agree to be bound by these Terms of Service and our Refund Policy. If you do not agree to these terms, please do not use our services.</p>
+            <h3 class="text-xl font-semibold font-heading text-foreground">{copy.text1AcceptanceOfTerms[lang]}</h3>
+            <p>{copy.textByAccessingOrUsingCartosketchWe[lang]}</p>
           </section>
           <section class="space-y-2">
-            <h3 class="text-xl font-semibold font-heading text-foreground">2. Description of Service</h3>
-            <p>Cartosketch lets you create and export AI artwork from photos, maps and GPS routes. Diorama also creates downloadable 3D miniatures from selected map areas. The geometry and AI-generated details are illustrative and may differ from the actual location. Only upload photos you have permission to use and share for processing. We reserve the right to modify, suspend, or discontinue any part of the service at any time.</p>
+            <h3 class="text-xl font-semibold font-heading text-foreground">{copy.text2DescriptionOfService[lang]}</h3>
+            <p>{copy.textCartosketchLetsYouCreateAndExport[lang]}</p>
           </section>
           <section class="space-y-2">
-            <h3 class="text-xl font-semibold font-heading text-foreground">3. User Accounts</h3>
-            <p>You may need to create an account to access certain features. You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account.</p>
+            <h3 class="text-xl font-semibold font-heading text-foreground">{copy.text3UserAccounts[lang]}</h3>
+            <p>{copy.textYouMayNeedToCreateAn[lang]}</p>
           </section>
           <section class="space-y-2">
-            <h3 class="text-xl font-semibold font-heading text-foreground">4. Intellectual Property</h3>
-            <p>The maps, 3D models and images you generate using Cartosketch are subject to the terms of the underlying map data providers (e.g., Mapbox) and our AI service providers. You retain rights to your creations to the extent permitted by applicable law and these third-party terms. Keep the attribution provided with your Diorama when sharing it. The ZIP includes source credits for OpenStreetMap and Mapzen terrain.</p>
+            <h3 class="text-xl font-semibold font-heading text-foreground">{copy.text4IntellectualProperty[lang]}</h3>
+            <p>{copy.textTheMaps3DModelsAndImages[lang]}</p>
           </section>
           <section class="space-y-2">
-            <h3 class="text-xl font-semibold font-heading text-foreground">5. Usage Limits</h3>
-            <p>Diorama area checks are free and subject to availability limits. We show the credit price before you confirm each new model. We charge once on delivery. Failed requests, cancellations before delivery and repeat downloads do not cost credits. If your balance falls short during generation, you have 24 hours to add credits and unlock your files.</p>
-            <p>We may impose limits on the number of maps you can generate or export based on your subscription plan. Violation of these limits may result in account suspension.</p>
+            <h3 class="text-xl font-semibold font-heading text-foreground">{copy.text5UsageLimits[lang]}</h3>
+            <p>{copy.textDioramaAreaChecksAreFreeAnd[lang]}</p>
+            <p>{copy.textWeMayImposeLimitsOnThe[lang]}</p>
           </section>
           <section class="space-y-2">
-            <h3 class="text-xl font-semibold font-heading text-foreground">6. Limitation of Liability</h3>
-            <p>Cartosketch is provided &quot;as is&quot; without warranties of any kind. We are not liable for any indirect, incidental, or consequential damages arising from your use of the service.</p>
+            <h3 class="text-xl font-semibold font-heading text-foreground">{copy.text6LimitationOfLiability[lang]}</h3>
+            <p>{copy.textCartosketchIsProvidedAsIsWithout[lang]}</p>
           </section>
           <section class="space-y-2">
-            <h3 class="text-xl font-semibold font-heading text-foreground">7. Contact Us</h3>
-            <p>
-              If you have any questions about these Terms, please contact us at
-              <a href="mailto:support@cartosketch.com" class="text-primary hover:underline">support@cartosketch.com</a>
-              .
-            </p>
+            <h3 class="text-xl font-semibold font-heading text-foreground">{copy.text7ContactUs[lang]}</h3>
+            <p>{copy.textIfYouHaveAnyQuestionsAbout[lang]} <a href="mailto:support@cartosketch.com" class="text-primary hover:underline">support@cartosketch.com</a></p>
           </section>
         </div>
       </div>
     </div>
-  </>}</div>
+    </>}
+  </div>
 </main>

@@ -33,7 +33,7 @@ Relive macht aus der Route eine Geschichte. Ihre Flyover-Videos — die Kamera s
 
 Weder Strava noch Relive sind zum Drucken gebaut. Die exportierbaren Kartenbilder sind feed-groß und das Styling ist das der Plattform, nicht deins. Cartosketch nimmt dieselbe GPX, die schon auf Strava oder Garmin liegt, und macht daraus in 26 Kunststilen — Aquarell, Comic, Ghibli, Blueprint, Tusche und mehr — ein rahmfertiges Stück bis 2K. Die Linie an der Wand ist die Linie, die du gelaufen bist.
 
-:::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="Jungfrau-Marathon-Route im Ghibli-Stil" caption="Jungfrau-Marathon — die exakte Alpenstrecke, in eine Ghibli-Pastorale umgesetzt. Strava kann sie zeigen, Relive kann darüber fliegen, Cartosketch macht sie rahmbar." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="Jungfrau-Marathon-Route im Ghibli-Stil" caption="Jungfrau-Marathon — die exakte Alpenstrecke, in eine Ghibli-Pastorale umgesetzt. Strava kann sie zeigen, Relive kann darüber fliegen, Cartosketch macht sie rahmbar." beforeLabel="GPX auf Mapbox"
 :::
 
 ## Und bei Karten ohne Route

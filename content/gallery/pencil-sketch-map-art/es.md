@@ -6,7 +6,7 @@ date: '2026-06-28'
 author: Jack Pan
 readingTime: 4 min de lectura
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -27,6 +27,9 @@ El lápiz de grafito es una herramienta sorprendentemente moderna. El grafito pu
 Un mapa ya es un dibujo de líneas, lo que lo convierte en aliado natural del lápiz. Las calles se vuelven trazos seguros, los parques y las plazas se llenan de un suave sombreado, y la textura del papel da a toda la imagen un grano cálido y hecho a mano. Una paleta contenida — gris grafito sobre blanco roto, con el más leve toque de tono — mantiene el foco en la estructura y no en el color. Encaja especialmente bien con cascos antiguos, barrios universitarios y grandes plazas cívicas: lugares de arquitectura fuerte y plano legible que premian un trazo cuidado.
 
 :::compare before="/examples/map/styles/pencil-sketch-prague-old-town-input.png" after="/examples/map/styles/pencil-sketch-prague-old-town-sketch.jpg" alt="El casco antiguo de Praga y el Moldava en estilo lápiz" caption="Casco antiguo de Praga — la plaza medieval y la curva del Moldava dibujadas en grafito suave, línea y sombra." beforeLabel="Mapbox"
+:::
+
+:::youtube key="pencil"
 :::
 
 ## Cómo crear el tuyo

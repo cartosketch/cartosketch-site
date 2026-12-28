@@ -35,12 +35,12 @@ Komoot の Web アプリでルートまたは完了済み Tour を開き、エ�
 2. Artwork でスタイルと解像度を選び、Generate の料金を確認します。地名や建物は元の地図と異なる場合があります。
 3. バージョンを選び、Edit selected version に変更点を入力して Edit の料金を確認します。以前の版に戻すには Make current を使います。
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · プロジェクトを保存します" size="compact"
 :::
 
 Cartosketch は GPX または FIT の座標から、ルートを独立した決定的なレイヤーとして描き、AI が生成したアートの背景地図に重ねます。ルート線を AI が描き直したり創作したりすることはありません。元データの GPS 誤差は影響し、背景の道路、地形、海岸線は現実と異なる場合があります。ナビゲーション用の地図ではありません。
 
-:::compare before="/examples/route/marathon/input/vintage-map-lisbon-half-marathon.png" after="/examples/route/marathon/sketch/vintage-map-lisbon-half-marathon.jpg" alt="ヴィンテージ地図スタイルの GPX ルート" caption="GPX の線が主役のまま、AI が周囲の地図表現を変えます。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/vintage-map-lisbon-half-marathon.png" after="/examples/route/marathon/sketch/vintage-map-lisbon-half-marathon.jpg" alt="ヴィンテージ地図スタイルの GPX ルート" caption="GPX の線が主役のまま、AI が周囲の地図表現を変えます。" beforeLabel="Mapbox 上の GPX"
 :::
 
 ## Komoot ルートに合うスタイル

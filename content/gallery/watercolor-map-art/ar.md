@@ -5,7 +5,7 @@ category: دليل الأنماط
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 بدأت الألوان المائية كأداة عمل لا كزخرفة فنية — الوسيط المحمول سريع الجفاف الذي استخدمه علماء الطبيعة والمساحون لتسجيل النباتات والسواحل والتضاريس في الميدان. ازدهرت في بريطانيا القرنين الثامن عشر والتاسع عشر، حيث دفع رسامون مثل ج. م. و. تيرنر وتوماس غيرتن غسلاتها المضيئة المتراصة إلى تقليد جاد للمناظر الطبيعية. وعلى الجانب الآخر من العالم، كان فن الحبر والغسل في شرق آسيا يستكشف الفكرة نفسها منذ قرون: صبغة وماء يُتركان لينزفا ويتنفسا على الورق. هذا الإرث المزدوج — السجل الطبوغرافي والفن الأجوائي — هو بالضبط سبب جلوس الألوان المائية بهذه الطبيعية على الخريطة.
@@ -22,6 +22,9 @@ updated: '2026-12-26'
 :::compare before="/examples/map/styles/watercolor-venice-input.png" after="/examples/map/styles/watercolor-venice-sketch.jpg" alt="البندقية، إيطاليا بنمط الألوان المائية" caption="البندقية، إيطاليا — قنوات البحيرة وجزرها، مرسومة رطبًا على رطب." beforeLabel="Mapbox"
 :::
 
+:::youtube key="venice"
+:::
+
 :::compare before="/examples/map/styles/watercolor-lake-como-input.png" after="/examples/map/styles/watercolor-lake-como-sketch.jpg" alt="بحيرة كومو، إيطاليا بنمط الألوان المائية" caption="بحيرة كومو، إيطاليا — البحيرة المتشعّبة والساحل الألبي بدرجات زرقاء-خضراء لطيفة." beforeLabel="Mapbox"
 :::
 
@@ -34,7 +37,7 @@ updated: '2026-12-26'
 
 راجع [دليل الماراثون](/guides/turn-your-marathon-gpx-into-wall-art) و[تصدير Garmin](/guides/export-gpx-from-garmin-to-map-art) و[مقاسات الطباعة](/guides/choose-map-art-resolution-for-printing).
 
-## Watercolor · 1K
+## ألوان مائية · 1K
 
 :::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="رصيد توضيحي"
 :::

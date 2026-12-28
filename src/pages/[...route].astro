@@ -16,7 +16,7 @@ export async function getStaticPaths(){
    }
    for(const [path,versions] of posts){
      routes.push({params:{route:localize(lang,path).slice(1)},props:{
-       lang,path,post:versions.get(lang)||versions.get('en'),translated:languages.filter(l=>versions.has(l))
+       lang,path,post:versions.get(lang)!,translated:languages
      }})
    }
  }

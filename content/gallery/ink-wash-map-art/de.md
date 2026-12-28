@@ -7,7 +7,7 @@ date: '2026-06-11'
 author: Jack Pan
 readingTime: 5 Min. Lesezeit
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -28,6 +28,9 @@ Die Tuschemalerei — auf Chinesisch shui-mo — entstand in den Tang- und Song-
 Eine Karte ist dicht an Information; Tuschemalerei ist die Kunst des Weglassens. Genau diese Spannung wirkt. Bergkämme werden zu wenigen auslaufenden Strichen, Flüsse zu blassen Bändern aus unbemaltem Papier, und Nebel verschluckt das Gewirr am Rand, sodass nur die wesentlichen Formen bleiben. Eine monochrome Palette — von Kohlschwarz bis Silbergrau — wirkt an der Wand ruhig und zeitlos. Am besten passt sie zu dramatischem Naturgelände: Karstgipfel, Flusstäler, neblige Küsten und alte Städte mit Bergen im Rücken.
 
 :::compare before="/examples/map/styles/ink-wash-guilin-input.png" after="/examples/map/styles/ink-wash-guilin-sketch.jpg" alt="Guilin und der Li-Fluss, China, im Tuschemalerei-Stil" caption="Guilin & der Li-Fluss, China — die Karstgipfel und der gewundene Fluss lösen sich in weiche graue Lavierungen und offenes Papier auf." beforeLabel="Mapbox"
+:::
+
+:::youtube key="ink"
 :::
 
 ## So machst du dein eigenes

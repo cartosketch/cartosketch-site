@@ -39,7 +39,7 @@ Cartosketch는 이 모두를 숨깁니다. 장소를 잡고 스타일을 고르�
 
 Route에서 최대 25MB의 GPX 또는 FIT를 가져오세요. 저장 후 Adjust map에서 경로를 확인하세요. 선은 좌표를 따릅니다. 경기 기록은 별도로 추가하세요.
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="Blueprint 스타일의 NYC 마라톤 경로" caption="뉴욕 마라톤 — Mapbox 위에 정확한 GPX 트랙을 그리고 다시 그렸습니다. Flux + ControlNet으로 처음부터 끝까지 구축하는 것은 가능하지만, 며칠 분량의 작업입니다." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="Blueprint 스타일의 NYC 마라톤 경로" caption="뉴욕 마라톤 — Mapbox 위에 정확한 GPX 트랙을 그리고 다시 그렸습니다. Flux + ControlNet으로 처음부터 끝까지 구축하는 것은 가능하지만, 며칠 분량의 작업입니다." beforeLabel="Mapbox 위의 GPX"
 :::
 
 ## 항목별 비교

@@ -40,7 +40,7 @@ Canva أسهل أداة في هذه المجموعة لإنهاء ملصق في�
 
 استورد ملف GPX أو FIT حتى 25 ميغابايت في Route. احفظ المشروع وراجع المسار في Adjust map. يتبع الخط الإحداثيات. أضف إحصاءات السباق بشكل منفصل.
 
-:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="مسار ماراثون باريس بنمط اللوحة الزيتية" caption="ماراثون باريس — المسلك الدقيق مُصيَّر على Mapbox، مُعاد تنميقه كلوحة زيتية. لا تتبّع، لا قالب." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="مسار ماراثون باريس بنمط اللوحة الزيتية" caption="ماراثون باريس — المسلك الدقيق مُصيَّر على Mapbox، مُعاد تنميقه كلوحة زيتية. لا تتبّع، لا قالب." beforeLabel="مسار GPX على Mapbox"
 :::
 
 ## مقارنة بُعدًا بُعدًا

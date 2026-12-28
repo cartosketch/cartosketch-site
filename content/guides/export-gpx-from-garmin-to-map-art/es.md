@@ -37,12 +37,12 @@ Para pósters de regalo, la mejor fuente suele ser el GPX oficial de la carrera 
 2. En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.
 3. Elige una versión, describe un cambio en Edit selected version y revisa el precio en Edit. Make current recupera una versión anterior.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Guardar proyecto" size="compact"
 :::
 
 Cartosketch dibuja la ruta a partir de las coordenadas GPX o FIT como una capa separada y determinista sobre el mapa artístico generado por IA. La IA no redibuja ni inventa la línea. Los errores GPS del archivo siguen siendo relevantes; las calles, el terreno y la costa del fondo artístico pueden diferir de la realidad. No es un mapa de navegación.
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="Ruta del Maratón de Nueva York en estilo blueprint" caption="Una ruta GPX se convierte en un póster estilo blueprint mientras la geometría permanece fija." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="Ruta del Maratón de Nueva York en estilo blueprint" caption="Una ruta GPX se convierte en un póster estilo blueprint mientras la geometría permanece fija." beforeLabel="GPX en Mapbox"
 :::
 
 ## 4. Elige el estilo adecuado

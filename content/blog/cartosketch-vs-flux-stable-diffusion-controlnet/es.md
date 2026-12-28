@@ -41,7 +41,7 @@ Cartosketch esconde todo esto. Encuadras un lugar, eliges un estilo, y el sistem
 
 Importa un GPX o FIT de hasta 25 MB en Route. Guarda el proyecto y revisa el recorrido en Adjust map. La línea sigue las coordenadas. Añade las estadísticas de carrera aparte.
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="Trazado del Maratón de Nueva York en estilo blueprint" caption="Maratón de Nueva York — la traza GPX exacta renderizada sobre Mapbox y después reestilizada. Construir esto de punta a punta con Flux + ControlNet es factible, pero son días de trabajo." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="Trazado del Maratón de Nueva York en estilo blueprint" caption="Maratón de Nueva York — la traza GPX exacta renderizada sobre Mapbox y después reestilizada. Construir esto de punta a punta con Flux + ControlNet es factible, pero son días de trabajo." beforeLabel="GPX en Mapbox"
 :::
 
 ## Dimensión a dimensión

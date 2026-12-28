@@ -37,7 +37,7 @@ Cartosketch est ce vers quoi on se tourne quand la friction « contacter le vend
 
 Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez la caméra et vérifiez les quatre bords. Toute la vue est utilisée. La vue réelle de la carte sert de base. Les rues, les bâtiments et les libellés peuvent changer.
 
-:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="Marathon de Florence en style Léonard de Vinci" caption="Marathon de Florence — le même GPX qu'un artisan Etsy tracerait, restylé ici comme une étude à la Léonard de Vinci." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="Marathon de Florence en style Léonard de Vinci" caption="Marathon de Florence — le même GPX qu'un artisan Etsy tracerait, restylé ici comme une étude à la Léonard de Vinci." beforeLabel="GPX sur Mapbox"
 :::
 
 ## Comparaison point par point

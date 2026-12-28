@@ -28,7 +28,7 @@ Sportymaps はスポーツの記憶のために作られています。魅力は
 
 Cartosketch は、その記憶の下にあるルート画像に注目します。GPX/FIT トラックを実際の地図上に描き、その後に再スタイル化することで、正確な線を中心に残します。これはランナー、サイクリスト、ハイカー、トライアスリート、レース主催者にとって有用です。大事なのは記録だけでなく、通った道そのものだからです。
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="ニューヨークマラソンのルートをブループリント風に再スタイル化" caption="ニューヨークマラソン — ルート形状は正確なまま、地図はブループリント風のアートになります。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="ニューヨークマラソンのルートをブループリント風に再スタイル化" caption="ニューヨークマラソン — ルート形状は正確なまま、地図はブループリント風のアートになります。" beforeLabel="Mapbox 上の GPX"
 :::
 
 ## Sportymaps が向いている場合
@@ -54,7 +54,7 @@ Cartosketch は、その記憶の下にあるルート画像に注目します�
 
 Cartosketch はデザイン仕上げの前段階にも向いています。まずルートアートを生成し、その後 Canva、Figma、Adobe などで文字、メダル写真、ゼッケン、スポンサー表記を加えられます。
 
-:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="パリマラソンのルートを油彩風に再スタイル化" caption="パリマラソン — 正確なコースが、単なる線地図ではなく絵画的なルートの記念品になります。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="パリマラソンのルートを油彩風に再スタイル化" caption="パリマラソン — 正確なコースが、単なる線地図ではなく絵画的なルートの記念品になります。" beforeLabel="Mapbox 上の GPX"
 :::
 
 ## GPX の細部が重要
@@ -76,7 +76,7 @@ Caption: Sportymaps はスポーツ印刷製品です。Cartosketch はルート
 
 ルートを一枚の作品のように見せたいなら、Cartosketch が強いです。ルート線を保ちつつ、その周囲の視覚言語を変えます。
 
-近い比較として、[Cartosketch vs. Strava Art／Relive](/blog/cartosketch-vs-strava-art-relive)、[turn your marathon GPX into wall art](/blog/turn-your-marathon-gpx-into-wall-art)、より広い [AI map art generator comparison](/blog/best-ai-map-art-generators-2026-comparison) も参考になります。
+近い比較として、[Cartosketch vs. Strava Art／Relive](/blog/cartosketch-vs-strava-art-relive)、[マラソンのGPXからポスターを作る](/blog/turn-your-marathon-gpx-into-wall-art)、より広い [AI地図イラスト生成ツールの比較](/blog/best-ai-map-art-generators-2026-comparison) も参考になります。
 
 :::callout title="シンプルなルール"
 ポスターフォーマットに大半を任せたいなら Sportymaps。自分の GPX ルートそのものを作品にしたいなら Cartosketch です。

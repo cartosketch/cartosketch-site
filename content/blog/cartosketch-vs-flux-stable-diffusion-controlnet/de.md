@@ -40,7 +40,7 @@ Cartosketch versteckt das alles. Du rahmst einen Ort, wählst einen Stil, das Sy
 
 Importiere in Route eine GPX- oder FIT-Datei bis 25 MB. Speichere das Projekt und prüfe die Strecke in Adjust map. Die Linie folgt den Koordinaten. Ergänze Wettkampfdaten separat.
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="NYC-Marathon-Route im Blueprint-Stil" caption="NYC-Marathon — die exakte GPX-Spur auf Mapbox gerendert, dann restyled. Mit Flux + ControlNet end-to-end machbar, aber Tage Arbeit." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="NYC-Marathon-Route im Blueprint-Stil" caption="NYC-Marathon — die exakte GPX-Spur auf Mapbox gerendert, dann restyled. Mit Flux + ControlNet end-to-end machbar, aber Tage Arbeit." beforeLabel="GPX auf Mapbox"
 :::
 
 ## Dimension für Dimension

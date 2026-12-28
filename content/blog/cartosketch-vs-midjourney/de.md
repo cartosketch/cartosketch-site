@@ -40,7 +40,7 @@ Routen sind für prompt-getriebene Tools noch härter. Eine Marathonstrecke ist 
 
 Cartosketch verarbeitet die GPX direkt. Der Browser parst sie, zeichnet die echte Spur auf eine Mapbox-Leinwand, und diese Leinwand — mit Route, Distanz und Höhenmetern bereits angelegt — ist es, was die KI restyled. Die Linie an der Wand ist die Linie, die du gelaufen bist.
 
-:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="Boston-Marathon-Route im Comic-Stil" caption="Boston-Marathon — die exakte GPX-Spur, im Comic-Stil neu gezeichnet. Die Routengeometrie ist real, nicht erfunden." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="Boston-Marathon-Route im Comic-Stil" caption="Boston-Marathon — die exakte GPX-Spur, im Comic-Stil neu gezeichnet. Die Routengeometrie ist real, nicht erfunden." beforeLabel="GPX auf Mapbox"
 :::
 
 ## Scorecard: Dimension für Dimension

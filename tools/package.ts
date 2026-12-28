@@ -28,8 +28,8 @@ for (const file of list()) {
   const path =
     file === "index.html"
       ? "/"
-      : file === "blog/feed.rss"
-        ? "/blog/feed"
+      : /(^|\/)blog\/feed\.rss$/.test(file)
+        ? "/" + file.slice(0, -4)
         : "/" + file.replace(/\.html$/, "");
   const headers: Record<string, string> = {};
   if (html) {
@@ -43,7 +43,7 @@ for (const file of list()) {
     headers["content-type"] = "text/plain; charset=utf-8";
   if (path.endsWith(".webmanifest"))
     headers["content-type"] = "application/manifest+json";
-  if (path === "/blog/feed" || path === "/gallery/feed.xml")
+  if (path.endsWith("/blog/feed") || path.endsWith("/gallery/feed.xml"))
     headers["content-type"] = "application/rss+xml; charset=utf-8";
   if (
     Object.hasOwn(files, path) ||

@@ -5,7 +5,7 @@ description: Turn a real city, neighbourhood, or downtown into comic book map ar
   Mapbox geography, print-ready up to 2K.
 category: Style Guide
 date: '2026-06-15'
-updated: '2026-12-26'
+updated: '2026-12-28'
 author: Jack Pan
 readingTime: 5 min read
 ctaHref: "/dash/maps/new"
@@ -31,6 +31,9 @@ A city grid is already drawn in lines and blocks — exactly what comic art is m
 Chicago’s street grid and river fork give you two shapes to look for when the map turns into a comic. Compare the line of the river first, then check a smaller detail such as the nearest bridge.
 
 :::compare before="/examples/map/styles/comic-chicago-input.png" after="/examples/map/styles/comic-chicago-sketch.jpg" alt="Chicago in comic book style" caption="Chicago — the Loop grid and the river fork inked in bold black outlines, flat colour, and Ben-Day halftone dots." beforeLabel="Mapbox"
+:::
+
+:::youtube key="comic"
 :::
 
 ### Chicago from a lower angle

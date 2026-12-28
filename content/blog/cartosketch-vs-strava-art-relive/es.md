@@ -34,7 +34,7 @@ Relive convirtió la ruta en una historia. Sus vídeos de vuelo —la cámara re
 
 Ni Strava ni Relive están pensados para imprimir. Las imágenes de mapa que puedes exportar tienen tamaño de feed, y el estilo es el de la plataforma, no el tuyo. Cartosketch coge el mismo GPX que ya tienes en Strava o Garmin y lo convierte en una pieza lista para enmarcar en uno de 26 estilos artísticos —acuarela, cómic, ghibli, blueprint, tinta y más— hasta 2K. La línea que cuelgas en la pared es la línea que corriste.
 
-:::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="Trazado del Maratón del Jungfrau en estilo Ghibli" caption="Maratón del Jungfrau — el recorrido alpino exacto, reestilizado en pastoral Ghibli. Strava puede enseñarlo, Relive puede sobrevolarlo, Cartosketch te deja enmarcarlo." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="Trazado del Maratón del Jungfrau en estilo Ghibli" caption="Maratón del Jungfrau — el recorrido alpino exacto, reestilizado en pastoral Ghibli. Strava puede enseñarlo, Relive puede sobrevolarlo, Cartosketch te deja enmarcarlo." beforeLabel="GPX en Mapbox"
 :::
 
 ## Y con mapas sin ruta

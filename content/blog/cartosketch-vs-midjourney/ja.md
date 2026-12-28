@@ -39,7 +39,7 @@ Cartosketch は逆向きに動きます。出発点は自分で枠取りした M
 
 Cartosketch は GPX を直接受け取ります。ブラウザがファイルを解析し、Mapbox キャンバス上に実際のトラックを描画——距離と高低差も含めて——そのキャンバスを AI が再スタイル化します。壁に飾る線は、あなたが実際に走った線そのものです。
 
-:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="コミックスタイルで描いたボストンマラソンのコース" caption="ボストンマラソン——正確な GPX トラックをコミック風に再スタイル化。コース形状は本物で、想像ではありません。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="コミックスタイルで描いたボストンマラソンのコース" caption="ボストンマラソン——正確な GPX トラックをコミック風に再スタイル化。コース形状は本物で、想像ではありません。" beforeLabel="Mapbox 上の GPX"
 :::
 
 ## スコアカード：項目別

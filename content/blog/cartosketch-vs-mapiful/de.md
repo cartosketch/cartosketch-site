@@ -70,7 +70,7 @@ Nutze Mapiful, wenn der Job Dekor ist: ein sauberes Poster, ein Rahmen und ein g
 
 Nutze Cartosketch, wenn der Job Erinnerung plus Geografie ist: eine absolvierte Route, ein Viertel, das echt bleiben soll, oder ein Ziel, das du in einem Stil sehen willst, den ein Template-Shop nicht anbietet.
 
-Wenn du Alternativen vergleichst, lies auch [Cartosketch vs. Grafomap](/blog/cartosketch-vs-grafomap), [Cartosketch vs. Etsy Custom Map Art](/blog/cartosketch-vs-etsy-custom-map-art) und den breiteren [AI map art generator comparison](/blog/best-ai-map-art-generators-2026-comparison).
+Wenn du Alternativen vergleichst, lies auch [Cartosketch vs. Grafomap](/blog/cartosketch-vs-grafomap), [Cartosketch vs. Etsy Custom Map Art](/blog/cartosketch-vs-etsy-custom-map-art) und den breiteren [KI-Kartengeneratoren im Vergleich](/blog/best-ai-map-art-generators-2026-comparison).
 
 :::callout title="Einfache Faustregel"
 Wenn der Shop ein poliertes physisches Poster herstellen und versenden soll, ist Mapiful naheliegend. Wenn du zuerst einen echten Ort oder eine GPS-Route in originale KI-Kunst verwandeln willst, starte mit Cartosketch.

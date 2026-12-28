@@ -35,12 +35,12 @@ ctaHref: "/dash/routes/new"
 2. اختر النمط والدقة في Artwork وراجع التكلفة على Generate. قد تختلف الأسماء والمباني عن الخريطة.
 3. اختر نسخة وصف تغييرًا في Edit selected version وراجع التكلفة على Edit. استخدم Make current لاسترجاع نسخة سابقة.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · حفظ المشروع" size="compact"
 :::
 
 يرسم Cartosketch المسار من إحداثيات GPX أو FIT كطبقة منفصلة وحتمية فوق الخريطة الفنية التي يولّدها الذكاء الاصطناعي. لا يعيد الذكاء الاصطناعي رسم خط المسار ولا يخترعه. تبقى أخطاء GPS في المصدر مؤثرة، وقد تختلف الشوارع والتضاريس والسواحل الفنية عن الواقع؛ النتيجة ليست خريطة ملاحة.
 
-:::compare before="/examples/route/marathon/input/ink-wash-china-coast-marathon.png" after="/examples/route/marathon/sketch/ink-wash-china-coast-marathon.jpg" alt="مسار ساحلي شبيه بالـ trail بنمط ink wash" caption="تعمل المسارات ذات التضاريس والسواحل جيدًا كفن تذكاري عندما يبقى خط GPS دقيقًا." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/ink-wash-china-coast-marathon.png" after="/examples/route/marathon/sketch/ink-wash-china-coast-marathon.jpg" alt="مسار ساحلي شبيه بالـ trail بنمط ink wash" caption="تعمل المسارات ذات التضاريس والسواحل جيدًا كفن تذكاري عندما يبقى خط GPS دقيقًا." beforeLabel="مسار GPX على Mapbox"
 :::
 
 ## أفضل الأنماط للمسارات

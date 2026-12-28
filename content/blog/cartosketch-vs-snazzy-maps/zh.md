@@ -13,7 +13,7 @@ updated: '2026-12-26'
 Snazzy Maps 和 Cartosketch 都处在「自定义地图风格」这个关键词空间里，但它们解决的是完全不同的问题。Snazzy Maps 是一个开发者资源：它给你一份 JSON 配色配置，粘进 Google Maps JavaScript API，让你网页里嵌入的地图配色匹配站点品牌色。Cartosketch 是一个创作工具：它把任意真实地点渲染成手绘艺术——水彩、水墨、卡通手绘——供你下载并当作视觉素材使用。如果你搜的是「snazzy maps 替代品」或「地图风格生成器」，读完这篇能帮你避免选错工具。
 :::
 
-:::summary title="TL;DR"
+:::summary title="要点"
 - Snazzy Maps：面向想给网页里嵌入的实时 Google Maps 换配色主题的开发者。产出是一份 JSON 风格数组——不是图片。
 - Cartosketch：面向想要某个真实地点的可下载艺术图像的创作者。产出是一张高分辨率 JPEG / PNG——不是可嵌入的地图。
 - 如果你的地图需要可交互、嵌在网页里，用 Snazzy Maps。如果你的地图需要是一份视觉素材（海报、演示、游戏美术），用 Cartosketch。

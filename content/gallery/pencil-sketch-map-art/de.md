@@ -6,7 +6,7 @@ date: '2026-06-28'
 author: Jack Pan
 readingTime: 4 Min. Lesezeit
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -27,6 +27,9 @@ Der Graphitstift ist ein erstaunlich modernes Werkzeug. Reiner Graphit wurde im 
 Eine Karte ist bereits eine Zeichnung aus Linien, was sie zum natürlichen Verbündeten des Bleistifts macht. Straßen werden zu selbstbewussten Strichen, Parks und Plätze füllen sich mit weicher Schattierung, und die Papierstruktur verleiht dem ganzen Bild eine warme, handgemachte Körnung. Eine zurückhaltende Palette — Graphitgrau auf Cremeweiß, mit dem leisesten Hauch von Ton — hält den Fokus auf der Struktur statt auf der Farbe. Besonders gut passt das zu Altstädten, Universitätsvierteln und großen Stadtplätzen: Orte mit starker Architektur und klarem Grundriss, die sorgfältige Linienführung belohnen.
 
 :::compare before="/examples/map/styles/pencil-sketch-prague-old-town-input.png" after="/examples/map/styles/pencil-sketch-prague-old-town-sketch.jpg" alt="Prager Altstadt und die Moldau im Bleistift-Stil" caption="Prager Altstadt — der mittelalterliche Platz und die Biegung der Moldau in weicher Graphitlinie und Schattierung." beforeLabel="Mapbox"
+:::
+
+:::youtube key="pencil"
 :::
 
 ## So erstellst du dein eigenes

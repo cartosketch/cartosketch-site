@@ -38,7 +38,7 @@ Cartosketch dessine le tracé à partir des coordonnées GPX ou FIT sous forme d
 2. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
 3. Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Enregistrer le projet" size="compact"
 :::
 
 :::callout title="Idée cadeau pour finisher"

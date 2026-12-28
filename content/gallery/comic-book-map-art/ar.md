@@ -8,7 +8,7 @@ date: '2026-06-15'
 author: Jack Pan
 readingTime: قراءة 5 دقائق
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -31,6 +31,9 @@ updated: '2026-12-26'
 تبقى الجغرافيا دقيقة. شبكة ذا لوب، وتشعّب نهر شيكاغو، وانحناء ساحل بحيرة ميشيغان — كلها محفوظة من عرض Mapbox الحقيقي الذي تؤطّره. يغيّر الذكاء الاصطناعي الحبر واللون والنقاط؛ لا يستبدل شيكاغو بمشهد كوميك عام.
 
 :::compare before="/examples/map/styles/comic-chicago-input.png" after="/examples/map/styles/comic-chicago-sketch.jpg" alt="شيكاغو بأسلوب الكوميك" caption="شيكاغو — شبكة ذا لوب وتشعّب النهر محبّرة بحدود سوداء جريئة ولون مسطّح ونقاط هاف-تون بن-داي." beforeLabel="Mapbox"
+:::
+
+:::youtube key="comic"
 :::
 
 ## كيف تصنع نسختك

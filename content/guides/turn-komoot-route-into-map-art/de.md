@@ -35,12 +35,12 @@ Prüfe vor dem Upload, ob die Route doppelte Schleifen, falsche Startpunkte oder
 2. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 3. Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Projekt speichern" size="compact"
 :::
 
 Cartosketch zeichnet die Route aus deinen GPX- oder FIT-Koordinaten als separate, deterministische Ebene über die KI-generierte künstlerische Grundkarte. Die KI zeichnet oder erfindet die Routenlinie nicht neu. GPS-Fehler der Quelle bleiben relevant; künstlerische Straßen, Gelände und Küsten können von der Realität abweichen. Das Ergebnis ist keine Navigationskarte.
 
-:::compare before="/examples/route/marathon/input/vintage-map-lisbon-half-marathon.png" after="/examples/route/marathon/sketch/vintage-map-lisbon-half-marathon.jpg" alt="GPX-Route im Vintage-Map-Stil" caption="Die GPX-Linie bleibt das Motiv; die KI verändert die Kartenanmutung darum herum." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/vintage-map-lisbon-half-marathon.png" after="/examples/route/marathon/sketch/vintage-map-lisbon-half-marathon.jpg" alt="GPX-Route im Vintage-Map-Stil" caption="Die GPX-Linie bleibt das Motiv; die KI verändert die Kartenanmutung darum herum." beforeLabel="GPX auf Mapbox"
 :::
 
 ## Beste Stile für Komoot-Routen

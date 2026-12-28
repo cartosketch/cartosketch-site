@@ -5,7 +5,7 @@ category: 风格指南
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 水彩最初是一种实用工具。博物学家和测量人员用这种便携、速干的媒介在野外记录植物、海岸和地形。18 至 19 世纪的英国画家透纳和托马斯·吉尔丁将透明而层叠的水彩推向成熟的风景画传统；东亚水墨则早已用水与颜料探索留白和晕染。地形记录与氛围艺术的双重传统，使水彩天然适合地图。
@@ -20,6 +20,9 @@ updated: '2026-12-26'
 :::
 
 :::compare before="/examples/map/styles/watercolor-venice-input.png" after="/examples/map/styles/watercolor-venice-sketch.jpg" alt="水彩风格的意大利威尼斯" caption="意大利威尼斯——运河与泻湖岛屿以湿画法层层晕染。" beforeLabel="Mapbox"
+:::
+
+:::youtube key="venice"
 :::
 
 :::callout title="能一笔描完大运河吗？"
@@ -38,7 +41,7 @@ updated: '2026-12-26'
 
 具体操作可看[马拉松指南](/guides/turn-your-marathon-gpx-into-wall-art)或[Garmin 导出指南](/guides/export-gpx-from-garmin-to-map-art)，最后按[打印指南](/guides/choose-map-art-resolution-for-printing)核对尺寸。
 
-## Watercolor · 1K
+## 水彩·1K
 
 :::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="示例余额"
 :::

@@ -40,7 +40,7 @@ Les itinéraires sont encore plus difficiles pour les outils pilotés par prompt
 
 Cartosketch ingère le GPX directement. Le navigateur l'analyse, dessine la vraie trace sur une vue Mapbox, et c'est cette vue — avec l'itinéraire, la distance et le dénivelé déjà mis en page — que l'IA restyle. La ligne au mur est la ligne que vous avez courue.
 
-:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="Marathon de Boston en style bande dessinée" caption="Marathon de Boston — la trace GPX exacte, restylée en bande dessinée. La géométrie du parcours est réelle, pas imaginée." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="Marathon de Boston en style bande dessinée" caption="Marathon de Boston — la trace GPX exacte, restylée en bande dessinée. La géométrie du parcours est réelle, pas imaginée." beforeLabel="GPX sur Mapbox"
 :::
 
 ## Tableau de bord : point par point

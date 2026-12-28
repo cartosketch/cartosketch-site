@@ -2,7 +2,6 @@
 import type { Language } from '../lib/urls'
 import ReleaseList from "./ReleaseList.astro"
 import copy from "../i18n/Changelog.json"
-import {localize} from "../lib/urls"
 interface Props {lang: Language; path: string}
 const { lang } = Astro.props
 ---
@@ -18,7 +17,7 @@ const { lang } = Astro.props
     <section class="rounded-xl border border-primary/20 bg-primary/5 p-6 md:p-8 text-center space-y-4">
       <h2 class="text-2xl font-bold font-heading text-foreground">Ready to make your own?</h2>
       <p class="text-muted-foreground leading-relaxed max-w-xl mx-auto">Create artwork from a real map view or an uploaded GPX/FIT route.</p>
-      <a href={localize(lang,"/dash/chats")} class="inline-flex items-center justify-center px-8 h-12 bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-semibold text-base shadow-xs gap-2 transition-all">
+      <a href="/dash/chats" class="inline-flex items-center justify-center px-8 h-12 bg-primary hover:bg-primary/90 text-primary-foreground rounded-full font-semibold text-base shadow-xs gap-2 transition-all">
         <span>Start creating</span>
         <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>
@@ -32,12 +31,6 @@ const { lang } = Astro.props
       <h1 class="text-4xl md:text-5xl font-bold font-heading tracking-tight text-foreground">{copy.textLabel2[lang]}</h1>
       <p class="text-lg text-muted-foreground max-w-2xl leading-relaxed">{copy.textCartosketch[lang]}</p>
     </header>
-    <div class="rounded-xl border border-amber-500/30 bg-amber-500/10 px-4 py-3 text-sm text-foreground flex items-start gap-3">
-      <svg class="mt-0.5 h-5 w-5 shrink-0 text-amber-600" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
-        <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z"></path>
-      </svg>
-      <p class="text-muted-foreground">{copy.textLabel3[lang]}</p>
-    </div>
     <ReleaseList lang={lang}/>
     <section class="rounded-xl border border-primary/20 bg-primary/5 p-6 md:p-8 text-center space-y-4">
       <h2 class="text-2xl font-bold font-heading text-foreground">{copy.textLabel6[lang]}</h2>

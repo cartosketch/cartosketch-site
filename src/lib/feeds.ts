@@ -1,11 +1,13 @@
+import blogCopy from "../i18n/Blog.json";
+import galleryCopy from "../i18n/Gallery.json";
 import { catalogue } from "./articles";
-import { absolute, origin } from "./urls";
+import { absolute, canonical, channelTitle, type Language } from "./urls";
 import { article, escape } from "./markdown";
 
-export async function english(group: string) {
+export async function feedPosts(group: string, lang: Language) {
   return [...(await catalogue())]
     .filter(([path]) => path.startsWith("/" + group + "/"))
-    .map(([path, posts]) => ({ path, post: posts.get("en")! }))
+    .map(([path, posts]) => ({ path, post: posts.get(lang)! }))
     .sort(
       (a, b) =>
         (b.post.data.date || "").localeCompare(a.post.data.date || "") ||
@@ -13,21 +15,21 @@ export async function english(group: string) {
     );
 }
 
-export async function feed(group: "blog" | "gallery") {
-  const posts = await english(group);
+export async function feed(group: "blog" | "gallery", lang: Language = "en") {
+  const posts = await feedPosts(group, lang);
   const gallery = group === "gallery";
-  const base = origin + "/" + group;
+  const base = canonical(lang, "/" + group);
   const date = (value: string) => new Date(value).toUTCString();
   const items = posts.map(({ path, post }) => {
     const { title, description, date: published, category, author } = post.data;
     const image = escape(
       absolute(
         post.data.coverImage ||
-          article(post.body || "", "en").image ||
+          article(post.body || "", lang).image ||
           "/og/cartosketch.jpg",
       ),
     );
-    const url = origin + path;
+    const url = canonical(lang, path);
     const rich =
       '<img src="' +
       image +
@@ -61,10 +63,12 @@ export async function feed(group: "blog" | "gallery") {
       "</content:encoded></item>"
     );
   });
-  const title = gallery ? "Cartosketch Gallery" : "Cartosketch Blog";
-  const desc = gallery
-    ? "AI map art style guides — watercolor, Van Gogh, Ghibli, cyberpunk and more, turned into print-ready art."
-    : "Guides and stories on turning maps and GPS routes into AI-generated, print-ready art.";
+  const title = escape(channelTitle(group, lang));
+  const desc = escape(
+    (gallery
+      ? galleryCopy.textTurnThreeCityModelsTo
+      : blogCopy.textStartWithTheViewYou)[lang],
+  );
   return new Response(
     '<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>' +
       title +
@@ -75,7 +79,9 @@ export async function feed(group: "blog" | "gallery") {
       (gallery ? "/feed.xml" : "/feed") +
       '" rel="self" type="application/rss+xml"/><description>' +
       desc +
-      "</description><language>en-us</language><lastBuildDate>" +
+      "</description><language>" +
+      (lang === "en" ? "en-us" : lang) +
+      "</language><lastBuildDate>" +
       date(posts[0].post.data.date!) +
       "</lastBuildDate>" +
       items.join("\n") +

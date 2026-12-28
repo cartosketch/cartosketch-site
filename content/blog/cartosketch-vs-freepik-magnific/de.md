@@ -53,7 +53,7 @@ Cartosketch passt besser, wenn das Bild nur nützlich ist, wenn die reale Strukt
 
 Allgemeine KI-Bildtools können schöne kartenartige Bilder erzeugen, behandeln Karten aber oft als visuelles Motiv. Cartosketch behandelt die Karte als Quelldaten.
 
-:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="Paris-Marathon-Route als Ölgemälde" caption="Paris Marathon - die Route wird zuerst gerendert und danach neu stilisiert. Die Streckenform wird nicht aus einem Prompt geraten." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="Paris-Marathon-Route als Ölgemälde" caption="Paris Marathon - die Route wird zuerst gerendert und danach neu stilisiert. Die Streckenform wird nicht aus einem Prompt geraten." beforeLabel="GPX auf Mapbox"
 :::
 
 ## Der beste kombinierte Workflow
@@ -79,7 +79,7 @@ Caption: Freepik / Magnific ist breiter. Cartosketch ist präziser für echte Ka
 
 Wähle Freepik / Magnific, wenn du eine vollständige Kreativkampagne baust, breite Asset-Abdeckung brauchst oder fortgeschrittene Bildverbesserung willst.
 
-Wähle Cartosketch, wenn dein Poster, Thumbnail, Geschenk oder Druck nur funktioniert, wenn Karte oder Route echt bleiben. Für weitere Design-Suite-Vergleiche lies [Cartosketch vs. Adobe Firefly + Canva](/blog/cartosketch-vs-adobe-firefly-canva), [Cartosketch vs. Recraft](/blog/cartosketch-vs-recraft) und den [AI map art generator comparison](/blog/best-ai-map-art-generators-2026-comparison).
+Wähle Cartosketch, wenn dein Poster, Thumbnail, Geschenk oder Druck nur funktioniert, wenn Karte oder Route echt bleiben. Für weitere Design-Suite-Vergleiche lies [Cartosketch vs. Adobe Firefly + Canva](/blog/cartosketch-vs-adobe-firefly-canva), [Cartosketch vs. Recraft](/blog/cartosketch-vs-recraft) und den [KI-Kartengeneratoren im Vergleich](/blog/best-ai-map-art-generators-2026-comparison).
 
 :::callout title="Einfache Faustregel"
 Nutze Cartosketch, um das geografisch korrekte Quellbild zu erzeugen. Nutze Freepik / Magnific, wenn du breites kreatives Finish darum herum brauchst.

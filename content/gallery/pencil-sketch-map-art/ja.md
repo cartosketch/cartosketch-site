@@ -6,7 +6,7 @@ date: '2026-06-28'
 author: Jack Pan
 readingTime: 約4分で読めます
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -27,6 +27,9 @@ updated: '2026-12-26'
 地図はもともと線で描かれた絵であり、それゆえ鉛筆と自然に馴染みます。街路は自信に満ちた筆致となり、公園や広場はやわらかな陰影で満たされ、紙の質感が画面全体に温かな手描きの粒立ちを与えます。抑えたパレット——オフホワイトの上の黒鉛グレーに、ごくわずかな調子——が、色ではなく構造に焦点を保ちます。旧市街、大学街、堂々とした公共広場——強い建築と読み取りやすい平面を持ち、丁寧な線描が報われる場所に特に向いています。
 
 :::compare before="/examples/map/styles/pencil-sketch-prague-old-town-input.png" after="/examples/map/styles/pencil-sketch-prague-old-town-sketch.jpg" alt="鉛筆スケッチ様式のプラハ旧市街とヴルタヴァ川" caption="プラハ旧市街——中世の広場とヴルタヴァ川の湾曲を、やわらかな黒鉛の線と陰影で描く。" beforeLabel="Mapbox"
+:::
+
+:::youtube key="pencil"
 :::
 
 ## 自分で作る方法

@@ -5,7 +5,7 @@ category: スタイルガイド
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 水彩は自然研究者や測量家が地形を記録する実用的な画材として始まりました。18〜19世紀の英国ではターナーとトーマス・ガーティンが透明な色層を風景画へ発展させ、東アジアの水墨画はさらに早くから水、顔料、余白を探求していました。地形記録と雰囲気表現の組み合わせは地図によく合います。
@@ -22,6 +22,9 @@ updated: '2026-12-26'
 :::compare before="/examples/map/styles/watercolor-venice-input.png" after="/examples/map/styles/watercolor-venice-sketch.jpg" alt="水彩スタイルのヴェネツィア" caption="ヴェネツィア — 運河と潟の島々をにじむ水彩で表現。" beforeLabel="Mapbox"
 :::
 
+:::youtube key="venice"
+:::
+
 :::compare before="/examples/map/styles/watercolor-lake-como-input.png" after="/examples/map/styles/watercolor-lake-como-sketch.jpg" alt="水彩スタイルのコモ湖" caption="コモ湖 — 分岐する湖とアルプスの岸辺を青緑で表現。" beforeLabel="Mapbox"
 :::
 
@@ -34,7 +37,7 @@ updated: '2026-12-26'
 
 [マラソンガイド](/guides/turn-your-marathon-gpx-into-wall-art)、[Garmin エクスポート](/guides/export-gpx-from-garmin-to-map-art)、[印刷サイズ](/guides/choose-map-art-resolution-for-printing)をご覧ください。
 
-## Watercolor · 1K
+## 水彩 · 1K
 
 :::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="残高の例"
 :::

@@ -53,7 +53,7 @@ Cartosketch أفضل حين يجب أن يكون المكان أو المسار 
 
 إذا كانت القيمة العاطفية مرتبطة بالمسار الدقيق، فإن Cartosketch يملك أفضلية أوضح.
 
-:::compare before="/examples/route/marathon/input/watercolor-annecy-marathon.png" after="/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg" alt="مسار ماراثون بحيرة أنيسي مُعاد تنميقه كألوان مائية" caption="ماراثون بحيرة أنيسي — خط GPX الدقيق هو الموضوع، لا تفصيلًا جانبيًا." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/watercolor-annecy-marathon.png" after="/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg" alt="مسار ماراثون بحيرة أنيسي مُعاد تنميقه كألوان مائية" caption="ماراثون بحيرة أنيسي — خط GPX الدقيق هو الموضوع، لا تفصيلًا جانبيًا." beforeLabel="مسار GPX على Mapbox"
 :::
 
 ## منصة هدايا مقابل أداة توليد

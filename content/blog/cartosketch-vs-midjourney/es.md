@@ -40,7 +40,7 @@ Las rutas son aún más difíciles para herramientas guiadas por prompts. Un tra
 
 Cartosketch ingiere el GPX directamente. El navegador lo analiza, dibuja la traza real sobre un lienzo de Mapbox, y ese lienzo —con la ruta, la distancia y el desnivel ya colocados— es lo que la IA reestiliza. La línea que cuelgas en la pared es la línea que corriste.
 
-:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="Trazado del Maratón de Boston en estilo cómic" caption="Maratón de Boston — la traza GPX exacta, reestilizada en cómic. La geometría de la ruta es real, no imaginada." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="Trazado del Maratón de Boston en estilo cómic" caption="Maratón de Boston — la traza GPX exacta, reestilizada en cómic. La geometría de la ruta es real, no imaginada." beforeLabel="GPX en Mapbox"
 :::
 
 ## Marcador: dimensión a dimensión

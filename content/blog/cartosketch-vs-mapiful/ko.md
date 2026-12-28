@@ -70,7 +70,7 @@ Caption: Mapiful은 맞춤 지도 포스터 샵입니다. Cartosketch는 실제 
 
 작업이 기억과 지리라면 Cartosketch를 쓰세요. 완주한 경로, 실제 그대로 남겨야 하는 동네, 템플릿 샵에 없는 스타일로 보고 싶은 여행지에 적합합니다.
 
-다른 대안을 비교한다면 [Cartosketch vs. Grafomap](/blog/cartosketch-vs-grafomap), [Cartosketch vs. Etsy custom map art](/blog/cartosketch-vs-etsy-custom-map-art), 더 넓은 [AI map art generator comparison](/blog/best-ai-map-art-generators-2026-comparison)도 참고하세요.
+다른 대안을 비교한다면 [Cartosketch vs. Grafomap](/blog/cartosketch-vs-grafomap), [Cartosketch와 Etsy 맞춤 지도 비교](/blog/cartosketch-vs-etsy-custom-map-art), 더 넓은 [AI 지도 일러스트 생성기 비교](/blog/best-ai-map-art-generators-2026-comparison)도 참고하세요.
 
 :::callout title="간단한 규칙"
 샵이 세련된 실물 포스터를 제작해 배송해 주길 원한다면 Mapiful입니다. 실제 장소나 GPS 경로를 먼저 오리지널 AI 아트로 만들고 싶다면 Cartosketch입니다.

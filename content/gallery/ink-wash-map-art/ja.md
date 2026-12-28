@@ -6,7 +6,7 @@ date: '2026-06-11'
 author: Jack Pan
 readingTime: 5分で読めます
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -27,6 +27,9 @@ updated: '2026-12-26'
 地図は情報で密ですが、水墨は省く芸術です。その緊張感こそが効果を生みます。尾根は細くなる数本の線になり、川は紙の余白の淡い帯となり、霧が縁の雑然さを包み込んで、本質的な形だけが残ります。墨黒から銀灰までの単色は、壁の上で静かで時を超えた印象を与えます。劇的な自然地形——カルスト地形の峰々、渓谷、霧の海岸、山を背負った古い町——に特によく合います。
 
 :::compare before="/examples/map/styles/ink-wash-guilin-input.png" after="/examples/map/styles/ink-wash-guilin-sketch.jpg" alt="水墨スタイルの中国・桂林と漓江" caption="中国・桂林と漓江——カルストの峰々と蛇行する川が、柔らかな墨のにじみと余白に溶け込む。" beforeLabel="Mapbox"
+:::
+
+:::youtube key="ink"
 :::
 
 ## 自分で作る方法

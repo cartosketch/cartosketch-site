@@ -36,7 +36,7 @@ Cartosketch greifst du, wenn die Reibung von Verkäufer kontaktieren, Spec absti
 
 Suche in Map einen Ort und speichere das Projekt. Verschiebe die Karte, passe die Ansicht an und prüfe alle vier Ränder. Der gesamte Ausschnitt zählt. Dein Kartenausschnitt ist die Vorlage. Straßen, Gebäude und Beschriftungen können sich ändern.
 
-:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="Florenz-Marathon-Route im da-Vinci-Stil" caption="Florenz-Marathon — dieselbe GPX, die ein Etsy-Künstler nachziehen würde, hier als da-Vinci-Studie restyled." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="Florenz-Marathon-Route im da-Vinci-Stil" caption="Florenz-Marathon — dieselbe GPX, die ein Etsy-Künstler nachziehen würde, hier als da-Vinci-Studie restyled." beforeLabel="GPX auf Mapbox"
 :::
 
 ## Dimension für Dimension

@@ -1,4 +1,7 @@
 ---
+import {lessons} from "../lib/videos"
+import videoText from "../i18n/Videos.json"
+import VideoBadge from "./VideoBadge.astro"
 import type { Language } from '../lib/urls'
 import {worldGuides} from "../lib/world"
 import WorldIntro from "./WorldIntro.astro"
@@ -10,7 +13,7 @@ import {localize} from "../lib/urls"
 interface Props {lang: Language; path: string}
 const { lang } = Astro.props
 const articles = await catalogue()
-const lookup = (path:string) => articles.get(path)?.get(lang) || articles.get(path)?.get('en')
+const lookup = (path:string) => articles.get(path)?.get(lang)
 const curated = new Set([...worldGuides, "/guides/choose-a-diorama-area", "/guides/choose-map-art-resolution-for-printing", "/guides/choose-your-first-project", "/guides/create-a-3d-city-diorama", "/guides/create-with-ai-chat", "/guides/edit-map-art-with-ai-chat", "/guides/export-gpx-from-garmin-to-map-art", "/guides/famous-landmarks-as-map-art", "/guides/how-to-read-a-3d-city-diorama", "/guides/inspect-bridges-in-a-diorama", "/guides/turn-a-travel-photo-into-art", "/guides/turn-alltrails-route-into-map-art", "/guides/turn-komoot-route-into-map-art", "/guides/turn-your-marathon-gpx-into-wall-art"])
 const recent=[...articles.keys()].filter(path=>path.startsWith('/guides/')&&!curated.has(path))
 ---
@@ -50,6 +53,17 @@ const recent=[...articles.keys()].filter(path=>path.startsWith('/guides/')&&!cur
         </div>
       </aside>
     </header>
+    <section class="space-y-4" data-guides-search-section>
+      <h2 class="font-heading text-2xl font-semibold">{videoText[lang].lessons}</h2>
+      <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+        {lessons(lang).map(({product,key,title,href})=>
+          <a {href} data-guides-search-item data-guides-search-text={["YouTube",videoText[lang].lessons,product,title,key==="london"?"Notting Hill":"",videoText[lang].badge].join(" ")} class="group flex flex-col items-start gap-2 rounded-xl border border-border bg-card p-4 hover:border-primary/60">
+            <span class="text-xs font-semibold tracking-wide text-muted-foreground">{product}</span>
+            <span class="grow font-semibold group-hover:text-primary">{title}</span>
+            <VideoBadge {lang} video={key}/>
+          </a>)}
+      </div>
+    </section>
     {recent.length>0 && <section class="grid gap-4 md:grid-cols-2" data-guides-search-section>
       {recent.map(path=><ArticleCard {lang} {path} post={lookup(path)} label={copy.textReadGuide[lang]}/>)}
     </section>}
@@ -293,7 +307,6 @@ const recent=[...articles.keys()].filter(path=>path.startsWith('/guides/')&&!cur
           <div class="mt-5 flex flex-wrap gap-2">
             <a href="/dash/dioramas/new" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DCreateA3D[lang]}>{copy.textCreateA3DMiniatureWith[lang]}</a>
             <a href={localize(lang,"/blog/map-art-diorama-comparison")} class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3D2DMapOr[lang]}>{copy.text2DMapOr3DModel[lang]}</a>
-            <a href="https://youtu.be/YZxatXWDf-A" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DNottingHillLondon[lang]}>{copy.textNottingHillLondonYouTube[lang]}</a>
           </div>
         </section>
         <section id="routes" class="rounded-lg border border-border bg-card p-5 shadow-xs" data-guides-search-section>

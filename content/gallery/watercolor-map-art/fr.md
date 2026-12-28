@@ -6,7 +6,7 @@ category: Guide de style
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 L'aquarelle fut d'abord l'outil portable des naturalistes et géomètres. Aux XVIIIe et XIXe siècles britanniques, Turner et Thomas Girtin en firent une grande tradition paysagère ; en Asie orientale, la peinture à l'encre explorait depuis longtemps l'eau, le pigment et le vide. Cette alliance de topographie et d'atmosphère convient naturellement aux cartes.
@@ -23,6 +23,9 @@ Ces exemples existants ne sont pas des captures du nouveau chat. Routes, bâtime
 :::compare before="/examples/map/styles/watercolor-venice-input.png" after="/examples/map/styles/watercolor-venice-sketch.jpg" alt="Venise en style aquarelle" caption="Venise — canaux et îles de la lagune peints mouillé sur mouillé." beforeLabel="Mapbox"
 :::
 
+:::youtube key="venice"
+:::
+
 :::compare before="/examples/map/styles/watercolor-lake-como-input.png" after="/examples/map/styles/watercolor-lake-como-sketch.jpg" alt="Lac de Côme en style aquarelle" caption="Lac de Côme — le lac ramifié et les rives alpines en bleu-vert." beforeLabel="Mapbox"
 :::
 
@@ -35,7 +38,7 @@ Comparez la visibilité du tracé, son environnement et les marges. Ces exemples
 
 Consultez le [guide marathon](/guides/turn-your-marathon-gpx-into-wall-art), l’[export Garmin](/guides/export-gpx-from-garmin-to-map-art) et les [formats d’impression](/guides/choose-map-art-resolution-for-printing).
 
-## Watercolor · 1K
+## Aquarelle · 1K
 
 :::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Solde illustratif"
 :::

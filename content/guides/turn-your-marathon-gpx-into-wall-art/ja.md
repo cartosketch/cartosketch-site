@@ -38,7 +38,7 @@ Cartosketch は GPX または FIT の座標から、ルートを独立した決�
 2. Artwork でスタイルと解像度を選び、Generate の料金を確認します。地名や建物は元の地図と異なる場合があります。
 3. バージョンを選び、Edit selected version に変更点を入力して Edit の料金を確認します。以前の版に戻すには Make current を使います。
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · プロジェクトを保存します" size="compact"
 :::
 
 :::callout title="フィニッシャーへの贈り物アイデア"

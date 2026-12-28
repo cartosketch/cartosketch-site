@@ -38,7 +38,7 @@ A Cartosketch desenha a rota a partir das coordenadas GPX ou FIT como uma camada
 2. Em Artwork, escolha estilo e resolução. Confira o custo em Generate. Rótulos e edifícios podem diferir do mapa.
 3. Escolha uma versão, descreva uma alteração em Edit selected version e confira o custo em Edit. Make current recupera uma versão anterior.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Salvar projeto" size="compact"
 :::
 
 :::callout title="Ideia de presente para finishers"

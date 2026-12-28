@@ -32,7 +32,7 @@ Relive는 경로를 이야기로 만들었습니다. 카메라가 폴리라인�
 
 Strava도 Relive도 인쇄용으로 설계되지 않았습니다. 내보낼 수 있는 지도 이미지는 피드용 크기이고, 스타일은 플랫폼의 것이지 당신의 것이 아닙니다. Cartosketch는 이미 Strava나 Garmin에 있는 GPX 파일을 받아 26가지 아트 스타일 중 하나 — 수채화, 만화, 지브리, Blueprint, 수묵 등 — 로 액자 준비가 된 작품으로 만듭니다. 최대 2K. 벽 위의 선이 당신이 실제로 뛴 선입니다.
 
-:::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="지브리 스타일의 융프라우 마라톤 경로" caption="융프라우 마라톤 — 정확한 알프스 코스를 지브리풍 목가적 풍경으로 다시 그렸습니다. Strava는 보여 줄 수 있고, Relive는 그 위를 날 수 있고, Cartosketch는 액자에 넣게 해 줍니다." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="지브리 스타일의 융프라우 마라톤 경로" caption="융프라우 마라톤 — 정확한 알프스 코스를 지브리풍 목가적 풍경으로 다시 그렸습니다. Strava는 보여 줄 수 있고, Relive는 그 위를 날 수 있고, Cartosketch는 액자에 넣게 해 줍니다." beforeLabel="Mapbox 위의 GPX"
 :::
 
 ## 경로 없는 지도에서도

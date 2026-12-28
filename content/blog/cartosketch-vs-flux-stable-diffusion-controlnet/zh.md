@@ -39,7 +39,7 @@ Cartosketch 把这些都藏了。你框好地点，挑好风格，系统把截�
 
 在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="蓝图风格的纽约马拉松路线" caption="纽约马拉松——精确 GPX 轨迹在 Mapbox 上渲染再风格化。用 Flux + ControlNet 端到端做出来可行，但是几天的活。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="蓝图风格的纽约马拉松路线" caption="纽约马拉松——精确 GPX 轨迹在 Mapbox 上渲染再风格化。用 Flux + ControlNet 端到端做出来可行，但是几天的活。" beforeLabel="Mapbox 上的 GPX 轨迹"
 :::
 
 ## 逐维度对比

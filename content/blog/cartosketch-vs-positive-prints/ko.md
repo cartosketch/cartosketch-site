@@ -53,7 +53,7 @@ Cartosketch는 지리에서 시작합니다. 실제 지도 위치를 선택하�
 
 감정적 가치가 정확한 경로에 묶여 있다면 Cartosketch의 장점은 더 분명합니다.
 
-:::compare before="/examples/route/marathon/input/watercolor-annecy-marathon.png" after="/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg" alt="안시 호수 마라톤 경로를 수채화로 다시 스타일링" caption="안시 호수 마라톤 — 정확한 GPX 트랙이 주인공이며, 나중에 붙인 장식이 아닙니다." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/watercolor-annecy-marathon.png" after="/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg" alt="안시 호수 마라톤 경로를 수채화로 다시 스타일링" caption="안시 호수 마라톤 — 정확한 GPX 트랙이 주인공이며, 나중에 붙인 장식이 아닙니다." beforeLabel="Mapbox 위의 GPX"
 :::
 
 ## 선물 플랫폼 vs 생성 도구
@@ -79,7 +79,7 @@ Caption: Positive Prints는 기념일 선물에 강합니다. Cartosketch는 경
 
 ## 관련 비교
 
-다른 선물과 포스터 대안을 보려면 [Cartosketch vs. Mapiful](/blog/cartosketch-vs-mapiful), [Cartosketch vs. Etsy custom map art](/blog/cartosketch-vs-etsy-custom-map-art), [Cartosketch vs. Strava Art & Relive](/blog/cartosketch-vs-strava-art-relive)를 참고하세요.
+다른 선물과 포스터 대안을 보려면 [Cartosketch vs. Mapiful](/blog/cartosketch-vs-mapiful), [Cartosketch와 Etsy 맞춤 지도 비교](/blog/cartosketch-vs-etsy-custom-map-art), [Cartosketch vs. Strava Art & Relive](/blog/cartosketch-vs-strava-art-relive)를 참고하세요.
 
 :::faq
 ### Cartosketch가 Positive Prints보다 좋은가요?

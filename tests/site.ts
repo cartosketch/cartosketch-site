@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { load } from "cheerio";
+import { lessons, videos, type VideoKey } from "../src/lib/videos";
 import { article } from "../src/lib/markdown";
 import { languages, localize, origin } from "../src/lib/urls";
 import baseline from "./baseline.json";
@@ -264,6 +265,14 @@ for (const lang of languages) {
 }
 const missing = new Set();
 let pages = 0;
+const ids = Object.values(videos).map((v) => v.id);
+assert.equal(new Set(ids).size, ids.length);
+for (const id of ids) assert.match(id, /^[\w-]{11}$/);
+assert.throws(
+  () => article(':::youtube key="unknown"\n:::', "en"),
+  /Unknown video/,
+);
+const videoPages = new Set<string>();
 for (const [key, entry] of Object.entries(routes.files)) {
   if (!entry.file.endsWith(".html")) continue;
   const html = read(entry.file);
@@ -288,6 +297,41 @@ for (const [key, entry] of Object.entries(routes.files)) {
   const $ = load(html);
   const locale = $("html").attr("lang");
   assert(languages.includes(locale!), key);
+  assert.equal($('iframe[src*="youtube"], [src*="ytimg.com"]').length, 0, key);
+  const used = new Set<string>();
+  for (const card of $("[data-video]")) {
+    const name = $(card).attr("data-video") as VideoKey;
+    const film = videos[name];
+    assert(film && !used.has(name), key);
+    used.add(name);
+    assert.equal($(card).attr("data-yt-id"), film.id, key);
+    assert.equal($(card).attr("id"), "video-" + name, key);
+    const long = "poster" in film;
+    const direct = $(card).find("a:not([data-chapter],[data-player])");
+    assert.equal(direct.length, 1, key);
+    assert.equal(
+      direct.attr("href"),
+      "https://www.youtube.com/" + (long ? "watch?v=" : "shorts/") + film.id,
+      key,
+    );
+    assert.equal(direct.attr("target"), "_blank", key);
+    if (long) {
+      assert.equal(
+        $(card).find("[data-player] img").attr("src"),
+        film.poster,
+        key,
+      );
+      assert.deepEqual(
+        $(card)
+          .find("[data-chapter]")
+          .toArray()
+          .map((a) => $(a).attr("href")),
+        film.chapters.map((s) => direct.attr("href") + "&t=" + s + "s"),
+        key,
+      );
+    }
+    videoPages.add(key + "#video-" + name);
+  }
   assert.equal($("html").attr("dir"), locale === "ar" ? "rtl" : "ltr", key);
   assert(
     $("title").text() &&
@@ -295,7 +339,49 @@ for (const [key, entry] of Object.entries(routes.files)) {
       $("meta[name=description]").attr("content"),
     key,
   );
+  const localPath = locale === "en" ? key : key.slice(3) || "/";
+  if (
+    locale !== "en" &&
+    [
+      "/privacy",
+      "/terms",
+      "/refund",
+      "/changelog",
+      "/ai-map-art-generator",
+      "/gpx-route-art-generator",
+    ].includes(localPath)
+  ) {
+    const original = load(read(routes.files[localPath].file));
+    const body = localPath === "/changelog" ? "main ol" : "main";
+    const paragraphs = (dom: typeof $) =>
+      dom(body)
+        .find("p, li")
+        .toArray()
+        .map((node) => dom(node).text().trim())
+        .filter((s) => s.length > 85);
+    const english = new Set(paragraphs(original));
+    assert(
+      !paragraphs($).some((s) => english.has(s)),
+      key + " contains English paragraphs",
+    );
+    if (["/privacy", "/terms", "/refund"].includes(localPath))
+      assert.equal($('main a[href="' + localPath + '"]').length, 1, key);
+  }
+  for (const lang of languages) {
+    const path = localize(lang, localPath);
+    assert.equal(
+      $('link[hreflang="' + lang + '"]').attr("href"),
+      origin + path,
+      key,
+    );
+    assert(routes.files[path], path);
+    if (sitemap.has(origin + key)) assert(sitemap.has(origin + path), path);
+  }
+  if ($("main article[lang]").length)
+    assert.equal($("main article[lang]").first().attr("lang"), locale, key);
+  assert.doesNotMatch(html, /ZXT\d+X|\{year\}|\b(?:ZQA|ZQB|ZQC)\b/i, key);
   const canonical = $("link[rel=canonical]").attr("href");
+  assert.equal(canonical, origin + key, key);
   assert.equal($("link[rel=canonical]").length, 1, key);
   assert.equal(canonical, $('meta[property="og:url"]').attr("content"), key);
   assert(
@@ -326,14 +412,41 @@ for (const [key, entry] of Object.entries(routes.files)) {
   pages++;
 }
 assert.deepEqual([...missing], []);
-for (const feed of ["blog/feed.rss", "gallery/feed.xml"]) {
-  const $ = load(read(feed), { xml: true });
-  assert($("item").length > 0);
-  for (const item of $("item")) {
-    assert(!$(item).find("pubDate").text().includes("Invalid"));
-    assert(routes.files[new URL($(item).find("link").text()).pathname]);
+for (const lang of languages) {
+  const guide = load(read(routes.files[localize(lang, "/guides")].file));
+  for (const { href } of lessons(lang)) {
+    assert.equal(guide('a[href="' + href + '"]').length, 1, href);
+    assert(videoPages.has(href), href);
   }
 }
+for (const name of Object.keys(videos))
+  assert(
+    [...videoPages].some((page) => page.endsWith("#video-" + name)),
+    name,
+  );
+for (const lang of languages)
+  for (const path of ["/blog/feed", "/gallery/feed.xml"]) {
+    const entry = routes.files[localize(lang, path)];
+    assert.match(entry.headers["content-type"], /^application\/rss\+xml/);
+    const $ = load(read(entry.file), { xml: true });
+    assert.equal(
+      $("channel > language").text(),
+      lang === "en" ? "en-us" : lang,
+    );
+    assert.equal(
+      $("channel > link").text(),
+      origin + localize(lang, path.split("/feed")[0]),
+    );
+    assert($("item").length > 0);
+    for (const item of $("item")) {
+      assert(!$(item).find("pubDate").text().includes("Invalid"));
+      const link = new URL($(item).find("link").text());
+      assert(
+        link.pathname.startsWith(localize(lang, path.split("/feed")[0]) + "/"),
+      );
+      assert(routes.files[link.pathname]);
+    }
+  }
 const safe = article(
   "<script>bad()</script> [foo](javascript:bad) [test](//external.invalid) [price](/pricing)",
   "zh",

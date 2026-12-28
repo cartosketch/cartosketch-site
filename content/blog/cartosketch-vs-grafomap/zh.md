@@ -13,7 +13,7 @@ updated: '2026-12-26'
 Cartosketch 是一款 AI 驱动的 Web 工具，它把真实世界的 Mapbox 地理变成艺术地图视觉——水彩、手绘、赛博朋克等等——以数字下载形式交付。Grafomap 是一项按需印刷服务，它生成干净、极简的街道级地图海报，支持自定义配色和文字，然后把实体产品寄到你家门口。两款产品共享一个主题（真实地点的地图），却服务于完全不同的需求。
 :::
 
-:::summary title="TL;DR"
+:::summary title="要点"
 - 当你想要一张干净现代风格、直接寄到家的实体装裱地图海报时，Grafomap 是理想之选。
 - 当你想要富有表现力的 AI 生成地图艺术——水彩、水墨、卡通——并以可即时下载的数字文件形式拿到时，Cartosketch 是理想之选。
 - Cartosketch 还覆盖 Grafomap 不主打的场景：把 Garmin、Komoot、AllTrails、Strava 或赛事文件里的真实 GPX/FIT 路线变成路线艺术。
@@ -63,7 +63,7 @@ Grafomap 最强的主题是一个地点：城市、街区、婚礼地点、家�
 
 Cartosketch 也覆盖这个任务，但它还覆盖第二种主体：你真实移动过的一条线。上传来自 Garmin、Komoot、AllTrails、Strava 或赛事官网的 GPX/FIT 文件，Cartosketch 会先把真实路线画到 Mapbox 画布上，再由 AI 重新风格化。产出不是一条泛泛的线，也不是近似的马拉松形状，而是精确的路线几何，转换成水彩、漫画、蓝图、复古地图或其它艺术风格。
 
-:::compare before="/examples/route/marathon/input/watercolor-annecy-marathon.png" after="/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg" alt="安纳西湖马拉松路线重绘为水彩艺术" caption="路线测试样本：真实 GPX 赛道变成可打印路线艺术。这和静态城市海报是不同任务。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/watercolor-annecy-marathon.png" after="/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg" alt="安纳西湖马拉松路线重绘为水彩艺术" caption="路线测试样本：真实 GPX 赛道变成可打印路线艺术。这和静态城市海报是不同任务。" beforeLabel="Mapbox 上的 GPX 轨迹"
 :::
 
 如果你买的是某个地点的海报，两款工具都值得比较。如果你买的是一次跑步、骑行、徒步、马拉松或公路旅行的路线海报，Cartosketch 更直接。
@@ -169,4 +169,4 @@ Cartosketch 扮演的是另一个角色。它是给那些需要在短时间内�
 - Grafomap = 一张寄到你家门口的漂亮极简地点海报。Cartosketch = 任意风格、几分钟内以数字文件交付的 AI 地图与 GPX 路线艺术。不同的产品，不同的活儿——按你真正需要的来选。
 :::
 
-相邻对比可以继续看 [Cartosketch vs. Mapiful](/blog/cartosketch-vs-mapiful)、[Cartosketch vs. Positive Prints](/blog/cartosketch-vs-positive-prints)、[Cartosketch vs. Etsy custom map art](/blog/cartosketch-vs-etsy-custom-map-art)，以及更完整的 [AI map art generator comparison](/blog/best-ai-map-art-generators-2026-comparison)。
+相邻对比可以继续看 [Cartosketch vs. Mapiful](/blog/cartosketch-vs-mapiful)、[Cartosketch vs. Positive Prints](/blog/cartosketch-vs-positive-prints)、[Cartosketch 与 Etsy 定制地图对比](/blog/cartosketch-vs-etsy-custom-map-art)，以及更完整的 [AI 地图插画工具对比](/blog/best-ai-map-art-generators-2026-comparison)。

@@ -1,5 +1,5 @@
 import { getCollection, type CollectionEntry } from "astro:content";
-import { og } from "./urls";
+import { languages, og } from "./urls";
 export type Post = CollectionEntry<"articles">;
 export async function catalogue() {
   const entries = await getCollection("articles");
@@ -13,6 +13,12 @@ export async function catalogue() {
     posts.get(path)!.set(lang, post);
   }
   for (const [path, all] of posts)
-    if (!all.has("en")) throw Error("Missing English source " + path);
+    for (const lang of languages) {
+      const article = all.get(lang);
+      if (!article?.body?.trim())
+        throw Error("Missing translation: " + path + "/" + lang);
+      if (lang !== "en" && article.body.trim() === all.get("en")?.body?.trim())
+        throw Error("Untranslated article: " + path + "/" + lang);
+    }
   return posts;
 }

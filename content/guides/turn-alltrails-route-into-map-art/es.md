@@ -35,12 +35,12 @@ Las rutas de senderismo pueden incluir muchas curvas y pequeños movimientos GPS
 2. En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.
 3. Elige una versión, describe un cambio en Edit selected version y revisa el precio en Edit. Make current recupera una versión anterior.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Guardar proyecto" size="compact"
 :::
 
 Cartosketch dibuja la ruta a partir de las coordenadas GPX o FIT como una capa separada y determinista sobre el mapa artístico generado por IA. La IA no redibuja ni inventa la línea. Los errores GPS del archivo siguen siendo relevantes; las calles, el terreno y la costa del fondo artístico pueden diferir de la realidad. No es un mapa de navegación.
 
-:::compare before="/examples/route/marathon/input/ink-wash-china-coast-marathon.png" after="/examples/route/marathon/sketch/ink-wash-china-coast-marathon.jpg" alt="Ruta costera tipo trail en estilo ink wash" caption="Las rutas con terreno y costa funcionan bien como recuerdo cuando la línea GPS se mantiene exacta." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/ink-wash-china-coast-marathon.png" after="/examples/route/marathon/sketch/ink-wash-china-coast-marathon.jpg" alt="Ruta costera tipo trail en estilo ink wash" caption="Las rutas con terreno y costa funcionan bien como recuerdo cuando la línea GPS se mantiene exacta." beforeLabel="GPX en Mapbox"
 :::
 
 ## Mejores estilos para trails

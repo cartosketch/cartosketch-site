@@ -5,7 +5,7 @@ category: 스타일 가이드
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 수채화는 자연학자와 측량사가 현장에서 지형을 기록하던 실용 매체로 시작했습니다. 18~19세기 영국의 터너와 토머스 거틴은 투명한 색층을 풍경화 전통으로 발전시켰고, 동아시아 수묵화는 오래전부터 물과 안료, 여백을 탐구했습니다. 지형 기록과 분위기 표현의 결합은 지도와 자연스럽게 어울립니다.
@@ -22,6 +22,9 @@ updated: '2026-12-26'
 :::compare before="/examples/map/styles/watercolor-venice-input.png" after="/examples/map/styles/watercolor-venice-sketch.jpg" alt="수채화 스타일의 베네치아" caption="베네치아 — 운하와 석호의 섬을 번지는 수채화로 표현했습니다." beforeLabel="Mapbox"
 :::
 
+:::youtube key="venice"
+:::
+
 :::compare before="/examples/map/styles/watercolor-lake-como-input.png" after="/examples/map/styles/watercolor-lake-como-sketch.jpg" alt="수채화 스타일의 코모호" caption="코모호 — 갈라지는 호수와 알프스 해안을 부드러운 청록색으로 표현했습니다." beforeLabel="Mapbox"
 :::
 
@@ -34,7 +37,7 @@ updated: '2026-12-26'
 
 [마라톤 안내](/guides/turn-your-marathon-gpx-into-wall-art), [Garmin 내보내기](/guides/export-gpx-from-garmin-to-map-art), [인쇄 크기](/guides/choose-map-art-resolution-for-printing)를 참고하세요.
 
-## Watercolor · 1K
+## 수채화 · 1K
 
 :::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="잔액 예시"
 :::

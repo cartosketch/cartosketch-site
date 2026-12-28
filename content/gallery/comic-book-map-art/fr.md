@@ -8,7 +8,7 @@ date: '2026-06-15'
 author: Jack Pan
 readingTime: 5 min de lecture
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -31,6 +31,9 @@ Un quadrillage urbain est déjà dessiné en lignes et en blocs — exactement l
 La géographie reste exacte. Le quadrillage du Loop, la fourche de la Chicago River, la courbe du littoral du Lake Michigan — tout est conservé depuis la vue Mapbox réelle que vous cadrez. L'IA change le trait, la couleur et les points ; elle ne remplace pas Chicago par une scène de bande dessinée générique.
 
 :::compare before="/examples/map/styles/comic-chicago-input.png" after="/examples/map/styles/comic-chicago-sketch.jpg" alt="Chicago en style comic" caption="Chicago — le quadrillage du Loop et la fourche de la rivière encrés en contours noirs marqués, avec des aplats de couleur et des points Ben-Day." beforeLabel="Mapbox"
+:::
+
+:::youtube key="comic"
 :::
 
 ## Comment créer la vôtre

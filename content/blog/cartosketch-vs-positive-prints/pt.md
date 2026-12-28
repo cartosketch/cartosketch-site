@@ -79,7 +79,7 @@ Se a memória é uma data e um lugar, o Positive Prints é uma opção forte. Se
 
 ## Comparações relacionadas
 
-Para mais alternativas de presentes e pôsteres, leia [Cartosketch vs. Mapiful](/blog/cartosketch-vs-mapiful), [Cartosketch vs. Etsy custom map art](/blog/cartosketch-vs-etsy-custom-map-art) e [Cartosketch vs. Strava Art + Relive](/blog/cartosketch-vs-strava-art-relive).
+Para mais alternativas de presentes e pôsteres, leia [Cartosketch vs. Mapiful](/blog/cartosketch-vs-mapiful), [Cartosketch e os mapas personalizados da Etsy](/blog/cartosketch-vs-etsy-custom-map-art) e [Cartosketch vs. Strava Art + Relive](/blog/cartosketch-vs-strava-art-relive).
 
 :::faq
 ### O Cartosketch é melhor que o Positive Prints?

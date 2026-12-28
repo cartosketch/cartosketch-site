@@ -1,4 +1,5 @@
 ---
+import {videoCard} from "../lib/videos"
 import type { Language } from '../lib/urls'
 import {catalogue} from "../lib/articles"
 import {worldContent, createWorld, worldGuides} from "../lib/world"
@@ -13,6 +14,7 @@ const articles=await catalogue()
 ---
 <main class="mx-auto max-w-6xl space-y-12 px-5 pt-10 pb-16 md:pt-16 md:space-y-16">
   <WorldIntro {lang} {path}/>
+  {path === "/use-cases/minecraft-neighborhoods" && <Fragment set:html={videoCard("tower",lang)}/>}
   <section class="space-y-5">
     <h2 class="font-heading text-2xl font-bold">{t.guide}</h2>
     <div class="grid gap-6 rounded-2xl border border-border bg-card p-6 md:grid-cols-2">

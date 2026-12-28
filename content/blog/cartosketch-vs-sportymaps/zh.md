@@ -28,7 +28,7 @@ Sportymaps 是为运动记忆而做。它的吸引力很清晰：你完成了一
 
 Cartosketch 聚焦这段记忆下面的路线图像。GPX/FIT 轨迹先被渲染在真实地图上，再重新风格化，让精确线形保持在中心。这对跑者、骑行者、徒步者、铁三选手和赛事组织者都很有用，因为他们关心路径本身，而不只是完赛数据。
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="纽约马拉松路线重绘为蓝图艺术" caption="纽约马拉松——路线几何保持精确，同时地图变成蓝图风格艺术。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="纽约马拉松路线重绘为蓝图艺术" caption="纽约马拉松——路线几何保持精确，同时地图变成蓝图风格艺术。" beforeLabel="Mapbox 上的 GPX 轨迹"
 :::
 
 ## 什么时候 Sportymaps 更合适
@@ -54,7 +54,7 @@ Cartosketch 聚焦这段记忆下面的路线图像。GPX/FIT 轨迹先被渲染
 
 Cartosketch 也适合设计前置流程。你可以先生成路线艺术，再在 Canva、Figma、Adobe 或其他版式工具里加字体、奖牌照片、号码布或赞助商标识。
 
-:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="巴黎马拉松路线重绘为油画艺术" caption="巴黎马拉松——精确赛道变成带绘画感的路线记忆，而不是一张普通线地图。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="巴黎马拉松路线重绘为油画艺术" caption="巴黎马拉松——精确赛道变成带绘画感的路线记忆，而不是一张普通线地图。" beforeLabel="Mapbox 上的 GPX 轨迹"
 :::
 
 ## GPX 细节很重要
@@ -76,7 +76,7 @@ Caption: Sportymaps 是运动印刷品；Cartosketch 是路线优先的 AI 生�
 
 如果你想让路线看起来像一件艺术作品，Cartosketch 更强。它保留路线线形，同时改变周围的视觉语言。
 
-相邻对比可以继续看 [Cartosketch vs. Strava Art + Relive](/blog/cartosketch-vs-strava-art-relive)、[turn your marathon GPX into wall art](/blog/turn-your-marathon-gpx-into-wall-art)，以及更完整的 [AI map art generator comparison](/blog/best-ai-map-art-generators-2026-comparison)。
+相邻对比可以继续看 [Cartosketch vs. Strava Art + Relive](/blog/cartosketch-vs-strava-art-relive)、[将马拉松 GPX 制作成装饰画](/blog/turn-your-marathon-gpx-into-wall-art)，以及更完整的 [AI 地图插画工具对比](/blog/best-ai-map-art-generators-2026-comparison)。
 
 :::callout title="一句话规则"
 如果你想让海报格式替你完成大部分工作，用 Sportymaps。如果你想让自己的 GPX 路线成为作品本身，用 Cartosketch。

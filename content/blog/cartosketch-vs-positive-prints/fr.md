@@ -53,7 +53,7 @@ Cartosketch est meilleur quand le lieu ou l'itinéraire doit être le sujet visu
 
 Si la valeur émotionnelle est attachée au tracé exact, Cartosketch a un avantage plus net.
 
-:::compare before="/examples/route/marathon/input/watercolor-annecy-marathon.png" after="/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg" alt="Marathon du Lac d'Annecy restylisé en aquarelle" caption="Marathon du Lac d'Annecy — la trace GPX exacte est le sujet, pas un détail ajouté après coup." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/watercolor-annecy-marathon.png" after="/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg" alt="Marathon du Lac d'Annecy restylisé en aquarelle" caption="Marathon du Lac d'Annecy — la trace GPX exacte est le sujet, pas un détail ajouté après coup." beforeLabel="GPX sur Mapbox"
 :::
 
 ## Plateforme cadeau vs outil de génération

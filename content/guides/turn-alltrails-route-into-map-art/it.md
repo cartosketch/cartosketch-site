@@ -35,12 +35,12 @@ Le rotte di trekking possono includere molti tornanti e piccoli tremolii GPS. È
 2. In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.
 3. Scegli una versione, descrivi una modifica in Edit selected version e controlla il costo su Edit. Make current ripristina una versione precedente.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Salva progetto" size="compact"
 :::
 
 Cartosketch disegna il percorso dalle coordinate GPX o FIT come livello separato e deterministico sulla mappa artistica generata dall’IA. L’IA non ridisegna né inventa la linea. Gli errori GPS della fonte restano rilevanti; strade, terreno e coste dello sfondo artistico possono differire dalla realtà. Il risultato non è una mappa di navigazione.
 
-:::compare before="/examples/route/marathon/input/ink-wash-china-coast-marathon.png" after="/examples/route/marathon/sketch/ink-wash-china-coast-marathon.jpg" alt="Rotta costiera tipo trail in stile ink wash" caption="Le rotte con terreno e costa funzionano bene come ricordo quando la linea GPS resta accurata." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/ink-wash-china-coast-marathon.png" after="/examples/route/marathon/sketch/ink-wash-china-coast-marathon.jpg" alt="Rotta costiera tipo trail in stile ink wash" caption="Le rotte con terreno e costa funzionano bene come ricordo quando la linea GPS resta accurata." beforeLabel="GPX su Mapbox"
 :::
 
 ## Migliori stili per i trail

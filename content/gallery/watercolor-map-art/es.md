@@ -5,7 +5,7 @@ category: Guía de estilo
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 La acuarela comenzó como herramienta de naturalistas y topógrafos. En la Gran Bretaña de los siglos XVIII y XIX, Turner y Thomas Girtin convirtieron sus veladuras luminosas en una tradición paisajística; la pintura de tinta de Asia Oriental llevaba siglos explorando agua, pigmento y espacio vacío. Esa unión de topografía y atmósfera encaja naturalmente con los mapas.
@@ -22,6 +22,9 @@ Son ejemplos existentes, no capturas del nuevo flujo de chat. Calles, edificios 
 :::compare before="/examples/map/styles/watercolor-venice-input.png" after="/examples/map/styles/watercolor-venice-sketch.jpg" alt="Venecia en estilo acuarela" caption="Venecia — canales e islas de la laguna pintados húmedo sobre húmedo." beforeLabel="Mapbox"
 :::
 
+:::youtube key="venice"
+:::
+
 :::compare before="/examples/map/styles/watercolor-lake-como-input.png" after="/examples/map/styles/watercolor-lake-como-sketch.jpg" alt="Lago de Como en estilo acuarela" caption="Lago de Como — el lago bifurcado y la costa alpina en azules y verdes." beforeLabel="Mapbox"
 :::
 
@@ -34,7 +37,7 @@ Compara la visibilidad de la línea, el entorno y el espacio alrededor de la rut
 
 Consulta la [guía del maratón](/guides/turn-your-marathon-gpx-into-wall-art), la [exportación de Garmin](/guides/export-gpx-from-garmin-to-map-art) y los [tamaños de impresión](/guides/choose-map-art-resolution-for-printing).
 
-## Watercolor · 1K
+## Acuarela · 1K
 
 :::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Saldo de ejemplo"
 :::

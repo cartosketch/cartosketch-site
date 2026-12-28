@@ -70,7 +70,7 @@ Utilisez Mapiful si le travail est déco : une affiche propre, un cadre et un ac
 
 Utilisez Cartosketch si le travail est mémoire plus géographie : une route que vous avez accomplie, un quartier qui doit rester vrai, ou une destination que vous voulez voir dans un style absent des boutiques à modèles.
 
-Pour comparer d'autres alternatives, lisez aussi [Cartosketch face à Grafomap](/blog/cartosketch-vs-grafomap), [Cartosketch face à Etsy custom map art](/blog/cartosketch-vs-etsy-custom-map-art) et le comparatif plus large [AI map art generator comparison](/blog/best-ai-map-art-generators-2026-comparison).
+Pour comparer d'autres alternatives, lisez aussi [Cartosketch face à Grafomap](/blog/cartosketch-vs-grafomap), [Cartosketch face à Etsy custom map art](/blog/cartosketch-vs-etsy-custom-map-art) et le comparatif plus large [Comparatif des générateurs de cartes illustrées par IA](/blog/best-ai-map-art-generators-2026-comparison).
 
 :::callout title="Règle simple"
 Si vous voulez qu'une boutique fabrique et expédie une affiche physique polie, Mapiful est le choix naturel. Si vous voulez d'abord transformer un lieu réel ou une route GPS en œuvre IA originale, commencez par Cartosketch.

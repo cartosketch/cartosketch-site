@@ -40,7 +40,7 @@ Midjourney أسهل مولّد صور بالذكاء الاصطناعي للإع
 
 يستوعب Cartosketch ملف GPX مباشرة. يحلّله المتصفح، ويرسم المسار الحقيقي على لوحة Mapbox، وتلك اللوحة — مع المسار والمسافة والارتفاع موضوعة بالفعل — هي ما يعيد الذكاء الاصطناعي تنميقه. الخط على الجدار هو الخط الذي ركضته.
 
-:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="مسار ماراثون بوسطن بنمط الكوميك" caption="ماراثون بوسطن — المسار الدقيق بصيغة GPX، مُعاد تنميقه بالكوميك. هندسة المسار حقيقية لا متخيّلة." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="مسار ماراثون بوسطن بنمط الكوميك" caption="ماراثون بوسطن — المسار الدقيق بصيغة GPX، مُعاد تنميقه بالكوميك. هندسة المسار حقيقية لا متخيّلة." beforeLabel="مسار GPX على Mapbox"
 :::
 
 ## بطاقة النتائج: بُعدًا بُعدًا

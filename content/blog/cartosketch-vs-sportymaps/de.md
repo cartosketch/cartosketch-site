@@ -28,7 +28,7 @@ Sportymaps ist für Sporterinnerungen gebaut. Der Reiz ist klar: Du hast etwas g
 
 Cartosketch konzentriert sich auf das Routenbild unter dieser Erinnerung. Die GPX-/FIT-Spur wird auf einer echten Karte gerendert und danach neu stilisiert, sodass die exakte Linie zentral bleibt. Das ist nützlich für Läufer, Radfahrer, Wanderer, Triathleten und Veranstalter, denen der Weg selbst wichtig ist, nicht nur die Finisher-Daten.
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="NYC-Marathon-Route als Blueprint-Kunst" caption="NYC Marathon - die Routengeometrie bleibt exakt, während die Karte zur Blueprint-Kunst wird." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="NYC-Marathon-Route als Blueprint-Kunst" caption="NYC Marathon - die Routengeometrie bleibt exakt, während die Karte zur Blueprint-Kunst wird." beforeLabel="GPX auf Mapbox"
 :::
 
 ## Wann Sportymaps die bessere Wahl ist
@@ -54,7 +54,7 @@ Wähle Cartosketch, wenn die Routenlinie das Motiv ist. Es passt besser für:
 
 Cartosketch ist auch vor dem Design-Finish nützlich. Du kannst zuerst die Routenkunst erzeugen und danach Typografie, Medaillenfotos, Startnummern oder Sponsorenmarken in Canva, Figma, Adobe oder einem anderen Layout-Tool ergänzen.
 
-:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="Paris-Marathon-Route als Ölgemälde" caption="Paris Marathon - die exakte Strecke wird zur malerischen Routenerinnerung statt zur einfachen Linienkarte." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="Paris-Marathon-Route als Ölgemälde" caption="Paris Marathon - die exakte Strecke wird zur malerischen Routenerinnerung statt zur einfachen Linienkarte." beforeLabel="GPX auf Mapbox"
 :::
 
 ## Das GPX-Detail zählt
@@ -76,7 +76,7 @@ Wenn du ein fertiges Sportposter mit vertrautem Layout willst, ist Sportymaps di
 
 Wenn die Route wie ein Kunstwerk wirken soll, ist Cartosketch stärker. Es erhält die Routenlinie und verändert die visuelle Sprache um sie herum.
 
-Für angrenzende Vergleiche lies [Cartosketch vs. Strava Art & Relive](/blog/cartosketch-vs-strava-art-relive), [turn your marathon GPX into wall art](/blog/turn-your-marathon-gpx-into-wall-art) und den breiteren [AI map art generator comparison](/blog/best-ai-map-art-generators-2026-comparison).
+Für angrenzende Vergleiche lies [Cartosketch vs. Strava Art & Relive](/blog/cartosketch-vs-strava-art-relive), [Marathon-GPX als Wandbild gestalten](/blog/turn-your-marathon-gpx-into-wall-art) und den breiteren [KI-Kartengeneratoren im Vergleich](/blog/best-ai-map-art-generators-2026-comparison).
 
 :::callout title="Einfache Faustregel"
 Wenn das Posterformat den Großteil der Arbeit übernehmen soll, nutze Sportymaps. Wenn deine GPX-Route selbst die Kunst sein soll, nutze Cartosketch.

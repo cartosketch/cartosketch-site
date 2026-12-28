@@ -6,7 +6,7 @@ date: '2026-06-28'
 author: Jack Pan
 readingTime: 4 min di lettura
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -27,6 +27,9 @@ La matita di grafite è uno strumento sorprendentemente moderno. La grafite pura
 Una mappa è già un disegno di linee, il che la rende un'alleata naturale della matita. Le strade diventano tratti decisi, parchi e piazze si riempiono di una morbida ombreggiatura, e la texture della carta dona all'immagine un grano caldo e fatto a mano. Una palette sobria — grigio grafite su bianco crema, con il più lieve tocco di tono — mantiene il fuoco sulla struttura anziché sul colore. Si adatta particolarmente bene a centri storici, quartieri universitari e grandi piazze civiche: luoghi dall'architettura forte e dalla pianta leggibile, che premiano un tratto curato.
 
 :::compare before="/examples/map/styles/pencil-sketch-prague-old-town-input.png" after="/examples/map/styles/pencil-sketch-prague-old-town-sketch.jpg" alt="Il centro storico di Praga e la Moldava in stile matita" caption="Centro storico di Praga — la piazza medievale e l'ansa della Moldava disegnate a grafite morbida, linea e ombra." beforeLabel="Mapbox"
+:::
+
+:::youtube key="pencil"
 :::
 
 ## Come crearne una tua

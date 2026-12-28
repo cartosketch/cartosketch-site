@@ -8,7 +8,7 @@ date: '2026-06-15'
 author: Jack Pan
 readingTime: 5 min de lectura
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -31,6 +31,9 @@ Una cuadrícula urbana ya está dibujada con líneas y bloques — justo el mate
 La geografía sigue siendo exacta. La cuadrícula del Loop, la bifurcación del Chicago River, la curva de la costa del Lake Michigan — todo se conserva de la vista real de Mapbox que encuadres. La IA cambia el trazo, el color y los puntos; no sustituye Chicago por una escena de cómic genérica.
 
 :::compare before="/examples/map/styles/comic-chicago-input.png" after="/examples/map/styles/comic-chicago-sketch.jpg" alt="Chicago en estilo cómic" caption="Chicago — la cuadrícula del Loop y la bifurcación del río entintadas con contornos negros marcados, color plano y puntos de semitono Ben-Day." beforeLabel="Mapbox"
+:::
+
+:::youtube key="comic"
 :::
 
 ## Cómo crear el tuyo

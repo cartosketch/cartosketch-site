@@ -39,7 +39,7 @@ Cartosketch はそれらを隠します。場所を枠取りし、スタイル�
 
 Route に 25 MB 以下の GPX または FIT を読み込み、保存して Adjust map で経路を確認します。線は座標に沿って描かれます。レースの記録は別途追加してください。
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="ブループリントスタイルで描いた NYC マラソンのコース" caption="NYC マラソン——Mapbox 上にレンダリングされた正確な GPX トラックを再スタイル化。Flux ＋ ControlNet でこれを端から端まで構築するのは可能ですが、数日仕事です。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="ブループリントスタイルで描いた NYC マラソンのコース" caption="NYC マラソン——Mapbox 上にレンダリングされた正確な GPX トラックを再スタイル化。Flux ＋ ControlNet でこれを端から端まで構築するのは可能ですが、数日仕事です。" beforeLabel="Mapbox 上の GPX"
 :::
 
 ## 項目別の比較

@@ -14,129 +14,129 @@
   "textMarathonRunnersRunClubsRace": {
     "en": "Marathon runners, run clubs, race organizers, finisher-gift sellers",
     "ar": "عداؤو الماراثون، أندية الجري، منظمو السباقات، بائعو هدايا المنهين",
-    "de": "Marathon runners, run clubs, race organizers, finisher-gift sellers",
-    "es": "Marathon runners, run clubs, race organizers, finisher-gift sellers",
-    "it": "Marathon runners, run clubs, race organizers, finisher-gift sellers",
+    "de": "Marathonläufer, Laufclubs, Rennorganisatoren, Finisher-Geschenkverkäufer",
+    "es": "corredores de maratón, clubes de carreras, organizadores de carreras, vendedores de regalos de finalización",
+    "it": "maratoneta, club di corsa, organizzatori di corse, venditori di regali finisher",
     "pt": "Corredores de maratona, clubes de corrida, organizadores de provas, vendedores de presentes para finishers"
   },
   "textCartosketchForMarathonRoutePosters": {
     "en": "Cartosketch for Marathon Route Posters",
     "ar": "Cartosketch لملصقات مسارات الماراثون",
-    "de": "Cartosketch for Marathon Route Posters",
-    "es": "Cartosketch for Marathon Route Posters",
-    "it": "Cartosketch for Marathon Route Posters",
+    "de": "Cartosketch für Marathon Route Poster",
+    "es": "Cartosketch para maratón Route pósters",
+    "it": "Cartosketch per Maratona Route Poster",
     "pt": "Cartosketch para pôsteres de rotas de maratona"
   },
   "textTurnYourMarathonGPXOr": {
     "en": "Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file.",
     "ar": "حوّل ملف GPX أو FIT لماراثونك إلى فن شخصي للمسار، من أول وصول إلى خط النهاية إلى سباق مدينتك المفضل. اختر النمط وراجع النتيجة وخطّط للطباعة وفق الملف الذي تنزّله.",
-    "de": "Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file.",
-    "es": "Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file.",
-    "it": "Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file.",
+    "de": "Verwandeln Sie Ihren Marathon GPX oder FIT in persönliche Routenkunst, vom ersten Ziel bis zu einem Lieblingsrennen der Stadt. Wählen Sie einen Stil, überprüfen Sie das Ergebnis und planen Sie Ihren Druck aus der heruntergeladenen Datei.",
+    "es": "Convierta su maratón GPX o FIT en arte de ruta personal, desde un primer final hasta una carrera de ciudad favorita. Elija un estilo, revise el resultado y planifique su impresión desde el archivo descargado.",
+    "it": "Trasforma la tua Marathon GPX o FIT in un percorso artistico personale, dal primo traguardo a una gara cittadina preferita. Scegli uno stile, rivedi il risultato e pianifica la tua stampa dal file scaricato.",
     "pt": "Transforme seu GPX ou FIT de maratona em arte pessoal, da primeira chegada à sua corrida urbana favorita. Escolha um estilo, revise o resultado e planeje a impressão com base no arquivo baixado."
   },
   "textMultiple": {
     "en": "Multiple",
     "ar": "متعددة",
-    "de": "Multiple",
-    "es": "Multiple",
-    "it": "Multiple",
+    "de": "Mehrere",
+    "es": "Múltiple",
+    "it": "Multiplo",
     "pt": "Vários estilos"
   },
   "textArtStyles": {
     "en": "Art styles",
     "ar": "الأنماط الفنية",
-    "de": "Art styles",
-    "es": "Art styles",
-    "it": "Art styles",
+    "de": "Kunststile",
+    "es": "Estilos de arte",
+    "it": "Stili artistici",
     "pt": "Estilos de arte"
   },
   "textFree1KPaidUpTo": {
     "en": "Free 1K; paid up to 2K",
     "ar": "مجاني 1K؛ مدفوع حتى 2K",
-    "de": "Free 1K; paid up to 2K",
-    "es": "Free 1K; paid up to 2K",
-    "it": "Free 1K; paid up to 2K",
+    "de": "frei 1K; Bezahlt bis 2K",
+    "es": "1K gratis; Pagado hasta 2K",
+    "it": "1K gratuito; pagato fino a 2K",
     "pt": "Grátis 1K; pago até 2K"
   },
   "textMaxResolution": {
     "en": "Max resolution",
     "ar": "أقصى دقة",
-    "de": "Max resolution",
-    "es": "Max resolution",
-    "it": "Max resolution",
+    "de": "Maximale Auflösung",
+    "es": "Resolución máxima",
+    "it": "Risoluzione massima",
     "pt": "Resolução máxima"
   },
   "textIncluded": {
     "en": "Included",
     "ar": "مشمول",
-    "de": "Included",
-    "es": "Included",
-    "it": "Included",
+    "de": "Inbegriffen",
+    "es": "Incluido",
+    "it": "Incluso",
     "pt": "Incluído"
   },
   "textCommercialUse": {
     "en": "Commercial use",
     "ar": "الاستخدام التجاري",
-    "de": "Commercial use",
-    "es": "Commercial use",
-    "it": "Commercial use",
+    "de": "Kommerzielle Nutzung",
+    "es": "uso comercial",
+    "it": "Uso commerciale",
     "pt": "Uso comercial"
   },
   "textEveryMarathonIsALine": {
     "en": "Every marathon is a line you drew across a city with your own two feet. Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file.",
     "ar": "كل ماراثون هو خط رسمته عبر مدينة بقدميك. يحوّل حوّل ملف GPX أو FIT لماراثونك إلى فن شخصي للمسار، من أول وصول إلى خط النهاية إلى سباق مدينتك المفضل. اختر النمط وراجع النتيجة وخطّط للطباعة وفق الملف الذي تنزّله.",
-    "de": "Every marathon is a line you drew across a city with your own two feet. Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file.",
-    "es": "Every marathon is a line you drew across a city with your own two feet. Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file.",
-    "it": "Every marathon is a line you drew across a city with your own two feet. Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file.",
+    "de": "Jeder Marathon ist eine Linie, die Sie mit Ihren eigenen Füßen durch eine Stadt gezogen haben. Verwandeln Sie Ihren Marathon GPX oder FIT in persönliche Routenkunst, vom ersten Ziel bis zu einem Lieblingsrennen der Stadt. Wählen Sie einen Stil, überprüfen Sie das Ergebnis und planen Sie Ihren Druck aus der heruntergeladenen Datei.",
+    "es": "Cada maratón es una línea que dibujas a través de una ciudad con tus propios pies. Convierta su maratón GPX o FIT en arte de ruta personal, desde un primer final hasta una carrera de ciudad favorita. Elija un estilo, revise el resultado y planifique su impresión desde el archivo descargado.",
+    "it": "Ogni maratona è una linea che hai tracciato attraverso una città con i tuoi piedi. Trasforma la tua Marathon GPX o FIT in un percorso artistico personale, dal primo traguardo a una gara cittadina preferita. Scegli uno stile, rivedi il risultato e pianifica la tua stampa dal file scaricato.",
     "pt": "Cada maratona é uma linha que você desenhou por uma cidade com os próprios pés. O Transforme seu GPX ou FIT de maratona em arte pessoal, da primeira chegada à sua corrida urbana favorita. Escolha um estilo, revise o resultado e planeje a impressão com base no arquivo baixado."
   },
   "textWhatRunnersMake": {
     "en": "What runners make",
     "ar": "ما الذي يصنعه العداؤون",
-    "de": "What runners make",
-    "es": "What runners make",
-    "it": "What runners make",
+    "de": "Was Läufer machen",
+    "es": "Qué hacen los corredores",
+    "it": "Cosa fanno i corridori",
     "pt": "O que os corredores criam"
   },
   "textAFramedFinishLinePoster": {
     "en": "A framed finish-line poster of a goal race — your first marathon, a Boston qualifier, a World Marathon Major.",
     "ar": "ملصق مؤطّر لخط نهاية سباق هدف — أول ماراثون لك، تأهيل بوسطن، أو أحد سباقات الماراثون الكبرى.",
-    "de": "A framed finish-line poster of a goal race — your first marathon, a Boston qualifier, a World Marathon Major.",
-    "es": "A framed finish-line poster of a goal race — your first marathon, a Boston qualifier, a World Marathon Major.",
-    "it": "A framed finish-line poster of a goal race — your first marathon, a Boston qualifier, a World Marathon Major.",
+    "de": "Ein gerahmtes Finish-Line-Poster eines Torrennens - Ihr erster Marathon, ein Boston-Qualifikant, ein World-Marathon-Major.",
+    "es": "Un cartel enmarcado de la línea de meta de una carrera por gol: su primer maratón, un calificador de Boston, un maratón World Major.",
+    "it": "Un poster incorniciato di traguardo di una corsa in porta: la tua prima maratona, una qualificata a Boston, una maratona World Major.",
     "pt": "Um pôster emoldurado da linha de chegada de uma prova-alvo — sua primeira maratona, uma classificação para Boston, uma World Marathon Major."
   },
   "textMatchingSetsAllSixAbbott": {
     "en": "Matching sets: all six Abbott World Marathon Majors in one consistent art style.",
     "ar": "مجموعات متناسقة: كل سباقات أبوت الستة الكبرى بنمط فني واحد متّسق.",
-    "de": "Matching sets: all six Abbott World Marathon Majors in one consistent art style.",
-    "es": "Matching sets: all six Abbott World Marathon Majors in one consistent art style.",
-    "it": "Matching sets: all six Abbott World Marathon Majors in one consistent art style.",
+    "de": "Passende Sets: Alle sechs Abbott World Marathon-Majors in einem konsistenten Kunststil.",
+    "es": "Conjuntos a juego: los seis mayores de Maratón Abbott World en un estilo de arte consistente.",
+    "it": "Insiemi di abbinamento: tutti e sei i major della maratona Abbott World in un unico stile artistico.",
     "pt": "Conjuntos combinando: todas as seis Abbott World Marathon Majors em um único estilo de arte consistente."
   },
   "textRunClubGiftsAndRace": {
     "en": "Run-club gifts and race-day mementos personalized to each member's route.",
     "ar": "هدايا أندية الجري وتذكارات يوم السباق مخصّصة لمسار كل عضو.",
-    "de": "Run-club gifts and race-day mementos personalized to each member's route.",
-    "es": "Run-club gifts and race-day mementos personalized to each member's route.",
-    "it": "Run-club gifts and race-day mementos personalized to each member's route.",
+    "de": "Run-Club-Geschenke und Renntag-Mementos, die auf die Route jedes Mitglieds zugeschnitten sind.",
+    "es": "Regalos de Run-Club y recuerdos del día de la carrera personalizados a la ruta de cada miembro.",
+    "it": "Regali Run-Club e ricordi del giorno della gara personalizzati per il percorso di ogni membro.",
     "pt": "Presentes de clube de corrida e lembranças do dia da prova personalizados com a rota de cada membro."
   },
   "textFinisherGiftProductsForRace": {
     "en": "Finisher-gift products for race organizers — posters, mugs, and totes of the official course.",
     "ar": "منتجات هدايا للمنهين لمنظمي السباقات — ملصقات وأكواب وحقائب للمسار الرسمي.",
-    "de": "Finisher-gift products for race organizers — posters, mugs, and totes of the official course.",
-    "es": "Finisher-gift products for race organizers — posters, mugs, and totes of the official course.",
-    "it": "Finisher-gift products for race organizers — posters, mugs, and totes of the official course.",
+    "de": "Finisher-Geschenkprodukte für Rennorganisatoren — Plakate, Tassen und Taschen des offiziellen Kurses.",
+    "es": "Productos de regalo de finalización para organizadores de carreras: carteles, tazas y bolsos del curso oficial.",
+    "it": "Prodotti per finiture-regalo per organizzatori di corse: poster, tazze e borse del percorso ufficiale.",
     "pt": "Produtos de presente para finishers para organizadores de provas — pôsteres, canecas e ecobags do percurso oficial."
   },
   "textSocialAndBlogVisualsComparing": {
     "en": "Social and blog visuals comparing the raw route map against the stylized art.",
     "ar": "مرئيات للتواصل الاجتماعي والمدونات تقارن خريطة المسار الخام بالفن المنمّق.",
-    "de": "Social and blog visuals comparing the raw route map against the stylized art.",
-    "es": "Social and blog visuals comparing the raw route map against the stylized art.",
-    "it": "Social and blog visuals comparing the raw route map against the stylized art.",
+    "de": "Sozial- und Blog-Visuals, die die rohe Routenkarte mit der stilisierten Kunst vergleichen.",
+    "es": "Visuales sociales y de blog que comparan el mapa de rutas en bruto con el arte estilizado.",
+    "it": "Visual sociali e del blog che confrontano la mappa del percorso RAW con l'arte stilizzata.",
     "pt": "Visuais para redes sociais e blog comparando o mapa bruto da rota com a arte estilizada."
   },
   "idOneRouteEveryStyle": {
@@ -150,17 +150,17 @@
   "textOneRouteEveryStyle": {
     "en": "One route, every style",
     "ar": "مسار واحد، كل نمط",
-    "de": "One route, every style",
-    "es": "One route, every style",
-    "it": "One route, every style",
+    "de": "Eine Route, jeder Stil",
+    "es": "Una ruta, cada estilo",
+    "it": "Un percorso, ogni stile",
     "pt": "Uma rota, todos os estilos"
   },
   "textEachStyleIsMatchedTo": {
     "en": "Each style is matched to the character of the race and the city it runs through. Below are real race routes — the GPX-framed map on the left, the finished Cartosketch render on the right.",
     "ar": "كل نمط مطابق لطابع السباق والمدينة التي يمر بها. أدناه مسارات سباقات حقيقية — الخريطة المؤطّرة بصيغة GPX قبل التنميق، وتصيير Cartosketch النهائي بعده.",
-    "de": "Each style is matched to the character of the race and the city it runs through. Below are real race routes — the GPX-framed map on the left, the finished Cartosketch render on the right.",
-    "es": "Each style is matched to the character of the race and the city it runs through. Below are real race routes — the GPX-framed map on the left, the finished Cartosketch render on the right.",
-    "it": "Each style is matched to the character of the race and the city it runs through. Below are real race routes — the GPX-framed map on the left, the finished Cartosketch render on the right.",
+    "de": "Jeder Stil ist auf den Charakter des Rennens und der Stadt abgestimmt, durch die er läuft. Nachfolgend finden Sie echte Rennstrecken - die GPX-Rahmenkarte links, das fertige Cartosketch-Rendering rechts.",
+    "es": "Cada estilo se adapta al personaje de la carrera y la ciudad por la que atraviesa. A continuación se muestran rutas de carrera reales: el mapa enmarcado GPX a la izquierda, el renderizado Cartosketch terminado a la derecha.",
+    "it": "Ogni stile è abbinato al carattere della gara e alla città che attraversa. Di seguito sono riportati i percorsi di gara reali: la mappa con cornice GPX a sinistra, il rendering Cartosketch finito a destra.",
     "pt": "Cada estilo é combinado com o caráter da prova e da cidade por onde ela passa. Abaixo estão rotas reais de provas — o mapa enquadrado pelo GPX à esquerda, a renderização finalizada do Cartosketch à direita."
   },
   "altNewYorkCityMarathonRoute": {
@@ -182,9 +182,9 @@
   "altNewYorkCityMarathonRoute2": {
     "en": "New York City Marathon route — Cartosketch",
     "ar": "مسار ماراثون نيويورك — Cartosketch",
-    "de": "New York City Marathon route — Cartosketch",
-    "es": "New York City Marathon route — Cartosketch",
-    "it": "New York City Marathon route — Cartosketch",
+    "de": "New Yorker Marathon-Route — Cartosketch",
+    "es": "Ruta Maratón de la Ciudad de Nueva York — Cartosketch",
+    "it": "Percorso della maratona di New York - Cartosketch",
     "pt": "Rota da Maratona de Nova York — Cartosketch"
   },
   "arialabelRouteMapCartosketch": {
@@ -198,9 +198,9 @@
   "textNewYorkCityMarathonThe": {
     "en": "New York City Marathon — the five-borough route rendered as a technical Blueprint poster.",
     "ar": "ماراثون نيويورك — مسار الأحياء الخمسة مُصيَّرًا كملصق مخطط أزرق تقني.",
-    "de": "New York City Marathon — the five-borough route rendered as a technical Blueprint poster.",
-    "es": "New York City Marathon — the five-borough route rendered as a technical Blueprint poster.",
-    "it": "New York City Marathon — the five-borough route rendered as a technical Blueprint poster.",
+    "de": "New York City Marathon - Die Five-Borough-Route, die als technisches Blaupausenplakat wiedergegeben wurde.",
+    "es": "Maratón de la ciudad de Nueva York: la ruta de cinco condados se representa como un cartel técnico del modelo.",
+    "it": "Maratona di New York City — Il percorso di cinque borough reso come poster tecnico.",
     "pt": "Maratona de Nova York — a rota dos cinco distritos renderizada como um pôster técnico em Planta técnica."
   },
   "altBostonMarathonRouteRouteMap": {
@@ -214,17 +214,17 @@
   "altBostonMarathonRouteCartosketch": {
     "en": "Boston Marathon route — Cartosketch",
     "ar": "مسار ماراثون بوسطن — Cartosketch",
-    "de": "Boston Marathon route — Cartosketch",
-    "es": "Boston Marathon route — Cartosketch",
-    "it": "Boston Marathon route — Cartosketch",
+    "de": "Boston-Marathon-Route — Cartosketch",
+    "es": "Ruta Maratón de Boston — Cartosketch",
+    "it": "Percorso della maratona di Boston - Cartosketch",
     "pt": "Rota da Maratona de Boston — Cartosketch"
   },
   "textBostonMarathonHopkintonToBoylston": {
     "en": "Boston Marathon — Hopkinton to Boylston Street in bold Comic linework.",
     "ar": "ماراثون بوسطن — من هوبكنتون إلى شارع بويلستون بخطوط كوميك جريئة.",
-    "de": "Boston Marathon — Hopkinton to Boylston Street in bold Comic linework.",
-    "es": "Boston Marathon — Hopkinton to Boylston Street in bold Comic linework.",
-    "it": "Boston Marathon — Hopkinton to Boylston Street in bold Comic linework.",
+    "de": "Boston-Marathon - Hopkinton in die Boylston Street in mutiger Comic-Linie.",
+    "es": "Maratón de Boston: Hopkinton a Boylston Street en audaz línea cómica.",
+    "it": "MARATHON DI BOSTON - Hopkinton a Boylston Street in audace linework comico.",
     "pt": "Maratona de Boston — de Hopkinton à Boylston Street em traços marcantes de Quadrinhos."
   },
   "altTokyoMarathonRouteRouteMap": {
@@ -238,17 +238,17 @@
   "altTokyoMarathonRouteCartosketch": {
     "en": "Tokyo Marathon route — Cartosketch",
     "ar": "مسار ماراثون طوكيو — Cartosketch",
-    "de": "Tokyo Marathon route — Cartosketch",
-    "es": "Tokyo Marathon route — Cartosketch",
-    "it": "Tokyo Marathon route — Cartosketch",
+    "de": "Tokio-Marathon-Route — Cartosketch",
+    "es": "Ruta del maratón de Tokio — Cartosketch",
+    "it": "Percorso della maratona di Tokyo — Cartosketch",
     "pt": "Rota da Maratona de Tóquio — Cartosketch"
   },
   "textTokyoMarathonFromTheShinjuku": {
     "en": "Tokyo Marathon — from the Shinjuku skyscrapers, lit with cinematic Shinkai light.",
     "ar": "ماراثون طوكيو — من ناطحات سحاب شينجوكو، مُضاءً بضوء شينكاي السينمائي.",
-    "de": "Tokyo Marathon — from the Shinjuku skyscrapers, lit with cinematic Shinkai light.",
-    "es": "Tokyo Marathon — from the Shinjuku skyscrapers, lit with cinematic Shinkai light.",
-    "it": "Tokyo Marathon — from the Shinjuku skyscrapers, lit with cinematic Shinkai light.",
+    "de": "Tokyo-Marathon - von den Shinjuku-Wolkenkratzern, beleuchtet mit filmischem Shinkai-Licht.",
+    "es": "Maratón de Tokio: de los rascacielos Shinjuku, iluminados con luz shinkai cinematográfica.",
+    "it": "Tokyo Marathon — dai grattacieli Shinjuku, illuminati con la luce cinematografica Shinkai.",
     "pt": "Maratona de Tóquio — dos arranha-céus de Shinjuku, iluminada com a luz cinematográfica de Shinkai."
   },
   "altJungfrauMarathonRouteRouteMap": {
@@ -262,17 +262,17 @@
   "altJungfrauMarathonRouteCartosketch": {
     "en": "Jungfrau Marathon route — Cartosketch",
     "ar": "مسار ماراثون يونغفراو — Cartosketch",
-    "de": "Jungfrau Marathon route — Cartosketch",
-    "es": "Jungfrau Marathon route — Cartosketch",
-    "it": "Jungfrau Marathon route — Cartosketch",
+    "de": "Jungfrau-Marathon-Route — Cartosketch",
+    "es": "Ruta Maratón de Jungfrau — Cartosketch",
+    "it": "Percorso della maratona della Jungfrau — Cartosketch",
     "pt": "Rota da Maratona de Jungfrau — Cartosketch"
   },
   "textJungfrauMarathonTheLauterbrunnenValley": {
     "en": "Jungfrau Marathon — the Lauterbrunnen valley into the Alps as a Ghibli watercolor.",
     "ar": "ماراثون يونغفراو — وادي لاوتربرونن إلى جبال الألب بألوان مائية بأسلوب جيبلي.",
-    "de": "Jungfrau Marathon — the Lauterbrunnen valley into the Alps as a Ghibli watercolor.",
-    "es": "Jungfrau Marathon — the Lauterbrunnen valley into the Alps as a Ghibli watercolor.",
-    "it": "Jungfrau Marathon — the Lauterbrunnen valley into the Alps as a Ghibli watercolor.",
+    "de": "Jungfrau-Marathon – das Lauterbrunnental in die Alpen als Ghibli-Aquarell.",
+    "es": "Maratón de Jungfrau: el valle de Lauterbrunnen hacia los Alpes como una acuarela de Ghibli.",
+    "it": "Jungfrau Marathon — La valle di Lauterbrunnen nelle Alpi come acquerello Ghibli.",
     "pt": "Maratona de Jungfrau — o vale de Lauterbrunnen rumo aos Alpes como uma aquarela Ghibli."
   },
   "altShanghaiMarathonRouteRouteMap": {
@@ -286,17 +286,17 @@
   "altShanghaiMarathonRouteCartosketch": {
     "en": "Shanghai Marathon route — Cartosketch",
     "ar": "مسار ماراثون شنغهاي — Cartosketch",
-    "de": "Shanghai Marathon route — Cartosketch",
-    "es": "Shanghai Marathon route — Cartosketch",
-    "it": "Shanghai Marathon route — Cartosketch",
+    "de": "Shanghai-Marathon-Strecke — Cartosketch",
+    "es": "Ruta Maratón de Shanghái — Cartosketch",
+    "it": "Percorso della maratona di Shanghai — Cartosketch",
     "pt": "Rota da Maratona de Xangai — Cartosketch"
   },
   "textShanghaiMarathonTheBundAnd": {
     "en": "Shanghai Marathon — the Bund and Pudong skyline in neon Cyberpunk.",
     "ar": "ماراثون شنغهاي — أفق البوند وبودونغ بنمط سايبربانك نيوني.",
-    "de": "Shanghai Marathon — the Bund and Pudong skyline in neon Cyberpunk.",
-    "es": "Shanghai Marathon — the Bund and Pudong skyline in neon Cyberpunk.",
-    "it": "Shanghai Marathon — the Bund and Pudong skyline in neon Cyberpunk.",
+    "de": "Shanghai Marathon - Die Skyline von Bund und Pudong in Neon Cyberpunk.",
+    "es": "Maratón de Shanghái: el horizonte de Bund y Pudong en Neon Cyberpunk.",
+    "it": "Maratona di Shanghai — Lo skyline di Bund e Pudong in Neon Cyberpunk.",
     "pt": "Maratona de Xangai — o Bund e o horizonte de Pudong em Cyberpunk neon."
   },
   "altLostDutchmanMarathonRouteRoute": {
@@ -310,17 +310,17 @@
   "altLostDutchmanMarathonRouteCartosketch": {
     "en": "Lost Dutchman Marathon route — Cartosketch",
     "ar": "مسار ماراثون لوست داتشمان — Cartosketch",
-    "de": "Lost Dutchman Marathon route — Cartosketch",
-    "es": "Lost Dutchman Marathon route — Cartosketch",
-    "it": "Lost Dutchman Marathon route — Cartosketch",
+    "de": "Verlorener Holländer-Marathon-Route — Cartosketch",
+    "es": "Ruta maratón perdida holandés — Cartosketch",
+    "it": "Perduto percorso maratona olandese — Cartosketch",
     "pt": "Rota da Maratona Lost Dutchman — Cartosketch"
   },
   "textLostDutchmanMarathonSonoranDesert": {
     "en": "Lost Dutchman Marathon — Sonoran desert and the Superstition buttes, blocked out Minecraft-style.",
     "ar": "ماراثون لوست داتشمان — صحراء سونوران وهضاب سوبرستيشن، مُجسّمة بأسلوب ماين كرافت.",
-    "de": "Lost Dutchman Marathon — Sonoran desert and the Superstition buttes, blocked out Minecraft-style.",
-    "es": "Lost Dutchman Marathon — Sonoran desert and the Superstition buttes, blocked out Minecraft-style.",
-    "it": "Lost Dutchman Marathon — Sonoran desert and the Superstition buttes, blocked out Minecraft-style.",
+    "de": "Lost Dutchman Marathon - Sonora Desert und der Aberglaube Buttes blockierten Minecraft-Stil.",
+    "es": "Maratón de Lost Dutchman: el desierto de Sonora y la Superstición Buttes bloquearon el estilo de Minecraft.",
+    "it": "Lost Dutchman Marathon - Sonoran Desert e Superstition Buttes, bloccato in stile Minecraft.",
     "pt": "Maratona Lost Dutchman — o deserto de Sonora e as buttes Superstition, montados em blocos no estilo Minecraft."
   },
   "altFlorenceMarathonRouteRouteMap": {
@@ -334,17 +334,17 @@
   "altFlorenceMarathonRouteCartosketch": {
     "en": "Florence Marathon route — Cartosketch",
     "ar": "مسار ماراثون فلورنسا — Cartosketch",
-    "de": "Florence Marathon route — Cartosketch",
-    "es": "Florence Marathon route — Cartosketch",
-    "it": "Florence Marathon route — Cartosketch",
+    "de": "Florenz-Marathon-Strecke — Cartosketch",
+    "es": "Ruta del maratón de Florencia — Cartosketch",
+    "it": "Percorso della maratona di Firenze — Cartosketch",
     "pt": "Rota da Maratona de Florença — Cartosketch"
   },
   "textFlorenceMarathonTheRenaissanceCity": {
     "en": "Florence Marathon — the Renaissance city on the Arno, drafted in Da Vinci sepia ink.",
     "ar": "ماراثون فلورنسا — مدينة النهضة على نهر الأرنو، مرسومة بحبر دافنشي البني.",
-    "de": "Florence Marathon — the Renaissance city on the Arno, drafted in Da Vinci sepia ink.",
-    "es": "Florence Marathon — the Renaissance city on the Arno, drafted in Da Vinci sepia ink.",
-    "it": "Florence Marathon — the Renaissance city on the Arno, drafted in Da Vinci sepia ink.",
+    "de": "Florence Marathon - Die Renaissance-Stadt am Arno, eingezogen in Da Vinci Sepia Ink.",
+    "es": "Florence Marathon — La ciudad del Renacimiento en el Arno, redactada con tinta Da Vinci Sepia.",
+    "it": "Florence Marathon — La città rinascimentale sull'Arno, arruolata in Da Vinci Ink.",
     "pt": "Maratona de Florença — a cidade renascentista às margens do Arno, desenhada em tinta sépia Da Vinci."
   },
   "altParisMarathonRouteRouteMap": {
@@ -358,17 +358,17 @@
   "altParisMarathonRouteCartosketch": {
     "en": "Paris Marathon route — Cartosketch",
     "ar": "مسار ماراثون باريس — Cartosketch",
-    "de": "Paris Marathon route — Cartosketch",
-    "es": "Paris Marathon route — Cartosketch",
-    "it": "Paris Marathon route — Cartosketch",
+    "de": "Paris-Marathon-Route — Cartosketch",
+    "es": "Ruta Maratón de París — Cartosketch",
+    "it": "Percorso della maratona di Parigi — Cartosketch",
     "pt": "Rota da Maratona de Paris — Cartosketch"
   },
   "textParisMarathonTheChampsLys": {
     "en": "Paris Marathon — the Champs-Élysées to the Bois de Vincennes in rich Oil Painting strokes.",
     "ar": "ماراثون باريس — من الشانزليزيه إلى غابة فنسين بضربات لوحة زيتية غنية.",
-    "de": "Paris Marathon — the Champs-Élysées to the Bois de Vincennes in rich Oil Painting strokes.",
-    "es": "Paris Marathon — the Champs-Élysées to the Bois de Vincennes in rich Oil Painting strokes.",
-    "it": "Paris Marathon — the Champs-Élysées to the Bois de Vincennes in rich Oil Painting strokes.",
+    "de": "Paris-Marathon – die Champs-Élysées in den Bois de Vincennes in reichen Ölgemälden.",
+    "es": "Maratón de París — Los Campos Elíseos del Bois de Vincennes en ricos trazos de pintura al óleo.",
+    "it": "Paris Marathon — Gli Champs-Élysées al Bois de Vincennes in ricchi tratti di pittura a olio.",
     "pt": "Maratona de Paris — dos Champs-Élysées ao Bois de Vincennes em ricas pinceladas de Pintura a óleo."
   },
   "altAmsterdamMarathonRouteRouteMap": {
@@ -382,17 +382,17 @@
   "altAmsterdamMarathonRouteCartosketch": {
     "en": "Amsterdam Marathon route — Cartosketch",
     "ar": "مسار ماراثون أمستردام — Cartosketch",
-    "de": "Amsterdam Marathon route — Cartosketch",
-    "es": "Amsterdam Marathon route — Cartosketch",
-    "it": "Amsterdam Marathon route — Cartosketch",
+    "de": "Amsterdam-Marathon-Route — Cartosketch",
+    "es": "Ruta Maratón de Ámsterdam — Cartosketch",
+    "it": "Percorso della maratona di Amsterdam - Cartosketch",
     "pt": "Rota da Maratona de Amsterdã — Cartosketch"
   },
   "textAmsterdamMarathonTheCanalRing": {
     "en": "Amsterdam Marathon — the canal-ring route swirling with Van Gogh brushwork.",
     "ar": "ماراثون أمستردام — مسار حلقة القنوات يدوّر بضربات فان جوخ.",
-    "de": "Amsterdam Marathon — the canal-ring route swirling with Van Gogh brushwork.",
-    "es": "Amsterdam Marathon — the canal-ring route swirling with Van Gogh brushwork.",
-    "it": "Amsterdam Marathon — the canal-ring route swirling with Van Gogh brushwork.",
+    "de": "Amsterdam-Marathon - Die Kanal-Ring-Route, die mit Van Gogh-Pinselführung wirbelt.",
+    "es": "Ámsterdam Marathon — La ruta del ring del canal que se arremolina con la pincelada de Van Gogh.",
+    "it": "Amsterdam Marathon — Il percorso del canal-ring vorticoso con pennellate Van Gogh.",
     "pt": "Maratona de Amsterdã — a rota do anel de canais girando com a pincelada de Van Gogh."
   },
   "altAnnecyMarathonRouteRouteMap": {
@@ -406,17 +406,17 @@
   "altAnnecyMarathonRouteCartosketch": {
     "en": "Annecy Marathon route — Cartosketch",
     "ar": "مسار ماراثون أنسي — Cartosketch",
-    "de": "Annecy Marathon route — Cartosketch",
-    "es": "Annecy Marathon route — Cartosketch",
-    "it": "Annecy Marathon route — Cartosketch",
+    "de": "Annecy Marathon-Route — Cartosketch",
+    "es": "Ruta Maratón de Annecy — Cartosketch",
+    "it": "Percorso della maratona di Annecy - Cartosketch",
     "pt": "Rota da Maratona de Annecy — Cartosketch"
   },
   "textAnnecyMarathonTheAlpineLakeshore": {
     "en": "Annecy Marathon — the alpine lakeshore loop washed in soft Watercolor.",
     "ar": "ماراثون أنسي — حلقة شاطئ البحيرة الألبية مغسولة بألوان مائية ناعمة.",
-    "de": "Annecy Marathon — the alpine lakeshore loop washed in soft Watercolor.",
-    "es": "Annecy Marathon — the alpine lakeshore loop washed in soft Watercolor.",
-    "it": "Annecy Marathon — the alpine lakeshore loop washed in soft Watercolor.",
+    "de": "Annecy Marathon - Die Alpine Lakeshore-Schleife wurde in weichem Aquarell gewaschen.",
+    "es": "Annecy Marathon — El bucle alpino de la orilla del lago lavado en suave acuarela.",
+    "it": "Annecy Marathon — L'anello alpino lavato in morbido acquerello.",
     "pt": "Maratona de Annecy — a volta pela margem do lago alpino lavada em Aquarela suave."
   },
   "altLisbonHalfMarathonRouteRoute": {
@@ -430,17 +430,17 @@
   "altLisbonHalfMarathonRouteCartosketch": {
     "en": "Lisbon Half Marathon route — Cartosketch",
     "ar": "مسار نصف ماراثون لشبونة — Cartosketch",
-    "de": "Lisbon Half Marathon route — Cartosketch",
-    "es": "Lisbon Half Marathon route — Cartosketch",
-    "it": "Lisbon Half Marathon route — Cartosketch",
+    "de": "Lissabon-Halbmarathon-Route — Cartosketch",
+    "es": "Ruta de media maratón de Lisboa — Cartosketch",
+    "it": "Percorso di mezza maratona di Lisbona — Cartosketch",
     "pt": "Rota da Meia Maratona de Lisboa — Cartosketch"
   },
   "textLisbonHalfMarathonTheTagus": {
     "en": "Lisbon Half Marathon — the Tagus waterfront drawn as an antique Vintage Map.",
     "ar": "نصف ماراثون لشبونة — واجهة نهر التاجة مرسومة كخريطة عتيقة.",
-    "de": "Lisbon Half Marathon — the Tagus waterfront drawn as an antique Vintage Map.",
-    "es": "Lisbon Half Marathon — the Tagus waterfront drawn as an antique Vintage Map.",
-    "it": "Lisbon Half Marathon — the Tagus waterfront drawn as an antique Vintage Map.",
+    "de": "Lissabon-Halbmarathon - Die Tejo-Waterfront als antiker Vintage Map gezeichnet.",
+    "es": "Lisboa Half Marathon — El Tajo Waterfront dibujado como una antigua Map vintage.",
+    "it": "Mezza Maratona di Lisbona — Il lungomare del Tago disegnato come un antico Map vintage.",
     "pt": "Meia Maratona de Lisboa — a orla do Tejo desenhada como um Mapa vintage antigo."
   },
   "altChinaCoastMarathonRouteRoute": {
@@ -454,17 +454,17 @@
   "altChinaCoastMarathonRouteCartosketch": {
     "en": "China coast marathon route — Cartosketch",
     "ar": "مسار ماراثون الساحل الصيني — Cartosketch",
-    "de": "China coast marathon route — Cartosketch",
-    "es": "China coast marathon route — Cartosketch",
-    "it": "China coast marathon route — Cartosketch",
+    "de": "Marathonroute für China-Küste — Cartosketch",
+    "es": "Ruta del maratón de la costa de China — Cartosketch",
+    "it": "Percorso della maratona della costa cinese — Cartosketch",
     "pt": "Rota da maratona da costa da China — Cartosketch"
   },
   "textChinaCoastMarathonTheShoreline": {
     "en": "China coast marathon — the shoreline route rendered in monochrome Chinese Ink Wash.",
     "ar": "ماراثون الساحل الصيني — مسار الساحل مُصيَّرًا بحبر صيني أحادي اللون.",
-    "de": "China coast marathon — the shoreline route rendered in monochrome Chinese Ink Wash.",
-    "es": "China coast marathon — the shoreline route rendered in monochrome Chinese Ink Wash.",
-    "it": "China coast marathon — the shoreline route rendered in monochrome Chinese Ink Wash.",
+    "de": "China Coast Marathon - Die Küstenlinie, die in monochromer chinesischer Tinte gewaschen wird.",
+    "es": "Maratón de la costa de China: la ruta de la costa renderizada en lavado con tinta china monocromática.",
+    "it": "China Coast Marathon — Il percorso del litorale reso in monocromatico lavaggio a inchiostro cinese.",
     "pt": "Maratona da costa da China — a rota litorânea renderizada em Nanquim chinês monocromático."
   },
   "idWhyRunnersChooseCartosketch": {
@@ -478,105 +478,105 @@
   "textWhyRunnersChooseCartosketch": {
     "en": "Why runners choose Cartosketch",
     "ar": "لماذا يختار العداؤون Cartosketch",
-    "de": "Why runners choose Cartosketch",
-    "es": "Why runners choose Cartosketch",
-    "it": "Why runners choose Cartosketch",
+    "de": "Warum Läufer Cartosketch wählen",
+    "es": "Por qué los corredores eligen Cartosketch",
+    "it": "Perché i corridori scelgono Cartosketch",
     "pt": "Por que os corredores escolhem o Cartosketch"
   },
   "textNeed": {
     "en": "Need",
     "ar": "الحاجة",
-    "de": "Need",
-    "es": "Need",
-    "it": "Need",
+    "de": "Notwendigkeit",
+    "es": "Necesidad",
+    "it": "Bisogno",
     "pt": "Necessidade"
   },
   "textHowCartosketchHelps": {
     "en": "How Cartosketch helps",
     "ar": "كيف يساعد Cartosketch",
-    "de": "How Cartosketch helps",
-    "es": "How Cartosketch helps",
-    "it": "How Cartosketch helps",
+    "de": "Wie Cartosketch hilft",
+    "es": "Cómo ayuda Cartosketch",
+    "it": "Come Cartosketch aiuta",
     "pt": "Como o Cartosketch ajuda"
   },
   "textRouteFromYourGPSData": {
     "en": "Route from your GPS data",
     "ar": "مسار من بيانات GPS الخاصة بك",
-    "de": "Route from your GPS data",
-    "es": "Route from your GPS data",
-    "it": "Route from your GPS data",
+    "de": "Route aus Ihren GPS-Daten",
+    "es": "Route de sus datos GPS",
+    "it": "Route dai tuoi dati GPS",
     "pt": "Rota a partir dos seus dados GPS"
   },
   "textYourUploadedCoordinatesSupplyThe": {
     "en": "Your uploaded coordinates supply the route overlay; review it against the generated background.",
     "ar": "تحدد الإحداثيات المرفوعة خط المسار؛ راجعه مع الخلفية المولّدة.",
-    "de": "Your uploaded coordinates supply the route overlay; review it against the generated background.",
-    "es": "Your uploaded coordinates supply the route overlay; review it against the generated background.",
-    "it": "Your uploaded coordinates supply the route overlay; review it against the generated background.",
+    "de": "Ihre hochgeladenen Koordinaten liefern die Routenüberlagerung. Überprüfen Sie es vor dem generierten Hintergrund.",
+    "es": "Sus coordenadas cargadas proporcionan la superposición de ruta; Revísalo contra el fondo generado.",
+    "it": "Le coordinate caricate forniscono l'overlay del percorso; Esaminalo sullo sfondo generato.",
     "pt": "As coordenadas enviadas definem a rota sobreposta; confira-a junto com o fundo gerado."
   },
   "textAStyleThatFitsThe": {
     "en": "A style that fits the race",
     "ar": "نمط يناسب السباق",
-    "de": "A style that fits the race",
-    "es": "A style that fits the race",
-    "it": "A style that fits the race",
+    "de": "Ein Stil, der zum Rennen passt",
+    "es": "Un estilo que se adapta a la carrera",
+    "it": "Uno stile che si adatta alla gara",
     "pt": "Um estilo que combina com a prova"
   },
   "textBlueprintForGridCitiesCyberpunk": {
     "en": "Blueprint for grid cities, Cyberpunk for neon skylines, Ghibli for alpine trails, Vintage Map for classic majors.",
     "ar": "مخطط أزرق للمدن الشبكية، سايبربانك للآفاق النيونية، جيبلي للمسارات الألبية، خريطة عتيقة للسباقات الكبرى الكلاسيكية.",
-    "de": "Blueprint for grid cities, Cyberpunk for neon skylines, Ghibli for alpine trails, Vintage Map for classic majors.",
-    "es": "Blueprint for grid cities, Cyberpunk for neon skylines, Ghibli for alpine trails, Vintage Map for classic majors.",
-    "it": "Blueprint for grid cities, Cyberpunk for neon skylines, Ghibli for alpine trails, Vintage Map for classic majors.",
+    "de": "Blaupause für Grid Cities, Cyberpunk für Neon Skylines, Ghibli für Alpenpfade, Vintage Map für klassische Majors.",
+    "es": "Blueprint para Grid Cities, Cyberpunk para Neon Skylines, Ghibli para senderos alpinos, Map vintage para mayores clásicos.",
+    "it": "Progetto per Grid Cities, Cyberpunk per Skyline Neon, Ghibli per Alpine Trails, Vintage Map per le classiche major.",
     "pt": "Planta técnica para cidades em grade, Cyberpunk para horizontes de neon, Ghibli para trilhas alpinas, Mapa vintage para majors clássicas."
   },
   "textResolutionAndPrintSizing": {
     "en": "Resolution and print sizing",
     "ar": "الدقة وحجم الطباعة",
-    "de": "Resolution and print sizing",
-    "es": "Resolution and print sizing",
-    "it": "Resolution and print sizing",
+    "de": "Auflösung und Druckgröße",
+    "es": "Resolución y tamaño de impresión",
+    "it": "Risoluzione e dimensionamento della stampa",
     "pt": "Resolução e tamanho de impressão"
   },
   "textFreeAccountsGenerateAt1K": {
     "en": "Free accounts generate at 1K; Plus/Pro subscribers or users with a positive credit-pack balance can choose up to 2K. Actual pixel dimensions depend on the provider and aspect ratio.",
     "ar": "تولّد الحسابات المجانية بدقة 1K; يمكن لمشتركي Plus/Pro أو من لديهم رصيد موجب في حزمة أرصدة اختيار دقة تصل إلى 2K. تعتمد أبعاد البكسل الفعلية على المزوّد ونسبة الأبعاد.",
-    "de": "Free accounts generate at 1K; Plus/Pro subscribers or users with a positive credit-pack balance can choose up to 2K. Actual pixel dimensions depend on the provider and aspect ratio.",
-    "es": "Free accounts generate at 1K; Plus/Pro subscribers or users with a positive credit-pack balance can choose up to 2K. Actual pixel dimensions depend on the provider and aspect ratio.",
-    "it": "Free accounts generate at 1K; Plus/Pro subscribers or users with a positive credit-pack balance can choose up to 2K. Actual pixel dimensions depend on the provider and aspect ratio.",
+    "de": "Kostenlose Konten generieren bei 1K; Plus/Pro-Abonnenten oder Benutzer mit einem positiven Guthaben-Pack-Guthaben können bis zu 2K wählen. Die tatsächlichen Pixelabmessungen hängen vom Anbieter und Seitenverhältnis ab.",
+    "es": "Las cuentas gratuitas generan en 1K; Los suscriptores o usuarios de Plus/Pro con un saldo positivo de paquete de crédito pueden elegir hasta 2K. Las dimensiones reales de píxeles dependen del proveedor y la relación de aspecto.",
+    "it": "Gli account gratuiti generano su 1K; Gli abbonati Plus/Pro o gli utenti con un saldo positivo del pacchetto di credito possono scegliere fino a 2K. Le dimensioni effettive dei pixel dipendono dal provider e dalle proporzioni.",
     "pt": "Contas gratuitas geram em 1K; Assinantes Plus/Pro ou usuários com saldo positivo de pacote de créditos podem escolher até 2K. As dimensões reais em pixels dependem do provedor e da proporção."
   },
   "textNoWatermark": {
     "en": "No watermark",
     "ar": "بلا علامة مائية",
-    "de": "No watermark",
-    "es": "No watermark",
-    "it": "No watermark",
+    "de": "Kein Wasserzeichen",
+    "es": "Sin marca de agua",
+    "it": "Nessuna filigrana",
     "pt": "Sem marca d'água"
   },
   "textFreeDownloadsAreWatermarkedJPEGs": {
     "en": "Free downloads are watermarked JPEGs. Plus/Pro subscribers, users with a positive credit-pack balance, or artwork with clean download already unlocked can download the watermark-free PNG.",
     "ar": "التنزيلات المجانية بصيغة JPEG مع علامة مائية. يمكن لمشتركي Plus/Pro أو من لديهم رصيد موجب في حزمة أرصدة، أو إذا سبق فتح التنزيل بلا علامة لهذا العمل، تنزيل PNG بلا علامة مائية.",
-    "de": "Free downloads are watermarked JPEGs. Plus/Pro subscribers, users with a positive credit-pack balance, or artwork with clean download already unlocked can download the watermark-free PNG.",
-    "es": "Free downloads are watermarked JPEGs. Plus/Pro subscribers, users with a positive credit-pack balance, or artwork with clean download already unlocked can download the watermark-free PNG.",
-    "it": "Free downloads are watermarked JPEGs. Plus/Pro subscribers, users with a positive credit-pack balance, or artwork with clean download already unlocked can download the watermark-free PNG.",
+    "de": "Kostenlose Downloads sind JPEGs mit Wasserzeichen. Plus/Pro-Abonnenten, Benutzer mit einem positiven Credit-Pack-Guthaben oder Grafiken mit bereits freigeschaltetem Download können das Wasserzeichen-freie PNG herunterladen.",
+    "es": "Las descargas gratuitas son JPEG con marca de agua. Los suscriptores de Plus/Pro, los usuarios con un saldo positivo de paquete de crédito o ilustraciones con Clean Download ya desbloqueado pueden descargar el PNG sin marcas de agua.",
+    "it": "I download gratuiti sono JPEG con filigrana. Gli abbonati Plus/Pro, gli utenti con un saldo positivo del pacchetto di credito o l'opera d'arte con download pulito già sbloccato possono scaricare PNG senza filigrana.",
     "pt": "Downloads gratuitos são JPEGs com marca d’água. Com Plus/Pro, saldo positivo de pacote de créditos ou download sem marca já desbloqueado para a obra, é possível baixar o PNG sem marca d’água."
   },
   "textCommercialLicense": {
     "en": "Commercial license",
     "ar": "ترخيص تجاري",
-    "de": "Commercial license",
-    "es": "Commercial license",
-    "it": "Commercial license",
+    "de": "Kommerzielle Lizenz",
+    "es": "licencia comercial",
+    "it": "Licenza commerciale",
     "pt": "Licença comercial"
   },
   "textSellFinisherPrintsRunClub": {
     "en": "Sell finisher prints, run-club merch, or print-on-demand products with any paid plan.",
     "ar": "بِع مطبوعات المنهين أو بضائع أندية الجري أو منتجات الطباعة عند الطلب مع أي خطة مدفوعة.",
-    "de": "Sell finisher prints, run-club merch, or print-on-demand products with any paid plan.",
-    "es": "Sell finisher prints, run-club merch, or print-on-demand products with any paid plan.",
-    "it": "Sell finisher prints, run-club merch, or print-on-demand products with any paid plan.",
+    "de": "Verkaufen Sie Finisher-Drucke, Run-Club-Merch oder Print-on-Demand-Produkte mit jedem kostenpflichtigen Plan.",
+    "es": "Venda impresiones de acabado, merchandising de club o productos de impresión bajo demanda con cualquier plan de pago.",
+    "it": "Vendi stampe di finitura, merchandising run-club o prodotti stampa su richiesta con qualsiasi piano a pagamento.",
     "pt": "Venda impressões para finishers, merch de clube de corrida ou produtos sob demanda com qualquer plano pago."
   },
   "idPlaybookCreateAndReviewYour": {
@@ -590,25 +590,25 @@
   "textPlaybookCreateAndReviewYour": {
     "en": "Playbook: create and review your route poster",
     "ar": "الدليل: إنشاء ملصق المسار ومراجعته",
-    "de": "Playbook: create and review your route poster",
-    "es": "Playbook: create and review your route poster",
-    "it": "Playbook: create and review your route poster",
+    "de": "Playbook: Erstellen und überprüfen Sie Ihr Routenplakat",
+    "es": "Libro de jugadas: crea y revisa tu ruta póster",
+    "it": "Playbook: crea e rivedi il poster del tuo percorso",
     "pt": "Guia: crie e revise seu pôster de rota"
   },
   "textExportYourRaceGPXFrom": {
     "en": "Export your race GPX from Strava or Garmin — or download the official course GPX from the race or a site like goandrace.",
     "ar": "صدّر ملف GPX لسباقك من Strava أو Garmin — أو نزّل ملف المسار الرسمي من السباق أو من موقع مثل goandrace.",
-    "de": "Export your race GPX from Strava or Garmin — or download the official course GPX from the race or a site like goandrace.",
-    "es": "Export your race GPX from Strava or Garmin — or download the official course GPX from the race or a site like goandrace.",
-    "it": "Export your race GPX from Strava or Garmin — or download the official course GPX from the race or a site like goandrace.",
+    "de": "Exportieren Sie Ihr Rennen GPX aus Strava oder Garmin – oder laden Sie den offiziellen Kurs GPX von der Rennstrecke oder einer Website wie GoandRace herunter.",
+    "es": "Exporte su carrera GPX desde Strava o Garmin, o descargue el curso oficial GPX de la carrera o un sitio como GoAndrace.",
+    "it": "Esporta la tua Race GPX da Strava o Garmin o scarica il percorso ufficiale GPX dalla gara o da un sito come Goandrace.",
     "pt": "Exporte o GPX da sua prova do Strava ou Garmin — ou baixe o GPX oficial do percurso no site da prova ou em um site como o goandrace."
   },
   "textOpenDashChatsAndAttach": {
     "en": "Open /dash/chats and attach your GPX or FIT file to a message describing the poster you want.",
     "ar": "افتح /dash/chats وأرفق ملف GPX أو FIT برسالة تصف الملصق الذي تريده.",
-    "de": "Open /dash/chats and attach your GPX or FIT file to a message describing the poster you want.",
-    "es": "Open /dash/chats and attach your GPX or FIT file to a message describing the poster you want.",
-    "it": "Open /dash/chats and attach your GPX or FIT file to a message describing the poster you want.",
+    "de": "Öffnen Sie /Dash / Chats und hängen Sie Ihre GPX- oder FIT-Datei an eine Nachricht an, in der das gewünschte Poster beschrieben wird.",
+    "es": "Abra /dash/chats y adjunte su archivo GPX o FIT a un mensaje que describe el póster que desea.",
+    "it": "Apri /Dash/Chats e allega il tuo file GPX o FIT a un messaggio che descrive il poster che desideri.",
     "pt": "Abra /dash/chats e anexe seu arquivo GPX ou FIT a uma mensagem descrevendo o pôster desejado."
   },
   "textPickAStyleThatMatches": {
@@ -622,33 +622,33 @@
   "textOpenTheLinkedRouteEditor": {
     "en": "Open the linked Route editor for fine adjustments to framing and route presentation; regenerate after changes when needed.",
     "ar": "افتح محرر Route المرتبط لضبط التأطير وعرض المسار بدقة، وأعد التوليد بعد التعديلات عند الحاجة.",
-    "de": "Open the linked Route editor for fine adjustments to framing and route presentation; regenerate after changes when needed.",
-    "es": "Open the linked Route editor for fine adjustments to framing and route presentation; regenerate after changes when needed.",
-    "it": "Open the linked Route editor for fine adjustments to framing and route presentation; regenerate after changes when needed.",
+    "de": "Öffnen Sie den verknüpften Route-Editor für Feinanpassungen bei Framing und Routenpräsentation; Nach Änderungen bei Bedarf regenerieren.",
+    "es": "Abra el editor Route vinculado para ajustes finos a la presentación de encuadre y ruta; Regenerar después de los cambios cuando sea necesario.",
+    "it": "Aprire l'editor Route collegato per correzioni fini di inquadratura e presentazione del percorso; rigenerare dopo le modifiche quando necessario.",
     "pt": "Abra o editor de Route vinculado para ajustar o enquadramento e a apresentação da rota. Gere novamente após alterações quando necessário."
   },
   "textReviewTheFinishedImageAnd": {
     "en": "Review the finished image and download it from the editor. Free downloads are watermarked JPEGs; paid access or an existing clean-download unlock provides PNG. Check actual pixels and target PPI before printing.",
     "ar": "راجع الصورة النهائية ونزّلها من المحرر. مجاناً تحصل على JPEG بعلامة مائية؛ ومع الوصول المدفوع أو فتح التنزيل سابقاً تحصل على PNG بلا علامة. تحقق من البكسلات الفعلية وقيمة PPI المستهدفة قبل الطباعة.",
-    "de": "Review the finished image and download it from the editor. Free downloads are watermarked JPEGs; paid access or an existing clean-download unlock provides PNG. Check actual pixels and target PPI before printing.",
-    "es": "Review the finished image and download it from the editor. Free downloads are watermarked JPEGs; paid access or an existing clean-download unlock provides PNG. Check actual pixels and target PPI before printing.",
-    "it": "Review the finished image and download it from the editor. Free downloads are watermarked JPEGs; paid access or an existing clean-download unlock provides PNG. Check actual pixels and target PPI before printing.",
+    "de": "Überprüfen Sie das fertige Bild und laden Sie es aus dem Editor herunter. Kostenlose Downloads sind JPEGs mit Wasserzeichen; Bezahlter Zugriff oder eine vorhandene Clean-Download-Entsperrung bietet PNG. Überprüfen Sie die tatsächlichen Pixel und zielen Sie vor dem Drucken auf PPI.",
+    "es": "Revise la imagen terminada y descárguela del editor. Las descargas gratuitas son jpegs con marca de agua; El acceso pago o un desbloqueo de descarga limpia existente proporciona PNG. Compruebe los píxeles reales y el objetivo PPI antes de imprimir.",
+    "it": "Rivedi l'immagine finita e scaricala dall'editor. I download gratuiti sono JPEG con filigrana; L'accesso a pagamento o uno sblocco del download pulito esistente fornisce PNG. Controllare i pixel effettivi e il target PPI prima della stampa.",
     "pt": "Revise a imagem final e baixe pelo editor. Grátis, você recebe JPEG com marca d’água; com acesso pago ou desbloqueio existente, PNG sem marca. Confira os pixels reais e o PPI desejado antes de imprimir."
   },
   "textFinisherGiftIdea": {
     "en": "Finisher gift idea",
     "ar": "فكرة هدية للمنهين",
-    "de": "Finisher gift idea",
-    "es": "Finisher gift idea",
-    "it": "Finisher gift idea",
+    "de": "Finisher Geschenkidee",
+    "es": "Idea de regalo de finalizador",
+    "it": "Idea regalo di finisher",
     "pt": "Ideia de presente para finishers"
   },
   "textAFramedPosterOfA": {
     "en": "A framed poster of a friend's first marathon — their route, in a style that matches the city — is a deeply personal gift that a generic medal display can't match.",
     "ar": "ملصق مؤطّر لأول ماراثون لصديق — مساره، بنمط يناسب المدينة — هدية شخصية عميقة لا يضاهيها عرض ميدالية عام.",
-    "de": "A framed poster of a friend's first marathon — their route, in a style that matches the city — is a deeply personal gift that a generic medal display can't match.",
-    "es": "A framed poster of a friend's first marathon — their route, in a style that matches the city — is a deeply personal gift that a generic medal display can't match.",
-    "it": "A framed poster of a friend's first marathon — their route, in a style that matches the city — is a deeply personal gift that a generic medal display can't match.",
+    "de": "Ein gerahmtes Poster des ersten Marathons eines Freundes - seine Route in einem Stil, der zur Stadt passt - ist ein zutiefst persönliches Geschenk, das eine generische Medaillenanzeige nicht erreichen kann.",
+    "es": "Un póster enmarcado del primer maratón de un amigo, su ruta, en un estilo que combina con la ciudad, es un regalo profundamente personal que una exhibición de medalla genérica no puede igualar.",
+    "it": "Un poster incorniciato della prima maratona di un amico - il loro percorso, in uno stile che corrisponde alla città - è un regalo profondamente personale che un display medaglia generico non può eguagliare.",
     "pt": "Um pôster emoldurado da primeira maratona de um amigo — seu trajeto, em um estilo que combina com a cidade — é um presente profundamente pessoal que um suporte genérico de medalhas não consegue igualar."
   },
   "idFaq": {
@@ -670,57 +670,57 @@
   "textWhereDoIGetMy": {
     "en": "Where do I get my marathon's GPX file?",
     "ar": "من أين أحصل على ملف GPX لماراثوني؟",
-    "de": "Where do I get my marathon's GPX file?",
-    "es": "Where do I get my marathon's GPX file?",
-    "it": "Where do I get my marathon's GPX file?",
+    "de": "Woher bekomme ich die GPX-Datei meines Marathons?",
+    "es": "¿Dónde obtengo el archivo GPX de mi maratón?",
+    "it": "dove trovo il file GPX della mia maratona?",
     "pt": "Onde consigo o arquivo GPX da minha maratona?"
   },
   "textExportItFromStravaGarmin": {
     "en": "Export it from Strava, Garmin Connect, or any GPS watch app after your run. For races you didn't run with a watch, most major marathons publish an official course GPX, and aggregator sites like goandrace offer downloadable tracks.",
     "ar": "صدّره من Strava أو Garmin Connect أو أي تطبيق ساعة GPS بعد جريك. للسباقات التي لم تجرِها بساعة، تنشر معظم الماراثونات الكبرى ملف مسار رسميًا، وتوفّر مواقع تجميع مثل goandrace مسارات قابلة للتنزيل.",
-    "de": "Export it from Strava, Garmin Connect, or any GPS watch app after your run. For races you didn't run with a watch, most major marathons publish an official course GPX, and aggregator sites like goandrace offer downloadable tracks.",
-    "es": "Export it from Strava, Garmin Connect, or any GPS watch app after your run. For races you didn't run with a watch, most major marathons publish an official course GPX, and aggregator sites like goandrace offer downloadable tracks.",
-    "it": "Export it from Strava, Garmin Connect, or any GPS watch app after your run. For races you didn't run with a watch, most major marathons publish an official course GPX, and aggregator sites like goandrace offer downloadable tracks.",
+    "de": "Exportieren Sie es nach dem Lauf aus Strava, Garmin Connect oder einer anderen GPS-Watch-App. Für Rennen, die Sie nicht mit einer Uhr gefahren sind, veröffentlichen die meisten großen Marathons einen offiziellen Kurs GPX, und Aggregator-Sites wie GoandRace bieten herunterladbare Tracks an.",
+    "es": "Expóngalo desde Strava, Garmin Connect o cualquier aplicación de reloj GPS después de su ejecución. Para las carreras que no corriste con un reloj, la mayoría de los maratones principales publican un curso oficial GPX, y los sitios de agregadores como GoAndrace ofrecen pistas descargables.",
+    "it": "Esportalo da Strava, Garmin Connect o qualsiasi app di orologi GPS dopo la corsa. Per le gare che non hai corso con un orologio, la maggior parte delle principali maratone pubblica un corso ufficiale GPX e siti di aggregazione come Goandrace offrono brani scaricabili.",
     "pt": "Exporte-o do Strava, do Garmin Connect ou de qualquer app de relógio GPS depois da corrida. Para provas que você não correu com relógio, a maioria das grandes maratonas publica um GPX oficial do percurso, e sites agregadores como o goandrace oferecem traçados para download."
   },
   "textDoesCartosketchKeepMyExact": {
     "en": "Does Cartosketch keep my exact route?",
     "ar": "هل يحتفظ Cartosketch بمساري الدقيق؟",
-    "de": "Does Cartosketch keep my exact route?",
-    "es": "Does Cartosketch keep my exact route?",
-    "it": "Does Cartosketch keep my exact route?",
+    "de": "Hält Cartosketch meine genaue Route?",
+    "es": "¿Cartosketch mantiene mi ruta exacta?",
+    "it": "Cartosketch mantiene il mio percorso esatto?",
     "pt": "O Cartosketch mantém minha rota exata?"
   },
   "textTheRouteLineIsOverlaid": {
     "en": "The route line is overlaid from your uploaded coordinates on an AI-generated basemap. GPS data can contain errors, and the artistic background may change geographic details; review the result before printing.",
     "ar": "يُرسم خط المسار من الإحداثيات المرفوعة فوق خريطة خلفية مولّدة بالذكاء الاصطناعي. قد تحتوي بيانات GPS على أخطاء وقد تغيّر الخلفية الفنية تفاصيل جغرافية؛ راجع النتيجة قبل الطباعة.",
-    "de": "The route line is overlaid from your uploaded coordinates on an AI-generated basemap. GPS data can contain errors, and the artistic background may change geographic details; review the result before printing.",
-    "es": "The route line is overlaid from your uploaded coordinates on an AI-generated basemap. GPS data can contain errors, and the artistic background may change geographic details; review the result before printing.",
-    "it": "The route line is overlaid from your uploaded coordinates on an AI-generated basemap. GPS data can contain errors, and the artistic background may change geographic details; review the result before printing.",
+    "de": "Die Routenlinie wird von Ihren hochgeladenen Koordinaten auf einer KI-generierten Grundkarte überlagert. GPS-Daten können Fehler enthalten, und der künstlerische Hintergrund kann geografische Details ändern. Überprüfen Sie das Ergebnis vor dem Drucken.",
+    "es": "La línea de ruta se superpone a partir de sus coordenadas cargadas en un mapa base generado por IA. Los datos de GPS pueden contener errores y el fondo artístico puede cambiar los detalles geográficos; Revise el resultado antes de imprimir.",
+    "it": "La linea del percorso è sovrapposta alle coordinate caricate su una mappa di base generata dall'IA. I dati GPS possono contenere errori e il background artistico può modificare i dettagli geografici; Rivedi il risultato prima della stampa.",
     "pt": "A linha da rota é sobreposta a um mapa-base gerado por IA a partir das coordenadas enviadas. Os dados GPS podem conter erros e o fundo artístico pode alterar detalhes geográficos; revise o resultado antes de imprimir."
   },
   "textWhatSizeShouldIGenerate": {
     "en": "What size should I generate for a poster?",
     "ar": "ما الحجم الذي يجب أن أولّده لملصق؟",
-    "de": "What size should I generate for a poster?",
-    "es": "What size should I generate for a poster?",
-    "it": "What size should I generate for a poster?",
+    "de": "Welche Größe sollte ich für ein Poster generieren?",
+    "es": "¿Qué tamaño debo generar para un cartel?",
+    "it": "Che dimensione devo generare per un poster?",
     "pt": "Que tamanho devo gerar para um pôster?"
   },
   "textChooseARatioSuchAs": {
     "en": "Choose a ratio such as 2:3 or 3:4 and check the downloaded image’s actual pixels. Print size in inches = pixels ÷ target PPI; 3000 pixels at 300 PPI gives 10 inches (25.4 cm). Up to 2K does not guarantee A2/A3 quality; confirm sizing with your printer.",
     "ar": "اختر نسبة مثل 2:3 أو 3:4 وتحقق من عدد البكسلات الفعلي في الملف المنزّل. الحجم بالبوصة = البكسلات ÷ قيمة PPI المستهدفة؛ 3000 بكسل عند 300 PPI تعطي 10 بوصات (25.4 سم). الدقة حتى 2K لا تضمن جودة A2/A3؛ اتفق على الحجم مع المطبعة.",
-    "de": "Choose a ratio such as 2:3 or 3:4 and check the downloaded image’s actual pixels. Print size in inches = pixels ÷ target PPI; 3000 pixels at 300 PPI gives 10 inches (25.4 cm). Up to 2K does not guarantee A2/A3 quality; confirm sizing with your printer.",
-    "es": "Choose a ratio such as 2:3 or 3:4 and check the downloaded image’s actual pixels. Print size in inches = pixels ÷ target PPI; 3000 pixels at 300 PPI gives 10 inches (25.4 cm). Up to 2K does not guarantee A2/A3 quality; confirm sizing with your printer.",
-    "it": "Choose a ratio such as 2:3 or 3:4 and check the downloaded image’s actual pixels. Print size in inches = pixels ÷ target PPI; 3000 pixels at 300 PPI gives 10 inches (25.4 cm). Up to 2K does not guarantee A2/A3 quality; confirm sizing with your printer.",
+    "de": "Wählen Sie ein Verhältnis wie 2:3 oder 3:4 und überprüfen Sie die tatsächlichen Pixel des heruntergeladenen Bildes. Druckgröße in Zoll = Pixel ÷ Ziel PPI; 3000 Pixel bei 300 PPI ergeben 10 Zoll (25.4 cm). Bis 2K garantiert keine A2/A3-Qualität; Bestätigen Sie die Größe mit Ihrem Drucker.",
+    "es": "Elija una proporción como 2:3 o 3:4 y verifique los píxeles reales de la imagen descargada. Tamaño de impresión en pulgadas = píxeles ÷ destino PPI; 3000 píxeles en 300 PPI proporciona 10 pulgadas (25.4 cm). Hasta 2K no garantiza la calidad A2/A3; Confirme el tamaño con su impresora.",
+    "it": "Scegli un rapporto come 2:3 o 3:4 e controlla i pixel effettivi dell'immagine scaricata. Dimensioni di stampa in pollici = pixel ÷ target PPI; 3000 pixel su 300 PPI danno 10 pollici (25.4 cm). Fino a 2K non garantisce la qualità A2/A3; Conferma il dimensionamento con la stampante.",
     "pt": "Escolha uma proporção como 2:3 ou 3:4 e confira os pixels reais do arquivo baixado. Tamanho em polegadas = pixels ÷ PPI desejado; 3000 pixels a 300 PPI resultam em 10 polegadas (25,4 cm). Até 2K não garante qualidade A2/A3; confirme o tamanho com a gráfica."
   },
   "textCanISellPrintsOf": {
     "en": "Can I sell prints of race routes?",
     "ar": "هل يمكنني بيع مطبوعات مسارات السباقات؟",
-    "de": "Can I sell prints of race routes?",
-    "es": "Can I sell prints of race routes?",
-    "it": "Can I sell prints of race routes?",
+    "de": "Kann ich Abzüge von Rennstrecken verkaufen?",
+    "es": "¿Puedo vender impresiones de rutas de carrera?",
+    "it": "Posso vendere stampe di percorsi di gara?",
     "pt": "Posso vender impressões de rotas de prova?"
   },
   "textYesAnyPaidPlanCredit": {

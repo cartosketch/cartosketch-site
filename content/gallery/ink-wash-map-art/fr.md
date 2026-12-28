@@ -8,7 +8,7 @@ date: '2026-06-11'
 author: Jack Pan
 readingTime: 5 min de lecture
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -29,6 +29,9 @@ La peinture à l'encre — shui-mo en chinois — est née sous les dynasties Ta
 Une carte est dense en informations ; l'encre est l'art du retrait. C'est précisément cette tension qui opère. Les crêtes deviennent quelques traits effilés, les rivières de pâles rubans de papier non peint, et la brume avale le fouillis des bords pour ne laisser que les formes essentielles. Une palette monochrome — du noir de charbon au gris argenté — paraît calme et intemporelle au mur. Elle convient surtout aux reliefs spectaculaires : pics karstiques, vallées fluviales, côtes brumeuses et vieilles villes adossées aux montagnes.
 
 :::compare before="/examples/map/styles/ink-wash-guilin-input.png" after="/examples/map/styles/ink-wash-guilin-sketch.jpg" alt="Guilin et la rivière Li, Chine, en style encre de Chine" caption="Guilin et la rivière Li, Chine — les pics karstiques et la rivière sinueuse fondus dans de doux lavis gris et du papier ouvert." beforeLabel="Mapbox"
+:::
+
+:::youtube key="ink"
 :::
 
 ## Comment créer la vôtre

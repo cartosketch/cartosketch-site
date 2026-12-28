@@ -39,7 +39,7 @@ Map で場所を検索し、プロジェクトを保存します。地図を動�
 
 Route に 25 MB 以下の GPX または FIT を読み込み、保存して Adjust map で経路を確認します。線は座標に沿って描かれます。レースの記録は別途追加してください。
 
-:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="油彩スタイルで描いたパリマラソンのコース" caption="パリマラソン——Mapbox 上にレンダリングされた正確なコースを油彩で再スタイル化。トレースもテンプレートも不要です。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="油彩スタイルで描いたパリマラソンのコース" caption="パリマラソン——Mapbox 上にレンダリングされた正確なコースを油彩で再スタイル化。トレースもテンプレートも不要です。" beforeLabel="Mapbox 上の GPX"
 :::
 
 ## 項目別の比較

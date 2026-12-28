@@ -19,7 +19,7 @@ Cartosketch et MapChart gravitent tous deux dans l'univers de la « personnalisa
 :::summary title="Points clés"
 - MapChart est gratuit et optimisé pour les cartes politiques et thématiques : remplissage de zones, textes de données, export PNG/SVG.
 - Cartosketch repose sur l'IA et est conçu pour les cartes de lieux artistiques : détails précis des rues avec un rendu fait main.
-- They don't compete — MapChart answers "which countries have X?" while Cartosketch answers "what does this place look like as art?"
+- Ils ne sont pas en concurrence - MapChart répond "Quels pays ont X ?" Alors que Cartosketch répond "à quoi ressemble cet endroit en tant qu'art?"
 - Si vous avez besoin des deux, utilisez MapChart pour la carte générale de données et Cartosketch pour zoomer sur des lieux précis.
 :::
 

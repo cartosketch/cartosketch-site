@@ -130,6 +130,6 @@ Se você deseja um pôster minimalista pronto para pendurar enviado à sua porta
 - Grafomap = a beautiful minimalist poster shipped to your door. Cartosketch = AI-generated map art in any style, delivered as a digital file in minutes. Different products, different jobs — choose by what you actually need.
 :::
 
-:::summary title="Bottom line"
+:::summary title="Em resumo"
 - Grafomap = a beautiful minimalist poster shipped to your door. Cartosketch = AI-generated map art in any style, delivered as a digital file in minutes. Different products, different jobs — choose by what you actually need.
 :::

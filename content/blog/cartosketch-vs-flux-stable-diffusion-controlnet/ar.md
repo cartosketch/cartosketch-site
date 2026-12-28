@@ -41,7 +41,7 @@ updated: '2026-12-26'
 
 استورد ملف GPX أو FIT حتى 25 ميغابايت في Route. احفظ المشروع وراجع المسار في Adjust map. يتبع الخط الإحداثيات. أضف إحصاءات السباق بشكل منفصل.
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="مسار ماراثون نيويورك بنمط المخطط الأزرق" caption="ماراثون نيويورك — المسار الدقيق بصيغة GPX مُصيَّر على Mapbox، ثم مُعاد تنميقه. بناء هذا من البداية للنهاية بـ Flux + ControlNet ممكن، لكنه أيام عمل." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="مسار ماراثون نيويورك بنمط المخطط الأزرق" caption="ماراثون نيويورك — المسار الدقيق بصيغة GPX مُصيَّر على Mapbox، ثم مُعاد تنميقه. بناء هذا من البداية للنهاية بـ Flux + ControlNet ممكن، لكنه أيام عمل." beforeLabel="مسار GPX على Mapbox"
 :::
 
 ## مقارنة بُعدًا بُعدًا

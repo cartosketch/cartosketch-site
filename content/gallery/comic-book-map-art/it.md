@@ -3,7 +3,7 @@ title: 'Mappe a fumetti: trasforma una città in una tavola pop'
 description: 'Segui il fiume di Chicago tra contorni neri, colori piatti e retini. Crea una mappa a fumetti e scegli la risoluzione per la stampa.'
 category: Guida agli stili
 date: '2026-06-15'
-updated: '2026-12-27'
+updated: '2026-12-28'
 author: Jack Pan
 readingTime: 3 min di lettura
 ctaHref: "/dash/maps/new"
@@ -28,6 +28,9 @@ Negli albi americani degli anni Trenta la stampa a colori doveva costare poco. C
 Il reticolo delle strade del Loop si presta al tratto deciso dei fumetti. Sposta il cursore fino a vedere la mappa, trova il punto in cui il fiume si divide e cerca il ponte più vicino. Riesci a ritrovarlo anche nella versione a colori?
 
 :::compare before="/examples/map/styles/comic-chicago-input.png" after="/examples/map/styles/comic-chicago-sketch.jpg" alt="Chicago in stile fumetto" caption="Il Loop e i rami del fiume tra contorni neri, colori piatti e puntini Ben-Day." beforeLabel="Mapbox"
+:::
+
+:::youtube key="comic"
 :::
 
 ### Chicago da un altro punto di vista

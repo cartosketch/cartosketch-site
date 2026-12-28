@@ -40,7 +40,7 @@ Rotas são ainda mais difíceis para ferramentas orientadas por prompt. Um percu
 
 Cartosketch ingere o GPX diretamente. O navegador faz o parse, desenha a trilha real num canvas do Mapbox, e esse canvas — com a rota, a distância e a elevação já dispostas — é o que a IA restiliza. A linha na parede é a linha que você correu.
 
-:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="Maratona de Boston em estilo de quadrinhos" caption="Maratona de Boston — a trilha GPX exata, restilizada em quadrinhos. A geometria do percurso é real, não imaginada." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="Maratona de Boston em estilo de quadrinhos" caption="Maratona de Boston — a trilha GPX exata, restilizada em quadrinhos. A geometria do percurso é real, não imaginada." beforeLabel="GPX no Mapbox"
 :::
 
 ## Placar: dimensão a dimensão

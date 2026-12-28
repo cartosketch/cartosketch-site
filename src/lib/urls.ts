@@ -1,3 +1,4 @@
+import labels from "../i18n/articles.json";
 export const origin = "https://cartosketch.com";
 export const og = {
   ar: "ar_AR",
@@ -32,3 +33,8 @@ export function asset(path: string) {
 export const absolute = (path: string) => new URL(asset(path), origin).href;
 export const structured = (data: unknown) =>
   JSON.stringify(data).replace(/</g, "\\u003c");
+
+export function channelTitle(group: "blog" | "gallery", lang: Language) {
+  const key = group === "blog" ? "common.nav.blog" : "common.nav.gallery";
+  return "Cartosketch " + labels[lang][key];
+}

@@ -38,7 +38,7 @@ Cartosketch lo prendi quando l'attrito di contattare il venditore, concordare le
 
 Cerca un luogo in Map e salva il progetto. Sposta la mappa, regola la visuale e controlla i quattro bordi. Si usa tutta la vista. Si parte dalla vista reale della mappa. Strade, edifici ed etichette possono cambiare.
 
-:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="Florenz-Marathon-Route im da-Vinci-Stil" caption="Maratona di Firenze — lo stesso GPX che un artista di Etsy ricalcherebbe, qui ristilizzato come studio in stile da Vinci." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="Florenz-Marathon-Route im da-Vinci-Stil" caption="Maratona di Firenze — lo stesso GPX che un artista di Etsy ricalcherebbe, qui ristilizzato come studio in stile da Vinci." beforeLabel="GPX su Mapbox"
 :::
 
 ## Dimensione per dimensione

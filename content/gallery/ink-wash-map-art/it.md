@@ -8,7 +8,7 @@ date: '2026-06-11'
 author: Jack Pan
 readingTime: 5 min di lettura
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -29,6 +29,9 @@ La pittura a inchiostro — in cinese shui-mo — nacque nelle dinastie Tang e S
 Una mappa è densa di informazioni; la pittura a inchiostro è l'arte dell'omissione. È proprio questa tensione a funzionare. Le creste diventano pochi tratti che si dissolvono, i fiumi pallide fasce di carta non dipinta, e la nebbia inghiotte il groviglio ai margini, lasciando solo le forme essenziali. Una tavolozza monocromatica — dal nero carbone al grigio argento — risulta quieta e senza tempo alla parete. Si addice particolarmente a terreni naturali drammatici: cime carsiche, valli fluviali, coste nebbiose e città antiche con i monti alle spalle.
 
 :::compare before="/examples/map/styles/ink-wash-guilin-input.png" after="/examples/map/styles/ink-wash-guilin-sketch.jpg" alt="Guilin und der Li-Fluss, China, im Tuschemalerei-Stil" caption="Guilin e il fiume Li, Cina — le cime carsiche e il fiume sinuoso si dissolvono in morbidi lavaggi grigi e carta aperta." beforeLabel="Mapbox"
+:::
+
+:::youtube key="ink"
 :::
 
 ## Come fare il tuo

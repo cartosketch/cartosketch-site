@@ -1,30 +1,129 @@
 [
   {
     "date": "2026-12-26",
-    "title": "World V3 · Minecraft Java Edition 1.20.4",
+    "title": {
+      "en": "World V3 · Minecraft Java Edition 1.20.4",
+      "fr": "World V3 · Minecraft Java Edition 1.20.4",
+      "de": "World V3 · Minecraft Java Edition 1.20.4",
+      "es": "World V3 · Minecraft Java Edition 1.20.4",
+      "it": "World V3 · Minecraft Java Edition 1.20.4",
+      "pt": "World V3 · Minecraft Java Edition 1.20.4",
+      "ar": "World V3 · Minecraft Java Edition 1.20.4",
+      "ko": "World V3 · Minecraft Java Edition 1.20.4",
+      "ja": "World V3 · Minecraft Java Edition 1.20.4",
+      "zh": "World V3 · Minecraft Java Edition 1.20.4"
+    },
     "world": true,
     "sections": []
   },
   {
     "version": "1.10.0",
     "date": "2026-12-20",
-    "title": "City miniatures and travel photos",
-    "summary": "Start in New with a Diorama, Photo, Map or Route. Explore three city models in the gallery and follow a London street from the map to a downloadable 3D file.",
+    "title": {
+      "en": "City miniatures and travel photos",
+      "fr": "Miniatures de la ville et photos de voyage",
+      "de": "Stadtminiaturen und Reisefotos",
+      "es": "Miniaturas de la ciudad y fotos de viajes",
+      "it": "Miniature della città e foto di viaggio",
+      "pt": "Miniaturas da cidade e fotos de viagens",
+      "ar": "منمنمات المدينة وصور السفر",
+      "ko": "도시 미니어처 및 여행 사진",
+      "ja": "都市のミニチュアと旅行の写真",
+      "zh": "城市缩影和旅行照片"
+    },
+    "summary": {
+      "en": "Start in New with a Diorama, Photo, Map or Route. Explore three city models in the gallery and follow a London street from the map to a downloadable 3D file.",
+      "fr": "Commencez avec un Diorama, Photo, Map ou Route. Explorez trois modèles de la ville dans la galerie et suivez une rue de Londres depuis la carte vers un fichier 3D téléchargeable.",
+      "de": "Starten Sie neu mit einem Diorama, Photo, Map oder Route. Entdecken Sie drei Stadtmodelle in der Galerie und folgen Sie einer Londoner Straße von der Karte zu einer herunterladbaren 3D-Datei.",
+      "es": "Comience en nuevo con Diorama, Photo, Map o Route. Explore tres modelos de ciudad en la galería y siga una calle de Londres desde el mapa hasta un archivo 3D descargable.",
+      "it": "Inizia da nuovo con Diorama, Photo, Map o Route. Esplora tre modelli di città nella galleria e segui una strada di Londra dalla mappa a un file 3D scaricabile.",
+      "pt": "Comece novo com um Diorama, Photo, Map ou Route. Explore três modelos da cidade na galeria e siga uma rua de Londres do mapa para um arquivo 3D para download.",
+      "ar": "ابدأ بـ Diorama أو Photo أو Map أو Route. استكشف ثلاثة طرازات من المدن في المعرض واتبع أحد شوارع لندن من الخريطة إلى ملف 3D قابل للتنزيل.",
+      "ko": "Diorama, Photo, Map 또는 Route로 새롭게 시작하십시오. 갤러리에서 세 가지 도시 모델을 탐색하고 지도에서 다운로드 가능한 3D 파일로 런던 거리를 따라가십시오.",
+      "ja": "Diorama、Photo、Map、または Route で新しく開始します。 ギャラリーで 3 つの都市モデルを探索し、地図からダウンロード可能な 3D ファイルまでロンドン通りをたどります。",
+      "zh": "使用 Diorama、Photo、Map 或 Route 以新的方式启动。 探索画廊中的三个城市模型，并从地图上沿着伦敦街道到可下载的 3D 文件。"
+    },
     "sections": [
       {
         "tag": "feature",
         "items": [
-          "Diorama introduced square map framing. Today, Get quote is free and delivery costs 5 credits for 256 × 256 m or 8 credits for 512 × 512 m. The ZIP includes the GLB and preview.",
-          "London, Chicago and Florence have eight sample views each. Open a location to frame your own 256 m or 512 m model.",
-          "Photo introduced cropping and version history. Today it offers the same 26 styles as Map and Route.",
-          "Overview now fills the screen with your map, route and Diorama projects.",
-          "World creation was paused in this release. Existing saves remained downloadable. World V3 has since reopened creation."
+          {
+            "en": "Diorama introduced square map framing. Today, Get quote is free and delivery costs 5 credits for 256 × 256 m or 8 credits for 512 × 512 m. The ZIP includes the GLB and preview.",
+            "fr": "Diorama a introduit le cadrage de la carte carrée. Aujourd'hui, Get quote est gratuit et la livraison coûte 5 crédits pour 256 × 256 m ou 8 crédits pour 512 × 512 m. Le ZIP comprend le GLB et l'aperçu.",
+            "de": "Diorama führte quadratische Kartenrahmen ein. Heute ist Get quote kostenlos und die Lieferung kostet 5 Credits für 256 × 256 m oder 8 Credits für 512 × 512 m. Das ZIP enthält das GLB und die Vorschau.",
+            "es": "Diorama introdujo el marco de mapa cuadrado. Hoy, Get quote es gratuito y la entrega cuesta 5 créditos para 256 × 256 m o 8 créditos para 512 × 512 m. El ZIP incluye el GLB y la vista previa.",
+            "it": "Diorama ha introdotto l'inquadratura della mappa quadrata. Oggi, Get quote è gratuito e costa 5 crediti per 256 × 256 m o 8 crediti per 512 × 512 m. Lo ZIP include GLB e Anteprima.",
+            "pt": "Diorama introduziu o enquadramento de mapas quadrados. Hoje, o Get quote é gratuito e a entrega custa 5 créditos para 256 × 256 m ou 8 créditos para 512 × 512 m. O ZIP inclui o GLB e o Preview.",
+            "ar": "قدم Diorama تأطير خريطة مربعة. اليوم ، Get quote مجاني ويكلف التوصيل 5 أرصدة لـ 256 × 256 m أو 8 أرصدة لـ 512 × 512 m. يتضمن ZIP GLB ومعاينة.",
+            "ko": "Diorama는 정사각형 맵 프레임을 도입했습니다. 오늘날 Get quote는 무료이며 배송료는 256 × 256 m의 경우 5크레딧 또는 512 × 512 m의 경우 8크레딧입니다. ZIP에는 GLB 및 미리보기가 포함되어 있습니다.",
+            "ja": "Diorama は、スクエア マップ フレーミングを導入しました。 現在、Get quote は無料で、配送料は 256 × 256 m の場合は 5 クレジット、512 × 512 m の場合は 8 クレジットです。 ZIP には、GLB とプレビューが含まれています。",
+            "zh": "Diorama 引入了正方形地图框架。 今天，Get quote 是免费的，256 × 256 m 的交付费用为 5 个积分，512 × 512 m 的交付费用为 8 个积分。 ZIP 包括 GLB 和预览。"
+          },
+          {
+            "en": "London, Chicago and Florence have eight sample views each. Open a location to frame your own 256 m or 512 m model.",
+            "fr": "London, Chicago et Florence ont huit exemples de vues. Ouvrez un emplacement pour encadrer votre propre modèle 256 m ou 512 m.",
+            "de": "London, Chicago und Florenz haben jeweils acht Beispielansichten. Öffnen Sie einen Ort, um Ihr eigenes 256 m- oder 512 m-Modell zu rahmen.",
+            "es": "Londres, Chicago y Florencia tienen ocho vistas de muestra cada una. Abra una ubicación para enmarcar su propio modelo 256 m o 512 m.",
+            "it": "Londra, Chicago e Firenze hanno otto viste di esempio ciascuna. Apri una posizione per inquadrare il tuo modello 256 m o 512 m.",
+            "pt": "Londres, Chicago e Florença têm oito visualizações de amostra cada. Abra um local para enquadrar seu próprio modelo 256 m ou 512 m.",
+            "ar": "تتمتع كل من لندن وشيكاغو وفلورنسا بثمانية مناظر عينة لكل منها. افتح موقعًا لتأطير طراز 256 m أو 512 m الخاص بك.",
+            "ko": "런던, 시카고, 피렌체에는 각각 8개의 샘플 뷰가 있습니다. 자신의 256 m 또는 512 m 모델의 프레임을 지정할 위치를 엽니다.",
+            "ja": "ロンドン、シカゴ、フィレンツェには、それぞれ 8 つのサンプル ビューがあります。 独自の 256 m または 512 m モデルをフレーム化する場所を開きます。",
+            "zh": "伦敦、芝加哥和佛罗伦萨各有八个示例视图。 打开一个位置来构筑您自己的 256 m 或 512 m 模型。"
+          },
+          {
+            "en": "Photo introduced cropping and version history. Today it offers the same 26 styles as Map and Route.",
+            "fr": "Photo a introduit le recadrage et l'historique des versions. Aujourd'hui, il propose les mêmes 26 styles que Map et Route.",
+            "de": "Photo hat das Zuschneiden und den Versionsverlauf eingeführt. Heute bietet es die gleichen 26 Stile wie Map und Route.",
+            "es": "Photo introdujo el historial de recortes y versiones. Hoy ofrece los mismos 26 estilos que Map y Route.",
+            "it": "Photo ha introdotto il ritaglio e la cronologia delle versioni. Oggi offre gli stessi 26 stili di Map e Route.",
+            "pt": "O Photo introduziu o histórico de cortes e versões. Hoje oferece os mesmos 26 estilos que Map e Route.",
+            "ar": "قدم Photo محفوظات الاقتصاص والإصدار. يقدم اليوم نفس 26 أنماطًا مثل Map و Route.",
+            "ko": "Photo는 자르기 및 버전 기록을 도입했습니다. 오늘날에는 Map 및 Route와 동일한 26가지 스타일을 제공합니다.",
+            "ja": "Photo は、トリミングとバージョン履歴を導入しました。 現在、Map および Route と同じ 26 のスタイルを提供しています。",
+            "zh": "Photo 引入了裁剪和版本历史。 今天，它提供了与 Map 和 Route 相同的 26 种样式。"
+          },
+          {
+            "en": "Overview now fills the screen with your map, route and Diorama projects.",
+            "fr": "Présentation Remplit maintenant l'écran avec vos projets de carte, d'itinéraire et de Diorama.",
+            "de": "Übersicht füllt jetzt den Bildschirm mit Ihren MAP-, Route- und Diorama-Projekten.",
+            "es": "Descripción general ahora llena la pantalla con su mapa, ruta y proyectos Diorama.",
+            "it": "Panoramica Ora riempie lo schermo con i tuoi progetti Mappa, Route e Diorama.",
+            "pt": "Visão geral agora preenche a tela com seus projetos de mapa, rota e Diorama.",
+            "ar": "نظرة عامة الآن تملأ الشاشة بخريطتك وطريقك ومشاريع Diorama.",
+            "ko": "개요 이제 지도, 경로 및 Diorama 프로젝트로 화면을 채웁니다.",
+            "ja": "概要 画面にマップ、ルート、および Diorama プロジェクトが表示されます。",
+            "zh": "概述 现在用您的地图、路线和 Diorama 项目填充屏幕。"
+          },
+          {
+            "en": "World creation was paused in this release. Existing saves remained downloadable. World V3 has since reopened creation.",
+            "fr": "La création de World a été suspendue dans cette version. Les sauvegardes existantes sont restées téléchargeables. World V3 a depuis rouvert la création.",
+            "de": "Die World-Erstellung wurde in dieser Version angehalten. Vorhandene Speicherungen blieben herunterladbar. World V3 hat die Schöpfung seitdem wieder geöffnet.",
+            "es": "La creación de World se detuvo en esta versión. Los guardados existentes permanecieron descargables. World V3 ha reabierto desde entonces la creación.",
+            "it": "La creazione di World è stata messa in pausa in questa versione. I salvataggi esistenti sono rimasti scaricabili. Da allora World V3 ha riaperto la creazione.",
+            "pt": "A criação do World foi pausada nesta versão. Os salvamentos existentes permaneceram para download. O World V3 reabriu a criação.",
+            "ar": "تم إيقاف إنشاء World مؤقتًا في هذا الإصدار. ظلت عمليات الحفظ الحالية قابلة للتنزيل. أعادت World V3 فتح الإنشاء منذ ذلك الحين.",
+            "ko": "이 릴리스에서 World 생성이 일시 중지되었습니다. 기존 저장은 다운로드할 수 있습니다. World V3는 그 이후로 Creation을 다시 열었습니다.",
+            "ja": "このリリースでは、World の作成は一時停止されました。 既存の保存はダウンロード可能でした。 World V3 はその後、作成を再開しました。",
+            "zh": "在此版本中暂停了 World 创建。 现有的保存仍然可下载。 World V3 已经重新打开了创建。"
+          }
         ]
       },
       {
         "tag": "bug_fixed",
         "items": [
-          "Eligible interrupted Diorama builds can resume once on the original order. A successful delivery is charged once."
+          {
+            "en": "Eligible interrupted Diorama builds can resume once on the original order. A successful delivery is charged once.",
+            "fr": "Les générations Diorama interrompues éligibles peuvent reprendre une fois sur la commande d'origine. Une livraison réussie est facturée une fois.",
+            "de": "Berechtigte unterbrochene Diorama-Builds können einmalig bei der ursprünglichen Bestellung fortgesetzt werden. Eine erfolgreiche Lieferung wird einmal berechnet.",
+            "es": "Las compilaciones Diorama interrumpidas elegibles pueden reanudarse una vez en el pedido original. Una entrega exitosa se cobra una vez.",
+            "it": "Le build Diorama interrotte idonee possono riprendere una volta sull'ordine originale. Una consegna riuscita viene addebitata una volta.",
+            "pt": "As compilações interrompidas do Diorama elegíveis podem ser retomadas uma vez no pedido original. Uma entrega bem-sucedida é cobrada uma vez.",
+            "ar": "يمكن استئناف إصدارات Diorama المتقطعة المؤهلة مرة واحدة في الطلب الأصلي. يتم فرض رسوم تسليم ناجحة مرة واحدة.",
+            "ko": "적격 중단된 Diorama 빌드는 원래 주문에서 한 번 재개할 수 있습니다. 성공적인 배송은 한 번 청구됩니다.",
+            "ja": "適格な中断された Diorama ビルドは、元の注文で 1 回再開できます。 成功した配達には 1 回課金されます。",
+            "zh": "符合条件的中断 Diorama 构建可以在原始订单上恢复一次。 一次成功的交付收取一次。"
+          }
         ]
       }
     ]
@@ -32,27 +131,159 @@
   {
     "version": "1.9.0",
     "date": "2026-10-12",
-    "title": "Create with AI chat",
-    "summary": "Chat introduced plans for maps, route posters and Minecraft worlds.",
+    "title": {
+      "en": "Create with AI chat",
+      "fr": "Créer avec le chat AI",
+      "de": "Erstellen Sie mit KI-Chat",
+      "es": "Crear con chat de IA",
+      "it": "Crea con la chat AI",
+      "pt": "Criar com o chat de IA",
+      "ar": "إنشاء مع دردشة AI",
+      "ko": "AI 채팅으로 생성합니다",
+      "ja": "AI チャットで作成します",
+      "zh": "使用 AI 聊天创建"
+    },
+    "summary": {
+      "en": "Chat introduced plans for maps, route posters and Minecraft worlds.",
+      "fr": "Chat a introduit des plans pour les cartes, les affiches d'itinéraires et les mondes Minecraft.",
+      "de": "Chat führte Pläne für Karten, Routenplakate und Minecraft-Welten ein.",
+      "es": "Chat introdujo planes para mapas, carteles de rutas y mundos de Minecraft.",
+      "it": "Chat ha introdotto i piani per mappe, poster di percorsi e mondi Minecraft.",
+      "pt": "Chat introduziu planos para mapas, pôsteres de rotas e mundos de Minecraft.",
+      "ar": "قدمت Chat خططًا للخرائط وملصقات المسار وعوالم Minecraft.",
+      "ko": "Chat은 지도, 경로 포스터 및 Minecraft 세계에 대한 계획을 도입했습니다.",
+      "ja": "チャットでは、地図、ルート ポスター、Minecraft の世界の計画を導入しました。",
+      "zh": "聊天介绍了地图、路线海报和 Minecraft 世界的计划。"
+    },
     "sections": [
       {
         "tag": "feature",
         "items": [
-          "Chat introduced a way to start a project from a place or a GPS file.",
-          "The editor shows the credit cost before you start. Credits are charged on delivery.",
-          "Chats are saved, and each map, route, or world links back to its chat.",
-          "Buying a credit pack from a download keeps that artwork's clean, watermark-free version unlocked.",
-          "Short on credits for a Minecraft world? Top up and return straight to the same area."
+          {
+            "en": "Chat introduced a way to start a project from a place or a GPS file.",
+            "fr": "Chat a introduit un moyen de démarrer un projet à partir d'un lieu ou d'un fichier GPS.",
+            "de": "Chat hat eine Möglichkeit eingeführt, ein Projekt von einem Ort oder einer GPS-Datei aus zu starten.",
+            "es": "Chat introdujo una forma de iniciar un proyecto desde un lugar o un archivo GPS.",
+            "it": "La chat ha introdotto un modo per avviare un progetto da un luogo o da un file GPS.",
+            "pt": "O bate-papo introduziu uma maneira de iniciar um projeto a partir de um local ou de um arquivo GPS.",
+            "ar": "قدمت الدردشة طريقة لبدء مشروع من مكان أو ملف GPS.",
+            "ko": "채팅은 장소나 GPS 파일에서 프로젝트를 시작하는 방법을 소개했습니다.",
+            "ja": "チャットは、ある場所または GPS ファイルからプロジェクトを開始する方法を導入しました。",
+            "zh": "聊天介绍了一种从地方或 GPS 文件启动项目的方法。"
+          },
+          {
+            "en": "The editor shows the credit cost before you start. Credits are charged on delivery.",
+            "fr": "L'éditeur affiche le coût du crédit avant de commencer. Les crédits sont facturés à la livraison.",
+            "de": "Der Editor zeigt die Kreditkosten vor dem Start an. Credits werden bei Lieferung in Rechnung gestellt.",
+            "es": "El editor muestra el costo de crédito antes de comenzar. Los créditos se cobran en la entrega.",
+            "it": "L'editor mostra il costo del credito prima di iniziare. I crediti vengono addebitati alla consegna.",
+            "pt": "O editor mostra o custo do crédito antes de você começar. Os créditos são cobrados na entrega.",
+            "ar": "يعرض المحرر تكلفة الرصيد قبل أن تبدأ. يتم احتساب الأرصدة عند التسليم.",
+            "ko": "편집자는 시작하기 전에 크레딧 비용을 표시합니다. 배송 시 크레딧이 청구됩니다.",
+            "ja": "エディターは、開始前にクレジット コストを表示します。 クレジットは配送時に課金されます。",
+            "zh": "在开始之前，编辑器会显示信用成本。 积分是在交货时收取的。"
+          },
+          {
+            "en": "Chats are saved, and each map, route, or world links back to its chat.",
+            "fr": "Les chats sont enregistrés, et chaque carte, itinéraire ou lien mondial retourne à son chat.",
+            "de": "Chats werden gespeichert, und jede Karte, Route oder Welt verbindet sich zurück zu ihrem Chat.",
+            "es": "Los chats se guardan y cada mapa, ruta o mundo se vincula a su chat.",
+            "it": "Le chat vengono salvate e ogni mappa, percorso o mondo si collega alla sua chat.",
+            "pt": "Os bate-papos são salvos e cada mapa, rota ou links do mundo de volta ao seu bate-papo.",
+            "ar": "يتم حفظ الدردشات، وتعود كل خريطة أو مسار أو رابط إلى الدردشة الخاصة بها.",
+            "ko": "채팅이 저장되고 각 지도, 경로 또는 세계가 채팅으로 다시 연결됩니다.",
+            "ja": "チャットが保存され、各マップ、ルート、またはワールド リンクがチャットに戻ります。",
+            "zh": "聊天被保存，每个地图、路由或世界链接回到其聊天。"
+          },
+          {
+            "en": "Buying a credit pack from a download keeps that artwork's clean, watermark-free version unlocked.",
+            "fr": "L'achat d'un pack de crédits à partir d'un téléchargement permet de débloquer la version propre et sans filigrane de cette œuvre d'art.",
+            "de": "Der Kauf eines Kreditpakets aus einem Download hält die saubere, wasserzeichenfreie Version dieses Kunstwerks frei.",
+            "es": "Comprar un paquete de crédito de una descarga mantiene desbloqueada la versión limpia y libre de marcas de agua de esa obra de arte.",
+            "it": "L'acquisto di un pacchetto di credito da un download mantiene sbloccata la versione pulita e senza filigrana.",
+            "pt": "Comprar um pacote de crédito de um download mantém a versão limpa e sem marcas d'água desbloqueadas.",
+            "ar": "إن شراء حزمة ائتمان من تنزيل يحافظ على إصدار هذا العمل الفني نظيفًا وخالي من العلامات المائية غير مقفل.",
+            "ko": "다운로드에서 신용 팩을 구입하면 해당 작품의 깨끗하고 워터마크가 없는 버전이 잠금 해제된 상태로 유지됩니다.",
+            "ja": "ダウンロードからクレジット パックを購入すると、アートワークのクリーンで透かしのないバージョンのロックが解除されます。",
+            "zh": "从下载中购买信用包可以使艺术品的干净、无水印的版本解锁。"
+          },
+          {
+            "en": "Short on credits for a Minecraft world? Top up and return straight to the same area.",
+            "fr": "Vous manquez de crédits pour un monde Minecraft ? Rechargez et retournez directement dans la même zone.",
+            "de": "Mangel an Credits für eine Minecraft-Welt? Auffüllen und direkt in den gleichen Bereich zurückkehren.",
+            "es": "corto de créditos para un mundo de Minecraft? Rellene y regrese directamente a la misma zona.",
+            "it": "A corto di crediti per un mondo Minecraft? Rabboccare e tornare direttamente nella stessa area.",
+            "pt": "Curto em créditos para um mundo de minecraft? Complete e retorne diretamente para a mesma área.",
+            "ar": "اختصارا على الأرصدة لعالم ماين كرافت؟ قم بالتعبئة والعودة مباشرة إلى نفس المنطقة.",
+            "ko": "Minecraft 세계의 크레딧이 부족합니까? 위로 올라가서 같은 지역으로 바로 돌아갑니다.",
+            "ja": "Minecraft の世界のクレジットが不足していますか? 満タンにして、同じエリアに直行します。",
+            "zh": "Minecraft 世界的积分不足？ 加满并直接返回同一区域。"
+          }
         ]
       },
       {
         "tag": "bug_fixed",
         "items": [
-          "New accounts receive the 1-credit signup gift again.",
-          "Minecraft world previews load reliably.",
-          "Latitude/longitude search works again.",
-          "Fixed map editor crashes on some browsers.",
-          "The dashboard no longer fails to load right after an update."
+          {
+            "en": "New accounts receive the 1-credit signup gift again.",
+            "fr": "Les nouveaux comptes reçoivent à nouveau le cadeau d'inscription à 1 crédit.",
+            "de": "Neue Konten erhalten das 1-Credit-Anmeldegeschenk erneut.",
+            "es": "Las nuevas cuentas reciben nuevamente el regalo de registro de 1 crédito.",
+            "it": "I nuovi account ricevono di nuovo il regalo di registrazione a 1 credito.",
+            "pt": "Novas contas recebem o presente de inscrição de 1 crédito novamente.",
+            "ar": "تحصل الحسابات الجديدة على هدية الاشتراك 1-Credit مرة أخرى.",
+            "ko": "새 계정은 1-Credit 가입 선물을 다시 받습니다.",
+            "ja": "新しいアカウントは、1 クレジットのサインアップ ギフトを再び受け取ります。",
+            "zh": "新帐户再次收到 1 积分注册礼物。"
+          },
+          {
+            "en": "Minecraft world previews load reliably.",
+            "fr": "Minecraft World Previews se charge de manière fiable.",
+            "de": "Minecraft World Previews werden zuverlässig geladen.",
+            "es": "Las vistas previas de Minecraft World se cargan de manera confiable.",
+            "it": "Le anteprime di Minecraft World si caricano in modo affidabile.",
+            "pt": "As visualizações do Minecraft World carregam de forma confiável.",
+            "ar": "معاينات Minecraft World تحميل بشكل موثوق.",
+            "ko": "Minecraft World 미리보기가 안정적으로 로드됩니다.",
+            "ja": "Minecraft World のプレビューは確実に読み込まれます。",
+            "zh": "Minecraft World 可靠地预览加载。"
+          },
+          {
+            "en": "Latitude/longitude search works again.",
+            "fr": "La recherche de latitude/longitude fonctionne à nouveau.",
+            "de": "Die Breiten- / Längensuche funktioniert wieder.",
+            "es": "La latitud/longitud de búsqueda funciona de nuevo.",
+            "it": "La ricerca di latitudine/longitudine funziona di nuovo.",
+            "pt": "A pesquisa de latitude/longitude funciona novamente.",
+            "ar": "يعمل البحث عن خطوط الطول / الطول مرة أخرى.",
+            "ko": "위도/경도 검색이 다시 작동합니다.",
+            "ja": "緯度/経度検索が再び機能します。",
+            "zh": "纬度/经度搜索再次起作用。"
+          },
+          {
+            "en": "Fixed map editor crashes on some browsers.",
+            "fr": "Correction des plantages de l'éditeur de cartes sur certains navigateurs.",
+            "de": "Bei einigen Browsern wurde ein Absturz des Karteneditors behoben.",
+            "es": "Se corrigieron los bloqueos del editor de mapas en algunos navegadores.",
+            "it": "Risolto il crash dell'editor di mappe su alcuni browser.",
+            "pt": "Corrigimos falhas no editor de mapas em alguns navegadores.",
+            "ar": "تعطل محرر الخرائط الثابت على بعض المتصفحات.",
+            "ko": "일부 브라우저에서 지도 편집기 충돌이 수정되었습니다.",
+            "ja": "一部のブラウザでマップ エディタがクラッシュする問題を修正しました。",
+            "zh": "修复了某些浏览器上的地图编辑器崩溃。"
+          },
+          {
+            "en": "The dashboard no longer fails to load right after an update.",
+            "fr": "Le tableau de bord ne parvient plus à se charger juste après une mise à jour.",
+            "de": "Das Dashboard kann nicht mehr direkt nach einem Update geladen werden.",
+            "es": "El panel ya no se carga justo después de una actualización.",
+            "it": "Il dashboard non viene più caricato subito dopo un aggiornamento.",
+            "pt": "O painel não mais falha ao carregar logo após uma atualização.",
+            "ar": "لم تعد لوحة التحكم تفشل في التحميل بعد التحديث مباشرة.",
+            "ko": "업데이트 직후 대시보드가 더 이상 로드되지 않습니다.",
+            "ja": "ダッシュボードは、更新直後に読み込まれなくなりました。",
+            "zh": "更新后，仪表板不再无法立即加载。"
+          }
         ]
       }
     ]
@@ -60,30 +291,195 @@
   {
     "version": "1.8.0",
     "date": "2026-08-18",
-    "title": "A smoother start, mobile-first editing & richer worlds",
-    "summary": "Creating your first project is faster, editors work better across phones and tablets, and Minecraft worlds gain richer buildings, terrain, tunnels, water, trees, and signage.",
+    "title": {
+      "en": "A smoother start, mobile-first editing & richer worlds",
+      "fr": "Un démarrage plus fluide, une édition mobile et des mondes plus riches",
+      "de": "Ein reibungsloserer Start, Mobile-First-Bearbeitung und reichere Welten",
+      "es": "Un comienzo más suave, edición móvil y mundos más ricos",
+      "it": "Un inizio più agevole, editing mobile-first e mondi più ricchi",
+      "pt": "Um começo mais suave, edição para dispositivos móveis e mundos mais ricos",
+      "ar": "بداية أكثر سلاسة وتحرير أول للهاتف المحمول وعوالم أكثر ثراءً",
+      "ko": "더 부드러운 시작, 모바일 우선 편집 및 더 풍부한 세계",
+      "ja": "よりスムーズなスタート、モバイル ファーストの編集とより豊かな世界",
+      "zh": "更顺畅的开始，移动优先的编辑和更丰富的世界"
+    },
+    "summary": {
+      "en": "Creating your first project is faster, editors work better across phones and tablets, and Minecraft worlds gain richer buildings, terrain, tunnels, water, trees, and signage.",
+      "fr": "La création de votre premier projet est plus rapide, les éditeurs fonctionnent mieux sur les téléphones et les tablettes, et les mondes Minecraft gagnent des bâtiments, des terrains, des tunnels, de l'eau, des arbres et des panneaux de signalisation.",
+      "de": "Das Erstellen Ihres ersten Projekts ist schneller, die Redakteure arbeiten besser über Telefone und Tablets, und Minecraft-Welten gewinnen reichere Gebäude, Gelände, Tunnel, Wasser, Bäume und Beschilderungen.",
+      "es": "La creación de su primer proyecto es más rápida, los editores funcionan mejor en teléfonos y tabletas, y los mundos de Minecraft obtienen edificios más ricos, terrenos, túneles, agua, árboles y señalización.",
+      "it": "La creazione del tuo primo progetto è più veloce, gli editori funzionano meglio su telefoni e tablet e i mondi di Minecraft ottengono edifici, terreno, tunnel, acqua, alberi e segnaletica più ricchi.",
+      "pt": "Criar seu primeiro projeto é mais rápido, os editores funcionam melhor em telefones e tablets, e os mundos do Minecraft ganham edifícios, terrenos, túneis, água, árvores e sinalização mais ricos.",
+      "ar": "إن إنشاء مشروعك الأول أسرع ، ويعمل المحررون بشكل أفضل عبر الهواتف والأجهزة اللوحية ، وتكتسب عوالم Minecraft مباني وتضاريس وأنفاق ومياه وأشجارًا ولافتات.",
+      "ko": "첫 번째 프로젝트를 만드는 것이 더 빠르며, 편집기는 휴대폰과 태블릿에서 더 잘 작동하며, Minecraft Worlds는 더 풍부한 건물, 터널, 물, 나무 및 간판을 얻습니다.",
+      "ja": "最初のプロジェクトの作成は、電話やタブレット全体でより優れたものにし、Minecraft の世界はより豊かな建物、地形、トンネル、水、木、標識を獲得します。",
+      "zh": "创建您的第一个项目的速度更快，编辑器可以在手机和平板电脑上更好地工作，Minecraft Worlds 获得更丰富的建筑物、地形、隧道、水、树木和标牌。"
+    },
     "sections": [
       {
         "tag": "feature",
         "items": [
-          "At this release, new accounts started with 2 free credits.",
-          "A new welcome card and one-click example locations — the Eiffel Tower, Golden Gate Bridge, Santorini, and Mount Fuji — make it easier to create a first map without searching.",
-          "Sketch editing now includes five ready-to-customize prompt suggestions for quickly exploring common improvements and visual directions.",
-          "Map, route, sketch, and Minecraft world editors now fit phones and tablets more naturally, with responsive previews, larger touch targets, safe-area support, and a three-position settings sheet.",
-          "Map and Minecraft world search now accepts decimal latitude/longitude pairs directly, alongside place names and addresses.",
-          "The Credit Pack is now $5 for 5 permanent credits, with no expiring balance or launch-promotion pricing.",
-          "The original World generator improved buildings, tunnels, vegetation, terrain and the former Luanti export.",
-          "Product landing pages are now localized across all 10 supported marketing languages."
+          {
+            "en": "At this release, new accounts started with 2 free credits.",
+            "fr": "À cette version, de nouveaux comptes ont commencé avec 2 crédits gratuits.",
+            "de": "Bei dieser Veröffentlichung starteten neue Konten mit 2 kostenlosen Credits.",
+            "es": "En este lanzamiento, las nuevas cuentas comenzaron con 2 créditos gratuitos.",
+            "it": "In questa versione, i nuovi account sono iniziati con 2 crediti gratuiti.",
+            "pt": "Neste lançamento, novas contas começaram com 2 créditos gratuitos.",
+            "ar": "في هذا الإصدار ، بدأت الحسابات الجديدة بأرصدة مجانية.",
+            "ko": "이 릴리스에서 새 계정은 2개의 무료 크레딧으로 시작되었습니다.",
+            "ja": "このリリースでは、新しいアカウントは 2 つの無料クレジットで開始されました。",
+            "zh": "在此版本中，新帐户以 2 个免费积分开头。"
+          },
+          {
+            "en": "A new welcome card and one-click example locations — the Eiffel Tower, Golden Gate Bridge, Santorini, and Mount Fuji — make it easier to create a first map without searching.",
+            "fr": "Une nouvelle carte de bienvenue et des exemples d'emplacements en un clic - la Tour Eiffel, le Golden Gate Bridge, Santorin et le Mont Fuji - facilitent la création d'une première carte sans recherche.",
+            "de": "Eine neue Begrüßungskarte und ein Klick-Beispielort - der Eiffelturm, die Golden Gate Bridge, Santorini und der Berg Fuji - erleichtern das Erstellen einer ersten Karte ohne Suchen.",
+            "es": "Una nueva tarjeta de bienvenida y ubicaciones de ejemplo con un solo clic, la Torre Eiffel, el Puente Golden Gate, Santorini y el Monte Fuji, facilitan la creación de un primer mapa sin buscar.",
+            "it": "Una nuova carta di benvenuto e posizioni di esempio con un clic - la Torre Eiffel, il Golden Gate Bridge, il Santorini e il Monte Fuji - semplificano la creazione di una prima mappa senza cercare.",
+            "pt": "Um novo cartão de boas-vindas e locais de exemplo com um clique – a Torre Eiffel, a Golden Gate Bridge, Santorini e o Monte Fuji – facilitam a criação de um primeiro mapa sem pesquisar.",
+            "ar": "بطاقة ترحيب جديدة ومواقع أمثلة بنقرة واحدة - برج إيفل وجسر البوابة الذهبية وسانتوريني وجبل فوجي - تجعل من السهل إنشاء خريطة أولى دون البحث.",
+            "ko": "새로운 환영 카드와 에펠탑, 골든 게이트 브릿지, 산토리니, 후지산 등 원클릭 예제 위치를 통해 검색 없이도 첫 번째 지도를 쉽게 만들 수 있습니다.",
+            "ja": "新しいウェルカム カードとワンクリックの例 (エッフェル塔、ゴールデン ゲート ブリッジ、サントリーニ、富士山) を使用すると、検索をしなくても最初の地図を簡単に作成できます。",
+            "zh": "一张新的欢迎卡和一键式示例位置——埃菲尔铁塔、金门大桥、圣托里尼和富士山——使无需搜索即可更轻松地创建第一张地图。"
+          },
+          {
+            "en": "Sketch editing now includes five ready-to-customize prompt suggestions for quickly exploring common improvements and visual directions.",
+            "fr": "L'édition de croquis comprend désormais cinq suggestions d'invites prêtes à personnaliser pour explorer rapidement les améliorations et les orientations visuelles.",
+            "de": "Die Skizzenbearbeitung enthält jetzt fünf bereit, um schnelle Vorschläge für die schnelle Erkundung allgemeiner Verbesserungen und visueller Anweisungen zu erstellen.",
+            "es": "La edición de bocetos ahora incluye cinco sugerencias listas para personalizar rápidamente para explorar rápidamente las mejoras comunes y las direcciones visuales.",
+            "it": "La modifica dello sketch ora include cinque suggerimenti di richiesta pronti per la personalizzazione per esplorare rapidamente miglioramenti e direzioni visive comuni.",
+            "pt": "A edição de esboços agora inclui cinco sugestões de instruções prontas para personalizar para explorar rapidamente as melhorias comuns e as direções visuais.",
+            "ar": "يتضمن Sketch Editing الآن خمسة اقتراحات سريعة جاهزة للتخصيص لاستكشاف التحسينات الشائعة والاتجاهات المرئية بسرعة.",
+            "ko": "이제 스케치 편집에는 일반적인 개선 사항과 시각적 방향을 빠르게 탐색할 수 있는 5가지 즉시 사용자 정의할 수 있는 프롬프트 제안이 포함됩니다.",
+            "ja": "スケッチ編集には、一般的な改善点と視覚的な方向性をすばやく調査するための、すぐにカスタマイズできる 5 つのプロンプトの提案が含まれています。",
+            "zh": "草图编辑现在包括五个随时自定义的提示建议，用于快速探索常见的改进和视觉方向。"
+          },
+          {
+            "en": "Map, route, sketch, and Minecraft world editors now fit phones and tablets more naturally, with responsive previews, larger touch targets, safe-area support, and a three-position settings sheet.",
+            "fr": "Les éditeurs Map, Route, Sketch et Minecraft World s'adaptent désormais plus naturellement aux téléphones et tablettes, avec des aperçus réactifs, des cibles tactiles plus importantes, une prise en charge de la zone de sécurité et une feuille de paramètres à trois positions.",
+            "de": "Map, Route, Sketch und Minecraft World Editoren passen jetzt natürlicher Telefone und Tablets mit reaktionsschnellen Vorschauen, größeren Berührungszielen, Unterstützung für sicheren Gebieten und einem Blatt mit drei Positionen.",
+            "es": "Los editores de Map, Route, Sketch y Minecraft World ahora se ajustan de manera más natural, con vistas previas receptivas, objetivos táctiles más grandes, soporte de área segura y una hoja de configuración de tres posiciones.",
+            "it": "Map, Route, Sketch e Minecraft World Editor ora si adattano a telefoni e tablet in modo più naturale, con anteprime reattive, obiettivi touch più grandi, supporto per l'area sicura e un foglio di impostazioni a tre posizioni.",
+            "pt": "Os editores Map, Route, Sketch e Minecraft World agora se adaptam a telefones e tablets com mais naturalidade, com visualizações responsivas, alvos de toque maiores, suporte a área segura e uma folha de configurações de três posições.",
+            "ar": "يتلاءم محررو Map و Route و Sketch و Minecraft World الآن مع الهواتف والأجهزة اللوحية بشكل طبيعي ، مع معاينات سريعة الاستجابة وأهداف لمس أكبر ودعم المنطقة الآمنة وورقة إعدادات ثلاثية المواضع.",
+            "ko": "Map, Route, Sketch, Minecraft World Editors는 반응형 미리보기, 더 큰 터치 타겟, 안전 영역 지원, 3위치 설정 시트를 통해 휴대폰과 태블릿을 더욱 자연스럽게 맞출 수 있습니다.",
+            "ja": "Map、Route、Sketch、および Minecraft World のエディターは、レスポンシブ プレビュー、より大きなタッチ ターゲット、セーフティ エリアのサポート、3 ポジションの設定シートを使用して、携帯電話やタブレットをより自然にフィットさせるようになりました。",
+            "zh": "Map、Route、Sketch 和 Minecraft World 编辑器现在更自然地适合手机和平板电脑，具有响应预览、更大的触摸目标、安全区域支持和三位置设置表。"
+          },
+          {
+            "en": "Map and Minecraft world search now accepts decimal latitude/longitude pairs directly, alongside place names and addresses.",
+            "fr": "Map et Minecraft World Search acceptent désormais directement les paires décimales de latitude/longitude, ainsi que les noms de lieux et les adresses.",
+            "de": "Map und Minecraft World Search akzeptiert jetzt direkt neben Ortsnamen und Adressen dezimale Breiten-/Längenpaare.",
+            "es": "Map y Minecraft World Search ahora aceptan pares de latitud/longitud decimales directamente, junto con nombres de lugares y direcciones.",
+            "it": "Map e Minecraft World Search ora accetta direttamente coppie di latitudine/longitudine decimale, insieme a nomi di luogo e indirizzi.",
+            "pt": "Map e Minecraft World Search agora aceitam pares de latitudes/longitudes decimais diretamente, juntamente com nomes de lugares e endereços.",
+            "ar": "يقبل Map و Minecraft World Search الآن أزواج خطوط الطول / الطول العشرية مباشرة ، جنبًا إلى جنب مع أسماء الأماكن والعناوين.",
+            "ko": "Map 및 Minecraft World Search는 이제 장소 이름 및 주소와 함께 10진수 위도/경도 쌍을 직접 허용합니다.",
+            "ja": "Map と Minecraft World Search は、地名と住所とともに、10 進緯度と経度のペアを直接受け入れるようになりました。",
+            "zh": "Map 和 Minecraft World Search 现在在地名和地址旁边直接接受十进制纬度/经度对。"
+          },
+          {
+            "en": "The Credit Pack is now $5 for 5 permanent credits, with no expiring balance or launch-promotion pricing.",
+            "fr": "Le Credit Pack est désormais de 5 $ pour 5 crédits permanents, sans solde d'expiration ni prix de lancement-promotion.",
+            "de": "Der Credit Pack kostet jetzt 5 US-Dollar für 5 permanente Credits, ohne dass ein ausgelaufener Guthaben oder Start-Promotion-Preise vorliegen.",
+            "es": "El Credit Pack ahora cuesta $ 5 por 5 créditos permanentes, sin saldo vencido ni precios de promoción de lanzamiento.",
+            "it": "Lo Credit Pack è ora di $ 5 per 5 crediti permanenti, senza saldo in scadenza o prezzi di promozione del lancio.",
+            "pt": "O Credit Pack agora custa US$ 5 por 5 créditos permanentes, sem saldo expirando ou preços de promoção de lançamento.",
+            "ar": "يبلغ سعر Credit Pack الآن 5 دولارات مقابل 5 أرصدة دائمة ، مع عدم وجود رصيد منتهي أو تسعير ترويج الإطلاق.",
+            "ko": "Credit Pack는 현재 5개의 영구 크레딧에 5달러이며 만료 잔액이나 출시 프로모션 가격이 없습니다.",
+            "ja": "Credit Pack は現在、5 つの永続クレジットで $5 になり、残高やローンチ プロモーションの価格設定はありません。",
+            "zh": "Credit Pack 现在是 5 美元的 5 个永久积分，没有过期的余额或启动促销定价。"
+          },
+          {
+            "en": "The original World generator improved buildings, tunnels, vegetation, terrain and the former Luanti export.",
+            "fr": "Le générateur World d'origine a amélioré les bâtiments, les tunnels, la végétation, le terrain et l'ancienne exportation Luanti.",
+            "de": "Der ursprüngliche World-Generator verbesserte Gebäude, Tunnel, Vegetation, Gelände und den ehemaligen Luanti-Export.",
+            "es": "El generador World original mejoró edificios, túneles, vegetación, terreno y la antigua exportación de Luanti.",
+            "it": "Il generatore originale World ha migliorato gli edifici, le gallerie, la vegetazione, il terreno e l'ex esportazione di Luanti.",
+            "pt": "O gerador World original melhorou edifícios, túneis, vegetação, terreno e o antigo Luanti Export.",
+            "ar": "أدى مولد World الأصلي إلى تحسين المباني والأنفاق والنباتات والتضاريس وتصدير Luanti السابق.",
+            "ko": "원래 World 발전기는 건물, 터널, 식생, 지형 및 이전 Luanti 수출을 개선했습니다.",
+            "ja": "オリジナルの World ジェネレーターは、建物、トンネル、植生、地形、および以前の Luanti 輸出を改善しました。",
+            "zh": "最初的 World 发生器改进了建筑物、隧道、植被、地形和前 Luanti 的出口。"
+          },
+          {
+            "en": "Product landing pages are now localized across all 10 supported marketing languages.",
+            "fr": "Les pages de destination des produits sont désormais localisées dans les 10 langages marketing pris en charge.",
+            "de": "Produkt-Landing-Pages sind jetzt in allen 10 unterstützten Marketingsprachen lokalisiert.",
+            "es": "Las páginas de aterrizaje de productos ahora están localizadas en los 10 lenguajes de marketing compatibles.",
+            "it": "Le pagine di destinazione del prodotto sono ora localizzate in tutte e 10 le lingue di marketing supportate.",
+            "pt": "As páginas de destino de produtos agora estão localizadas em todas as 10 linguagens de marketing compatíveis.",
+            "ar": "يتم الآن ترجمة الصفحات المقصودة للمنتج عبر جميع لغات التسويق المدعومة.",
+            "ko": "제품 방문 페이지는 이제 지원되는 10가지 마케팅 언어로 현지화되었습니다.",
+            "ja": "製品ランディング ページは、サポートされている 10 のマーケティング言語すべてにローカライズされています。",
+            "zh": "产品登陆页面现已覆盖所有 10 种支持的营销语言。"
+          }
         ]
       },
       {
         "tag": "bug_fixed",
         "items": [
-          "Place search now retries temporary Google Maps and network failures once, with clearer feedback when the service remains unavailable.",
-          "Fixed WebGL context-recovery crashes in the Minecraft world editor on iPhone, iPad, and Safari.",
-          "Dashboard editor controls now remain stable when browser translation extensions rewrite visible text.",
-          "Welcome and product emails now retry transient SMTP failures while keeping a stable message identity to reduce duplicate delivery.",
-          "Subscription access is revoked promptly after a failed renewal and restored correctly when billing recovers."
+          {
+            "en": "Place search now retries temporary Google Maps and network failures once, with clearer feedback when the service remains unavailable.",
+            "fr": "Place Search Now réessaye une fois les pannes Google Maps et réseau, avec une rétroaction plus claire lorsque le service reste indisponible.",
+            "de": "Platzieren Sie die Suche jetzt wiederholen temporäre Google Maps und Netzwerkfehler mit klarerem Feedback, wenn der Dienst nicht verfügbar ist.",
+            "es": "La búsqueda de lugares ahora vuelve a intentar Google Maps temporal y fallas de red una vez, con comentarios más claros cuando el servicio no está disponible.",
+            "it": "Place Search Now riprova Google Maps temporaneo e errori di rete una volta, con un feedback più chiaro quando il servizio rimane non disponibile.",
+            "pt": "A busca por local agora tenta novamente o Google Maps e as falhas de rede uma vez, com feedback mais claro quando o serviço permanece indisponível.",
+            "ar": "يقوم البحث الآن بإعادة محاولة Google Maps مؤقتًا وفشل الشبكة مرة واحدة ، مع تعليقات أوضح عندما تظل الخدمة غير متوفرة.",
+            "ko": "이제 위치 검색은 서비스를 사용할 수 없을 때 더 명확한 피드백과 함께 임시 Google Maps 및 네트워크 오류를 한 번 다시 시도합니다.",
+            "ja": "場所の検索は、一時的な Google Maps とネットワークの障害を 1 回再試行します。サービスが利用できない場合は、より明確なフィードバックが得られます。",
+            "zh": "立即位置搜索 立即重试临时 Google Maps 和网络故障，当服务仍然不可用时，反馈更清晰。"
+          },
+          {
+            "en": "Fixed WebGL context-recovery crashes in the Minecraft world editor on iPhone, iPad, and Safari.",
+            "fr": "Correction de plantages de récupération de contexte WebGL dans l'éditeur Minecraft World sur iPhone, iPad et Safari.",
+            "de": "Abstürze der WebGL-Kontextwiederherstellung im Minecraft World Editor auf iPhone, iPad und Safari wurde behoben.",
+            "es": "Se corrigieron bloqueos de recuperación de contexto de WebGL en el editor mundial de Minecraft en iPhone, iPad y Safari.",
+            "it": "Risolto il problema con il recupero del contesto WebGL nell'editor di Minecraft World su iPhone, iPad e Safari.",
+            "pt": "Corrigimos falhas na recuperação de contexto do WebGL no Minecraft World Editor no iPhone, iPad e Safari.",
+            "ar": "تم إصلاح تعطل WebGL Context-Recovery في محرر Minecraft World على iPhone و iPad و Safari.",
+            "ko": "iPhone, iPad 및 Safari의 Minecraft World 편집기에서 WebGL 컨텍스트 복구 충돌이 수정되었습니다.",
+            "ja": "iPhone、iPad、Safari の Minecraft World Editor で WebGL コンテキスト リカバリーがクラッシュする問題を修正しました。",
+            "zh": "修复了 iPhone、iPad 和 Safari 上的 Minecraft 世界编辑器中的 WebGL 上下文恢复崩溃。"
+          },
+          {
+            "en": "Dashboard editor controls now remain stable when browser translation extensions rewrite visible text.",
+            "fr": "Les contrôles de l'éditeur de tableau de bord restent désormais stables lorsque les extensions de traduction du navigateur réécrivent le texte visible.",
+            "de": "Das Dashboard-Editor-Steuerelement bleibt jetzt stabil, wenn Browser-Übersetzungserweiterungen sichtbaren Text neu schreiben.",
+            "es": "Los controles del Editor del Tablero ahora permanecen estables cuando las extensiones de traducción del navegador reescriben el texto visible.",
+            "it": "I controlli dell'editor di dashboard ora rimangono stabili quando le estensioni di traduzione del browser riscrivono il testo visibile.",
+            "pt": "Os controles do Editor de Painel agora permanecem estáveis quando as extensões de tradução do navegador reescrevem o texto visível.",
+            "ar": "تظل عناصر التحكم في محرر لوحة المعلومات مستقرة الآن عند إعادة كتابة ملحقات ترجمة المتصفح للنص المرئي.",
+            "ko": "이제 브라우저 번역 확장 프로그램이 표시되는 텍스트를 다시 작성할 때 대시보드 편집기 컨트롤이 안정적으로 유지됩니다.",
+            "ja": "ブラウザの翻訳拡張機能が目に見えるテキストを書き換えても、ダッシュボード エディタのコントロールは安定したままになります。",
+            "zh": "当浏览器翻译扩展重写可见文本时，仪表板编辑器控件现在保持稳定。"
+          },
+          {
+            "en": "Welcome and product emails now retry transient SMTP failures while keeping a stable message identity to reduce duplicate delivery.",
+            "fr": "Les e-mails de bienvenue et de produits retentent désormais de transitoires échecs SMTP tout en conservant une identité de message stable pour réduire la livraison en double.",
+            "de": "Willkommens- und Produkt-E-Mails versuchen jetzt, vorübergehende SMTP-Fehler zu wiederholen, während eine stabile Nachrichtenidentität beibehalten wird, um die doppelte Zustellung zu reduzieren.",
+            "es": "Los correos electrónicos de bienvenida y del producto ahora vuelven a intentar fallas transitorias de SMTP mientras mantienen una identidad de mensaje estable para reducir la entrega duplicada.",
+            "it": "Le e-mail di benvenuto e dei prodotti ora riprovano i guasti SMTP transitori mantenendo un'identità di messaggio stabile per ridurre la consegna duplicata.",
+            "pt": "Emails de boas-vindas e produtos agora tentam novamente falhas transitórias SMTP, mantendo uma identidade de mensagem estável para reduzir a entrega duplicada.",
+            "ar": "تعيد رسائل الترحيب والبريد الإلكتروني الخاصة بالمنتج الآن محاولة فشل SMTP العابر مع الحفاظ على هوية رسالة مستقرة لتقليل التسليم المكرر.",
+            "ko": "이제 환영 및 제품 이메일이 중복 전송을 줄이기 위해 안정적인 메시지 ID를 유지하면서 일시적인 SMTP 오류를 다시 시도합니다.",
+            "ja": "ウェルカム メールと製品の電子メールは、安定したメッセージ アイデンティティを維持しながら、一時的な SMTP 障害を再試行して、重複する配信を減らすようになりました。",
+            "zh": "欢迎和产品电子邮件现在重试瞬态 SMTP 故障，同时保持稳定的消息标识以减少重复传递。"
+          },
+          {
+            "en": "Subscription access is revoked promptly after a failed renewal and restored correctly when billing recovers.",
+            "fr": "L'accès à l'abonnement est révoqué rapidement après un renouvellement échoué et restauré correctement lors de la récupération de la facturation.",
+            "de": "Der Abonnementzugriff wird nach einer fehlgeschlagenen Verlängerung sofort widerrufen und bei der Wiederherstellung der Rechnungsstellung korrekt wiederhergestellt.",
+            "es": "El acceso a la suscripción se revoca de inmediato después de una renovación fallida y se restaura correctamente cuando se recupera la facturación.",
+            "it": "L'accesso all'abbonamento viene revocato prontamente dopo un rinnovo fallito e ripristinato correttamente durante il recupero della fatturazione.",
+            "pt": "O acesso à assinatura é revogado imediatamente após uma falha na renovação e restaurado corretamente quando o faturamento se recupera.",
+            "ar": "يتم إلغاء الوصول إلى الاشتراك على الفور بعد فشل التجديد واستعادته بشكل صحيح عند استرداد الفواتير.",
+            "ko": "갱신에 실패한 후 즉시 구독 액세스가 취소되고 청구가 복구될 때 올바르게 복원됩니다.",
+            "ja": "サブスクリプション アクセスは、更新に失敗した後はすぐに取り消され、請求が回復すると正しく復元されます。",
+            "zh": "续订失败后立即撤销订阅访问权限，并在计费恢复时正确恢复。"
+          }
         ]
       }
     ]
@@ -91,15 +487,70 @@
   {
     "version": "1.7.0",
     "date": "2026-07-15",
-    "title": "Legacy World exports and terrain settings",
-    "summary": "The earlier generator added more export formats and controls. These settings applied to the original editor only.",
+    "title": {
+      "en": "Legacy World exports and terrain settings",
+      "fr": "Exportations et paramètres de terrain existants de World",
+      "de": "Legacy World Exports und Terrain-Einstellungen",
+      "es": "Exportaciones heredadas de World y configuraciones de terreno",
+      "it": "Esportazioni e impostazioni del terreno legacy World",
+      "pt": "Exportações legadas do World e configurações de terreno",
+      "ar": "صادرات World القديمة وإعدادات التضاريس",
+      "ko": "레거시 World 내보내기 및 지형 설정",
+      "ja": "従来の World エクスポートと地形設定",
+      "zh": "旧版 World 导出和地形设置"
+    },
+    "summary": {
+      "en": "The earlier generator added more export formats and controls. These settings applied to the original editor only.",
+      "fr": "Le générateur précédent a ajouté plus de formats et de contrôles d'exportation. Ces paramètres ne s'appliquaient qu'à l'éditeur d'origine.",
+      "de": "Der frühere Generator fügte weitere Exportformate und Steuerelemente hinzu. Diese Einstellungen gelten nur für den ursprünglichen Editor.",
+      "es": "El generador anterior agregó más formatos y controles de exportación. Estas configuraciones se aplican solo al editor original.",
+      "it": "Il generatore precedente ha aggiunto più formati e controlli di esportazione. Queste impostazioni si applicano solo all'editor originale.",
+      "pt": "O gerador anterior adicionou mais formatos e controles de exportação. Essas configurações se aplicam apenas ao editor original.",
+      "ar": "أضاف المولد السابق المزيد من تنسيقات التصدير والضوابط. تم تطبيق هذه الإعدادات على المحرر الأصلي فقط.",
+      "ko": "이전 생성기는 더 많은 내보내기 형식과 컨트롤을 추가했습니다. 이 설정은 원본 편집기에만 적용됩니다.",
+      "ja": "以前のジェネレーターは、さらにエクスポート形式とコントロールを追加しました。 これらの設定は、元のエディタにのみ適用されます。",
+      "zh": "早期的生成器添加了更多的导出格式和控制。 这些设置仅适用于原始编辑器。"
+    },
     "sections": [
       {
         "tag": "feature",
         "items": [
-          "Luanti with Mineclonia joined the original Java and Bedrock export options.",
-          "The old editor added terrain-only builds, game mode and time of day controls.",
-          "Elevation, vegetation and street details were improved in this release."
+          {
+            "en": "Luanti with Mineclonia joined the original Java and Bedrock export options.",
+            "fr": "Luanti avec Minelonia a rejoint les options d'exportation Java et BedRock d'origine.",
+            "de": "Luanti mit Mineclonia schloss sich den ursprünglichen Java- und Bedrock-Exportoptionen an.",
+            "es": "Luanti con Mineclonia se unió a las opciones de exportación originales de Java y Bedrock.",
+            "it": "Luanti con Mineclonia si è unito alle opzioni di esportazione originali di Java e Bedrock.",
+            "pt": "Luanti com Mineclonia aderiu às opções originais de exportação Java e Bedrock.",
+            "ar": "انضمت Luanti مع Mineclonia إلى خيارات تصدير Java و Bedrock الأصلية.",
+            "ko": "Mineclonia와 함께 Luanti는 원래 Java 및 기반암 내보내기 옵션에 합류했습니다.",
+            "ja": "Luanti with Mineclonia は、元の Java および Bedrock Export オプションに加わりました。",
+            "zh": "Luanti 与 Mineclonia 一起加入了原始的 Java 和基岩出口选项。"
+          },
+          {
+            "en": "The old editor added terrain-only builds, game mode and time of day controls.",
+            "fr": "L'ancien éditeur a ajouté des versions de terrain uniquement, le mode de jeu et les commandes de l'heure de la journée.",
+            "de": "Der alte Editor fügte nur Terrain-Builds, Spielmodus und Tageszeitsteuerelemente hinzu.",
+            "es": "El antiguo editor agregó compilaciones solo en el terreno, modo de juego y controles de hora del día.",
+            "it": "Il vecchio editor ha aggiunto build solo per terreno, modalità di gioco e controlli dell'ora del giorno.",
+            "pt": "O antigo editor adicionou builds somente de terreno, modo de jogo e controles de hora do dia.",
+            "ar": "أضاف المحرر القديم تصميمات التضاريس فقط ووضع اللعبة وعناصر التحكم في الوقت من اليوم.",
+            "ko": "이전 편집자는 지형 전용 빌드, 게임 모드 및 시간 컨트롤을 추가했습니다.",
+            "ja": "古いエディターは、地形のみのビルド、ゲーム モード、時間帯のコントロールを追加しました。",
+            "zh": "旧的编辑器添加了地形构建、游戏模式和时间控制。"
+          },
+          {
+            "en": "Elevation, vegetation and street details were improved in this release.",
+            "fr": "L'altitude, la végétation et les détails de la rue ont été améliorés dans cette version.",
+            "de": "Höhen-, Vegetations- und Straßendetails wurden in dieser Version verbessert.",
+            "es": "Los detalles de elevación, vegetación y calle se mejoraron en esta versión.",
+            "it": "L'elevazione, la vegetazione e i dettagli stradali sono stati migliorati in questa versione.",
+            "pt": "Elevação, vegetação e detalhes das ruas foram melhorados neste lançamento.",
+            "ar": "تم تحسين تفاصيل الارتفاع والغطاء النباتي والشارع في هذا الإصدار.",
+            "ko": "이번 릴리스에서는 고도, 식생 및 거리 세부 사항이 개선되었습니다.",
+            "ja": "このリリースでは、標高、植生、街路の詳細が改善されました。",
+            "zh": "在此版本中，海拔、植被和街道细节得到了改进。"
+          }
         ]
       }
     ]
@@ -107,27 +558,159 @@
   {
     "version": "1.6.0",
     "date": "2026-07-06",
-    "title": "Minecraft world generation",
-    "summary": "The original World generator launched alongside watermarked sketch downloads for free accounts and an updated help center.",
+    "title": {
+      "en": "Minecraft world generation",
+      "fr": "Génération mondiale de Minecraft",
+      "de": "Minecraft-Weltgeneration",
+      "es": "Generación mundial de Minecraft",
+      "it": "Generazione del mondo di Minecraft",
+      "pt": "Geração Mundial do Minecraft",
+      "ar": "جيل ماين كرافت العالمي",
+      "ko": "마인크래프트 세계 제너레이션",
+      "ja": "マインクラフト世界世代",
+      "zh": "我的世界一代"
+    },
+    "summary": {
+      "en": "The original World generator launched alongside watermarked sketch downloads for free accounts and an updated help center.",
+      "fr": "Le générateur World d'origine a été lancé avec des téléchargements de croquis en filigrane pour des comptes gratuits et un centre d'aide mis à jour.",
+      "de": "Der ursprüngliche World-Generator wurde neben Wasserzeichen-Downloads für kostenlose Konten und ein aktualisiertes Hilfecenter gestartet.",
+      "es": "El generador World original se lanzó junto con las descargas de Sketch con marca de agua para cuentas gratuitas y un centro de ayuda actualizado.",
+      "it": "Il generatore originale World è stato lanciato insieme a download di sketch con filigrana per account gratuiti e un centro di assistenza aggiornato.",
+      "pt": "O gerador World original foi lançado junto com downloads de esboços com marca d'água para contas gratuitas e uma central de ajuda atualizada.",
+      "ar": "تم إطلاق مولد World الأصلي جنبًا إلى جنب مع تنزيلات الرسومات المائية للحسابات المجانية ومركز مساعدة محدث.",
+      "ko": "원래 World 생성기는 워터마크가 있는 무료 계정용 스케치 다운로드 및 업데이트된 도움말 센터와 함께 출시되었습니다.",
+      "ja": "オリジナルの World ジェネレーターは、無料のアカウントと更新されたヘルプ センター用の透かし入りスケッチ ダウンロードと共に立ち上げられました。",
+      "zh": "最初的 World 生成器与免费帐户的水印草图下载和更新的帮助中心一起推出。"
+    },
     "sections": [
       {
         "tag": "feature",
         "items": [
-          "The first generator supported Java and Bedrock saves with optional spawn and terrain settings.",
-          "The early area-based pricing was later replaced by fixed sizes in World V3.",
-          "A top-down preview accompanied each save on the dashboard.",
-          "Free accounts can now download their sketches as watermarked JPEGs — no plan required.",
-          "The guides section is now a full help center with featured articles, topic groups, FAQs, and in-page search.",
-          "The blog is now a comparison hub with scorecard matrices across competitive comparisons, and the marketing site exposes RSS feeds.",
-          "New lifecycle emails: a welcome note on signup and a heads-up when your credits run out."
+          {
+            "en": "The first generator supported Java and Bedrock saves with optional spawn and terrain settings.",
+            "fr": "Le premier générateur pris en charge par Java et Bedrock est enregistré avec des paramètres de spawn et de terrain en option.",
+            "de": "Der erste Generator unterstützt Java und Bedrock mit optionalen Spawn- und Geländeeinstellungen.",
+            "es": "El primer generador admitió Java y Bedrock guarda con configuraciones opcionales de desove y terreno.",
+            "it": "Il primo generatore di salvataggio Java e Bedrock supportato con impostazioni di spawn e terreno opzionali.",
+            "pt": "O primeiro gerador com suporte para economias Java e Bedrock é compatível com configurações opcionais de spawn e terreno.",
+            "ar": "يدعم المولد الأول Java و Bedrock مع إعدادات التفريخ والتضاريس الاختيارية.",
+            "ko": "첫 번째 생성기는 선택적 스폰 및 지형 설정으로 Java 및 기반암 저장을 지원합니다.",
+            "ja": "最初の Generator がサポートする Java と Bedrock は、オプションのスポーンと地形の設定で保存します。",
+            "zh": "第一个生成器支持的 Java 和 Bedrock 通过可选的生成和地形设置进行保存。"
+          },
+          {
+            "en": "The early area-based pricing was later replaced by fixed sizes in World V3.",
+            "fr": "Le prix des premiers domaines a été remplacé par la suite par des tailles fixes dans World V3.",
+            "de": "Die frühe flächenbasierte Preisgestaltung wurde später durch feste Größen in World V3 ersetzt.",
+            "es": "El precio basado en el área inicial fue reemplazado más tarde por tamaños fijos en World V3.",
+            "it": "Il prezzo iniziale basato sull'area è stato successivamente sostituito da dimensioni fisse in World V3.",
+            "pt": "O preço inicial baseado em área foi posteriormente substituído por tamanhos fixos em World V3.",
+            "ar": "تم استبدال التسعير المبكر المستند إلى المنطقة لاحقًا بأحجام ثابتة في World V3.",
+            "ko": "초기 지역 기반 가격 책정은 나중에 World V3에서 고정 크기로 대체되었습니다.",
+            "ja": "初期の地域ベースの価格設定は、後に World V3 の固定サイズに置き換えられました。",
+            "zh": "早期基于区域的定价后来被 World V3 中的固定尺寸所取代。"
+          },
+          {
+            "en": "A top-down preview accompanied each save on the dashboard.",
+            "fr": "Un aperçu de haut en bas accompagné de chaque sauvegarde sur le tableau de bord.",
+            "de": "Eine Top-Down-Vorschau begleitete jeden Speicher im Dashboard.",
+            "es": "Una vista previa de arriba hacia abajo acompañaba a cada guardado en el tablero.",
+            "it": "Un'anteprima dall'alto ha accompagnato ogni salvataggio sul dashboard.",
+            "pt": "Uma prévia de cima para baixo acompanhou cada salvamento no painel.",
+            "ar": "معاينة من أعلى لأسفل مصحوبة بكل حفظ على لوحة القيادة.",
+            "ko": "대시보드에서 각 저장과 함께 하향식 미리보기가 함께 제공됩니다.",
+            "ja": "ダッシュボードに保存されるたびに、トップダウンのプレビューが表示されます。",
+            "zh": "仪表板上的每次保存都附有自上而下的预览。"
+          },
+          {
+            "en": "Free accounts can now download their sketches as watermarked JPEGs — no plan required.",
+            "fr": "Les comptes gratuits peuvent désormais télécharger leurs croquis en tant que JPEG en filigrane - aucun plan requis.",
+            "de": "Kostenlose Konten können ihre Skizzen jetzt als JPEGs mit Wasserzeichen herunterladen - kein Plan erforderlich.",
+            "es": "Las cuentas gratuitas ahora pueden descargar sus bocetos como JPEG con marca de agua, no se requiere plan.",
+            "it": "Gli account gratuiti ora possono scaricare i loro schizzi come JPEG con filigrana, nessun piano richiesto.",
+            "pt": "As contas gratuitas agora podem baixar seus esboços como JPEGs com marca d'água - sem necessidade de um plano.",
+            "ar": "يمكن للحسابات المجانية الآن تنزيل اسكتشاتهم كصور JPEG مائية - لا حاجة لخطة.",
+            "ko": "이제 무료 계정에서 스케치를 워터마크가 있는 JPEG로 다운로드할 수 있습니다. 계획이 필요하지 않습니다.",
+            "ja": "無料のアカウントは、スケッチを透かし入りの JPEG としてダウンロードできるようになりました。計画は必要ありません。",
+            "zh": "免费帐户现在可以将其草图下载为带水印的 JPEG——无需计划。"
+          },
+          {
+            "en": "The guides section is now a full help center with featured articles, topic groups, FAQs, and in-page search.",
+            "fr": "La section des guides est désormais un centre d'aide complet avec des articles en vedette, des groupes de sujets, des FAQ et une recherche sur la page.",
+            "de": "Der Abschnitt Guides ist jetzt eine vollständige Hilfe mit Artikeln, Themengruppen, FAQs und In-Page-Suchen.",
+            "es": "La sección de Guías ahora es un centro de ayuda completo con artículos destacados, grupos de temas, preguntas frecuentes y búsqueda en la página.",
+            "it": "La sezione Guide è ora un centro di assistenza completo con articoli in primo piano, gruppi di argomenti, domande frequenti e ricerca in-page.",
+            "pt": "A seção Guias agora é uma central de ajuda completa com artigos em destaque, grupos de tópicos, perguntas frequentes e pesquisa na página.",
+            "ar": "أصبح قسم الأدلة الآن مركز مساعدة كاملًا يحتوي على مقالات مميزة ومجموعات مواضيع وأسئلة وأجوبة وبحث في الصفحة.",
+            "ko": "가이드 섹션은 이제 특집 기사, 주제 그룹, FAQ 및 페이지 내 검색이 포함된 전체 도움말 센터입니다.",
+            "ja": "ガイド セクションは、注目記事、トピック グループ、FAQ、ページ内検索を含む完全なヘルプセンターになりました。",
+            "zh": "指南部分现在是一个完整的帮助中心，包含精选文章、主题组、常见问题解答和页面内搜索。"
+          },
+          {
+            "en": "The blog is now a comparison hub with scorecard matrices across competitive comparisons, and the marketing site exposes RSS feeds.",
+            "fr": "Le blog est désormais un hub de comparaison avec des matrices de scores dans les comparaisons concurrentielles, et le site marketing expose les flux RSS.",
+            "de": "Der Blog ist jetzt ein Vergleichszentrum mit Scorecard-Matrizen über Wettbewerbsvergleiche hinweg, und die Marketing-Site stellt RSS-Feeds bereit.",
+            "es": "El blog ahora es un centro de comparación con matrices de cuadros de puntuación en comparaciones competitivas, y el sitio de marketing expone las fuentes RSS.",
+            "it": "Il blog è ora un hub di confronto con matrici scorecard tra confronti competitivi e il sito di marketing espone i feed RSS.",
+            "pt": "O blog agora é um hub de comparação com matrizes de scorecard em comparações competitivas, e o site de marketing expõe os feeds RSS.",
+            "ar": "أصبحت المدونة الآن مركزًا للمقارنة مع مصفوفات بطاقة الأداء عبر المقارنات التنافسية ، ويكشف موقع التسويق موجز ويب لـ RSS.",
+            "ko": "블로그는 이제 경쟁 비교 전반에 걸쳐 스코어카드 매트릭스와 비교 허브가 되었으며 마케팅 사이트는 RSS 피드를 노출합니다.",
+            "ja": "このブログは現在、競合他社と比較したスコアカード マトリックスとの比較ハブであり、マーケティング サイトは RSS フィードを公開しています。",
+            "zh": "该博客现在是跨竞争比较的记分卡矩阵的比较中心，营销网站公开了 RSS 提要。"
+          },
+          {
+            "en": "New lifecycle emails: a welcome note on signup and a heads-up when your credits run out.",
+            "fr": "Nouveaux e-mails de cycle de vie : une note de bienvenue sur l'inscription et un avertissement lorsque vos crédits sont épuisés.",
+            "de": "Neue E-Mails des Lebenszyklus: Ein willkommener Hinweis zur Anmeldung und ein Heads-up, wenn Ihre Credits aufgebraucht sind.",
+            "es": "Nuevos correos electrónicos de ciclo de vida: una nota de bienvenida sobre el registro y un aviso cuando se agoten los créditos.",
+            "it": "Nuove e-mail del ciclo di vita: una nota di benvenuto sull'iscrizione e un avviso quando i tuoi crediti si esauriscono.",
+            "pt": "Novos e-mails do ciclo de vida: uma nota de boas-vindas na inscrição e um alerta quando seus créditos se esgotarem.",
+            "ar": "رسائل البريد الإلكتروني الجديدة لدورة الحياة: ملاحظة ترحيبية عند الاشتراك وتنبيه عند نفاد أرصدةك.",
+            "ko": "새로운 수명 주기 이메일: 가입에 대한 환영 메모 및 크레딧이 소진되면 미리 알려드립니다.",
+            "ja": "新しいライフサイクル メール: サインアップに関する歓迎すべきメモと、クレジットがなくなったときのヘッドアップ。",
+            "zh": "新的生命周期电子邮件：注册时的欢迎说明和您的积分用完时的提醒。"
+          }
         ]
       },
       {
         "tag": "bug_fixed",
         "items": [
-          "This release changed the available image sizes. New images and edits now support 1K and 2K.",
-          "Image comparison sliders now handle touch drags reliably.",
-          "Updated vulnerable transitive Ruby gems."
+          {
+            "en": "This release changed the available image sizes. New images and edits now support 1K and 2K.",
+            "fr": "Cette version a modifié les tailles d'image disponibles. Les nouvelles images et modifications prennent désormais en charge 1K et 2K.",
+            "de": "In dieser Version wurden die verfügbaren Bildgrößen geändert. Neue Bilder und Änderungen unterstützen jetzt 1K und 2K.",
+            "es": "Esta versión cambió los tamaños de imagen disponibles. Las nuevas imágenes y ediciones ahora admiten 1K y 2K.",
+            "it": "Questa versione ha modificato le dimensioni delle immagini disponibili. Nuove immagini e modifiche ora supportano 1K e 2K.",
+            "pt": "Esta versão alterou os tamanhos de imagem disponíveis. Novas imagens e edições agora suportam 1K e 2K.",
+            "ar": "غيّر هذا الإصدار أحجام الصور المتاحة. تدعم الصور والتعديلات الجديدة الآن 1K و 2K.",
+            "ko": "이번 릴리스에서는 사용 가능한 이미지 크기가 변경되었습니다. 이제 새로운 이미지와 편집기가 1K 및 2K를 지원합니다.",
+            "ja": "このリリースでは、使用可能な画像サイズが変更されました。 新しい画像と編集で、1K と 2K がサポートされるようになりました。",
+            "zh": "此版本更改了可用的图像大小。 新的图像和编辑现在支持 1K 和 2K。"
+          },
+          {
+            "en": "Image comparison sliders now handle touch drags reliably.",
+            "fr": "Les curseurs de comparaison d'images gèrent désormais de manière fiable le glissement tactile.",
+            "de": "Bildvergleichs-Slider verarbeiten jetzt zuverlässig die Berührungszüge.",
+            "es": "Los controles deslizantes de comparación de imágenes ahora manejan los arrastres táctiles de manera confiable.",
+            "it": "I cursori di confronto delle immagini ora handle touch trascina in modo affidabile.",
+            "pt": "Os controles deslizantes de comparação de imagens agora lidam com arrastes de toque de forma confiável.",
+            "ar": "تتعامل منزلقات مقارنة الصور الآن مع عمليات السحب التي تعمل باللمس بشكل موثوق.",
+            "ko": "이제 이미지 비교 슬라이더가 터치 드래그를 안정적으로 처리합니다.",
+            "ja": "画像比較スライダーがタッチ ドラッグを確実に処理できるようになりました。",
+            "zh": "图像比较滑块现在可以可靠地处理触摸拖动。"
+          },
+          {
+            "en": "Updated vulnerable transitive Ruby gems.",
+            "fr": "Mise à jour des gemmes de rubis transitifs vulnérables.",
+            "de": "Aktualisiert verletzliche transitive Rubin-Edelsteine.",
+            "es": "Gemas de rubí transitiva vulnerables actualizadas.",
+            "it": "Gemme di rubino transitivo vulnerabile aggiornate.",
+            "pt": "Gemas de rubi transitivas vulneráveis atualizadas.",
+            "ar": "تحديث جواهر الياقوت المتعدية الضعيفة.",
+            "ko": "취약한 전이 루비 보석을 업데이트했습니다.",
+            "ja": "脆弱な推移的 Ruby の宝石を更新しました。",
+            "zh": "更新了易受攻击的可传递的红宝石宝石。"
+          }
         ]
       }
     ]
@@ -135,27 +718,159 @@
   {
     "version": "1.5.0",
     "date": "2026-06-24",
-    "title": "Route playback, video export & GeoJSON overlays",
-    "summary": "Routes can now be replayed as animated flyovers and exported as videos, maps support GeoJSON line overlays for circuits and custom paths, and the dashboard gets easier sharing and project management tools.",
+    "title": {
+      "en": "Route playback, video export & GeoJSON overlays",
+      "fr": "Lecture Route, exportation vidéo et superpositions GeoJSON",
+      "de": "Route-Wiedergabe, Video-Export und GeoJSON-Overlays",
+      "es": "Route Reproducción, Exportación de Vídeo y Superposiciones GeoJSON",
+      "it": "Route Riproduzione, esportazione video e sovrapposizioni GeoJSON",
+      "pt": "Reprodução Route, exportação de vídeo e sobreposições GeoJSON",
+      "ar": "Route تشغيل وتصدير الفيديو وتراكبات GeoJSON",
+      "ko": "Route 재생, 비디오 내보내기 및 GeoJSON 오버레이",
+      "ja": "Route 再生、ビデオ エクスポート、GeoJSON オーバーレイ",
+      "zh": "Route 回放、视频导出和 GeoJSON 覆盖"
+    },
+    "summary": {
+      "en": "Routes can now be replayed as animated flyovers and exported as videos, maps support GeoJSON line overlays for circuits and custom paths, and the dashboard gets easier sharing and project management tools.",
+      "fr": "Routes peut désormais être rejoué en tant que survols animés et exportés sous forme de vidéos, les cartes prennent en charge les superpositions de lignes GeoJSON pour les circuits et les chemins personnalisés, et le tableau de bord facilite le partage et la gestion de projets.",
+      "de": "Routes kann jetzt als animierte Überführungen wiedergegeben und als Videos exportiert werden, Karten unterstützen GeoJSON-Linienüberlagerungen für Schaltungen und benutzerdefinierte Pfade, und das Dashboard erhält einfachere Freigabe- und Projektverwaltungstools.",
+      "es": "Routes ahora se puede reproducir como pasos elevados animados y exportar como videos, los mapas admiten superposiciones de líneas GeoJSON para circuitos y rutas personalizadas, y el panel facilita el uso compartido y las herramientas de gestión de proyectos.",
+      "it": "Routes ora può essere riprodotto come cavalcavia animati ed esportato come video, le mappe supportano gli overlay di linea GeoJSON per circuiti e percorsi personalizzati e il dashboard ottiene strumenti di condivisione e gestione dei progetti più semplici.",
+      "pt": "O Routes agora pode ser reproduzido como viadutos animados e exportado como vídeos, os mapas suportam sobreposições de linha GeoJSON para circuitos e caminhos personalizados, e o painel obtém ferramentas mais fáceis de compartilhamento e gerenciamento de projetos.",
+      "ar": "يمكن الآن إعادة تشغيل Routes كجسر متحرك وتصديره كمقاطع فيديو ، وتدعم الخرائط تراكبات خطوط GeoJSON للدوائر والمسارات المخصصة ، وتصبح لوحة القيادة أسهل في المشاركة وأدوات إدارة المشروع.",
+      "ko": "Routes는 이제 애니메이션 플라이오버로 재생되고 비디오로 내보낼 수 있으며, 지도는 회로 및 사용자 지정 경로에 대한 GeoJSON 라인 오버레이를 지원하며, 대시보드는 더 쉽게 공유 및 프로젝트 관리 도구를 얻을 수 있습니다.",
+      "ja": "Routes は、アニメーション フライオーバーとして再生し、ビデオとしてエクスポートできるようになり、マップは回線とカスタム パスの GeoJSON ライン オーバーレイをサポートし、ダッシュボードはより簡単に共有およびプロジェクト管理ツールを利用できるようになりました。",
+      "zh": "Routes 现在可以作为动画天桥重播并导出为视频，地图支持用于电路和自定义路径的 GeoJSON 线路覆盖，仪表板变得更容易共享和项目管理工具。"
+    },
     "sections": [
       {
         "tag": "feature",
         "items": [
-          "Route playback with a cinematic flyover camera, consolidated controls, smoother intro timing, and client-side video export.",
-          "Shareable public links for route sketches, including dedicated preview pages.",
-          "GeoJSON overlay uploads for map sketches, with satellite capture defaults and style-aware line colors for circuits, routes, boundaries, and other line-based artwork.",
-          "Four new regional and design styles: Islamic Geometric, Mexican Folk Art, Azulejo, and Bauhaus.",
-          "The dashboard overview has a richer full-bleed map layout, and map and route cards can be renamed from their action menus.",
-          "Dashboard JSON errors are now standardized across API responses."
+          {
+            "en": "Route playback with a cinematic flyover camera, consolidated controls, smoother intro timing, and client-side video export.",
+            "fr": "Lecture Route avec une caméra de survol cinématographique, des commandes consolidées, une synchronisation plus fluide et une exportation vidéo côté client.",
+            "de": "Route-Wiedergabe mit einer filmischen Überführungskamera, konsolidierter Steuerung, reibungsloserer Einführung und clientseitigem Videoexport.",
+            "es": "Reproducción de Route con una cámara de paso elevado cinematográfica, controles consolidados, sincronización de introducción más suave y exportación de video del lado del cliente.",
+            "it": "Riproduzione Route con una telecamera per il cavalcavia cinematografico, controlli consolidati, tempi di introduzione più fluidi ed esportazione video lato client.",
+            "pt": "Reprodução Route com uma câmera de viaduto cinematográfico, controles consolidados, tempo de introdução mais suave e exportação de vídeo do lado do cliente.",
+            "ar": "تشغيل Route بكاميرا علوية سينمائية وعناصر تحكم موحدة وتوقيت مقدمة سلس وتصدير فيديو من جانب العميل.",
+            "ko": "시네마틱 플라이오버 카메라, 통합 컨트롤, 더 부드러운 인트로 타이밍, 클라이언트 측 비디오 내보내기를 사용하여 Route 재생.",
+            "ja": "シネマティックなフライオーバー カメラ、統合されたコントロール、よりスムーズな導入タイミング、およびクライアント側のビデオ エクスポートによる Route 再生。",
+            "zh": "Route 播放带有电影天桥摄像机、统一控件、更流畅的介绍时间和客户端视频导出功能。"
+          },
+          {
+            "en": "Shareable public links for route sketches, including dedicated preview pages.",
+            "fr": "Liens publics partageables pour les esquisses d'itinéraire, y compris les pages d'aperçu dédiées.",
+            "de": "Freigegebene öffentliche Links für Routenskizzen, einschließlich dedizierter Vorschauseiten.",
+            "es": "Enlaces públicos compartidos para bocetos de ruta, incluidas páginas de vista previa dedicadas.",
+            "it": "Collegamenti pubblici condivisibili per gli schizzi di percorso, comprese le pagine di anteprima dedicate.",
+            "pt": "Links públicos compartilháveis para esboços de rotas, incluindo páginas de visualização dedicadas.",
+            "ar": "روابط عامة قابلة للمشاركة لرسومات المسار ، بما في ذلك صفحات المعاينة المخصصة.",
+            "ko": "전용 미리보기 페이지를 포함하여 경로 스케치에 대한 공유 가능한 공개 링크입니다.",
+            "ja": "専用のプレビュー ページを含む、ルート スケッチの共有可能な公開リンク。",
+            "zh": "路由草图的可共享公共链接，包括专用预览页面。"
+          },
+          {
+            "en": "GeoJSON overlay uploads for map sketches, with satellite capture defaults and style-aware line colors for circuits, routes, boundaries, and other line-based artwork.",
+            "fr": "Les téléchargements de superposition de GeoJSON pour les esquisses de carte, avec les valeurs par défaut de la capture par satellite et les couleurs de lignes sensibles au style pour les circuits, les itinéraires, les limites et d'autres illustrations basées sur des lignes.",
+            "de": "GeoJSON-Overlay-Uploads für Kartenskizzen mit Standardeinstellungen für Satellitenaufnahmen und stilbewussten Linienfarben für Schaltungen, Routen, Grenzen und andere zeilenbasierte Grafiken.",
+            "es": "Cargas de superposición GeoJSON para bocetos de mapas, con valores predeterminados de captura de satélite y colores de línea conscientes de estilo para circuitos, rutas, límites y otras ilustraciones basadas en líneas.",
+            "it": "GeoJSON Carica in overlay per gli schizzi delle mappe, con default di acquisizione satellitare e colori di linea sensibili allo stile per circuiti, percorsi, confini e altre opere d'arte basate su linee.",
+            "pt": "Uploads de sobreposição GeoJSON para esboços de mapas, com padrões de captura de satélite e cores de linha com reconhecimento de estilo para circuitos, rotas, limites e outras obras de arte baseadas em linhas.",
+            "ar": "تحميلات GeoJSON Overlay لرسومات الخرائط ، مع الإعدادات الافتراضية لالتقاط الأقمار الصناعية وألوان الخطوط المدركة للأسلوب للدوائر والمسارات والحدود والأعمال الفنية الأخرى القائمة على الخط.",
+            "ko": "맵 스케치에 대한 GeoJSON는 회로, 경로, 경계 및 기타 선 기반 아트워크에 대한 위성 캡처 기본값 및 스타일 인식 선 색상을 사용하여 지도 스케치에 대한 업로드를 오버레이합니다.",
+            "ja": "マップ スケッチの GeoJSON オーバーレイ アップロード。衛星キャプチャの既定値と、回線、ルート、境界、およびその他の線ベースのアートワークのスタイルに対応した線の色を使用します。",
+            "zh": "用于地图草图的 GeoJSON 叠加上传，具有用于电路、路由、边界和其他基于线条的艺术作品的卫星捕获默认值和样式感知线条颜色。"
+          },
+          {
+            "en": "Four new regional and design styles: Islamic Geometric, Mexican Folk Art, Azulejo, and Bauhaus.",
+            "fr": "Quatre nouveaux styles régionaux et de conception : géométrique islamique, art populaire mexicain, Azulejo et Bauhaus.",
+            "de": "Vier neue regionale und Designstile: islamische geometrische, mexikanische Volkskunst, Azulejo und Bauhaus.",
+            "es": "Cuatro nuevos estilos regionales y de diseño: geométrico islámico, arte popular mexicano, azulejo y bauhaus.",
+            "it": "Quattro nuovi stili regionali e di design: geometrica islamica, arte popolare messicana, Azulejo e Bauhaus.",
+            "pt": "Quatro novos estilos regionais e de design: geométrica islâmica, arte popular mexicana, azulejo e bauhaus.",
+            "ar": "أربعة أنماط إقليمية جديدة وتصميمات جديدة: الهندسية الإسلامية ، الفن الشعبي المكسيكي ، أزوليجو ، وباوهاوس.",
+            "ko": "4가지 새로운 지역 및 디자인 스타일: 이슬람 기하학, 멕시코 민속 예술, 아줄레호, 바우하우스.",
+            "ja": "4 つの新しい地域およびデザイン スタイル: イスラム幾何学、メキシコの民芸品、アズレホ、バウハウス。",
+            "zh": "四种新的区域和设计风格：伊斯兰几何、墨西哥民间艺术、Azulejo 和包豪斯。"
+          },
+          {
+            "en": "The dashboard overview has a richer full-bleed map layout, and map and route cards can be renamed from their action menus.",
+            "fr": "La vue d'ensemble du tableau de bord a une disposition de carte à fond plein plus riche, et les cartes et les cartes d'itinéraire peuvent être renommées à partir de leurs menus d'action.",
+            "de": "Die Dashboard-Übersicht verfügt über ein umfassenderes Kartenlayout mit vollem Ausschnitt, und Karten- und Routenkarten können aus ihren Aktionsmenüs umbenannt werden.",
+            "es": "La descripción general del panel tiene un diseño de mapa de sangrado completo más rico, y las tarjetas de mapa y ruta se pueden cambiar de nombre desde sus menús de acción.",
+            "it": "La panoramica del dashboard ha un layout della mappa a spurgo completo più ricco e le carte mappa e percorso possono essere rinominate dai loro menu di azione.",
+            "pt": "A visão geral do painel de instrumentos possui um layout de mapa completo mais rico, e os cartões de mapa e rota podem ser renomeados em seus menus de ação.",
+            "ar": "تحتوي نظرة عامة على لوحة المعلومات على تخطيط خريطة كامل النزف ، ويمكن إعادة تسمية بطاقات الخريطة والمسار من قوائم الإجراءات الخاصة بهم.",
+            "ko": "대시보드 개요에는 더 풍부한 풀 블리드 맵 레이아웃이 있으며 맵 및 경로 카드는 액션 메뉴에서 이름을 바꿀 수 있습니다.",
+            "ja": "ダッシュボードの概要には、より豊富なフルブリード マップ レイアウトがあり、マップ カードとルート カードの名前をアクション メニューから変更できます。",
+            "zh": "仪表板概述具有更丰富的全出血地图布局，地图和路线卡可以从其操作菜单中重命名。"
+          },
+          {
+            "en": "Dashboard JSON errors are now standardized across API responses.",
+            "fr": "Les erreurs JSON du tableau de bord sont désormais normalisées dans les réponses à l'API.",
+            "de": "Dashboard-JSON-Fehler sind jetzt über API-Antworten hinweg standardisiert.",
+            "es": "Los errores de JSON del panel ahora están estandarizados en las respuestas de la API.",
+            "it": "Gli errori di Dashboard JSON sono ora standardizzati tra le risposte dell'API.",
+            "pt": "Os erros do JSON do painel de instrumentos agora são padronizados nas respostas da API.",
+            "ar": "يتم الآن توحيد أخطاء لوحة المعلومات JSON عبر استجابات واجهة برمجة التطبيقات.",
+            "ko": "대시보드 JSON 오류는 이제 API 응답 전체에서 표준화됩니다.",
+            "ja": "ダッシュボード JSON エラーは、API レスポンス全体で標準化されました。",
+            "zh": "仪表板 JSON 错误现在跨 API 响应进行了标准化。"
+          }
         ]
       },
       {
         "tag": "bug_fixed",
         "items": [
-          "Oversized and malformed multipart uploads are rejected earlier with clearer handling.",
-          "Route playback video duration now matches the rendered flyover more closely.",
-          "The map and route action menus now close cleanly before opening the rename dialog.",
-          "Updated vulnerable Ruby gems and filtered noisy Sentry events from embedded browser bridges."
+          {
+            "en": "Oversized and malformed multipart uploads are rejected earlier with clearer handling.",
+            "fr": "Les téléchargements en plusieurs parties surdimensionnés et malformés sont rejetés plus tôt avec une gestion plus claire.",
+            "de": "Übergroße und fehlerhafte mehrteilige Uploads werden mit klarerer Handhabung früher abgelehnt.",
+            "es": "Las cargas de varias partes sobredimensionadas y malformadas se rechazan anteriormente con un manejo más claro.",
+            "it": "I caricamenti multiparte sovradimensionati e malformati vengono rifiutati in precedenza con una gestione più chiara.",
+            "pt": "Os uploads de várias partes malformados e malformados são rejeitados anteriormente com um manuseio mais claro.",
+            "ar": "يتم رفض التحميلات متعددة الأجزاء كبيرة الحجم والمشوهة في وقت سابق مع معالجة أوضح.",
+            "ko": "오버사이즈 및 잘못된 멀티파트 업로드는 더 명확하게 처리되어 더 일찍 거부됩니다.",
+            "ja": "サイズが大きく、不正なマルチパート アップロードは、より明確な処理により、以前は拒否されます。",
+            "zh": "过大和格式错误的多部分上传被更早地拒绝，处理更清晰。"
+          },
+          {
+            "en": "Route playback video duration now matches the rendered flyover more closely.",
+            "fr": "La durée de la lecture vidéo de Route correspond désormais de plus près au survol rendu.",
+            "de": "Die Dauer der Route-Wiedergabevideo-Dauer stimmt jetzt genauer mit der gerenderten Überführung überein.",
+            "es": "La duración del video de reproducción Route ahora coincide más de cerca con el paso elevado renderizado.",
+            "it": "Route La durata del video in riproduzione corrisponde ora al cavalcavia renderizzato più da vicino.",
+            "pt": "A duração do vídeo de reprodução Route agora corresponde ao viaduto renderizado mais de perto.",
+            "ar": "تطابق مدة تشغيل الفيديو Route الآن الجسر المقدم بشكل أوثق.",
+            "ko": "이제 Route 재생 비디오 지속 시간이 렌더링된 고가오버와 더 가깝게 일치합니다.",
+            "ja": "Route 再生ビデオの長さが、レンダリングされたフライオーバーとより密接に一致するようになりました。",
+            "zh": "Route 播放视频持续时间现在更接近渲染的天桥。"
+          },
+          {
+            "en": "The map and route action menus now close cleanly before opening the rename dialog.",
+            "fr": "Les menus de l'action Map et Route se ferment désormais proprement avant d'ouvrir la boîte de dialogue Renommer.",
+            "de": "Die Aktionsmenüs für Karten und Route schließen jetzt sauber, bevor Sie das Dialogfeld \"Umbenennen\" öffnen.",
+            "es": "Los menús de acción Mapa y ruta ahora se cierran limpiamente antes de abrir el cuadro de diálogo Renombrar.",
+            "it": "I menu delle azioni Mappa e Rotta ora si chiudono in modo pulito prima di aprire la finestra di dialogo Rinomina.",
+            "pt": "Os menus de ação Mapa e Rota agora fecham de forma limpa antes de abrir a caixa de diálogo Renomear.",
+            "ar": "تغلق قوائم إجراءات الخريطة والمسار الآن بشكل نظيف قبل فتح مربع حوار إعادة التسمية.",
+            "ko": "이제 이름 바꾸기 대화 상자를 열기 전에 맵 및 경로 작업 메뉴가 깔끔하게 닫힙니다.",
+            "ja": "[名前の変更] ダイアログを開く前に、マップとルートのアクション メニューが正常に閉じられるようになりました。",
+            "zh": "在打开“重命名”对话框之前，“映射和路由”操作菜单现在可以完全关闭。"
+          },
+          {
+            "en": "Updated vulnerable Ruby gems and filtered noisy Sentry events from embedded browser bridges.",
+            "fr": "Mise à jour des gemmes de rubis vulnérables et des événements de sentinelle bruyants filtrés à partir de ponts de navigateur intégrés.",
+            "de": "Aktualisiert anfällige Ruby-Edelsteine und gefilterte laute Sentry-Ereignisse von eingebetteten Browser-Brücken.",
+            "es": "Se actualizó las gemas de Ruby vulnerables y se filtraron los ruidosos eventos de Sentry desde los puentes del navegador integrados.",
+            "it": "Gemme di Ruby vulnerabili aggiornate ed eventi filtrati rumorosi Sentry dai bridge del browser incorporati.",
+            "pt": "Atualizado gemas de rubi vulneráveis e eventos filtrados do Sentinela barulhentos de pontes de navegador incorporadas.",
+            "ar": "تم تحديث جواهر الياقوت الضعيفة وتصفية أحداث الحارس الصاخبة من جسور المتصفح المضمنة.",
+            "ko": "임베디드 브라우저 브리지에서 취약한 Ruby 보석 및 필터링된 노이즈 센트리 이벤트를 업데이트했습니다.",
+            "ja": "埋め込みブラウザ ブリッジから脆弱な Ruby の宝石とフィルタリングされたノイズの多い Sentry イベントを更新しました。",
+            "zh": "从嵌入式浏览器网桥更新了易受攻击的红宝石和过滤噪声的哨兵事件。"
+          }
         ]
       }
     ]
@@ -163,25 +878,135 @@
   {
     "version": "1.4.0",
     "date": "2026-06-16",
-    "title": "Richer map controls, Arabic & route visuals",
-    "summary": "Map captures get more expressive basemap and lighting choices, routes render with clearer style-aware overlays, and the marketing site adds Arabic with full RTL support.",
+    "title": {
+      "en": "Richer map controls, Arabic & route visuals",
+      "fr": "Contrôles de carte plus riches, visuels arabes et routiers",
+      "de": "Reichere Kartensteuerelemente, arabische und Routenvisualisierungen",
+      "es": "Controles de mapas enriquecidos, visuales árabes y de ruta",
+      "it": "Controlli di mappe più ricchi, immagini in arabo e route",
+      "pt": "Controles de mapas mais ricos, recursos visuais de árabe e de rota",
+      "ar": "عناصر تحكم خرائط أكثر ثراءً ، عربية ومرئيات مسار",
+      "ko": "더 풍부한 지도 컨트롤, 아랍어 및 경로 시각 자료",
+      "ja": "より豊富なマップ コントロール、アラビア語とルート ビジュアル",
+      "zh": "更丰富的地图控件、阿拉伯语和路线视觉效果"
+    },
+    "summary": {
+      "en": "Map captures get more expressive basemap and lighting choices, routes render with clearer style-aware overlays, and the marketing site adds Arabic with full RTL support.",
+      "fr": "Les captures Map obtiennent des choix de base de carte et d'éclairage plus expressifs, les itinéraires rendus avec des superpositions de style plus claires et le site marketing ajoute l'arabe avec la prise en charge RTL complète.",
+      "de": "Map-Aufnahmen Erfassen Sie ausdrucksvollere Grundkarten- und Beleuchtungsoptionen, Routen rendern mit klareren, stilbewussten Überlagerungen und die Marketing-Site fügt Arabisch mit voller RTL-Unterstützung hinzu.",
+      "es": "Las capturas Map obtienen opciones de iluminación y mapa base más expresivos, las rutas se renderizan con superposiciones más claras y conscientes del estilo y el sitio de marketing agrega árabe con soporte RTL completo.",
+      "it": "Map acquisisce una mappa di base e scelte di illuminazione più espressive, il rendering dei percorsi con sovrapposizioni più chiare e il sito di marketing aggiunge l'arabo con supporto RTL completo.",
+      "pt": "As capturas do Map obtêm mapas de base e opções de iluminação mais expressivos, as rotas são renderizadas com sobreposições mais claras com reconhecimento de estilo e o site de marketing adiciona o árabe com suporte total RTL.",
+      "ar": "تحصل Map على المزيد من خريطة الأساس وخيارات الإضاءة التعبيرية ، ويتم عرض المسارات بطبقات أكثر وضوحًا وإدراكًا للأسلوب ، ويضيف موقع التسويق اللغة العربية مع دعم RTL الكامل.",
+      "ko": "Map 캡처는 더 표현력이 풍부한 베이스맵과 조명 선택을 얻고, 더 명확한 스타일 인식 오버레이로 경로를 렌더링하며, 마케팅 사이트는 완전한 RTL을 지원하는 아랍어를 추가합니다.",
+      "ja": "Map キャプチャは、より表現力豊かなベースマップと照明の選択肢を獲得し、より明確なスタイルに対応したオーバーレイを使用してルート レンダリングを行い、マーケティング サイトでは RTL を完全にサポートするアラビア語を追加します。",
+      "zh": "Map 捕获获得更具表现力的底图和照明选择、更清晰的风格感知覆盖的路线，以及营销网站添加了全面的 RTL 支持的阿拉伯语。"
+    },
     "sections": [
       {
         "tag": "feature",
         "items": [
-          "New Mapbox style and light preset controls for choosing the base map mood before generating a sketch.",
-          "Arabic joins the localized marketing site with full right-to-left layout support.",
-          "Recent projects can now be explored on a worldwide dashboard map.",
-          "Route overlays now use deterministic per-style colors for more predictable GPX and route previews.",
-          "Chinese, Japanese, and Korean marketing pages now load bundled Noto Sans CJK web fonts for cleaner typography."
+          {
+            "en": "New Mapbox style and light preset controls for choosing the base map mood before generating a sketch.",
+            "fr": "Nouveaux contrôles de style et de lumière prédéfinis Mapbox pour choisir l'ambiance de la carte de base avant de générer une esquisse.",
+            "de": "Neue Mapbox-Stil- und Light-Preset-Steuerelemente zum Auswählen der Basis-Map-Stimmung, bevor Sie eine Skizze generieren.",
+            "es": "Nuevo estilo Mapbox y controles preestablecidos de luz para elegir el estado de ánimo del mapa base antes de generar un boceto.",
+            "it": "Nuovi controlli di stile Mapbox e di preselezione della luce per la scelta dell'umore della mappa di base prima di generare uno schizzo.",
+            "pt": "Novos controles de estilo e luz Mapbox para escolher o clima do mapa básico antes de gerar um esboço.",
+            "ar": "نمط جديد من Mapbox وعناصر تحكم مضيئة مسبقًا لاختيار مزاج الخريطة الأساسي قبل إنشاء رسم تخطيطي.",
+            "ko": "스케치를 생성하기 전에 기본 맵 무드를 선택하기 위한 새로운 Mapbox 스타일 및 조명 사전 설정 컨트롤.",
+            "ja": "スケッチを生成する前にベース マップのムードを選択するための新しい Mapbox スタイルとライト プリセット コントロール。",
+            "zh": "用于在生成草图之前选择底图心情的新 Mapbox 样式和灯光预设控件。"
+          },
+          {
+            "en": "Arabic joins the localized marketing site with full right-to-left layout support.",
+            "fr": "L'arabe rejoint le site de marketing localisé avec une prise en charge complète de la mise en page de droite à gauche.",
+            "de": "Arabic tritt der lokalisierten Marketing-Site mit vollständiger Unterstützung von rechts nach links bei.",
+            "es": "Árabe se une al sitio de marketing localizado con soporte completo de diseño de derecha a izquierda.",
+            "it": "L'arabo si unisce al sito di marketing localizzato con supporto completo per il layout da destra a sinistra.",
+            "pt": "O árabe se junta ao site de marketing localizado com suporte total à direita para o layout.",
+            "ar": "العربية تنضم إلى موقع التسويق المحلي بدعم كامل من اليمين إلى اليسار.",
+            "ko": "Arabic은 전체 오른쪽에서 왼쪽 레이아웃을 지원하는 현지화된 마케팅 사이트에 합류했습니다.",
+            "ja": "アラビア語は、ローカライズされたマーケティング サイトに参加し、右から左への完全なレイアウト サポートを提供します。",
+            "zh": "阿拉伯语加入本地化营销网站，全面支持从右到左的布局。"
+          },
+          {
+            "en": "Recent projects can now be explored on a worldwide dashboard map.",
+            "fr": "Les projets récents peuvent désormais être explorés sur une carte de tableau de bord mondial.",
+            "de": "Aktuelle Projekte können jetzt auf einer weltweiten Dashboard-Karte erkundet werden.",
+            "es": "Ahora se pueden explorar proyectos recientes en un mapa de tablero mundial.",
+            "it": "I progetti recenti possono ora essere esplorati su una mappa del dashboard mondiale.",
+            "pt": "Projetos recentes agora podem ser explorados em um mapa mundial de painéis.",
+            "ar": "يمكن الآن استكشاف المشاريع الحديثة على خريطة لوحة القيادة العالمية.",
+            "ko": "이제 전세계 대시보드 맵에서 최근 프로젝트를 탐색할 수 있습니다.",
+            "ja": "最近のプロジェクトは、世界中のダッシュボード マップで探索できるようになりました。",
+            "zh": "现在可以在全球仪表板地图上探索最近的项目。"
+          },
+          {
+            "en": "Route overlays now use deterministic per-style colors for more predictable GPX and route previews.",
+            "fr": "Les superpositions Route utilisent désormais des couleurs déterministes par style pour des aperçus GPX et route plus prévisibles.",
+            "de": "Route-Overlays verwenden jetzt deterministische Farben pro Stil, um vorhersehbarere GPX- und Routenvorschauen zu erhalten.",
+            "es": "Las superposiciones Route ahora usan colores deterministas por estilo para obtener vistas previas de ruta y GPX más predecibles.",
+            "it": "Gli overlay Route ora utilizzano colori deterministici per stile per le anteprime più prevedibili di GPX e del percorso.",
+            "pt": "As sobreposições Route agora usam cores determinísticas por estilo determinísticas para visualizações de GPX e rotas mais previsíveis.",
+            "ar": "تستخدم تراكبات Route الآن ألوانًا حتمية لكل نمط للحصول على GPX ومعاينات المسار التي يمكن التنبؤ بها.",
+            "ko": "Route 오버레이는 이제 더 예측 가능한 GPX 및 라우트 미리 보기를 위해 결정적인 스타일별 색상을 사용합니다.",
+            "ja": "Route オーバーレイは、より予測可能な GPX とルート プレビューのために、スタイルごとの決定論的な色を使用するようになりました。",
+            "zh": "Route 叠加层现在使用确定性的每个样式颜色来获得更可预测的 GPX 和路由预览。"
+          },
+          {
+            "en": "Chinese, Japanese, and Korean marketing pages now load bundled Noto Sans CJK web fonts for cleaner typography.",
+            "fr": "Les pages marketing chinoises, japonaises et coréennes chargent désormais les polices Web groupées Noto sans CJK pour une typographie plus propre.",
+            "de": "Chinesische, japanische und koreanische Marketingseiten laden jetzt gebündelte Noto Sans CJK-Webfonts für eine sauberere Typografie.",
+            "es": "Las páginas de marketing chino, japonés y coreano ahora cargan las fuentes web Noto sin CJK para una tipografía más limpia.",
+            "it": "Le pagine di marketing cinesi, giapponesi e coreane ora caricano i font Web Noto Sans CJK in bundle per una tipografia più pulita.",
+            "pt": "As páginas de marketing em chinês, japonês e coreano agora carregam as fontes da web CJK, noto sem CJK para uma tipografia mais limpa.",
+            "ar": "صفحات التسويق الصينية واليابانية والكورية الآن يتم تحميلها Noto Sans CJK Web Fonts لطباعة أنظف.",
+            "ko": "중국어, 일본어 및 한국어 마케팅 페이지가 이제 더 깨끗한 타이포그래피를 위해 번들로 제공되는 Noto Sans CJK 웹 글꼴을 로드합니다.",
+            "ja": "中国語、日本人、韓国語のマーケティング ページに、よりクリーンなタイポグラフィ用の Noto Sans CJK Web フォントをロードするようになりました。",
+            "zh": "中文、日语和韩语营销页面现在加载捆绑的 noto sans cjk 网络字体，以获得更清晰的排版。"
+          }
         ]
       },
       {
         "tag": "bug_fixed",
         "items": [
-          "Restored signup source attribution in analytics.",
-          "Pinned image comparison sliders to left-to-right interaction so they work correctly on RTL pages.",
-          "Corrected social links and outdated localized marketing copy."
+          {
+            "en": "Restored signup source attribution in analytics.",
+            "fr": "Attribution de la source d'inscription restaurée dans Analytics.",
+            "de": "Wiederherstellung der Anmeldequellenzuordnung in Analytics.",
+            "es": "Atribución de origen de registro restaurada en Analytics.",
+            "it": "Attribuzione dell'origine della registrazione ripristinata in Analytics.",
+            "pt": "Atribuição da origem de inscrição restaurada no Google Analytics.",
+            "ar": "تمت استعادة إسناد مصدر الاشتراك في Analytics.",
+            "ko": "애널리틱스에서 가입 소스 어트리뷰션을 복원했습니다.",
+            "ja": "Analytics でのサインアップ ソース アトリビューションを復元しました。",
+            "zh": "在 Analytics 中恢复的注册源归因。"
+          },
+          {
+            "en": "Pinned image comparison sliders to left-to-right interaction so they work correctly on RTL pages.",
+            "fr": "Curseurs de comparaison d'images épinglées à l'interaction de gauche à droite afin qu'ils fonctionnent correctement sur les pages RTL.",
+            "de": "Angeheftete Bildvergleichs-Slider zur Interaktion von links nach rechts, damit sie auf RTL-Seiten korrekt funktionieren.",
+            "es": "Controladores de comparación de imágenes fijados a la interacción de izquierda a derecha para que funcionen correctamente en las páginas RTL.",
+            "it": "Slider di confronto delle immagini bloccati sull'interazione da sinistra a destra in modo che funzionino correttamente sulle pagine RTL.",
+            "pt": "Os controles deslizantes de comparação de imagens fixados com a interação da esquerda para a direita para que funcionem corretamente nas páginas RTL.",
+            "ar": "منزلقات مقارنة الصور المثبتة بالتفاعل من اليسار إلى اليمين بحيث تعمل بشكل صحيح على صفحات RTL.",
+            "ko": "고정된 이미지 비교 슬라이더를 왼쪽에서 오른쪽으로 상호 작용하여 RTL 페이지에서 올바르게 작동합니다.",
+            "ja": "画像比較スライダーは、RTL ページで正しく機能するように、左から右への対話に固定します。",
+            "zh": "将图像比较滑块固定到从左到右的交互，因此它们可以在 RTL 页面上正常工作。"
+          },
+          {
+            "en": "Corrected social links and outdated localized marketing copy.",
+            "fr": "Correction des liens sociaux et copie marketing localisée obsolète.",
+            "de": "Korrigierte soziale Links und veraltete lokalisierte Marketingkopie.",
+            "es": "Enlaces sociales corregidos y copia de marketing localizada desactualizada.",
+            "it": "Collegamenti social corretti e copia di marketing localizzata obsoleta.",
+            "pt": "Links sociais corrigidos e cópia de marketing localizada desatualizada.",
+            "ar": "تصحيح الروابط الاجتماعية ونسخة تسويقية محلية قديمة.",
+            "ko": "수정된 소셜 링크 및 오래된 현지화된 마케팅 사본.",
+            "ja": "ソーシャル リンクを修正し、時代遅れのローカライズされたマーケティング コピーを修正しました。",
+            "zh": "更正社交链接和过时的本地化营销副本。"
+          }
         ]
       }
     ]
@@ -189,22 +1014,99 @@
   {
     "version": "1.3.0",
     "date": "2026-06-14",
-    "title": "FIT route imports, Italian & sharper styles",
-    "summary": "Import routes straight from a .FIT file, browse the site in Italian, and use a sharper Pixar look.",
+    "title": {
+      "en": "FIT route imports, Italian & sharper styles",
+      "fr": "Importations de routes FIT, styles italiens et plus nets",
+      "de": "FIT Routenimporte, italienische & schärfere Stile",
+      "es": "Importaciones de rutas FIT, estilos italianos y nítidos",
+      "it": "FIT Route Imports, stili italiani e più nitidi",
+      "pt": "Importações de rotas FIT, estilos italianos e mais nítidos",
+      "ar": "FIT واردات الطرق، أنماط إيطالية وأكثر حدة",
+      "ko": "FIT는 수입, 이탈리아 및 더 선명한 스타일을 경로 지정합니다",
+      "ja": "FIT ルート インポート、イタリア語とよりシャープなスタイル",
+      "zh": "FIT 航线进口、意大利和更清晰的款式"
+    },
+    "summary": {
+      "en": "Import routes straight from a .FIT file, browse the site in Italian, and use a sharper Pixar look.",
+      "fr": "Importez des itinéraires directement à partir d'un fichier .FIT, parcourez le site en italien et utilisez un look Pixar plus net.",
+      "de": "Importieren Sie Routen direkt aus einer .FIT-Datei, durchsuchen Sie die Website auf Italienisch und verwenden Sie einen schärferen Pixar-Look.",
+      "es": "Importe rutas directamente desde un archivo .FIT, busque el sitio en italiano y use un aspecto más nítido de Pixar.",
+      "it": "Importa rotte direttamente da un file .FIT, sfoglia il sito in italiano e usa un look pixar più nitido.",
+      "pt": "Importe rotas diretamente de um arquivo .FIT, navegue no site em italiano e use uma aparência mais nítida da Pixar.",
+      "ar": "استيراد المسارات مباشرة من ملف .FIT ، وتصفح الموقع باللغة الإيطالية ، واستخدم مظهر Pixar أكثر وضوحًا.",
+      "ko": ".FIT 파일에서 직접 경로를 가져오고 이탈리아어로 사이트를 탐색하고 더 선명한 Pixar 모양을 사용합니다.",
+      "ja": "ルートを .FIT ファイルから直接インポートし、サイトをイタリア語で参照し、よりシャープなピクサールックを使用します。",
+      "zh": "直接从 .FIT 文件导入路线，用意大利语浏览网站，并使用更清晰的皮克斯外观。"
+    },
     "sections": [
       {
         "tag": "feature",
         "items": [
-          "Import routes from .FIT files (Garmin, Wahoo, and most bike computers), alongside GPX and coordinates.",
-          "Italian (Italiano) joins the marketing site — now available in 9 languages.",
-          "Sharper Pixar style — the prompt now reads as a true 3D diorama with rounded volumes and soft, warm lighting.",
-          "A more varied set of featured styles in the home gallery."
+          {
+            "en": "Import routes from .FIT files (Garmin, Wahoo, and most bike computers), alongside GPX and coordinates.",
+            "fr": "Importez des itinéraires à partir de fichiers .FIT (Garmin, Wahoo et la plupart des ordinateurs de vélo), avec GPX et coordonnées.",
+            "de": "Importieren Sie Routen aus .FIT-Dateien (Garmin, Wahoo und den meisten Fahrradcomputern) neben GPX und Koordinaten.",
+            "es": "Importe rutas desde archivos .FIT (Garmin, Wahoo y la mayoría de los computadores para bicicletas), junto con GPX y coordenadas.",
+            "it": "Importa percorsi da file .FIT (Garmin, Wahoo e la maggior parte dei computer da bici), insieme a GPX e coordinate.",
+            "pt": "Importe rotas de arquivos .FIT (Garmin, Wahoo e a maioria dos computadores de bicicleta), juntamente com GPX e coordenadas.",
+            "ar": "استيراد المسارات من ملفات .FIT (Garmin و Wahoo ومعظم أجهزة الكمبيوتر) ، جنبًا إلى جنب مع GPX والإحداثيات.",
+            "ko": "GPX 및 좌표와 함께 .FIT 파일(Garmin, Wahoo 및 대부분의 자전거 컴퓨터)에서 경로를 가져옵니다.",
+            "ja": "GPX と座標とともに、.FIT ファイル (Garmin、Wahoo、およびほとんどのバイク コンピューター) からルートをインポートします。",
+            "zh": "从 .FIT 文件（Garmin、Wahoo 和大多数自行车计算机）中导入路由，以及 GPX 和坐标。"
+          },
+          {
+            "en": "Italian (Italiano) joins the marketing site — now available in 9 languages.",
+            "fr": "L'italien (Italiano) rejoint le site de marketing, désormais disponible en 9 langues.",
+            "de": "Italienisch (Italiano) tritt der Marketing-Site bei – jetzt in 9 Sprachen verfügbar.",
+            "es": "El italiano (italiano) se une al sitio de marketing, ahora disponible en 9 idiomas.",
+            "it": "Italiano (Italiano) si unisce al sito di marketing, ora disponibile in 9 lingue.",
+            "pt": "Italiano (Italiano) ingressa no site de marketing — agora disponível em 9 idiomas.",
+            "ar": "ينضم الإيطالي (إيطاليا) إلى موقع التسويق - وهو متوفر الآن بتسع لغات.",
+            "ko": "이탈리아어(Italiano)가 마케팅 사이트에 합류했습니다. 현재 9개 언어로 제공됩니다.",
+            "ja": "イタリア語 (イタリア語) がマーケティング サイトに加わり、現在 9 つの言語で利用できるようになりました。",
+            "zh": "意大利语 (Italiano) 加入营销网站——现已提供 9 种语言版本。"
+          },
+          {
+            "en": "Sharper Pixar style — the prompt now reads as a true 3D diorama with rounded volumes and soft, warm lighting.",
+            "fr": "Style Pixar plus net - L'invite se lit désormais comme un véritable diorama 3D avec des volumes arrondis et un éclairage doux et chaud.",
+            "de": "Schärferer Pixar-Stil - Die Eingabeaufforderung wird jetzt als echtes 3D-Diorama mit abgerundeten Lautstärken und sanfter, warmer Beleuchtung angezeigt.",
+            "es": "Estilo Pixar más nítido: el indicador ahora se lee como un verdadero diorama 3D con volúmenes redondeados e iluminación suave y cálida.",
+            "it": "Stile Pixar più nitido: il prompt ora si legge come un vero diorama 3D con volumi arrotondati e un'illuminazione morbida e calda.",
+            "pt": "Estilo Pixar mais nítido — O prompt agora é um verdadeiro diorama 3D com volumes arredondados e iluminação suave e quente.",
+            "ar": "Sharper Pixar Style - يُقرأ الموجه الآن على أنه ديوراما 3D حقيقية مع أحجام مستديرة وإضاءة ناعمة ودافئة.",
+            "ko": "더 선명한 Pixar 스타일 — 이제 프롬프트가 둥근 볼륨과 부드럽고 따뜻한 조명을 갖춘 진정한 3D 디오라마로 표시됩니다.",
+            "ja": "よりシャープなピクサー スタイル — プロンプトは、丸みを帯びたボリュームと柔らかく暖かい照明を備えた真の 3D ジオラマとして表示されるようになりました。",
+            "zh": "更清晰的皮克斯风格——提示现在读作真正的 3D 微缩模型，体积圆润，灯光柔和，灯光柔和。"
+          },
+          {
+            "en": "A more varied set of featured styles in the home gallery.",
+            "fr": "Un ensemble plus varié de styles vedettes dans la galerie de la maison.",
+            "de": "Ein abwechslungsreicherer Satz von Stilen in der Home-Galerie.",
+            "es": "Un conjunto más variado de estilos destacados en la galería de casa.",
+            "it": "Un insieme più vario di stili in primo piano nella galleria di casa.",
+            "pt": "Um conjunto mais variado de estilos em destaque na galeria inicial.",
+            "ar": "مجموعة أكثر تنوعًا من الأنماط المميزة في معرض المنزل.",
+            "ko": "홈 갤러리의 다양한 추천 스타일 세트.",
+            "ja": "ホーム ギャラリーのより多様な注目のスタイルのセット。",
+            "zh": "家庭画廊中的一组更多样化的特色风格。"
+          }
         ]
       },
       {
         "tag": "bug_fixed",
         "items": [
-          "Corrected Portuguese translations and restored missing landing-page copy."
+          {
+            "en": "Corrected Portuguese translations and restored missing landing-page copy.",
+            "fr": "Correction des traductions portugaises et restauration de la copie manquante de la page de destination.",
+            "de": "korrigierte portugiesische Übersetzungen und wiederhergestellte fehlende Landing-Page-Kopie.",
+            "es": "Traducciones portugueses corregidas y copiada de copia de página de destino faltante.",
+            "it": "Traduzioni portoghesi corretti e copia mancante della pagina di destinazione mancante.",
+            "pt": "Corrigido as traduções em português e cópia restaurada da página de desembarque ausente.",
+            "ar": "تم تصحيح الترجمات البرتغالية واستعادة نسخة الصفحة المقصودة المفقودة.",
+            "ko": "수정된 포르투갈어 번역 및 누락된 방문 페이지 사본.",
+            "ja": "ポルトガル語の翻訳を修正し、ランディング ページの欠落を復元しました。",
+            "zh": "更正葡萄牙语翻译和恢复缺少的着陆页副本。"
+          }
         ]
       }
     ]
@@ -212,13 +1114,46 @@
   {
     "version": "1.2.0",
     "date": "2026-06-10",
-    "title": "Five new art styles",
-    "summary": "Five fresh art styles join the picker, spanning illustrated, toy, and technical looks — from leaded stained glass to glowing synthwave and survey-style topographic maps.",
+    "title": {
+      "en": "Five new art styles",
+      "fr": "Cinq nouveaux styles artistiques",
+      "de": "Fünf neue Kunststile",
+      "es": "Cinco nuevos estilos de arte",
+      "it": "Cinque nuovi stili artistici",
+      "pt": "Cinco novos estilos de arte",
+      "ar": "خمسة أنماط فنية جديدة",
+      "ko": "5가지 새로운 예술 스타일",
+      "ja": "5 つの新しいアート スタイル",
+      "zh": "五种新艺术风格"
+    },
+    "summary": {
+      "en": "Five fresh art styles join the picker, spanning illustrated, toy, and technical looks — from leaded stained glass to glowing synthwave and survey-style topographic maps.",
+      "fr": "Cinq nouveaux styles d'art rejoignent le cueilleur, s'étendant sur les jouets illustrés, les jouets et les looks techniques, du vitrail au plomb aux cartes topographiques de style Synthwave et d'enquête.",
+      "de": "Fünf frische Kunststile verbinden den Picker mit illustrierten, Spielzeug- und technischen Looks - von bleifarbenen Glasmalereien bis hin zu leuchtenden topografischen Karten im Synthwave- und Vermessungsstil.",
+      "es": "Cinco estilos de arte frescos se unen a los looks ilustrados, de juguete y de juguetes ilustrados, desde vidrieras con plomo hasta mapas topográficos de ondas sintéticas y de onda brillante.",
+      "it": "Cinque stili artistici freschi si uniscono al raccoglitore, che copre illustrato, giocattolo e look tecnici, dal vetro colorato al piombo alle mappe topografiche in stile synthwave e sondaggio.",
+      "pt": "Cinco novos estilos de arte juntam-se ao catador, ilustrados, brinquedos e aparências técnicas — de vitrais com chumbo a ondas de sintetizador brilhantes e mapas topográficos no estilo de pesquisa.",
+      "ar": "خمسة أنماط فنية جديدة تنضم إلى المنتقي ، وتمتد على شكل مصور ولعبة ومظهر فني - من الزجاج الملون المحتوي على الرصاص إلى الخرائط الطبوغرافية المتوهجة والخرائط الطبوغرافية على غرار المسح.",
+      "ko": "유연한 스테인드 글라스에서 빛나는 신스웨이브 및 측량 스타일의 지형도에 이르기까지 5가지 신선한 아트 스타일이 Illustrated, Toy 및 Technical 룩을 포함하여 Picker에 합류합니다.",
+      "ja": "5 つの新鮮なアート スタイルがピッカーにまたがり、イラスト、おもちゃ、テクニカルなルックスに加わります。鉛のステンドグラスから光るシンセウェーブやサーベイ スタイルの地形図まで。",
+      "zh": "五种新鲜的艺术风格加入了 Picker、跨越插图、玩具和技术外观——从含铅彩色玻璃到发光的合成波和调查式地形图。"
+    },
     "sections": [
       {
         "tag": "feature",
         "items": [
-          "Five new art styles: Stained Glass, Pencil Sketch, LEGO, Synthwave, and Topographic."
+          {
+            "en": "Five new art styles: Stained Glass, Pencil Sketch, LEGO, Synthwave, and Topographic.",
+            "fr": "Cinq nouveaux styles d'art : vitraux, croquis au crayon, lego, synthwave et topographique.",
+            "de": "Fünf neue Kunststile: Buntglas, Bleistiftskizze, Lego, Synthwave und Topographic.",
+            "es": "Cinco nuevos estilos de arte: vidrieras, bocetos a lápiz, LEGO, synthwave y topográficos.",
+            "it": "Cinque nuovi stili artistici: vetrate, schizzi a matita, LEGO, Synthwave e topografici.",
+            "pt": "Cinco novos estilos de arte: vitrais, esboço de lápis, LEGO, synthwave e topográficos.",
+            "ar": "خمسة أنماط فنية جديدة: الزجاج الملون ، رسم قلم رصاص ، Lego ، Synthwave ، وطبوغرافي.",
+            "ko": "스테인드 글라스, 연필 스케치, 레고, 신스웨이브 및 지형도 5가지 새로운 아트 스타일.",
+            "ja": "ステンド グラス、鉛筆画、レゴ、シンセウェーブ、地形の 5 つの新しいアート スタイル。",
+            "zh": "五种新的艺术风格：彩色玻璃、铅笔素描、乐高、合成波和地形。"
+          }
         ]
       }
     ]
@@ -226,16 +1161,82 @@
   {
     "version": "1.1.0",
     "date": "2026-06-05",
-    "title": "3D capture & new styles",
-    "summary": "Sketches now capture real building geometry in 3D, two new art styles join the lineup, and output sizing gets easier to control.",
+    "title": {
+      "en": "3D capture & new styles",
+      "fr": "Capture 3D et nouveaux styles",
+      "de": "3D Capture & neue Stile",
+      "es": "Captura 3D y nuevos estilos",
+      "it": "3D Acquisizione e nuovi stili",
+      "pt": "Captura 3D e novos estilos",
+      "ar": "3D التقاط وأنماط جديدة",
+      "ko": "3D 캡처 및 새로운 스타일",
+      "ja": "3D キャプチャと新しいスタイル",
+      "zh": "3D 捕获和新样式"
+    },
+    "summary": {
+      "en": "Sketches now capture real building geometry in 3D, two new art styles join the lineup, and output sizing gets easier to control.",
+      "fr": "Les esquisses capturent désormais la géométrie de la construction réelle dans 3D, deux nouveaux styles artistiques rejoignent la gamme et le dimensionnement des sorties devient plus facile à contrôler.",
+      "de": "Skizzen erfassen jetzt die reale Gebäudegeometrie in 3D, zwei neue Kunststile werden in die Aufstellung aufgenommen, und die Ausgabegrößen werden einfacher zu steuern.",
+      "es": "Los bocetos ahora capturan la geometría de construcción real en 3D, dos nuevos estilos de arte se unen a la línea y el tamaño de la salida se vuelve más fácil de controlar.",
+      "it": "Gli schizzi ora catturano la vera geometria dell'edificio in 3D, due nuovi stili artistici si uniscono alla formazione e il dimensionamento dell'output diventa più facile da controllare.",
+      "pt": "Os esboços agora capturam a geometria real do edifício em 3D, dois novos estilos de arte se juntam à linha e o dimensionamento da saída fica mais fácil de controlar.",
+      "ar": "تلتقط الرسومات الآن هندسة البناء الحقيقية في 3D ، ويصبح نوعان جديدان من الفنون ينضمان إلى التشكيلة ، ويسهل التحكم في تحجيم الإخراج.",
+      "ko": "이제 스케치가 3D의 실제 건물 형상을 캡처하고, 두 가지 새로운 아트 스타일이 라인업에 합류하며, 출력 크기 조정이 더 쉬워집니다.",
+      "ja": "3D では、スケッチが実際の建物のジオメトリをキャプチャし、2 つの新しいアート スタイルがラインナップに加わり、出力サイズの制御が容易になります。",
+      "zh": "草图现在可以在 3D 中捕捉真正的建筑几何图形，两种新的艺术风格加入阵容，输出尺寸变得更容易控制。"
+    },
     "sections": [
       {
         "tag": "feature",
         "items": [
-          "3D map capture — sketches are now taken from a Mapbox 3D view, preserving real building heights, pitch, and bearing.",
-          "Two new art styles: Ukiyo-e and Mecha.",
-          "Adjust a sketch's width and height directly; your chosen size is remembered between generations.",
-          "Clearer pricing copy on output resolution per plan."
+          {
+            "en": "3D map capture — sketches are now taken from a Mapbox 3D view, preserving real building heights, pitch, and bearing.",
+            "fr": "Capture de carte 3D — Les esquisses sont désormais extraites d'une vue Mapbox 3D, préservant les hauteurs de construction, le pas et le roulement.",
+            "de": "3D-Kartenerfassung - Skizzen werden jetzt aus einer Mapbox 3D-Ansicht entnommen, wobei die realen Gebäudehöhen, der Neigung und das Lager erhalten bleiben.",
+            "es": "Captura de mapas 3D: los bocetos ahora se toman desde una vista Mapbox 3D, que preservan las alturas reales del edificio, el tono y el rodamiento.",
+            "it": "3D Map Capture — Gli schizzi sono ora presi da una vista Mapbox 3D, preservando altezze, passo e rilevamento reali.",
+            "pt": "Captura de mapas 3D — Os esboços agora são feitos a partir de uma visualização Mapbox 3D, preservando alturas, pitch e rolamentos reais do edifício.",
+            "ar": "3D Map Capture - يتم الآن أخذ الرسومات من عرض Mapbox 3D ، مما يحافظ على ارتفاعات البناء الحقيقية والملعب والمحمل.",
+            "ko": "3D 맵 캡처 — 이제 실제 건물 높이, 피치 및 베어링을 보존하여 Mapbox 3D 뷰에서 스케치를 가져옵니다.",
+            "ja": "3D マップ キャプチャ — スケッチは、実際の建物の高さ、ピッチ、ベアリングを維持しながら、Mapbox 3D ビューから取得されるようになりました。",
+            "zh": "3D 地图捕获 — 现在从 Mapbox 3D 视图中获取草图，保留实际的建筑高度、俯仰和方位。"
+          },
+          {
+            "en": "Two new art styles: Ukiyo-e and Mecha.",
+            "fr": "Deux nouveaux styles artistiques : Ukiyo-e et Mecha.",
+            "de": "Zwei neue Kunststile: Ukiyo-e und Mecha.",
+            "es": "Dos nuevos estilos de arte: Ukiyo-e y Mecha.",
+            "it": "Due nuovi stili artistici: Ukiyo-E e Mecha.",
+            "pt": "Dois novos estilos de arte: Ukiyo-e e Mecha.",
+            "ar": "أسلوبان جديدان للفن: Ukiyo-e و Mecha.",
+            "ko": "두 가지 새로운 예술 스타일: Ukiyo-e와 Mecha.",
+            "ja": "浮世絵とメカの 2 つの新しいアート スタイル。",
+            "zh": "两种新的艺术风格：浮世绘和机甲。"
+          },
+          {
+            "en": "Adjust a sketch's width and height directly; your chosen size is remembered between generations.",
+            "fr": "Ajustez la largeur et la hauteur d'un croquis directement ; La taille que vous avez choisie est mémorisée entre les générations.",
+            "de": "Passen Sie die Breite und Höhe einer Skizze direkt an. Ihre gewählte Größe wird zwischen Generationen in Erinnerung behalten.",
+            "es": "Ajuste directamente el ancho y la altura de un boceto; El tamaño elegido se recuerda entre generaciones.",
+            "it": "Regola direttamente la larghezza e l'altezza di uno schizzo; La taglia scelta viene ricordata tra le generazioni.",
+            "pt": "Ajuste a largura e a altura de um esboço diretamente; O tamanho escolhido é lembrado entre as gerações.",
+            "ar": "ضبط عرض الرسم والارتفاع مباشرة ؛ يتم تذكر الحجم الذي اخترته بين الأجيال.",
+            "ko": "스케치의 너비와 높이를 직접 조정합니다. 당신이 선택한 크기는 세대 사이에 기억됩니다.",
+            "ja": "スケッチの幅と高さを直接調整します。 選択したサイズは世代間で記憶されます。",
+            "zh": "直接调整草图的宽度和高度； 您选择的尺寸在几代人之间被记住。"
+          },
+          {
+            "en": "Clearer pricing copy on output resolution per plan.",
+            "fr": "Copie de tarification plus claire sur la résolution de sortie par plan.",
+            "de": "Klarere Preiskopie bei Ausgabeauflösung pro Plan.",
+            "es": "Copia de precios más clara en la resolución de salida por plan.",
+            "it": "Copia dei prezzi più chiara sulla risoluzione di output per piano.",
+            "pt": "Cópia de preços mais claras na resolução de saída por plano.",
+            "ar": "نسخة تسعير أوضح على دقة الإخراج لكل خطة.",
+            "ko": "계획별 출력 해상도에 대한 보다 명확한 가격 책정 사본.",
+            "ja": "プランごとの出力解像度でより明確な価格設定をコピーします。",
+            "zh": "每个计划的输出分辨率更清晰的定价副本。"
+          }
         ]
       }
     ]
@@ -243,21 +1244,142 @@
   {
     "version": "1.0.0",
     "date": "2026-06-01",
-    "title": "Cartosketch 1.0",
-    "summary": "The first stable release. Turn any map location or GPS route into AI-generated hand-drawn art across a range of styles.",
+    "title": {
+      "en": "Cartosketch 1.0",
+      "fr": "Cartosketch 1.0",
+      "de": "Cartosketch 1.0",
+      "es": "Cartosketch 1.0",
+      "it": "Cartosketch 1.0",
+      "pt": "Cartosketch 1.0",
+      "ar": "Cartosketch 1.0",
+      "ko": "Cartosketch 1.0",
+      "ja": "Cartosketch 1.0",
+      "zh": "Cartosketch 1.0"
+    },
+    "summary": {
+      "en": "The first stable release. Turn any map location or GPS route into AI-generated hand-drawn art across a range of styles.",
+      "fr": "La première version stable. Transformez n'importe quel emplacement de carte ou itinéraire GPS en art dessiné à la main généré par l'IA sur une gamme de styles.",
+      "de": "Die erste stabile Version. Verwandeln Sie einen Kartenort oder eine GPS-Route in eine KI-generierte handgezeichnete Kunst in einer Reihe von Stilen.",
+      "es": "La primera liberación estable. Convierta cualquier ubicación de mapa o ruta GPS en arte dibujado a mano generado por IA en una variedad de estilos.",
+      "it": "La prima versione stabile. Trasforma qualsiasi posizione della mappa o percorso GPS in arte disegnata a mano generata dall'intelligenza artificiale in una vasta gamma di stili.",
+      "pt": "O primeiro lançamento estável. Transforme qualquer local de mapa ou rota GPS em arte desenhada à mão gerada por IA em uma variedade de estilos.",
+      "ar": "أول إصدار مستقر. قم بتحويل أي موقع خريطة أو مسار GPS إلى فن مرسوم يدويًا تم إنشاؤه بواسطة الذكاء الاصطناعي عبر مجموعة من الأنماط.",
+      "ko": "첫 번째 안정적인 릴리스. 다양한 스타일의 지도 위치 또는 GPS 경로를 AI에서 생성한 손으로 그린 예술로 바꿔보세요.",
+      "ja": "最初の安定したリリース。 地図の場所や GPS ルートを、さまざまなスタイルで AI で生成された手描きのアートに変えます。",
+      "zh": "第一个稳定版本。 将任何地图位置或 GPS 路线转换为跨一系列样式的 AI 生成的手绘艺术。"
+    },
     "sections": [
       {
         "tag": "feature",
         "items": [
-          "Map sketches — capture any satellite or street location and reimagine it as hand-drawn art.",
-          "Route sketches — import a GPX file or coordinates and render the journey as a stylized path.",
-          "A growing set of built-in art styles, including cartoon, watercolor, ink wash, vintage map, cyberpunk, Pixar, and Ligne Claire.",
-          "This release changed the available image sizes. New images and edits now support 1K and 2K.",
-          "Sketch history — every generation and edit is kept as an immutable record you can revert to.",
-          "Sign in with Google or GitHub.",
-          "Credit-based generation with Free, Plus, Pro, and credit-pack plans.",
-          "Watermark-free, full-resolution downloads on paid plans.",
-          "Marketing site localized into 8 languages."
+          {
+            "en": "Map sketches — capture any satellite or street location and reimagine it as hand-drawn art.",
+            "fr": "Esquisses Map — Capturez n'importe quel emplacement de satellite ou de rue et réinventez-le comme un art dessiné à la main.",
+            "de": "Map-Skizzen - Erfassen Sie alle Satelliten- oder Straßenstandorte und stellen Sie sie als handgezeichnete Kunst neu vor.",
+            "es": "Bocetos Map: captura cualquier ubicación de satélite o calle y reimaginalo como arte dibujado a mano.",
+            "it": "Schizzi Map — Cattura qualsiasi luogo satellitare o stradale e reimmaginalo come arte disegnata a mano.",
+            "pt": "Map Sketches — Capture qualquer localização de satélite ou rua e reimaneie-o como arte desenhada à mão.",
+            "ar": "اسكتشات Map - التقط أي قمر صناعي أو موقع شارع وأعد تخيله على أنه فن مرسوم يدويًا.",
+            "ko": "Map 스케치 — 모든 위성 또는 거리 위치를 캡처하고 손으로 그린 예술로 재해석하십시오.",
+            "ja": "Map スケッチ — 衛星や街路の場所をキャプチャし、手描きのアートとして再考します。",
+            "zh": "Map 草图 — 捕获任何卫星或街道位置，并将其重新想象为手绘艺术品。"
+          },
+          {
+            "en": "Route sketches — import a GPX file or coordinates and render the journey as a stylized path.",
+            "fr": "Esquisses Route : importez un fichier ou des coordonnées GPX et rendez le parcours sous la forme d'un chemin stylisé.",
+            "de": "Route-Skizzen – Importieren Sie eine GPX-Datei oder Koordinaten und rendern Sie die Reise als stilisierten Pfad.",
+            "es": "Route Sketches: importe un archivo o coordenadas GPX y represente el viaje como una ruta estilizada.",
+            "it": "Route Sketches — Importa un file o coordinate GPX e renderizza il viaggio come un percorso stilizzato.",
+            "pt": "Route Sketches — Importe um arquivo ou coordenadas GPX e renderize a jornada como um caminho estilizado.",
+            "ar": "Route Sketches - استيراد ملف GPX أو إحداثياته وتقديم الرحلة كمسار منمق.",
+            "ko": "Route 스케치 — GPX 파일 또는 좌표를 가져와서 여정을 스타일화된 경로로 렌더링합니다.",
+            "ja": "Route スケッチ — GPX ファイルまたはコーディネートをインポートして、様式化されたパスとしてジャーニーをレンダリングします。",
+            "zh": "Route 草图 — 导入 GPX 文件或坐标，并将旅程呈现为程式化的路径。"
+          },
+          {
+            "en": "A growing set of built-in art styles, including cartoon, watercolor, ink wash, vintage map, cyberpunk, Pixar, and Ligne Claire.",
+            "fr": "Un ensemble croissant de styles d'art intégrés, y compris la bande dessinée, l'aquarelle, le lavage à l'encre, la carte vintage, le Cyberpunk, le Pixar et la Ligne Claire.",
+            "de": "Eine wachsende Reihe von integrierten Kunststilen, darunter Cartoon, Aquarell, Tintenwaschmittel, Vintage Map, Cyberpunk, Pixar und Ligne Claire.",
+            "es": "Un creciente conjunto de estilos de arte incorporados, que incluyen dibujos animados, acuarela, lavado de tinta, mapa vintage, cyberpunk, Pixar y Ligne Claire.",
+            "it": "Un insieme crescente di stili artistici integrati, tra cui cartoni animati, acquerelli, lavaggio a inchiostro, mappa vintage, cyberpunk, pixar e ligne Claire.",
+            "pt": "Um conjunto crescente de estilos de arte integrados, incluindo desenhos animados, aquarela, lavagem de tinta, mapa vintage, Cyberpunk, Pixar e Ligne Claire.",
+            "ar": "مجموعة متزايدة من أنماط الفن المدمجة ، بما في ذلك الرسوم المتحركة ، والألوان المائية ، وغسيل الحبر ، والخريطة القديمة ، و Cyberpunk ، و Pixar ، و Ligne Claire.",
+            "ko": "만화, 수채화, 잉크 워시, 빈티지 맵, 사이버펑크, 픽사, Ligne Claire를 포함한 내장 아트 스타일이 증가하고 있습니다.",
+            "ja": "漫画、水彩画、インク ウォッシュ、ヴィンテージ マップ、サイバー パンク、ピクサー、リグネ クレアなど、組み込みのアート スタイルが増えています。",
+            "zh": "越来越多的内置艺术风格，包括卡通、水彩、水墨、复古地图、赛博朋克、皮克斯和利涅克莱尔。"
+          },
+          {
+            "en": "This release changed the available image sizes. New images and edits now support 1K and 2K.",
+            "fr": "Cette version a modifié les tailles d'image disponibles. Les nouvelles images et modifications prennent désormais en charge 1K et 2K.",
+            "de": "In dieser Version wurden die verfügbaren Bildgrößen geändert. Neue Bilder und Änderungen unterstützen jetzt 1K und 2K.",
+            "es": "Esta versión cambió los tamaños de imagen disponibles. Las nuevas imágenes y ediciones ahora admiten 1K y 2K.",
+            "it": "Questa versione ha modificato le dimensioni delle immagini disponibili. Nuove immagini e modifiche ora supportano 1K e 2K.",
+            "pt": "Esta versão alterou os tamanhos de imagem disponíveis. Novas imagens e edições agora suportam 1K e 2K.",
+            "ar": "غيّر هذا الإصدار أحجام الصور المتاحة. تدعم الصور والتعديلات الجديدة الآن 1K و 2K.",
+            "ko": "이번 릴리스에서는 사용 가능한 이미지 크기가 변경되었습니다. 이제 새로운 이미지와 편집기가 1K 및 2K를 지원합니다.",
+            "ja": "このリリースでは、使用可能な画像サイズが変更されました。 新しい画像と編集で、1K と 2K がサポートされるようになりました。",
+            "zh": "此版本更改了可用的图像大小。 新的图像和编辑现在支持 1K 和 2K。"
+          },
+          {
+            "en": "Sketch history — every generation and edit is kept as an immutable record you can revert to.",
+            "fr": "Sketch History : chaque génération et modification est conservée comme un enregistrement immuable auquel vous pouvez revenir.",
+            "de": "Skizzenverlauf – Jede Generation und Bearbeitung wird als unveränderlicher Datensatz gespeichert, auf den Sie zurückgreifen können.",
+            "es": "Historial de bocetos: cada generación y edición se mantiene como un registro inmutable al que puede volver.",
+            "it": "Cronologia dello schizzo: ogni generazione e modifica è conservata come record immutabile a cui puoi ripristinare.",
+            "pt": "Histórico de esboços — cada geração e edição são mantidas como um registro imutável para o qual você pode reverter.",
+            "ar": "سجل الرسم - يتم الاحتفاظ بكل جيل وتحرير كسجل ثابت يمكنك العودة إليه.",
+            "ko": "스케치 기록 — 모든 세대와 편집은 되돌릴 수 있는 불변의 레코드로 유지됩니다.",
+            "ja": "スケッチの歴史 — すべての世代と編集は、元に戻すことができる不変のレコードとして保持されます。",
+            "zh": "草图历史 — 每一代和编辑都保留为您可以恢复的不可变记录。"
+          },
+          {
+            "en": "Sign in with Google or GitHub.",
+            "fr": "Connectez-vous avec Google ou GitHub.",
+            "de": "Melden Sie sich mit Google oder GitHub an.",
+            "es": "Inicia sesión con Google o GitHub.",
+            "it": "Accedi con Google o GitHub.",
+            "pt": "Faça login com o Google ou o GitHub.",
+            "ar": "سجّل الدخول باستخدام Google أو GitHub.",
+            "ko": "Google 또는 GitHub로 로그인합니다.",
+            "ja": "Google または GitHub でサインインします。",
+            "zh": "使用 Google 或 GitHub 登录。"
+          },
+          {
+            "en": "Credit-based generation with Free, Plus, Pro, and credit-pack plans.",
+            "fr": "Génération basée sur le crédit avec des forfaits gratuits, plus, pro et de crédit.",
+            "de": "Kreditbasierte Generierung mit kostenlosen, Plus-, Pro- und Credit-Pack-Plänen.",
+            "es": "Generación basada en crédito con planes gratuitos, Plus, Pro y Credit-Pack.",
+            "it": "Generazione basata sul credito con piani gratuiti, Plus, Pro e Credit-Pack.",
+            "pt": "Geração baseada em crédito com planos gratuitos, plus, pro e pacote de crédito.",
+            "ar": "التوليد القائم على الرصيد مع خطط مجانية و Plus و Pro و Credit-Pack.",
+            "ko": "무료, 플러스, 프로 및 신용 팩 플랜이 있는 신용 기반 생성.",
+            "ja": "無料のプラス、プロ、クレジット パック プランを備えたクレジット ベースの世代。",
+            "zh": "基于信用的生成，带有免费、加、专业和信用包计划。"
+          },
+          {
+            "en": "Watermark-free, full-resolution downloads on paid plans.",
+            "fr": "Téléchargements sans filigrane et pleine résolution sur les forfaits payants.",
+            "de": "Wasserzeichenfreie Downloads mit vollständiger Auflösung auf kostenpflichtigen Plänen.",
+            "es": "Descargas de resolución completa y sin marcas de agua en planes de pago.",
+            "it": "Download senza filigrana a risoluzione completa su piani a pagamento.",
+            "pt": "Downloads de resolução total sem marca d'água em planos pagos.",
+            "ar": "تنزيلات خالية من العلامات المائية كاملة الدقة على الخطط المدفوعة.",
+            "ko": "유료 요금제에서 워터마크가 없는 전체 해상도 다운로드.",
+            "ja": "有料プランでのウォーターマークのないフル解像度のダウンロード。",
+            "zh": "付费计划的无水印、全分辨率下载。"
+          },
+          {
+            "en": "Marketing site localized into 8 languages.",
+            "fr": "Site marketing localisé dans 8 langues.",
+            "de": "Marketing-Site in 8 Sprachen lokalisiert.",
+            "es": "Sitio de marketing localizado en 8 idiomas.",
+            "it": "Sito di marketing localizzato in 8 lingue.",
+            "pt": "Site de marketing localizado em 8 idiomas.",
+            "ar": "موقع تسويق مترجم إلى 8 لغات.",
+            "ko": "마케팅 사이트는 8개 언어로 현지화되었습니다.",
+            "ja": "マーケティング サイトは 8 つの言語にローカライズされています。",
+            "zh": "营销网站本地化为 8 种语言。"
+          }
         ]
       }
     ]

@@ -5,7 +5,7 @@ category: Guia de estilo
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 A aquarela começou como ferramenta de naturalistas e agrimensores. Na Grã-Bretanha dos séculos XVIII e XIX, Turner e Thomas Girtin transformaram suas camadas luminosas em tradição de paisagem; a pintura a tinta do Leste Asiático já explorava água, pigmento e vazio havia séculos. Essa união de topografia e atmosfera combina naturalmente com mapas.
@@ -22,6 +22,9 @@ São exemplos existentes, não registros do novo fluxo de chat. Ruas, prédios e
 :::compare before="/examples/map/styles/watercolor-venice-input.png" after="/examples/map/styles/watercolor-venice-sketch.jpg" alt="Veneza em estilo aquarela" caption="Veneza — canais e ilhas da lagoa pintados molhado sobre molhado." beforeLabel="Mapbox"
 :::
 
+:::youtube key="venice"
+:::
+
 :::compare before="/examples/map/styles/watercolor-lake-como-input.png" after="/examples/map/styles/watercolor-lake-como-sketch.jpg" alt="Lago de Como em estilo aquarela" caption="Lago de Como — o lago ramificado e as margens alpinas em azul e verde." beforeLabel="Mapbox"
 :::
 
@@ -34,7 +37,7 @@ Compare a visibilidade da linha, o entorno e o espaço ao redor da rota. Os exem
 
 Veja o [guia de maratona](/guides/turn-your-marathon-gpx-into-wall-art), a [exportação Garmin](/guides/export-gpx-from-garmin-to-map-art) e os [tamanhos de impressão](/guides/choose-map-art-resolution-for-printing).
 
-## Watercolor · 1K
+## Aquarela · 1K
 
 :::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Saldo de exemplo"
 :::

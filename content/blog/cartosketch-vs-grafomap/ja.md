@@ -20,7 +20,7 @@ Cartosketch は、実在する Mapbox の地理データを水彩画やスケッ
 - これらは競合しません。Grafomap はインテリアとしての実物製品であり、Cartosketch はクリエイティブ用のデジタル素材生成ツールです。
 :::
 
-## What is Grafomap?
+## グラフォマップとは？
 
 Grafomap は、ミニマルでモダンなデザインを基調とした地図ポスターの作成・配送サービスです。都市や場所を検索すると、極めてシンプルな線画スタイルの地図が表示され、配色やポスター内のテキスト（メインタイトルやサブタイトル）を自分で編集して、実際の紙やキャンバスに印刷された製品を注文できます。価格は額縁の有無やサイズによりますが、およそ 50ドルから 100ドル以上になります。極細の道路線、抑えられた背景色、地形ディテールを排した構成が特徴で、北欧デザインを思わせる洗練された仕上がりは現代的なお部屋のインテリアによく合います。
 
@@ -114,7 +114,7 @@ Cartosketch。訪れた都市の綺麗な水彩画を生成してブログの記
 ### Cartosketch はポスターの郵送を行っていますか？
 Map、Route、Photo は全 26 スタイルです。1K は 1 クレジット、2K は 2 クレジットで納品時に課金されます。2K には Plus、Pro またはパック残高が必要です。 無料ダウンロードは透かし入り JPEG です。Plus、Pro、パック残高がある場合や解除済みの版では透かしなしの PNG を取得できます。印刷前にピクセル数を確認してください。
 
-### What is the price difference between Cartosketch and Grafomap?
+### Cartosketch と GRAFOMAP の価格の違いは何ですか?
 Grafomap は送料込みで1枚 50〜100ドル以上です。Cartosketch は登録時の1枚が無料で、現在のクレジットパックは 5 ドル／5 クレジットです。セルフ印刷にかかる費用（サービス利用料や印刷代）を加えても、トータルの費用は Grafomap よりも安くなることが一般的です。
 
 ### Can I use Cartosketch outputs commercially?
@@ -123,7 +123,7 @@ Grafomap は送料込みで1枚 50〜100ドル以上です。Cartosketch は登�
 ### Which tool is better as a gift?
 実物の額入りポスターをそのまま贈りたいなら、配送まで一本化された Grafomap が最も簡単です。デジタルアートそのものを贈りたい場合や、温かみのある絵画的なスタイルを好む相手であれば、Cartosketch で特別な1枚を生成し、こだわりの額縁に入れて贈るのが適しています。
 
-### Does Cartosketch offer a free trial?
+### Cartosketch は無料トライアルを提供していますか?
 はい。新規アカウントを作成すると、無料で 1 クレジットが付与されます。クレジットカードの登録不要で、お好きな場所を 1K 解像度の水彩やスケッチスタイルで生成できます。過去の作成例は /gallery でご覧いただけます。
 :::
 
@@ -139,6 +139,6 @@ Grafomap は非常に完成度の高いポスター作成サービスです。�
 - Grafomap ＝ ご自宅に配送される、美しいミニマルデザインの実物ポスター。Cartosketch ＝ 多彩なスタイルで瞬時に生成される、ダウンロード用の AI マップアート。用途に合わせて最適な方を選択してください。
 :::
 
-:::summary title="Bottom line"
+:::summary title="要点"
 - Grafomap = a beautiful minimalist poster shipped to your door. Cartosketch = AI-generated map art in any style, delivered as a digital file in minutes. Different products, different jobs — choose by what you actually need.
 :::

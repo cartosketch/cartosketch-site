@@ -39,7 +39,7 @@ Map에서 장소를 검색하고 프로젝트를 저장하세요. 지도를 움�
 
 Route에서 최대 25MB의 GPX 또는 FIT를 가져오세요. 저장 후 Adjust map에서 경로를 확인하세요. 선은 좌표를 따릅니다. 경기 기록은 별도로 추가하세요.
 
-:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="유화 스타일의 파리 마라톤 경로" caption="파리 마라톤 — Mapbox 위에 그려진 정확한 코스를 유화로 다시 그렸습니다. 추적도, 템플릿도 없습니다." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="유화 스타일의 파리 마라톤 경로" caption="파리 마라톤 — Mapbox 위에 그려진 정확한 코스를 유화로 다시 그렸습니다. 추적도, 템플릿도 없습니다." beforeLabel="Mapbox 위의 GPX"
 :::
 
 ## 항목별 비교

@@ -37,7 +37,7 @@ Cartosketch es lo que eliges cuando la fricción de «contactar al vendedor, aco
 
 Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara y comprueba los cuatro bordes. Se usa toda la vista. Se parte de tu vista real del mapa. Las calles, los edificios y los rótulos pueden cambiar.
 
-:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="Ruta del Maratón de Florencia en estilo da Vinci" caption="Maratón de Florencia — el mismo GPX que trazaría un artista de Etsy, recreado aquí como un estudio al estilo de da Vinci." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="Ruta del Maratón de Florencia en estilo da Vinci" caption="Maratón de Florencia — el mismo GPX que trazaría un artista de Etsy, recreado aquí como un estudio al estilo de da Vinci." beforeLabel="GPX en Mapbox"
 :::
 
 ## Dimensión a dimensión

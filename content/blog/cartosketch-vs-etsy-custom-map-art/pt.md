@@ -38,7 +38,7 @@ O Cartosketch é o que você puxa quando a fricção de « contatar o vendedor, 
 
 Busque um lugar em Map e salve o projeto. Mova o mapa, ajuste a câmera e confira as quatro bordas. Toda a vista é usada. A base é a vista real do mapa. Ruas, edifícios e rótulos podem mudar.
 
-:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="Maratona de Florença em estilo da Vinci" caption="Maratona de Florença — o mesmo GPX que um artista do Etsy traçaria, restilizado aqui como um estudo no estilo de da Vinci." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="Maratona de Florença em estilo da Vinci" caption="Maratona de Florença — o mesmo GPX que um artista do Etsy traçaria, restilizado aqui como um estudo no estilo de da Vinci." beforeLabel="GPX no Mapbox"
 :::
 
 ## Dimensão a dimensão

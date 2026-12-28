@@ -1,14 +1,11 @@
+import common from "../i18n/Common.json";
 import { asset, localize } from "./urls";
 import labels from "../i18n/articles.json";
+import { escape } from "./escape";
+import { videoCard } from "./videos";
 
-const escaped: Record<string, string> = {
-  "&": "&amp;",
-  "<": "&lt;",
-  ">": "&gt;",
-  '"': "&quot;",
-  "'": "&#39;",
-};
-export const escape = (s = "") => s.replace(/[&<>"']/g, (c) => escaped[c]);
+export { escape };
+
 function inline(value: string, lang: string) {
   const tokens =
     /\[([^\]\n]+)\]\(([^)\s]+)\)|\x60([^\x60\n]+)\x60|\*\*([^*\n]+)\*\*|\*([^*\n]+)\*/g;
@@ -47,6 +44,7 @@ function inline(value: string, lang: string) {
 }
 
 function matrix(lines: string[], left: string, right: string, lang: string) {
+  const t = common[lang as keyof typeof common];
   const score = (raw = "") =>
     /^(yes|y|true|✓)$/i.test(raw)
       ? 2
@@ -73,10 +71,14 @@ function matrix(lines: string[], left: string, right: string, lang: string) {
       const cell = (n: number) =>
         '<td class="p-3 text-center">' +
         (n === 2
-          ? '<span class="text-emerald-600" aria-label="Yes">✓</span>'
+          ? '<span class="text-emerald-600" aria-label="' + t.yes + '">✓</span>'
           : n === 0
-            ? '<span class="text-muted-foreground" aria-label="No">✗</span>'
-            : '<span class="rounded-full bg-amber-500/10 text-xs px-2 py-1">Limited</span>') +
+            ? '<span class="text-muted-foreground" aria-label="' +
+              t.no +
+              '">✗</span>'
+            : '<span class="rounded-full bg-amber-500/10 text-xs px-2 py-1">' +
+              t.limited +
+              "</span>") +
         "</td>";
       return (
         '<tr class="border-t border-border/60"><td class="px-4 py-3 text-muted-foreground">' +
@@ -88,7 +90,11 @@ function matrix(lines: string[], left: string, right: string, lang: string) {
       );
     })
     .join("");
-  const cards = [left + " wins", "Tied", right + " wins"].map(
+  const cards = [
+    t.winner.replace("{name}", left),
+    t.tied,
+    t.winner.replace("{name}", right),
+  ].map(
     (label, i) =>
       '<div class="rounded-lg border border-border bg-card/50 p-4 text-center"><p class="text-3xl font-bold font-heading">' +
       totals[i] +
@@ -99,7 +105,9 @@ function matrix(lines: string[], left: string, right: string, lang: string) {
   return (
     '<div class="space-y-4"><div class="grid grid-cols-3 gap-3">' +
     cards.join("") +
-    '</div><figure class="overflow-x-auto rounded-lg border border-border bg-card/50"><table class="w-full text-sm"><thead class="bg-muted/40"><tr><th class="px-4 py-3 text-start">Feature</th><th>' +
+    '</div><figure class="overflow-x-auto rounded-lg border border-border bg-card/50"><table class="w-full text-sm"><thead class="bg-muted/40"><tr><th class="px-4 py-3 text-start">' +
+    t.feature +
+    "</th><th>" +
     left +
     "</th><th>" +
     right +
@@ -360,23 +368,14 @@ export function article(body: string, lang: string) {
           );
           break;
         case "youtube":
-          if (!/^[\w-]{11}$/.test(raw.id)) throw Error("Video id");
-          html.push(
-            '<figure><iframe loading="lazy" class="aspect-video w-full" src="https://www.youtube-nocookie.com/embed/' +
-              a("id") +
-              '" title="' +
-              a("title") +
-              '" allowfullscreen></iframe>' +
-              caption +
-              "</figure>",
-          );
+          html.push(videoCard(raw.key, lang, raw.note));
           break;
         case "matrix":
           html.push(
             matrix(
               inner,
               a("left") || "Cartosketch",
-              a("right") || "Other",
+              a("right") || common[lang as keyof typeof common].other,
               lang,
             ),
           );

@@ -37,12 +37,12 @@ GPX は、壁に飾りたいルートだけを表している必要がありま�
 2. Artwork でスタイルと解像度を選び、Generate の料金を確認します。地名や建物は元の地図と異なる場合があります。
 3. バージョンを選び、Edit selected version に変更点を入力して Edit の料金を確認します。以前の版に戻すには Make current を使います。
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · プロジェクトを保存します" size="compact"
 :::
 
 Cartosketch は GPX または FIT の座標から、ルートを独立した決定的なレイヤーとして描き、AI が生成したアートの背景地図に重ねます。ルート線を AI が描き直したり創作したりすることはありません。元データの GPS 誤差は影響し、背景の道路、地形、海岸線は現実と異なる場合があります。ナビゲーション用の地図ではありません。
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="ブループリント風のニューヨークシティマラソンルート" caption="GPX ルートが blueprint 風ポスターになり、ルートの形は固定されたままです。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="ブループリント風のニューヨークシティマラソンルート" caption="GPX ルートが blueprint 風ポスターになり、ルートの形は固定されたままです。" beforeLabel="Mapbox 上の GPX"
 :::
 
 ## 4. 適したスタイルを選ぶ

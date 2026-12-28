@@ -58,18 +58,18 @@
     "blog_page.relatedUseCase": "حالة استخدام ذات صلة",
     "blog_page.allArticles": "كل المقالات",
     "guides_page.allGuides": "كل الأدلة",
-    "styles_page.allStyles": "All styles",
+    "styles_page.allStyles": "جميع الأنماط",
     "use_cases_page.routeMap": "خريطة المسار",
     "use_cases_page.cartosketchLabel": "Cartosketch",
     "metadata.ogAlt": "خريطة فنية من إنشاء Cartosketch",
     "cases": {
       "neighborhood-diorama": {
-        "title": "A 3D keepsake of your old neighbourhood",
-        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+        "title": "تذكار 3D لمنطقتك القديمة",
+        "description": "احتفظ بالانحناء في شارعك ومتجر الزاوية والأخضر عبر الطريق معًا في منمنم يمكنك تدويره."
       },
       "travel-photo-illustration": {
-        "title": "A travel illustration that keeps the little details",
-        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+        "title": "رسم توضيحي للسفر يحافظ على التفاصيل الصغيرة",
+        "description": "ابدأ بصورة التقطتها. اختر إطارًا يحتفظ بالشيء الصغير الذي تتذكره ، مثل قارب بجانب جسر."
       },
       "marathon-posters": {
         "title": "Cartosketch لملصقات مسارات الماراثون",
@@ -103,22 +103,22 @@
     "blog_page.relatedUseCase": "Passender Anwendungsfall",
     "blog_page.allArticles": "Alle Artikel",
     "guides_page.allGuides": "Alle Anleitungen",
-    "styles_page.allStyles": "All styles",
+    "styles_page.allStyles": "Alle Stilrichtungen",
     "use_cases_page.routeMap": "Routenkarte",
     "use_cases_page.cartosketchLabel": "Cartosketch",
     "metadata.ogAlt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
     "cases": {
       "neighborhood-diorama": {
-        "title": "A 3D keepsake of your old neighbourhood",
-        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+        "title": "Ein 3D-Andenken Ihrer alten Nachbarschaft",
+        "description": "Halten Sie die Kurve in Ihrer Straße, den Eckladen und das Grün auf der anderen Straßenseite in einer Miniatur, die Sie drehen können."
       },
       "travel-photo-illustration": {
-        "title": "A travel illustration that keeps the little details",
-        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+        "title": "Eine Reiseillustration, die die kleinen Details bewahrt",
+        "description": "Beginnen Sie mit einem Bild, das Sie gemacht haben. Wählen Sie einen Rahmen, der das kleine Ding, an das Sie sich erinnern, wie ein Boot neben einer Brücke hält."
       },
       "marathon-posters": {
-        "title": "Cartosketch for Marathon Route Posters",
-        "description": "Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file."
+        "title": "Cartosketch für Marathon Route Poster",
+        "description": "Verwandeln Sie Ihren Marathon GPX oder FIT in persönliche Routenkunst, vom ersten Ziel bis zu einem Lieblingsrennen der Stadt. Wählen Sie einen Stil, überprüfen Sie das Ergebnis und planen Sie Ihren Druck aus der heruntergeladenen Datei."
       },
       "cycling-posters": {
         "title": "Cartosketch für Radsport-Routen-Poster",
@@ -148,22 +148,22 @@
     "blog_page.relatedUseCase": "Caso de uso relacionado",
     "blog_page.allArticles": "Todos los artículos",
     "guides_page.allGuides": "Todas las guías",
-    "styles_page.allStyles": "All styles",
+    "styles_page.allStyles": "todos los estilos",
     "use_cases_page.routeMap": "Mapa de ruta",
     "use_cases_page.cartosketchLabel": "Cartosketch",
     "metadata.ogAlt": "Cartosketch — Herramienta de estilizado de mapas con IA",
     "cases": {
       "neighborhood-diorama": {
-        "title": "A 3D keepsake of your old neighbourhood",
-        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+        "title": "Un recuerdo 3D de tu antiguo barrio",
+        "description": "Mantenga la curva en su calle, la tienda de la esquina y el green al otro lado de la carretera en una miniatura que pueda girar."
       },
       "travel-photo-illustration": {
-        "title": "A travel illustration that keeps the little details",
-        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+        "title": "Una ilustración de viaje que guarda los pequeños detalles",
+        "description": "Comience con una foto que tomó. Elige un marco que guarde la pequeña cosa que recuerdas, como un bote al lado de un puente."
       },
       "marathon-posters": {
-        "title": "Cartosketch for Marathon Route Posters",
-        "description": "Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file."
+        "title": "Cartosketch para maratón Route pósters",
+        "description": "Convierta su maratón GPX o FIT en arte de ruta personal, desde un primer final hasta una carrera de ciudad favorita. Elija un estilo, revise el resultado y planifique su impresión desde el archivo descargado."
       },
       "cycling-posters": {
         "title": "Cartosketch para pósteres de rutas de ciclismo",
@@ -193,18 +193,18 @@
     "blog_page.relatedUseCase": "Cas d'usage associé",
     "blog_page.allArticles": "Tous les articles",
     "guides_page.allGuides": "Tous les guides",
-    "styles_page.allStyles": "All styles",
+    "styles_page.allStyles": "Tous les styles",
     "use_cases_page.routeMap": "Carte d'itinéraire",
     "use_cases_page.cartosketchLabel": "Cartosketch",
     "metadata.ogAlt": "Cartosketch — Outil de stylisation de cartes par IA",
     "cases": {
       "neighborhood-diorama": {
-        "title": "A 3D keepsake of your old neighbourhood",
-        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+        "title": "Un souvenir 3D de votre ancien quartier",
+        "description": "Gardez le virage dans votre rue, le magasin du coin et le vert de l'autre côté de la route dans une miniature que vous pouvez tourner."
       },
       "travel-photo-illustration": {
-        "title": "A travel illustration that keeps the little details",
-        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+        "title": "Une illustration de voyage qui garde les petits détails",
+        "description": "Commencez par une photo que vous avez prise. Choisissez un cadre qui garde la petite chose dont vous vous souvenez, comme un bateau à côté d'un pont."
       },
       "marathon-posters": {
         "title": "Cartosketch pour les posters d'itinéraire de marathon",
@@ -238,22 +238,22 @@
     "blog_page.relatedUseCase": "Caso d'uso correlato",
     "blog_page.allArticles": "Tutti gli articoli",
     "guides_page.allGuides": "Tutte le guide",
-    "styles_page.allStyles": "All styles",
+    "styles_page.allStyles": "Tutti gli stili",
     "use_cases_page.routeMap": "Mappa del percorso",
     "use_cases_page.cartosketchLabel": "Cartosketch",
     "metadata.ogAlt": "Cartosketch — Strumento di styling cartografico con IA",
     "cases": {
       "neighborhood-diorama": {
-        "title": "A 3D keepsake of your old neighbourhood",
-        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+        "title": "Un ricordo 3D del tuo vecchio quartiere",
+        "description": "Tieni la curva nella tua strada, il negozio all'angolo e il verde dall'altra parte della strada insieme in una miniatura che puoi girare."
       },
       "travel-photo-illustration": {
-        "title": "A travel illustration that keeps the little details",
-        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+        "title": "Un'illustrazione di viaggio che mantiene i piccoli dettagli",
+        "description": "Inizia con una foto che hai scattato. Scegli una cornice che tenga la piccola cosa che ricordi, come una barca accanto a un ponte."
       },
       "marathon-posters": {
-        "title": "Cartosketch for Marathon Route Posters",
-        "description": "Turn your marathon GPX or FIT into personal route art, from a first finish to a favourite city race. Choose a style, review the result, and plan your print from the downloaded file."
+        "title": "Cartosketch per Maratona Route Poster",
+        "description": "Trasforma la tua Marathon GPX o FIT in un percorso artistico personale, dal primo traguardo a una gara cittadina preferita. Scegli uno stile, rivedi il risultato e pianifica la tua stampa dal file scaricato."
       },
       "cycling-posters": {
         "title": "Cartosketch per i poster dei percorsi ciclistici",
@@ -283,18 +283,18 @@
     "blog_page.relatedUseCase": "関連ユースケース",
     "blog_page.allArticles": "すべての記事",
     "guides_page.allGuides": "すべてのガイド",
-    "styles_page.allStyles": "All styles",
+    "styles_page.allStyles": "すべてのスタイル",
     "use_cases_page.routeMap": "ルート地図",
     "use_cases_page.cartosketchLabel": "Cartosketch",
-    "metadata.ogAlt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "metadata.ogAlt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
     "cases": {
       "neighborhood-diorama": {
-        "title": "A 3D keepsake of your old neighbourhood",
-        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+        "title": "あなたの古い近所の 3D 記念品",
+        "description": "通りの曲がり角を曲がり、角の店、道路の向こう側にある緑を一緒にひねりながら、回転させることができるミニチュアにしましょう。"
       },
       "travel-photo-illustration": {
-        "title": "A travel illustration that keeps the little details",
-        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+        "title": "細部にまでこだわった旅行イラスト",
+        "description": "撮った写真から始めます。 橋のそばのボートのように、覚えている小さなものを保持するフレームを選択してください。"
       },
       "marathon-posters": {
         "title": "マラソンのルートポスター向けCartosketch",
@@ -328,18 +328,18 @@
     "blog_page.relatedUseCase": "관련 사용 사례",
     "blog_page.allArticles": "모든 글",
     "guides_page.allGuides": "모든 가이드",
-    "styles_page.allStyles": "All styles",
+    "styles_page.allStyles": "모든 스타일",
     "use_cases_page.routeMap": "경로 지도",
     "use_cases_page.cartosketchLabel": "Cartosketch",
-    "metadata.ogAlt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "metadata.ogAlt": "Cartosketch — AI 기반의 실제 Map 및 GPX Route 아트 생성기",
     "cases": {
       "neighborhood-diorama": {
-        "title": "A 3D keepsake of your old neighbourhood",
-        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+        "title": "당신의 오래된 이웃에 대한 3D 기념품",
+        "description": "당신의 거리, 코너 상점 및 길 건너편의 녹색을 함께 돌릴 수 있는 미니어처로 굽은 곳을 유지하십시오."
       },
       "travel-photo-illustration": {
-        "title": "A travel illustration that keeps the little details",
-        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+        "title": "작은 세부 사항을 유지하는 여행 일러스트",
+        "description": "당신이 찍은 사진으로 시작하십시오. 다리 옆의 배처럼 기억에 남는 작은 것을 유지하는 프레임을 선택하십시오."
       },
       "marathon-posters": {
         "title": "마라톤 경로 포스터용 Cartosketch",
@@ -373,18 +373,18 @@
     "blog_page.relatedUseCase": "Caso de uso relacionado",
     "blog_page.allArticles": "Todos os artigos",
     "guides_page.allGuides": "Todos os guias",
-    "styles_page.allStyles": "All styles",
+    "styles_page.allStyles": "Todos os estilos",
     "use_cases_page.routeMap": "Mapa da rota",
     "use_cases_page.cartosketchLabel": "Cartosketch",
     "metadata.ogAlt": "Cartosketch — Ferramenta de estilização de mapas com IA",
     "cases": {
       "neighborhood-diorama": {
-        "title": "A 3D keepsake of your old neighbourhood",
-        "description": "Keep the bend in your street, the corner shop and the green across the road together in a miniature you can turn."
+        "title": "Uma lembrança 3D do seu antigo bairro",
+        "description": "Mantenha a curvatura na sua rua, a loja da esquina e o verde do outro lado da estrada juntos em uma miniatura que você pode virar."
       },
       "travel-photo-illustration": {
-        "title": "A travel illustration that keeps the little details",
-        "description": "Start with a picture you took. Choose a frame that keeps the small thing you remember, like a boat beside a bridge."
+        "title": "Uma ilustração de viagem que mantém os pequenos detalhes",
+        "description": "Comece com uma foto que você tirou. Escolha uma moldura que mantenha a pequena coisa que você se lembra, como um barco ao lado de uma ponte."
       },
       "marathon-posters": {
         "title": "Cartosketch para pôsteres de rotas de maratona",
@@ -418,7 +418,7 @@
     "blog_page.relatedUseCase": "相关用例",
     "blog_page.allArticles": "全部对比",
     "guides_page.allGuides": "全部指南",
-    "styles_page.allStyles": "All styles",
+    "styles_page.allStyles": "所有风格",
     "use_cases_page.routeMap": "路线地图",
     "use_cases_page.cartosketchLabel": "Cartosketch",
     "metadata.ogAlt": "Cartosketch — AI 驱动的真实地图与 GPX 路线艺术生成器",

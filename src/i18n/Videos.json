@@ -1,0 +1,382 @@
+{
+  "en": {
+    "lessons": "Video lessons",
+    "captions": "English captions",
+    "watch": "Watch on YouTube",
+    "external": "Opens in a new tab",
+    "play": "Play video",
+    "badge": "Video",
+    "london": "London’s curved street",
+    "skyline": "Two skylines at 512 m",
+    "tower": "Through the tower in Prague",
+    "venice": "Venice’s smaller canals",
+    "cycling": "Stage 2 to Barcelona",
+    "boat": "A boat in Florence",
+    "pencil": "Prague in pencil",
+    "comic": "Chicago’s twin loops",
+    "ink": "Guilin in ink",
+    "rotate": "Chapel Bridge from above",
+    "walk": "Inside Chapel Bridge",
+    "cities": "Three cities, three styles",
+    "chapters": [
+      "Frame the street",
+      "Estimated heights",
+      "Rotate the model"
+    ],
+    "places": [
+      "Chicago",
+      "Prague",
+      "Venice"
+    ],
+    "notes": {
+      "tower": "Follow the deck to the gate. This 3D replay traces 163 recorded positions on one tested path. Other crossings may differ.",
+      "venice": "At 00:12, look left of the big bend. Drag the slider above to see which narrow channel fades first.",
+      "cycling": "Follow the turn inland from Tarragona at 00:12. Compare the GPX track with the watercolor at 00:20.",
+      "pencil": "Look for the unshaded strip. Slide between views to follow the river through the pencil marks.",
+      "comic": "Find the two green loops beside the river. Can you spot both on the original map?",
+      "ink": "As blue fades, follow the Li River between the dark hills. Check its course with the slider."
+    }
+  },
+  "zh": {
+    "lessons": "跟着视频试一试",
+    "captions": "英文字幕",
+    "watch": "在 YouTube 观看",
+    "external": "在新标签页打开",
+    "play": "播放视频",
+    "badge": "视频",
+    "london": "伦敦街角的弯道",
+    "skyline": "两座城市的 512 米天际线",
+    "tower": "穿过布拉格桥塔",
+    "venice": "威尼斯的小水道",
+    "cycling": "环法第 2 赛段，骑向巴塞罗那",
+    "boat": "佛罗伦萨的小船",
+    "pencil": "铅笔下的布拉格",
+    "comic": "芝加哥的两个圆环",
+    "ink": "水墨桂林",
+    "rotate": "俯瞰卡佩尔桥",
+    "walk": "走进卡佩尔桥",
+    "cities": "三座城，三种画风",
+    "chapters": [
+      "街道取景",
+      "估算高度",
+      "旋转模型"
+    ],
+    "places": [
+      "芝加哥",
+      "布拉格",
+      "威尼斯"
+    ],
+    "notes": {
+      "tower": "沿桥面找到塔门。这段 3D 回放根据实测的 163 个位置绘制，只验证了这条路径。",
+      "venice": "00:12 看大弯左侧。拖动上方滑块，哪条小水道最先淡出画面？",
+      "cycling": "从塔拉戈纳出发，00:12 找到转向内陆的弯。到 00:20，对照 GPX 轨迹和水彩海报。",
+      "pencil": "先找留白的长带。拖动滑块，看河道如何从铅笔线条间穿过。",
+      "comic": "找到河边两个绿色圆环。在原图上也能同时找到它们吗？",
+      "ink": "蓝色淡去后，沿深色山峰之间的留白追踪漓江。拖动滑块核对河道。"
+    }
+  },
+  "ar": {
+    "lessons": "دروس بالفيديو",
+    "captions": "ترجمة إنجليزية",
+    "watch": "شاهد على YouTube",
+    "external": "يفتح في علامة تبويب جديدة",
+    "play": "تشغيل الفيديو",
+    "badge": "فيديو",
+    "london": "منعطف شارع في لندن",
+    "skyline": "مدينتان على امتداد 512 م",
+    "tower": "عبر برج الجسر في براغ",
+    "venice": "قنوات البندقية الصغيرة",
+    "cycling": "المرحلة الثانية إلى برشلونة",
+    "boat": "قارب في فلورنسا",
+    "pencil": "براغ بقلم الرصاص",
+    "comic": "حلقتان في شيكاغو",
+    "ink": "غويلين بالحبر",
+    "rotate": "جسر تشابل من الأعلى",
+    "walk": "داخل جسر تشابل",
+    "cities": "ثلاث مدن وثلاثة أساليب",
+    "chapters": [
+      "تأطير الشارع",
+      "تقدير الارتفاعات",
+      "تدوير النموذج"
+    ],
+    "places": [
+      "شيكاغو",
+      "براغ",
+      "البندقية"
+    ],
+    "notes": {
+      "tower": "تتبّع الجسر حتى البوابة. يعرض المشهد الثلاثي الأبعاد 163 موضعًا مسجلًا في مسار واحد جرى اختباره.",
+      "venice": "عند 00:12 انظر يسار المنعطف الكبير. حرّك الفاصل أعلاه لترى أي قناة تختفي أولًا.",
+      "cycling": "عند 00:12 تتبّع الانعطاف نحو الداخل من طراغونة. قارن مسار GPX بالألوان المائية عند 00:20.",
+      "pencil": "ابحث عن الشريط الأبيض وحرّك الفاصل لتتبّع النهر بين خطوط الرصاص.",
+      "comic": "ابحث عن الحلقتين الخضراوين بجانب النهر. هل تجدهما على الخريطة الأصلية؟",
+      "ink": "عندما يتلاشى الأزرق تتبّع نهر لي بين التلال الداكنة وتحقّق من مساره بتحريك الفاصل."
+    }
+  },
+  "de": {
+    "lessons": "Videoanleitungen",
+    "captions": "Englische Untertitel",
+    "watch": "Auf YouTube ansehen",
+    "external": "Öffnet in einem neuen Tab",
+    "play": "Video abspielen",
+    "badge": "Video",
+    "london": "Eine Kurve in London",
+    "skyline": "Zwei Skylines auf 512 m",
+    "tower": "Durch den Prager Brückenturm",
+    "venice": "Venedigs kleine Kanäle",
+    "cycling": "Etappe 2 nach Barcelona",
+    "boat": "Ein Boot in Florenz",
+    "pencil": "Prag in Bleistift",
+    "comic": "Zwei Schleifen in Chicago",
+    "ink": "Guilin in Tusche",
+    "rotate": "Die Kapellbrücke von oben",
+    "walk": "In der Kapellbrücke",
+    "cities": "Drei Städte, drei Stile",
+    "chapters": [
+      "Bildausschnitt",
+      "Geschätzte Höhen",
+      "Modell drehen"
+    ],
+    "places": [
+      "Chicago",
+      "Prag",
+      "Venedig"
+    ],
+    "notes": {
+      "tower": "Folge der Brücke zum Tor. Die 3D-Wiedergabe zeigt 163 erfasste Positionen auf einem einzigen getesteten Weg.",
+      "venice": "Schau bei 00:12 links neben die große Kurve. Welcher Kanal verblasst zuerst, wenn du den Regler oben bewegst?",
+      "cycling": "Bei 00:12 biegt die Route ab Tarragona ins Landesinnere ab. Vergleiche bei 00:20 GPX-Spur und Aquarell.",
+      "pencil": "Suche den hellen Streifen. Folge mit dem Regler dem Fluss zwischen den Bleistiftstrichen.",
+      "comic": "Siehst du die beiden grünen Schleifen am Fluss auch auf der Originalkarte?",
+      "ink": "Folge dem Li zwischen den dunklen Hügeln, wenn das Blau verblasst. Prüfe den Verlauf mit dem Regler."
+    }
+  },
+  "es": {
+    "lessons": "Guías en vídeo",
+    "captions": "Subtítulos en inglés",
+    "watch": "Ver en YouTube",
+    "external": "Se abre en otra pestaña",
+    "play": "Reproducir vídeo",
+    "badge": "Vídeo",
+    "london": "Una curva en Londres",
+    "skyline": "Dos horizontes en 512 m",
+    "tower": "Bajo la torre de Praga",
+    "venice": "Canales pequeños de Venecia",
+    "cycling": "Etapa 2 hacia Barcelona",
+    "boat": "Una barca en Florencia",
+    "pencil": "Praga a lápiz",
+    "comic": "Dos anillos en Chicago",
+    "ink": "Guilin a tinta",
+    "rotate": "El puente de la Capilla desde arriba",
+    "walk": "Dentro del puente de la Capilla",
+    "cities": "Tres ciudades, tres estilos",
+    "chapters": [
+      "Encuadrar la calle",
+      "Alturas estimadas",
+      "Girar el modelo"
+    ],
+    "places": [
+      "Chicago",
+      "Praga",
+      "Venecia"
+    ],
+    "notes": {
+      "tower": "Sigue el puente hasta la puerta. La recreación 3D muestra 163 posiciones registradas en un único recorrido probado.",
+      "venice": "En 00:12 mira a la izquierda de la gran curva. Mueve el control de arriba. ¿Qué canal se desvanece primero?",
+      "cycling": "En 00:12 busca el giro hacia el interior desde Tarragona. En 00:20 compara la ruta GPX con la acuarela.",
+      "pencil": "Busca la franja en blanco. Mueve el control para seguir el río entre los trazos de lápiz.",
+      "comic": "Busca los dos anillos verdes junto al río. ¿Los ves en el mapa original?",
+      "ink": "Cuando se desvanezca el azul, sigue el río Li entre las colinas oscuras y comprueba su curso con el control."
+    }
+  },
+  "fr": {
+    "lessons": "Guides vidéo",
+    "captions": "Sous-titres anglais",
+    "watch": "Voir sur YouTube",
+    "external": "Ouvre un nouvel onglet",
+    "play": "Lire la vidéo",
+    "badge": "Vidéo",
+    "london": "Un virage à Londres",
+    "skyline": "Deux panoramas sur 512 m",
+    "tower": "Sous la tour du pont à Prague",
+    "venice": "Les petits canaux de Venise",
+    "cycling": "Étape 2 vers Barcelone",
+    "boat": "Une barque à Florence",
+    "pencil": "Prague au crayon",
+    "comic": "Deux boucles à Chicago",
+    "ink": "Guilin à l’encre",
+    "rotate": "Le pont de la Chapelle vu du ciel",
+    "walk": "Sous le toit du pont de la Chapelle",
+    "cities": "Trois villes, trois styles",
+    "chapters": [
+      "Cadrer la rue",
+      "Hauteurs estimées",
+      "Tourner la maquette"
+    ],
+    "places": [
+      "Chicago",
+      "Prague",
+      "Venise"
+    ],
+    "notes": {
+      "tower": "Suivez le pont jusqu’au portail. Cette reconstitution 3D reprend 163 positions enregistrées sur un seul trajet testé.",
+      "venice": "À 00:12, regardez à gauche du grand virage. Faites glisser le curseur du haut. Quel canal s’efface en premier ?",
+      "cycling": "À 00:12, repérez le virage vers l’intérieur des terres depuis Tarragone. À 00:20, comparez la trace GPX à l’aquarelle.",
+      "pencil": "Repérez la bande blanche et suivez le fleuve entre les traits de crayon avec le curseur.",
+      "comic": "Repérez les deux boucles vertes près de la rivière. Les voyez-vous sur la carte d’origine ?",
+      "ink": "Quand le bleu s’estompe, suivez la rivière Li entre les collines sombres. Vérifiez son tracé avec le curseur."
+    }
+  },
+  "it": {
+    "lessons": "Videoguide",
+    "captions": "Sottotitoli in inglese",
+    "watch": "Guarda su YouTube",
+    "external": "Si apre in una nuova scheda",
+    "play": "Riproduci video",
+    "badge": "Video",
+    "london": "Una curva a Londra",
+    "skyline": "Due skyline in 512 m",
+    "tower": "Sotto la torre di Praga",
+    "venice": "I canali minori di Venezia",
+    "cycling": "Tappa 2 verso Barcellona",
+    "boat": "Una barca a Firenze",
+    "pencil": "Praga a matita",
+    "comic": "Due anelli a Chicago",
+    "ink": "Guilin a inchiostro",
+    "rotate": "Il ponte della Cappella dall’alto",
+    "walk": "Sotto il tetto del ponte della Cappella",
+    "cities": "Tre città, tre stili",
+    "chapters": [
+      "Inquadrare la strada",
+      "Altezze stimate",
+      "Ruotare il modello"
+    ],
+    "places": [
+      "Chicago",
+      "Praga",
+      "Venezia"
+    ],
+    "notes": {
+      "tower": "Segui il ponte fino alla porta. La ricostruzione 3D ripercorre 163 posizioni registrate su un solo tragitto verificato.",
+      "venice": "A 00:12 guarda a sinistra della grande curva. Sposta il cursore in alto. Quale canale svanisce per primo?",
+      "cycling": "A 00:12 cerca la svolta verso l’interno da Tarragona. A 00:20 confronta la traccia GPX con l’acquerello.",
+      "pencil": "Cerca la fascia bianca e sposta il cursore per seguire il fiume fra i tratti di matita.",
+      "comic": "Trova i due anelli verdi lungo il fiume. Li vedi anche sulla mappa originale?",
+      "ink": "Quando il blu svanisce, segui il fiume Li tra le colline scure. Usa il cursore per verificarne il corso."
+    }
+  },
+  "ja": {
+    "lessons": "動画で学ぶ",
+    "captions": "英語字幕",
+    "watch": "YouTube で見る",
+    "external": "新しいタブで開きます",
+    "play": "動画を再生",
+    "badge": "動画",
+    "london": "ロンドンの曲がり道",
+    "skyline": "512 m で見る二つの街並み",
+    "tower": "プラハの橋塔をくぐる",
+    "venice": "ベネチアの小さな運河",
+    "cycling": "バルセロナへ向かう第2ステージ",
+    "boat": "フィレンツェの小舟",
+    "pencil": "鉛筆で描くプラハ",
+    "comic": "シカゴの二つの輪",
+    "ink": "水墨画の桂林",
+    "rotate": "カペル橋を見下ろす",
+    "walk": "カペル橋の中を歩く",
+    "cities": "三つの都市と三つの画風",
+    "chapters": [
+      "通りの構図",
+      "高さの推定",
+      "模型を回転"
+    ],
+    "places": [
+      "シカゴ",
+      "プラハ",
+      "ベネチア"
+    ],
+    "notes": {
+      "tower": "橋をたどって門を探しましょう。検証した一つの経路で記録した163地点を3Dで再現しています。",
+      "venice": "00:12で大きなカーブの左に注目。上のスライダーを動かすと、どの細い水路が先に消えますか？",
+      "cycling": "00:12でタラゴナから内陸へ曲がる地点を探し、00:20でGPXの軌跡と水彩画を比べましょう。",
+      "pencil": "白く残った帯を探し、スライダーを動かして鉛筆の線の間を流れる川をたどりましょう。",
+      "comic": "川沿いの緑の輪を二つ探しましょう。元の地図でも見つかりますか？",
+      "ink": "青が薄れたら暗い山々の間を流れる漓江をたどり、スライダーで流れを確かめましょう。"
+    }
+  },
+  "ko": {
+    "lessons": "동영상 가이드",
+    "captions": "영어 자막",
+    "watch": "YouTube에서 보기",
+    "external": "새 탭에서 열림",
+    "play": "동영상 재생",
+    "badge": "영상",
+    "london": "런던의 굽은 길",
+    "skyline": "512m로 보는 두 도시",
+    "tower": "프라하 다리의 탑 통과하기",
+    "venice": "베네치아의 작은 운하",
+    "cycling": "바르셀로나로 가는 2구간",
+    "boat": "피렌체의 작은 배",
+    "pencil": "연필로 그린 프라하",
+    "comic": "시카고의 두 고리",
+    "ink": "수묵화로 본 구이린",
+    "rotate": "위에서 본 카펠교",
+    "walk": "카펠교 안에서 걷기",
+    "cities": "세 도시와 세 화풍",
+    "chapters": [
+      "거리 구도",
+      "추정 높이",
+      "모델 회전"
+    ],
+    "places": [
+      "시카고",
+      "프라하",
+      "베네치아"
+    ],
+    "notes": {
+      "tower": "다리를 따라 탑의 문을 찾아보세요. 이 3D 재현은 검증한 경로 한 곳에서 기록한 163개 위치를 보여 줍니다.",
+      "venice": "00:12에 큰 굽이 왼쪽을 보세요. 위 슬라이더를 움직이면 어느 수로가 먼저 사라지나요?",
+      "cycling": "00:12에 타라고나에서 내륙으로 꺾이는 곳을 찾고 00:20에 GPX 경로와 수채화를 비교하세요.",
+      "pencil": "흰 띠를 찾고 슬라이더를 움직여 연필 선 사이로 흐르는 강을 따라가세요.",
+      "comic": "강 옆의 초록색 고리 두 개를 찾아보세요. 원래 지도에서도 보이나요?",
+      "ink": "파란색이 사라지면 짙은 산 사이로 흐르는 리강을 따라가고 슬라이더로 물길을 확인하세요."
+    }
+  },
+  "pt": {
+    "lessons": "Guias em vídeo",
+    "captions": "Legendas em inglês",
+    "watch": "Ver no YouTube",
+    "external": "Abre num novo separador",
+    "play": "Reproduzir vídeo",
+    "badge": "Vídeo",
+    "london": "Uma curva em Londres",
+    "skyline": "Duas cidades em 512 m",
+    "tower": "Pela torre da ponte em Praga",
+    "venice": "Os pequenos canais de Veneza",
+    "cycling": "Etapa 2 até Barcelona",
+    "boat": "Um barco em Florença",
+    "pencil": "Praga a lápis",
+    "comic": "Dois anéis em Chicago",
+    "ink": "Guilin a tinta",
+    "rotate": "A Ponte da Capela vista de cima",
+    "walk": "Dentro da Ponte da Capela",
+    "cities": "Três cidades, três estilos",
+    "chapters": [
+      "Enquadrar a rua",
+      "Alturas estimadas",
+      "Rodar o modelo"
+    ],
+    "places": [
+      "Chicago",
+      "Praga",
+      "Veneza"
+    ],
+    "notes": {
+      "tower": "Siga a ponte até ao portão. Esta reconstituição 3D mostra 163 posições registadas num único percurso testado.",
+      "venice": "Aos 00:12, olhe para a esquerda da curva grande. Mova o controlo acima. Que canal desaparece primeiro?",
+      "cycling": "Aos 00:12, procure a curva para o interior a partir de Tarragona. Aos 00:20, compare o trajeto GPX com a aguarela.",
+      "pencil": "Procure a faixa branca. Mova o controlo para seguir o rio entre os traços de lápis.",
+      "comic": "Procure os dois anéis verdes junto ao rio. Consegue vê-los no mapa original?",
+      "ink": "Quando o azul se esbater, siga o rio Li entre as colinas escuras. Confirme o curso com o controlo."
+    }
+  }
+}

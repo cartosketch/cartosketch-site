@@ -158,10 +158,10 @@
   "textChangelog": {
     "en": "Changelog",
     "ar": "سجل التغييرات",
-    "de": "Changelog",
+    "de": "Änderungsprotokoll",
     "es": "Novedades",
     "fr": "Nouveautés",
-    "it": "Changelog",
+    "it": "Registro delle modifiche",
     "ja": "更新情報",
     "ko": "변경 내역",
     "pt": "Novidades",
@@ -197,7 +197,7 @@
     "de": "Datenschutz",
     "es": "Privacidad",
     "fr": "Confidentialité",
-    "it": "Privacy",
+    "it": "Vita privata",
     "ja": "プライバシー",
     "ko": "개인정보",
     "pt": "Privacidade",
@@ -227,18 +227,6 @@
     "pt": "Conectar",
     "zh": "联系我们"
   },
-  "textYouTubeNottingHillLondon": {
-    "en": "YouTube · Notting Hill, London",
-    "ar": "YouTube · نوتينغ هيل، لندن",
-    "de": "YouTube · Notting Hill, London",
-    "es": "YouTube · Notting Hill, Londres",
-    "fr": "YouTube · Notting Hill, Londres",
-    "it": "YouTube · Notting Hill, Londra",
-    "ja": "YouTube · ロンドン・ノッティングヒル",
-    "ko": "YouTube · 런던 노팅힐",
-    "pt": "YouTube · Notting Hill, Londres",
-    "zh": "YouTube · 伦敦 · 诺丁山"
-  },
   "text2026CartosketchAllRightsReserved": {
     "en": "© {year} Cartosketch. All rights reserved.",
     "ar": "© {year} Cartosketch. جميع الحقوق محفوظة.",
@@ -246,8 +234,8 @@
     "es": "© {year} Cartosketch. Todos los derechos reservados.",
     "fr": "© {year} Cartosketch. Tous droits réservés.",
     "it": "© {year} Cartosketch. Tutti i diritti riservati.",
-    "ja": "© {year} Cartosketch. All rights reserved.",
-    "ko": "© {year} Cartosketch. All rights reserved.",
+    "ja": "© {year} Cartosketch. 無断転載を禁じます。",
+    "ko": "© {year} Cartosketch. 판권 소유.",
     "pt": "© {year} Cartosketch. Todos os direitos reservados.",
     "zh": "© {year} Cartosketch. 保留所有权利。"
   },

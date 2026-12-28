@@ -6,7 +6,7 @@ date: '2026-06-11'
 author: Jack Pan
 readingTime: 约 5 分钟阅读
 ctaHref: "/dash/maps/new"
-updated: '2026-12-27'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -27,6 +27,9 @@ updated: '2026-12-27'
 地图信息密集，水墨却是做减法的艺术，这种张力正是它奏效的原因。山脊化作几道渐细的笔触，河流变成纸面上未着墨的浅色丝带，雾气吞没边缘的杂乱，只留下最关键的形态。从炭黑到银灰的单色调挂在墙上显得平静而隽永。它尤其适合富有戏剧性的自然地形：喀斯特峰林、河谷、烟雨海岸，以及背靠群山的古城。
 
 :::compare before="/examples/map/styles/ink-wash-guilin-input.png" after="/examples/map/styles/ink-wash-guilin-sketch.jpg" alt="水墨风格的中国桂林漓江" caption="中国桂林·漓江——喀斯特峰林与蜿蜒江水化入柔和灰色晕染与大片留白。" beforeLabel="Mapbox"
+:::
+
+:::youtube key="ink"
 :::
 
 :::callout title="墨色淡了，还能认出漓江吗？"

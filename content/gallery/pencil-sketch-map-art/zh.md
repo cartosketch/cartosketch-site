@@ -3,7 +3,7 @@ title: "铅笔素描地图艺术：把任何地点变成一张手绘速写"
 description: "把真实地点——你的城市、一座老城、一片广场——变成石墨铅笔素描地图。真实 Mapbox 地理，手绘线条与明暗，最高支持 2K 打印。"
 category: 风格指南
 date: '2026-06-28'
-updated: '2026-12-26'
+updated: '2026-12-28'
 author: Jack Pan
 readingTime: 约 4 分钟阅读
 ctaHref: "/dash/maps/new"
@@ -29,6 +29,9 @@ ctaHref: "/dash/maps/new"
 看布拉格的铅笔画，近看能分辨屋顶的排线，缩小后最容易认出来的往往是伏尔塔瓦河那道浅色的弧线。
 
 :::compare before="/examples/map/styles/pencil-sketch-prague-old-town-input.png" after="/examples/map/styles/pencil-sketch-prague-old-town-sketch.jpg" alt="铅笔素描风格的布拉格老城与伏尔塔瓦河" caption="布拉格老城——中世纪广场与伏尔塔瓦河的弯曲，以柔和的石墨线条与明暗绘成。" beforeLabel="Mapbox"
+:::
+
+:::youtube key="pencil"
 :::
 
 在左侧河面挑一座桥，沿伏尔塔瓦河的弧线往上找下一座。拖动滑块，河面变成了纸上的留白。只凭岸边的铅笔线，还能找到刚才的桥吗？再去[威尼斯水彩地图](/gallery/watercolor-map-art)试试。

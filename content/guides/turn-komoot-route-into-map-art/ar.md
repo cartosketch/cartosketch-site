@@ -35,12 +35,12 @@ Komoot ممتاز لتخطيط المكان الذي ستركب أو تمشي أ
 2. اختر النمط والدقة في Artwork وراجع التكلفة على Generate. قد تختلف الأسماء والمباني عن الخريطة.
 3. اختر نسخة وصف تغييرًا في Edit selected version وراجع التكلفة على Edit. استخدم Make current لاسترجاع نسخة سابقة.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · حفظ المشروع" size="compact"
 :::
 
 يرسم Cartosketch المسار من إحداثيات GPX أو FIT كطبقة منفصلة وحتمية فوق الخريطة الفنية التي يولّدها الذكاء الاصطناعي. لا يعيد الذكاء الاصطناعي رسم خط المسار ولا يخترعه. تبقى أخطاء GPS في المصدر مؤثرة، وقد تختلف الشوارع والتضاريس والسواحل الفنية عن الواقع؛ النتيجة ليست خريطة ملاحة.
 
-:::compare before="/examples/route/marathon/input/vintage-map-lisbon-half-marathon.png" after="/examples/route/marathon/sketch/vintage-map-lisbon-half-marathon.jpg" alt="مسار GPX بنمط خريطة قديمة" caption="يبقى خط GPX هو الموضوع؛ يغير الذكاء الاصطناعي تشطيب الخريطة حوله." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/vintage-map-lisbon-half-marathon.png" after="/examples/route/marathon/sketch/vintage-map-lisbon-half-marathon.jpg" alt="مسار GPX بنمط خريطة قديمة" caption="يبقى خط GPX هو الموضوع؛ يغير الذكاء الاصطناعي تشطيب الخريطة حوله." beforeLabel="مسار GPX على Mapbox"
 :::
 
 ## أفضل الأنماط لمسارات Komoot

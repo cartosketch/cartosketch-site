@@ -3,7 +3,7 @@ title: "从地图选区到下载第一个 3D 城市模型"
 description: "平移地图，整张可见地图就是模型范围。256 × 256 米需要 5 积分，512 × 512 米需要 8 积分。报价免费，成功交付才扣点。"
 category: "Diorama 入门"
 date: "2026-12-15"
-updated: '2026-12-26'
+updated: '2026-12-28'
 author: "Jack Pan"
 useCaseSlug: neighborhood-diorama
 ctaHref: "/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256"
@@ -12,6 +12,9 @@ coverImage: "/content-examples/2026-12/diorama/london/0.webp"
 
 :::lead
 在伦敦诺丁山，有一排房子沿着绿地拐了个弯。先看俯视图，记住弯道两头各通向哪里。等屋顶转到眼前，你还能认出这排房子吗？
+:::
+
+:::youtube key="london" note="沿绿地边缘找一排弯过去的屋顶。视频使用示范账户和实验模型，当前操作和 ZIP 下载步骤见下文。"
 :::
 
 ## 1. 先框住一条街

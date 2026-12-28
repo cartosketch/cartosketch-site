@@ -21,7 +21,7 @@ Cartosketch는 웹에서 실존 지형에 AI 드로잉(수채화, 드로잉, 수
 - 기능이 상충하지 않습니다. Grafomap은 인테리어 공간 가구의 관점에 서 있고, Cartosketch는 창작 그래픽 자원 생산에 서 있습니다.
 :::
 
-## What is Grafomap?
+## 그라폼맵이란?
 
 Grafomap은 세련된 미니멀 라인 지도를 인쇄해 배송하는 리테일 샵 형태의 서비스입니다. 원하는 주소를 검색해 도로를 나타내고 테마 배색을 고른 뒤 포스터 상단의 지명 타이틀을 수정한 다음 주문하면 인쇄용 규격 용지나 캔버스 재질로 마감해 출하합니다. 크기에 따라 $50 ~ $100 선이며 정갈하고 얇은 가로세로 라인 배열과 심플한 무채색 배경이 특징이라 모던한 거실 벽면에 은은히 어울립니다.
 
@@ -112,7 +112,7 @@ Map, Route, Photo에는 26가지 스타일이 있습니다. 1K는 1크레딧, 2K
 ### Cartosketch에서 액자나 포스터 실물을 포장 배송해 주나요?
 Map, Route, Photo에는 26가지 스타일이 있습니다. 1K는 1크레딧, 2K는 2크레딧이며 전달 시 차감됩니다. 2K에는 Plus, Pro 또는 팩 잔액이 필요합니다. 무료 다운로드는 워터마크가 있는 JPEG입니다. Plus, Pro, 팩 잔액 또는 잠금 해제된 버전이면 워터마크 없는 PNG를 받을 수 있습니다. 인쇄 전 픽셀 수를 확인하세요.
 
-### What is the price difference between Cartosketch and Grafomap?
+### Cartosketch와 grafomap의 가격 차이는 무엇입니까?
 Grafomap은 완제품 배송에 $50 ~ $100선입니다. Cartosketch는 한 장 무료 체험이 가능하며, 추가 충전은 현재 $5에 5 크레딧을 제공합니다. 본인이 직접 출력을 주문하는 비용을 얹어도 Cartosketch 기반 방식이 지출이 훨씬 적습니다.
 
 ### Can I use Cartosketch outputs commercially?
@@ -121,7 +121,7 @@ Grafomap은 완제품 배송에 $50 ~ $100선입니다. Cartosketch는 한 장 �
 ### Which tool is better as a gift?
 실물 액자가 안전하게 패키징되어 바로 가는 간편성은 Grafomap이 우수합니다. 상대가 개성 있거나 부드러운 화풍을 즐기는 편이라면 Cartosketch의 수채화 렌더링 지도를 소중한 고급 지에 담아 선물하는 방식이 깊은 감동을 남깁니다.
 
-### Does Cartosketch offer a free trial?
+### Cartosketch는 무료 평가판을 제공합니까?
 네, 가입 시 카드 등록 없이 무료 1 크레딧을 즉시 지급합니다. 1K로 수채화나 먹그림을 확인하실 수 있고, 갤러리 페이지(/gallery)에서 다른 이들의 수많은 실제 완성작들도 관람 가능합니다.
 :::
 
@@ -137,6 +137,6 @@ Grafomap은 대단히 세련되게 다듬어진 소장용 인쇄 굿즈 샵입�
 - Grafomap = 거실 벽면에 걸기 좋게 가공 배송되는 깔끔한 미니멀 지도 액자. Cartosketch = 다방면 창작에 자유롭게 쓰도록 AI가 렌더링하는 소장용 예술 맵 이미지. 각 상황과 필요에 부합하는 방식으로 현명하게 기용하세요.
 :::
 
-:::summary title="Bottom line"
+:::summary title="핵심 요약"
 - Grafomap = a beautiful minimalist poster shipped to your door. Cartosketch = AI-generated map art in any style, delivered as a digital file in minutes. Different products, different jobs — choose by what you actually need.
 :::

@@ -7,7 +7,7 @@ date: '2026-06-15'
 author: Jack Pan
 readingTime: 약 5분 분량
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -30,6 +30,9 @@ updated: '2026-12-26'
 지형은 정확하게 유지됩니다. Loop의 격자, Chicago River의 분기, Lake Michigan 해안선의 곡선 — 모두 당신이 잡은 실제 Mapbox 화면에서 보존됩니다. AI가 바꾸는 것은 선·색·점이며, Chicago를 일반적인 만화 장면으로 대체하지 않습니다.
 
 :::compare before="/examples/map/styles/comic-chicago-input.png" after="/examples/map/styles/comic-chicago-sketch.jpg" alt="코믹 스타일의 시카고" caption="시카고 — Loop의 격자와 강의 분기를 굵은 검은 윤곽선으로 그리고, 평면 색과 Ben-Day 하프톤 점을 더했습니다." beforeLabel="Mapbox"
+:::
+
+:::youtube key="comic"
 :::
 
 ## 직접 만드는 방법

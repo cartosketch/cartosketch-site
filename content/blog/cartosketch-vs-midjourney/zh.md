@@ -38,7 +38,7 @@ Cartosketch 的做法相反。起点是你自己框好的 Mapbox 画面——Sta
 
 Cartosketch 直接读取 GPX。浏览器解析文件，把真实轨迹画到 Mapbox 画面上，那张画面——里面已经布好路线、距离与海拔——就是 AI 风格化的对象。挂上墙的那条线就是你跑过的那条线。
 
-:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="漫画风格的波士顿马拉松路线" caption="波士顿马拉松——精确的 GPX 轨迹，重绘为漫画风格。路线几何真实，不是想象。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="漫画风格的波士顿马拉松路线" caption="波士顿马拉松——精确的 GPX 轨迹，重绘为漫画风格。路线几何真实，不是想象。" beforeLabel="Mapbox 上的 GPX 轨迹"
 :::
 
 ## 计分卡：逐维度对比

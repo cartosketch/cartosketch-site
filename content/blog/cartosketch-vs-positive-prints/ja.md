@@ -53,7 +53,7 @@ Cartosketch は地理から始まります。実在する地図上の場所を�
 
 感情的な価値が正確な道筋に結びついているなら、Cartosketch の利点は明確です。
 
-:::compare before="/examples/route/marathon/input/watercolor-annecy-marathon.png" after="/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg" alt="アヌシー湖マラソンのルートを水彩に再スタイル化" caption="アヌシー湖マラソン — 正確な GPX トラックが主役であり、後付けの飾りではありません。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/watercolor-annecy-marathon.png" after="/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg" alt="アヌシー湖マラソンのルートを水彩に再スタイル化" caption="アヌシー湖マラソン — 正確な GPX トラックが主役であり、後付けの飾りではありません。" beforeLabel="Mapbox 上の GPX"
 :::
 
 ## ギフトプラットフォーム vs 生成ツール
@@ -79,7 +79,7 @@ Caption: Positive Prints は記念日ギフトに強く、Cartosketch はルー�
 
 ## 関連比較
 
-ギフトやポスターの他の選択肢については、[Cartosketch vs. Mapiful](/blog/cartosketch-vs-mapiful)、[Cartosketch vs. Etsy custom map art](/blog/cartosketch-vs-etsy-custom-map-art)、[Cartosketch vs. Strava Art／Relive](/blog/cartosketch-vs-strava-art-relive) も参考になります。
+ギフトやポスターの他の選択肢については、[Cartosketch vs. Mapiful](/blog/cartosketch-vs-mapiful)、[Cartosketch と Etsy のオーダーメイド地図を比較](/blog/cartosketch-vs-etsy-custom-map-art)、[Cartosketch vs. Strava Art／Relive](/blog/cartosketch-vs-strava-art-relive) も参考になります。
 
 :::faq
 ### Cartosketch は Positive Prints より優れていますか？

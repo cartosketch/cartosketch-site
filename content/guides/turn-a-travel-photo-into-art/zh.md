@@ -3,7 +3,7 @@ title: "如何把旅行照片做成手绘作品"
 description: "打开 Photo，点击 Upload privately 私密上传。设置 Photo ratio，再拖动或缩放取景。用 Compare original 对比原图。分享插画时原图仍然私密。"
 category: "Photo 入门"
 date: "2026-12-15"
-updated: '2026-12-26'
+updated: '2026-12-28'
 author: "Jack Pan"
 useCaseSlug: travel-photo-illustration
 ctaHref: "/dash/photos/new"
@@ -24,6 +24,9 @@ aiDisclosure: "取景演示选用公开的佛罗伦萨微缩模型渲染图作�
 :::
 
 选择 **Photo ratio**，缩放或拖动图片，查看桥头和两岸房屋是否完整。示例用公开的模型渲染图做输入，展示生成前的构图。
+
+:::youtube key="boat" note="00:06 小船被裁掉了，00:09 它又回到画面里。这段视频用公开微缩模型的画面演示输入构图。挑一张有权使用的照片试试。"
+:::
 
 ## 3. 给画风一个明确的任务
 

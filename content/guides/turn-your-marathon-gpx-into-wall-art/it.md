@@ -38,7 +38,7 @@ Cartosketch disegna il percorso dalle coordinate GPX o FIT come livello separato
 2. In Artwork scegli stile e risoluzione. Controlla il costo su Generate. Etichette ed edifici possono differire dalla mappa.
 3. Scegli una versione, descrivi una modifica in Edit selected version e controlla il costo su Edit. Make current ripristina una versione precedente.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Salva progetto" size="compact"
 :::
 
 :::callout title="Idea regalo per i finisher"

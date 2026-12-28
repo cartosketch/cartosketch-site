@@ -39,7 +39,7 @@ Cartosketch는 반대 방향으로 작동합니다. 출발점은 당신이 직�
 
 Cartosketch는 GPX를 직접 받아들입니다. 브라우저가 파일을 해석해 Mapbox 캔버스 위에 실제 트랙을 그리고, 경로·거리·고도가 이미 배치된 그 캔버스가 바로 AI가 다시 그리는 대상이 됩니다. 벽에 걸리는 선은 당신이 실제로 뛴 선입니다.
 
-:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="만화 스타일의 보스턴 마라톤 경로" caption="보스턴 마라톤 — 정확한 GPX 트랙을 만화 스타일로 다시 그렸습니다. 경로 형태는 상상이 아니라 실제입니다." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/comic-boston-marathon.png" after="/examples/route/marathon/sketch/comic-boston-marathon.jpg" alt="만화 스타일의 보스턴 마라톤 경로" caption="보스턴 마라톤 — 정확한 GPX 트랙을 만화 스타일로 다시 그렸습니다. 경로 형태는 상상이 아니라 실제입니다." beforeLabel="Mapbox 위의 GPX"
 :::
 
 ## 스코어카드: 항목별 비교

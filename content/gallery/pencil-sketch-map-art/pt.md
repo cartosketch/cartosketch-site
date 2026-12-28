@@ -6,7 +6,7 @@ date: '2026-06-28'
 author: Jack Pan
 readingTime: 4 min de leitura
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -27,6 +27,9 @@ O lápis de grafite é uma ferramenta surpreendentemente moderna. A grafite pura
 Um mapa já é um desenho de linhas, o que o torna um aliado natural do lápis. As ruas viram traços firmes, parques e praças enchem-se de um sombreado suave, e a textura do papel dá a toda a imagem um grão quente e feito à mão. Uma paleta contida — cinzento grafite sobre branco creme, com o mais leve toque de tom — mantém o foco na estrutura e não na cor. Encaixa especialmente bem em centros históricos, bairros universitários e grandes praças cívicas: lugares de arquitetura forte e planta legível que premeiam um traço cuidado.
 
 :::compare before="/examples/map/styles/pencil-sketch-prague-old-town-input.png" after="/examples/map/styles/pencil-sketch-prague-old-town-sketch.jpg" alt="O centro histórico de Praga e o Vltava em estilo lápis" caption="Centro histórico de Praga — a praça medieval e a curva do Vltava desenhadas a grafite suave, traço e sombra." beforeLabel="Mapbox"
+:::
+
+:::youtube key="pencil"
 :::
 
 ## Como criar o seu

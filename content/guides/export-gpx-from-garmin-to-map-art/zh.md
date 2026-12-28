@@ -37,12 +37,12 @@ GPX 应该只包含你想挂到墙上的路线。一份干净的比赛或骑行�
 2. 在 Artwork 选择风格和分辨率，核对 Generate 按钮上的积分。图片细节可能与地图不同，尤其是标注和建筑。
 3. 选中一个版本，在 Edit selected version 中描述一处修改，核对 Edit 按钮上的费用。要恢复旧版，选中后点 Make current。
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · 保存项目" size="compact"
 :::
 
 Cartosketch 根据上传的 GPX 或 FIT 坐标，将路线作为独立、确定性的图层叠加到 AI 生成的艺术底图上，路线线条不由 AI 重描或编造。源文件的 GPS 误差仍会影响结果，艺术底图中的街道、地形和海岸线也可能偏离现实；作品不作为导航地图使用。
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="蓝图风格的纽约马拉松路线" caption="GPX 路线变成蓝图风格海报，同时路线几何保持固定。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="蓝图风格的纽约马拉松路线" caption="GPX 路线变成蓝图风格海报，同时路线几何保持固定。" beforeLabel="Mapbox 上的 GPX 轨迹"
 :::
 
 ## 4. 选择合适风格

@@ -37,12 +37,12 @@ Garmin يحتفظ بالفعل بالمسار الذي يهمك: الماراث�
 2. اختر النمط والدقة في Artwork وراجع التكلفة على Generate. قد تختلف الأسماء والمباني عن الخريطة.
 3. اختر نسخة وصف تغييرًا في Edit selected version وراجع التكلفة على Edit. استخدم Make current لاسترجاع نسخة سابقة.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · حفظ المشروع" size="compact"
 :::
 
 يرسم Cartosketch المسار من إحداثيات GPX أو FIT كطبقة منفصلة وحتمية فوق الخريطة الفنية التي يولّدها الذكاء الاصطناعي. لا يعيد الذكاء الاصطناعي رسم خط المسار ولا يخترعه. تبقى أخطاء GPS في المصدر مؤثرة، وقد تختلف الشوارع والتضاريس والسواحل الفنية عن الواقع؛ النتيجة ليست خريطة ملاحة.
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="مسار ماراثون نيويورك بنمط blueprint" caption="يتحول مسار GPX إلى بوستر blueprint بينما تبقى هندسة المسار ثابتة." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="مسار ماراثون نيويورك بنمط blueprint" caption="يتحول مسار GPX إلى بوستر blueprint بينما تبقى هندسة المسار ثابتة." beforeLabel="مسار GPX على Mapbox"
 :::
 
 ## 4. اختر النمط المناسب

@@ -35,12 +35,12 @@ Antes de subirla, comprueba si la ruta tiene bucles duplicados, puntos de inicio
 2. En Artwork elige el estilo y la resolución. Revisa el coste en Generate. Los rótulos y edificios pueden diferir del mapa.
 3. Elige una versión, describe un cambio en Edit selected version y revisa el precio en Edit. Make current recupera una versión anterior.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Guardar proyecto" size="compact"
 :::
 
 Cartosketch dibuja la ruta a partir de las coordenadas GPX o FIT como una capa separada y determinista sobre el mapa artístico generado por IA. La IA no redibuja ni inventa la línea. Los errores GPS del archivo siguen siendo relevantes; las calles, el terreno y la costa del fondo artístico pueden diferir de la realidad. No es un mapa de navegación.
 
-:::compare before="/examples/route/marathon/input/vintage-map-lisbon-half-marathon.png" after="/examples/route/marathon/sketch/vintage-map-lisbon-half-marathon.jpg" alt="Ruta GPX en estilo de mapa vintage" caption="La línea GPX sigue siendo el sujeto; la IA cambia el acabado del mapa alrededor." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/vintage-map-lisbon-half-marathon.png" after="/examples/route/marathon/sketch/vintage-map-lisbon-half-marathon.jpg" alt="Ruta GPX en estilo de mapa vintage" caption="La línea GPX sigue siendo el sujeto; la IA cambia el acabado del mapa alrededor." beforeLabel="GPX en Mapbox"
 :::
 
 ## Mejores estilos para rutas de Komoot

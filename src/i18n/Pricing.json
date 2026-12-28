@@ -507,7 +507,7 @@
     "en": "$5 / pack",
     "ar": "5$ / للحزمة",
     "de": "5 $ / Pack",
-    "es": "$5 / pack",
+    "es": "$5 / paquete",
     "fr": "5 $ / pack",
     "it": "5 $ / pacchetto",
     "ja": "$5 / パック",
@@ -692,7 +692,7 @@
     "it": "Download",
     "ja": "ダウンロード",
     "ko": "다운로드",
-    "pt": "Downloads",
+    "pt": "downloads",
     "zh": "下载"
   },
   "textJPEGOnly": {

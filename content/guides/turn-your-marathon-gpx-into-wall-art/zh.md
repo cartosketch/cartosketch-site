@@ -44,7 +44,7 @@ Cartosketch 根据上传的 GPX 或 FIT 坐标，将路线作为独立、确定�
 2. 在 Artwork 选择风格和分辨率，核对 Generate 按钮上的积分。图片细节可能与地图不同，尤其是标注和建筑。
 3. 选中一个版本，在 Edit selected version 中描述一处修改，核对 Edit 按钮上的费用。要恢复旧版，选中后点 Make current。
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · 保存项目" size="compact"
 :::
 
 :::callout title="完赛礼物灵感"

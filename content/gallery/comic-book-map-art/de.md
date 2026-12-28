@@ -8,7 +8,7 @@ date: '2026-06-15'
 author: Jack Pan
 readingTime: 5 Min. Lesezeit
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -31,6 +31,9 @@ Ein Stadtraster ist bereits in Linien und Blöcken gezeichnet — genau dem Stof
 Die Geografie bleibt exakt. Das Raster des Loop, die Gabelung des Chicago River, der Schwung der Uferlinie von Lake Michigan — all das bleibt aus der realen Mapbox-Ansicht erhalten, die du einrahmst. Die KI verändert die Linien, die Farbe und die Punkte; sie ersetzt Chicago nicht durch eine beliebige Comic-Szene.
 
 :::compare before="/examples/map/styles/comic-chicago-input.png" after="/examples/map/styles/comic-chicago-sketch.jpg" alt="Chicago im Comic-Stil" caption="Chicago — das Raster des Loop und die Flussgabelung in kräftigen schwarzen Konturen, mit flacher Farbe und Ben-Day-Halbtonpunkten." beforeLabel="Mapbox"
+:::
+
+:::youtube key="comic"
 :::
 
 ## So erstellst du dein eigenes Bild

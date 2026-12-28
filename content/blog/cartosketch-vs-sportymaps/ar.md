@@ -28,7 +28,7 @@ Sportymaps مبني لذكريات الرياضة. الجاذبية واضحة: 
 
 يركّز Cartosketch على صورة المسار تحت تلك الذاكرة. يُصيَّر خط GPX/FIT على خريطة حقيقية، ثم يُعاد تنميقه بحيث يبقى الخط الدقيق مركزيًا. هذا مفيد للعدّائين وراكبي الدراجات والمتنزهين ولاعبي الترايثلون ومنظمي السباقات ممن يهتمون بالمسار، لا بالإحصاءات فقط.
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="مسار ماراثون نيويورك مُعاد تنميقه بأسلوب مخطط أزرق" caption="ماراثون نيويورك — تبقى هندسة المسار دقيقة بينما تتحول الخريطة إلى فن بأسلوب مخطط أزرق." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="مسار ماراثون نيويورك مُعاد تنميقه بأسلوب مخطط أزرق" caption="ماراثون نيويورك — تبقى هندسة المسار دقيقة بينما تتحول الخريطة إلى فن بأسلوب مخطط أزرق." beforeLabel="مسار GPX على Mapbox"
 :::
 
 ## متى يكون Sportymaps أنسب
@@ -54,7 +54,7 @@ Sportymaps مبني لذكريات الرياضة. الجاذبية واضحة: 
 
 Cartosketch مفيد أيضًا قبل إنهاء التصميم. يمكنك توليد فن المسار أولًا، ثم إضافة النصوص وصور الميداليات وأرقام السباق أو علامات الرعاة في Canva أو Figma أو Adobe أو أداة تخطيط أخرى.
 
-:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="مسار ماراثون باريس مُعاد تنميقه كلوحة زيتية" caption="ماراثون باريس — المسلك الدقيق يصبح ذكرى مسار بطابع زيتي بدل خريطة خطية عادية." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="مسار ماراثون باريس مُعاد تنميقه كلوحة زيتية" caption="ماراثون باريس — المسلك الدقيق يصبح ذكرى مسار بطابع زيتي بدل خريطة خطية عادية." beforeLabel="مسار GPX على Mapbox"
 :::
 
 ## تفاصيل GPX مهمة

@@ -70,7 +70,7 @@ Caption: Mapiful 是定制地图海报商店；Cartosketch 是真实地图与路
 
 如果任务是记忆加地理：你完成过的路线、必须保持真实的街区，或想用模板商店没有的风格来表现的目的地，选 Cartosketch。
 
-如果你正在横向比较，也可以继续看 [Cartosketch vs. Grafomap](/blog/cartosketch-vs-grafomap)、[Cartosketch vs. Etsy custom map art](/blog/cartosketch-vs-etsy-custom-map-art)，以及更完整的 [AI map art generator comparison](/blog/best-ai-map-art-generators-2026-comparison)。
+如果你正在横向比较，也可以继续看 [Cartosketch vs. Grafomap](/blog/cartosketch-vs-grafomap)、[Cartosketch 与 Etsy 定制地图对比](/blog/cartosketch-vs-etsy-custom-map-art)，以及更完整的 [AI 地图插画工具对比](/blog/best-ai-map-art-generators-2026-comparison)。
 
 :::callout title="一句话规则"
 如果你想让商店制作并寄送一张成熟实体海报，Mapiful 是自然选择。如果你想先把真实地点或 GPS 路线变成原创 AI 艺术图，从 Cartosketch 开始。

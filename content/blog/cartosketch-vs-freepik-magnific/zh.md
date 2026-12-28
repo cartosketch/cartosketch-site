@@ -53,7 +53,7 @@ Freepik / Magnific 更适合通用创意生产：
 
 通用 AI 图像工具可以生成漂亮的“地图感”图片，但它们常常把地图当作视觉符号。Cartosketch 把地图当作源数据。
 
-:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="巴黎马拉松路线重绘为油画艺术" caption="巴黎马拉松——先渲染路线，再重新风格化。赛道形状不是从提示词里猜出来的。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="巴黎马拉松路线重绘为油画艺术" caption="巴黎马拉松——先渲染路线，再重新风格化。赛道形状不是从提示词里猜出来的。" beforeLabel="Mapbox 上的 GPX 轨迹"
 :::
 
 ## 最好的组合工作流
@@ -79,7 +79,7 @@ Caption: Freepik / Magnific 更宽。Cartosketch 对真实地图和路线艺术�
 
 如果你要做完整创意活动、需要宽泛素材覆盖，或想要高级图像增强，选 Freepik / Magnific。
 
-如果你的海报、缩略图、礼品或印刷品只有在地图或路线保持真实时才成立，选 Cartosketch。更多设计套件对比可以看 [Cartosketch vs. Adobe Firefly + Canva](/blog/cartosketch-vs-adobe-firefly-canva)、[Cartosketch vs. Recraft](/blog/cartosketch-vs-recraft)，以及 [AI map art generator comparison](/blog/best-ai-map-art-generators-2026-comparison)。
+如果你的海报、缩略图、礼品或印刷品只有在地图或路线保持真实时才成立，选 Cartosketch。更多设计套件对比可以看 [Cartosketch vs. Adobe Firefly + Canva](/blog/cartosketch-vs-adobe-firefly-canva)、[Cartosketch vs. Recraft](/blog/cartosketch-vs-recraft)，以及 [AI 地图插画工具对比](/blog/best-ai-map-art-generators-2026-comparison)。
 
 :::callout title="一句话规则"
 用 Cartosketch 生成地理正确的源图。需要宽泛创意收尾时，再用 Freepik / Magnific。

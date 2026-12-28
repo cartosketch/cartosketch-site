@@ -153,6 +153,6 @@ Se desideri un poster minimale pronto da appendere recapitato a casa, Grafomap �
 - Grafomap = uno splendido poster minimale spedito a casa. Cartosketch = illustrazioni cartografiche IA in qualsiasi stile in pochi minuti sotto forma di file digitale. Due prodotti differenti per scopi differenti — scegli in base alle tue effettive esigenze.
 :::
 
-:::summary title="Bottom line"
+:::summary title="In breve"
 - Grafomap = a beautiful minimalist poster shipped to your door. Cartosketch = AI-generated map art in any style, delivered as a digital file in minutes. Different products, different jobs — choose by what you actually need.
 :::

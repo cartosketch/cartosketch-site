@@ -1,3 +1,4 @@
+import common from "../i18n/Common.json";
 import { setupMarketingMetrics } from "../lib/marketing";
 import { captureAttribution } from "../lib/attribution";
 import {
@@ -14,23 +15,43 @@ document.addEventListener("DOMContentLoaded", () => {
   const trackCta = setupMarketingMetrics();
   suggestLocale();
 
-  document.querySelectorAll("[data-world-video]").forEach((facade) => {
-    facade.querySelector("button")?.addEventListener(
-      "click",
-      () => {
-        const iframe = document.createElement("iframe");
-        iframe.src = `https://www.youtube-nocookie.com/embed/${facade.dataset.ytId}?autoplay=1`;
-        iframe.title = facade.dataset.ytTitle;
-        iframe.className = "absolute inset-0 h-full w-full";
-        iframe.allow =
-          "autoplay; encrypted-media; picture-in-picture; fullscreen";
-        iframe.referrerPolicy = "strict-origin-when-cross-origin";
-        iframe.allowFullscreen = true;
-        facade.replaceChildren(iframe);
-        iframe.focus();
-      },
-      { once: true },
-    );
+  document.querySelectorAll("[data-video]").forEach((card) => {
+    card.addEventListener("click", (event) => {
+      const link = event.target.closest("a");
+      if (!link || event.defaultPrevented) return;
+      const inline =
+        link.hasAttribute("data-player") &&
+        !event.ctrlKey &&
+        !event.metaKey &&
+        !event.shiftKey &&
+        !event.altKey;
+      if (readConsent() === "granted")
+        trackGA(inline ? "video_player_request" : "video_link_click", {
+          video_key: card.dataset.video,
+          locale: document.documentElement.lang,
+          placement: link.hasAttribute("data-chapter")
+            ? "chapter"
+            : inline
+              ? "poster"
+              : "watch",
+          page_path: location.pathname,
+        });
+      if (!inline) return;
+      event.preventDefault();
+      const iframe = document.createElement("iframe");
+      iframe.src =
+        "https://www.youtube-nocookie.com/embed/" +
+        card.dataset.ytId +
+        "?autoplay=1";
+      iframe.title = card.dataset.ytTitle;
+      iframe.className = "absolute inset-0 h-full w-full";
+      iframe.allow =
+        "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
+      iframe.allowFullscreen = true;
+      link.replaceWith(iframe);
+      iframe.focus();
+    });
   });
 
   // Analytics consent banner + Google Analytics (gtag) loading. Shares the
@@ -172,10 +193,11 @@ document.addEventListener("DOMContentLoaded", () => {
       "fixed inset-0 z-50 hidden items-center justify-center bg-black/90 p-4 backdrop-blur-md sm:p-10";
     lightbox.setAttribute("role", "dialog");
     lightbox.setAttribute("aria-modal", "true");
-    lightbox.setAttribute("aria-label", "Image preview");
+    const labels = common[document.documentElement.lang];
+    lightbox.setAttribute("aria-label", labels.preview);
     lightbox.innerHTML = `
-      <button type="button" class="absolute inset-0 h-full w-full cursor-zoom-out" data-marketing-lightbox-close aria-label="Close image preview"></button>
-      <button type="button" class="absolute top-4 end-4 z-20 flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/10 text-white transition-colors hover:bg-white/20 sm:top-6 sm:end-6" data-marketing-lightbox-close aria-label="Close image preview">
+      <button type="button" class="absolute inset-0 h-full w-full cursor-zoom-out" data-marketing-lightbox-close></button>
+      <button type="button" class="absolute top-4 end-4 z-20 flex h-11 w-11 items-center justify-center rounded-full border border-white/15 bg-white/10 text-white transition-colors hover:bg-white/20 sm:top-6 sm:end-6" data-marketing-lightbox-close>
         <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6L6 18" />
         </svg>
@@ -185,6 +207,9 @@ document.addEventListener("DOMContentLoaded", () => {
         <figcaption data-marketing-lightbox-caption class="max-w-3xl text-center text-sm text-white/80"></figcaption>
       </figure>
     `;
+    lightbox
+      .querySelectorAll("[data-marketing-lightbox-close]")
+      .forEach((el) => el.setAttribute("aria-label", labels.close));
     document.body.appendChild(lightbox);
 
     const image = lightbox.querySelector("[data-marketing-lightbox-image]");

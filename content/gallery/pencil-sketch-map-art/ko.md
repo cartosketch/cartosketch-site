@@ -6,7 +6,7 @@ date: '2026-06-28'
 author: Jack Pan
 readingTime: 약 4분 분량
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -27,6 +27,9 @@ updated: '2026-12-26'
 지도는 본래 선으로 그린 그림이라, 연필과 자연스럽게 맞아떨어집니다. 거리는 자신감 있는 필치가 되고, 공원과 광장은 부드러운 음영으로 채워지며, 종이의 질감이 화면 전체에 따뜻하고 손맛 있는 입자를 줍니다. 절제된 팔레트——오프화이트 위의 흑연 회색에 가장 옅은 톤——가 색이 아니라 구조에 초점을 둡니다. 옛 시가지, 대학가, 웅장한 시민 광장처럼 강한 건축과 또렷한 평면을 가져 섬세한 선이 빛나는 곳에 특히 잘 어울립니다.
 
 :::compare before="/examples/map/styles/pencil-sketch-prague-old-town-input.png" after="/examples/map/styles/pencil-sketch-prague-old-town-sketch.jpg" alt="연필 스케치 스타일의 프라하 구시가지와 블타바강" caption="프라하 구시가지——중세 광장과 블타바강의 굽이를 부드러운 흑연 선과 음영으로 그린다." beforeLabel="Mapbox"
+:::
+
+:::youtube key="pencil"
 :::
 
 ## 직접 만드는 방법

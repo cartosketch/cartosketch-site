@@ -3,7 +3,7 @@ title: "Pencil Sketch Map Art: Turn Any Place Into a Hand-Drawn Study"
 description: "Turn a real place — your city, an old town, a square — into a graphite pencil-sketch map. Real Mapbox geography, hand-drawn linework and shading, print-ready up to 2K."
 category: Style Guide
 date: '2026-06-28'
-updated: '2026-12-26'
+updated: '2026-12-28'
 author: Jack Pan
 readingTime: 4 min read
 ctaHref: "/dash/maps/new"
@@ -29,6 +29,9 @@ A map is already a drawing of lines, which makes it a natural fit for the pencil
 The Vltava gives you a long curve to follow through Prague. Fine pencil marks describe individual roofs. At a smaller print size, the pale strip of river may be the easiest way to recognise the city.
 
 :::compare before="/examples/map/styles/pencil-sketch-prague-old-town-input.png" after="/examples/map/styles/pencil-sketch-prague-old-town-sketch.jpg" alt="Prague Old Town and the Vltava in pencil-sketch style" caption="Prague Old Town — the medieval square and the curve of the Vltava drawn in soft graphite line and shading." beforeLabel="Mapbox"
+:::
+
+:::youtube key="pencil"
 :::
 
 Pick a bridge on the left and follow the Vltava toward the top of the page to the next crossing. Move the slider until the river becomes a strip of bare paper. Can you find your bridge from the pencil marks along the bank? Try it again with [Venice in watercolor](/gallery/watercolor-map-art).

@@ -38,7 +38,7 @@ Cartosketch는 GPX 또는 FIT 좌표에서 경로를 별도의 결정적 레이�
 2. Artwork에서 스타일과 해상도를 선택하고 Generate의 비용을 확인하세요. 지명과 건물은 원본 지도와 다를 수 있습니다.
 3. 버전을 고르고 Edit selected version에 변경할 내용을 입력한 뒤 Edit의 비용을 확인하세요. 이전 버전은 Make current로 복원하세요.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · 프로젝트 저장" size="compact"
 :::
 
 :::callout title="완주자 선물 아이디어"

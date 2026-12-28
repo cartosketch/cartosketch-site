@@ -35,12 +35,12 @@ Wanderrouten enthalten oft viele Serpentinen und kleine GPS-Wackler. Das gehört
 2. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 3. Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Projekt speichern" size="compact"
 :::
 
 Cartosketch zeichnet die Route aus deinen GPX- oder FIT-Koordinaten als separate, deterministische Ebene über die KI-generierte künstlerische Grundkarte. Die KI zeichnet oder erfindet die Routenlinie nicht neu. GPS-Fehler der Quelle bleiben relevant; künstlerische Straßen, Gelände und Küsten können von der Realität abweichen. Das Ergebnis ist keine Navigationskarte.
 
-:::compare before="/examples/route/marathon/input/ink-wash-china-coast-marathon.png" after="/examples/route/marathon/sketch/ink-wash-china-coast-marathon.jpg" alt="Trailartige Küstenroute im Ink-Wash-Stil" caption="Routen mit Gelände und Küstenlinie funktionieren gut als Erinnerungsbild, wenn die GPS-Linie exakt bleibt." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/ink-wash-china-coast-marathon.png" after="/examples/route/marathon/sketch/ink-wash-china-coast-marathon.jpg" alt="Trailartige Küstenroute im Ink-Wash-Stil" caption="Routen mit Gelände und Küstenlinie funktionieren gut als Erinnerungsbild, wenn die GPS-Linie exakt bleibt." beforeLabel="GPX auf Mapbox"
 :::
 
 ## Beste Stile für Trails

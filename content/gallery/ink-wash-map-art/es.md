@@ -7,7 +7,7 @@ date: '2026-06-11'
 author: Jack Pan
 readingTime: 5 min de lectura
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -28,6 +28,9 @@ La pintura a la tinta —shui-mo en chino— surgió en las dinastías Tang y So
 Un mapa está lleno de información; la tinta es el arte de quitar. Esa tensión es justo lo que funciona. Las crestas se vuelven unos trazos que se afinan, los ríos pálidas cintas de papel sin pintar, y la bruma se traga el desorden de los bordes hasta dejar solo las formas esenciales. Una paleta monocroma —del negro carbón al gris plata— resulta tranquila y atemporal en la pared. Encaja sobre todo con relieves dramáticos: picos kársticos, valles fluviales, costas brumosas y pueblos antiguos con montañas detrás.
 
 :::compare before="/examples/map/styles/ink-wash-guilin-input.png" after="/examples/map/styles/ink-wash-guilin-sketch.jpg" alt="Guilin y el río Li, China, en estilo tinta" caption="Guilin y el río Li, China: los picos kársticos y el río sinuoso disueltos en suaves aguadas grises y papel abierto." beforeLabel="Mapbox"
+:::
+
+:::youtube key="ink"
 :::
 
 ## Cómo crear el tuyo

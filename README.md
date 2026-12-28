@@ -13,7 +13,7 @@ bun install --frozen-lockfile --ignore-scripts
 bun run dev
 ```
 
-页面和布局位于 `src/components` 与 `src/layouts`，多语言文案位于 `src/i18n`。文章存放在 `content/{blog,gallery,guides}/<slug>/<locale>.md`，每篇都需英文原稿。固定页面应同时更新路由、导航、元数据和站点地图。
+页面和布局位于 `src/components` 与 `src/layouts`，多语言文案位于 `src/i18n`。文章存放在 `content/{blog,gallery,guides}/<slug>/<locale>.md`，每篇都需英文原稿及其余九种语言的完整译文，缺少任何版本都会导致构建失败。固定页面应同时更新路由、导航、元数据和站点地图。
 
 ## 构建和预览
 

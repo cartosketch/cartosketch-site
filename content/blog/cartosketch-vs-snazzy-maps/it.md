@@ -25,9 +25,9 @@ Snazzy Maps e Cartosketch appartengono entrambi all'ambito della 'personalizzazi
 
 ## Cos'è Snazzy Maps?
 
-Snazzy Maps is a community-driven library of custom style configurations for the Google Maps JavaScript API. Each 'style' is a JSON array of feature-and-element overrides — change road colors, hide labels, adjust water saturation — that you paste into your Google Maps API initialization code. The map itself is still a live, interactive Google Map; Snazzy Maps just changes how it looks.
+Snazzy Maps è una libreria guidata dalla comunità di configurazioni di stili personalizzati per l'API JavaScript Google Maps. Ogni "stile" è un array JSON di sostituzioni di funzionalità ed elementi - cambia i colori della strada, nascondi le etichette, regola la saturazione dell'acqua - che incolli nel codice di inizializzazione dell'API Google Maps. La mappa stessa è ancora un Google Map interattivo e interattivo; Le mappe sgargianti cambiano solo il suo aspetto.
 
-It is free, requires no account, and the styles are contributed by its user community. Snazzy Maps has no AI, no image generation, and no download functionality. Its entire output is developer configuration code.
+È gratuito, non richiede account e gli stili sono forniti dalla sua comunità di utenti. Snazzy Maps non ha AI, nessuna generazione di immagini e nessuna funzionalità di download. Il suo intero output è il codice di configurazione dello sviluppatore.
 
 ## Cos'è Cartosketch?
 

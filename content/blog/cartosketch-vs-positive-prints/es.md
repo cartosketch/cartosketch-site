@@ -53,7 +53,7 @@ Cartosketch es mejor cuando el lugar o la ruta debe ser el sujeto visual, no sol
 
 Si el valor emocional está ligado al camino exacto, Cartosketch tiene una ventaja clara.
 
-:::compare before="/examples/route/marathon/input/watercolor-annecy-marathon.png" after="/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg" alt="Ruta del Maratón del Lago Annecy reestilizada en acuarela" caption="Maratón del Lago Annecy: la traza GPX exacta es el sujeto, no un añadido." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/watercolor-annecy-marathon.png" after="/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg" alt="Ruta del Maratón del Lago Annecy reestilizada en acuarela" caption="Maratón del Lago Annecy: la traza GPX exacta es el sujeto, no un añadido." beforeLabel="GPX en Mapbox"
 :::
 
 ## Plataforma de regalos frente a herramienta de generación
@@ -79,7 +79,7 @@ Si el recuerdo es una fecha y un lugar, Positive Prints encaja bien. Si el recue
 
 ## Comparativas relacionadas
 
-Para más alternativas de regalos y pósteres, lee [Cartosketch vs. Mapiful](/blog/cartosketch-vs-mapiful), [Cartosketch vs. Etsy custom map art](/blog/cartosketch-vs-etsy-custom-map-art) y [Cartosketch vs. Strava Art y Relive](/blog/cartosketch-vs-strava-art-relive).
+Para más alternativas de regalos y pósteres, lee [Cartosketch vs. Mapiful](/blog/cartosketch-vs-mapiful), [Cartosketch y los mapas personalizados de Etsy](/blog/cartosketch-vs-etsy-custom-map-art) y [Cartosketch vs. Strava Art y Relive](/blog/cartosketch-vs-strava-art-relive).
 
 :::faq
 ### ¿Cartosketch es mejor que Positive Prints?

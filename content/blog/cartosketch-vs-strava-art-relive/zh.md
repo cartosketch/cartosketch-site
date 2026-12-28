@@ -31,7 +31,7 @@ Relive 把路线变成了故事。他们的飞越视频——镜头沿折线扫�
 
 Strava 和 Relive 都不是为打印设计的。它们能导出的地图图像是按 feed 尺寸做的，风格也是平台的，不是你的。Cartosketch 拿你已经存在 Strava 或 Garmin 上的同一份 GPX 文件，把它变成 26 种艺术风格中的一张可装裱作品——水彩、漫画、吉卜力、蓝图、水墨等等——最高 2K。挂上墙的那条线，就是你跑过的那条线。
 
-:::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="吉卜力风格的少女峰马拉松路线" caption="少女峰马拉松——精确的高山课程，重绘为吉卜力田园。Strava 能让人看，Relive 能从上方飞过，Cartosketch 让你把它装裱挂起来。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="吉卜力风格的少女峰马拉松路线" caption="少女峰马拉松——精确的高山课程，重绘为吉卜力田园。Strava 能让人看，Relive 能从上方飞过，Cartosketch 让你把它装裱挂起来。" beforeLabel="Mapbox 上的 GPX 轨迹"
 :::
 
 ## 没有路线的地图怎么办

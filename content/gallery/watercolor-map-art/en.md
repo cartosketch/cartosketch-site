@@ -5,7 +5,7 @@ category: Style Guide
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 Watercolor began as a working tool, not a fine-art flourish — the portable, fast-drying medium that naturalists and surveyors used to record plants, coastlines, and terrain in the field. It came into its own in 18th- and 19th-century Britain, where painters like J.M.W. Turner and Thomas Girtin pushed its luminous, layered washes into a serious landscape tradition. Half a world away, the ink-and-wash painting of East Asia had been exploring the same idea for centuries: pigment and water, left to bleed and breathe on paper. That double heritage — topographic record and atmospheric art — is exactly why watercolor sits so naturally on a map.
@@ -20,6 +20,9 @@ These are existing style examples, not recordings of the new chat workflow. Arti
 :::
 
 :::compare before="/examples/map/styles/watercolor-venice-input.png" after="/examples/map/styles/watercolor-venice-sketch.jpg" alt="Venice, Italy in watercolor style" caption="Venice, Italy — the canals and islands of the lagoon, painted wet-on-wet." beforeLabel="Mapbox"
+:::
+
+:::youtube key="venice"
 :::
 
 :::callout title="Can you trace the Grand Canal in one stroke?"

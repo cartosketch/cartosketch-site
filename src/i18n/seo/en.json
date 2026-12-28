@@ -280,7 +280,7 @@
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
     "canonical": "https://cartosketch.com/privacy",
-    "alternates": false,
+    "alternates": true,
     "schemas": []
   },
   "/terms": {
@@ -289,16 +289,16 @@
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
     "canonical": "https://cartosketch.com/terms",
-    "alternates": false,
+    "alternates": true,
     "schemas": []
   },
   "/refund": {
     "title": "Refund Policy",
-    "description": "Cartosketch&#39;s refund policy for subscriptions and one-off credit packs.",
+    "description": "Cartosketch's refund policy for subscriptions and one-off credit packs.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
     "canonical": "https://cartosketch.com/refund",
-    "alternates": false,
+    "alternates": true,
     "schemas": []
   },
   "/about": {
@@ -361,7 +361,7 @@
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
     "canonical": "https://cartosketch.com/changelog",
-    "alternates": false,
+    "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
@@ -380,7 +380,7 @@
     ]
   },
   "/gallery": {
-    "title": "3D City Gallery and 26 Map &amp; Route Styles",
+    "title": "3D City Gallery and 26 Map & Route Styles",
     "description": "Turn three city models to explore their streets. Then browse the styles available for photos, maps and GPS routes.",
     "image": "https://cdn.cartosketch.com/examples/map/styles/watercolor-santorini-sketch.jpg",
     "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
@@ -923,7 +923,7 @@
     "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg",
     "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
     "canonical": "https://cartosketch.com/gpx-route-art-generator",
-    "alternates": false,
+    "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
@@ -986,7 +986,7 @@
     "image": "https://cdn.cartosketch.com/examples/map/landmarks/sketch/ligne-claire-eiffel-tower-sketch.jpg",
     "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
     "canonical": "https://cartosketch.com/ai-map-art-generator",
-    "alternates": false,
+    "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
@@ -1062,7 +1062,7 @@
     "schemas": []
   },
   "/guides": {
-    "title": "Cartosketch Help Center — Guides, Tutorials &amp; FAQ",
+    "title": "Cartosketch Help Center — Guides, Tutorials & FAQ",
     "description": "Frame a city block in 3D, choose a map style, import a GPS track or crop a travel photo. Find examples, costs and download steps for each project.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",

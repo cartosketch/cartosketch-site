@@ -6,7 +6,7 @@ date: '2026-06-28'
 author: Jack Pan
 readingTime: 4 min de lecture
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -27,6 +27,9 @@ Le crayon de graphite est un outil étonnamment moderne. Le graphite pur fut dé
 Une carte est déjà un dessin de lignes, ce qui en fait une alliée naturelle du crayon. Les rues deviennent des traits assurés, les parcs et les places se remplissent d'un modelé doux, et la texture du papier donne à l'image un grain chaud et fait main. Une palette retenue — gris graphite sur blanc cassé, avec la plus légère touche de ton — garde l'attention sur la structure plutôt que sur la couleur. Cela convient particulièrement aux vieilles villes, aux quartiers universitaires et aux grandes places civiques : des lieux à l'architecture forte et au plan lisible, qui récompensent un trait soigné.
 
 :::compare before="/examples/map/styles/pencil-sketch-prague-old-town-input.png" after="/examples/map/styles/pencil-sketch-prague-old-town-sketch.jpg" alt="La vieille ville de Prague et la Vltava en style crayon" caption="La vieille ville de Prague — la place médiévale et la courbe de la Vltava dessinées au graphite doux, trait et ombre." beforeLabel="Mapbox"
+:::
+
+:::youtube key="pencil"
 :::
 
 ## Comment créer la vôtre

@@ -38,7 +38,7 @@ Canva 是这一组里最容易「把海报做完」的工具。地图海报这�
 
 在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。
 
-:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="油画风格的巴黎马拉松路线" caption="巴黎马拉松——精确课程在 Mapbox 上渲染再重绘为油画。无需描线、无需模板。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="油画风格的巴黎马拉松路线" caption="巴黎马拉松——精确课程在 Mapbox 上渲染再重绘为油画。无需描线、无需模板。" beforeLabel="Mapbox 上的 GPX 轨迹"
 :::
 
 ## 逐维度对比

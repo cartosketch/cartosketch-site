@@ -31,7 +31,7 @@ Relive はルートを物語にしました。彼らのフライオーバー動�
 
 Strava も Relive も印刷向けには作られていません。エクスポートできる地図画像はフィードサイズで、スタイリングはプラットフォームのもの——あなたのものではありません。Cartosketch は Strava や Garmin にすでにある GPX ファイルを受け取り、26 種のアートスタイル——水彩、コミック、ジブリ、ブループリント、水墨、ほか——で、最大 2K の額装可能な作品に変えます。壁に飾る線は、あなたが実際に走った線です。
 
-:::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="ジブリスタイルで描いたユングフラウマラソンのコース" caption="ユングフラウマラソン——正確なアルプスコースをジブリ風の牧歌的な風景に再スタイル化。Strava は見せ、Relive は飛び越え、Cartosketch は額装させてくれます。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/ghibli-jungfrau-marathon.png" after="/examples/route/marathon/sketch/ghibli-jungfrau-marathon.jpg" alt="ジブリスタイルで描いたユングフラウマラソンのコース" caption="ユングフラウマラソン——正確なアルプスコースをジブリ風の牧歌的な風景に再スタイル化。Strava は見せ、Relive は飛び越え、Cartosketch は額装させてくれます。" beforeLabel="Mapbox 上の GPX"
 :::
 
 ## ルートのない地図でも

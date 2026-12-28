@@ -9,7 +9,7 @@ date: '2026-06-15'
 author: Jack Pan
 readingTime: 5 min de leitura
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -32,6 +32,9 @@ Uma malha urbana já é desenhada em linhas e blocos — exatamente a matéria-p
 A geografia continua exata. A malha do Loop, a bifurcação do Chicago River, a curva do litoral do Lake Michigan — tudo preservado da vista real do Mapbox que você enquadra. A IA muda o traço, a cor e os pontos; ela não substitui Chicago por uma cena de quadrinhos genérica.
 
 :::compare before="/examples/map/styles/comic-chicago-input.png" after="/examples/map/styles/comic-chicago-sketch.jpg" alt="Chicago em estilo quadrinhos" caption="Chicago — a malha do Loop e a bifurcação do rio desenhadas com contornos pretos marcantes, cor chapada e pontos de meio-tom Ben-Day." beforeLabel="Mapbox"
+:::
+
+:::youtube key="comic"
 :::
 
 ## Como criar o seu

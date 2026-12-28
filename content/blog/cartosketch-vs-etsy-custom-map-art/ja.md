@@ -34,7 +34,7 @@ Cartosketch は「出品者に連絡し、仕様を合意し、待ち、修正�
 
 Map で場所を検索し、プロジェクトを保存します。地図を動かし、視点を調整して四辺を確認します。表示範囲全体が使われます。 実際に表示されている地図がもとになります。道路や建物、地名の表示は変わる場合があります。
 
-:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="ダ・ヴィンチ風で描いたフィレンツェマラソンのコース" caption="フィレンツェマラソン——Etsy の作家がなぞるのと同じ GPX を、ダ・ヴィンチ風の習作として再スタイル化。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="ダ・ヴィンチ風で描いたフィレンツェマラソンのコース" caption="フィレンツェマラソン——Etsy の作家がなぞるのと同じ GPX を、ダ・ヴィンチ風の習作として再スタイル化。" beforeLabel="Mapbox 上の GPX"
 :::
 
 ## 項目別の比較

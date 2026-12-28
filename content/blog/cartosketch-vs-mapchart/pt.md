@@ -92,7 +92,7 @@ Para conteúdo de viagens, essa combinação é especialmente eficaz: um mapa-m�
 | Mostrar resultados eleitorais por região | MapChart | O mapa político é o formato visual estabelecido |
 | Criar um mapa de distrito de RPG de mesa de uma cidade real | Cartosketch | Grade de ruas real + estilo de arte de fantasia |
 | Explicar o território de um império histórico | MapChart | O sombreamento de regiões ao longo do tempo é a abordagem padrão |
-| Criar um ativo de jogo para um bairro real específico | Cartosketch | Geographic accuracy + customizable art style |
+| Criar um ativo de jogo para um bairro real específico | Cartosketch | Precisão geográfica e estilo personalizável |
 Caption: Qual ferramenta se adapta a cada cenário
 
 ## Perguntas frequentes
@@ -109,6 +109,6 @@ Use MapChart quando precisar mostrar o que está onde. Use Cartosketch quando pr
 - MapChart = comunicação de dados por meio de cores de regiões. Cartosketch = renderização artística de locais reais. Eles não são concorrentes — são ferramentas para tarefas diferentes, e muitos criadores usam ambos no mesmo projeto.
 :::
 
-:::summary title="Bottom line"
-- MapChart = data communication through region colors. Cartosketch = artistic rendering of real locations. They're not competitors — they're tools for different jobs, and many creators use both in the same project.
+:::summary title="Em resumo"
+- MapChart = comunicação de dados por meio das cores da região. Cartosketch = Renderização artística de locais reais. Eles não são concorrentes — são ferramentas para trabalhos diferentes e muitos criadores usam ambos no mesmo projeto.
 :::

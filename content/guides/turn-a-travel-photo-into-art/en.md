@@ -3,7 +3,7 @@ title: "Turn a travel photo into a hand-drawn illustration"
 description: "Open Photo and choose Upload privately. Set Photo ratio, then drag or zoom to frame the subject. Compare original shows the source. Sharing the illustration keeps the original private."
 category: "Photo guide"
 date: "2026-12-15"
-updated: '2026-12-26'
+updated: '2026-12-28'
 author: "Jack Pan"
 useCaseSlug: travel-photo-illustration
 ctaHref: "/dash/photos/new"
@@ -24,6 +24,9 @@ In [Photo](/dash/photos/new) select a JPEG, PNG or WebP you can use. The limit i
 :::
 
 Set **Photo ratio** and zoom or drag the image. Look at the ends of the bridge and the houses on both banks. The example uses a public model render as the input, before generation.
+
+:::youtube key="boat" note="At 00:06 the boat slips out of the square. At 00:09 it returns. This crop exercise uses a public miniature as the input. Try it with a photo you have permission to use."
+:::
 
 ## 3. Give the style one clear job
 

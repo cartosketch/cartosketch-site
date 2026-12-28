@@ -7,7 +7,7 @@ date: '2026-06-15'
 author: Jack Pan
 readingTime: 約 5 分で読めます
 ctaHref: "/dash/maps/new"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 :::lead
@@ -30,6 +30,9 @@ updated: '2026-12-26'
 地理は正確なままです。Loop の格子、Chicago River の分岐、Lake Michigan の海岸線の曲線——すべて、あなたが切り取った実際の Mapbox ビューから保持されます。AI が変えるのは線・色・ドットであり、Chicago を一般的なコミックの情景に置き換えることはありません。
 
 :::compare before="/examples/map/styles/comic-chicago-input.png" after="/examples/map/styles/comic-chicago-sketch.jpg" alt="コミックスタイルのシカゴ" caption="シカゴ——Loop の格子と川の分岐を太い黒の輪郭線で描き、フラットな色と Ben-Day ハーフトーンドットを添えて。" beforeLabel="Mapbox"
+:::
+
+:::youtube key="comic"
 :::
 
 ## 自分の作品を作るには

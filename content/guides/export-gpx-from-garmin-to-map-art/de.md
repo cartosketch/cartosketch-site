@@ -37,12 +37,12 @@ Für Geschenkposter ist oft die offizielle Rennstrecken-GPX oder eine saubere Ak
 2. Wähle in Artwork Stil und Auflösung und prüfe den Preis auf Generate. Beschriftungen und Gebäude können von der Karte abweichen.
 3. Wähle eine Version, beschreibe unter Edit selected version eine Änderung und prüfe den Preis auf Edit. Mit Make current holst du eine frühere Version zurück.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Projekt speichern" size="compact"
 :::
 
 Cartosketch zeichnet die Route aus deinen GPX- oder FIT-Koordinaten als separate, deterministische Ebene über die KI-generierte künstlerische Grundkarte. Die KI zeichnet oder erfindet die Routenlinie nicht neu. GPS-Fehler der Quelle bleiben relevant; künstlerische Straßen, Gelände und Küsten können von der Realität abweichen. Das Ergebnis ist keine Navigationskarte.
 
-:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="New-York-City-Marathonroute im Blueprint-Stil" caption="Eine GPX-Route wird zu einem Blueprint-Poster, während die Routengeometrie fest bleibt." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/blueprint-nyc-marathon.png" after="/examples/route/marathon/sketch/blueprint-nyc-marathon.jpg" alt="New-York-City-Marathonroute im Blueprint-Stil" caption="Eine GPX-Route wird zu einem Blueprint-Poster, während die Routengeometrie fest bleibt." beforeLabel="GPX auf Mapbox"
 :::
 
 ## 4. Den passenden Stil wählen

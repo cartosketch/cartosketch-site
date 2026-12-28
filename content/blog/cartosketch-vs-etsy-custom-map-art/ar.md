@@ -36,7 +36,7 @@ Cartosketch هو ما تلجأ إليه حين يكون احتكاك «تواص�
 
 ابحث عن مكان في Map واحفظ المشروع. حرّك الخريطة واضبط زاوية العرض وراجع الحواف الأربع. يُستخدم المشهد كاملًا. يبدأ الرسم من الخريطة الفعلية الظاهرة أمامك. قد تتغير الطرق والمباني والأسماء.
 
-:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="مسار ماراثون فلورنسا بنمط دافنشي" caption="ماراثون فلورنسا — ملف GPX نفسه الذي سيتتبّعه فنان Etsy، مُعاد تنميقه هنا كدراسة بأسلوب دافنشي." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="مسار ماراثون فلورنسا بنمط دافنشي" caption="ماراثون فلورنسا — ملف GPX نفسه الذي سيتتبّعه فنان Etsy، مُعاد تنميقه هنا كدراسة بأسلوب دافنشي." beforeLabel="مسار GPX على Mapbox"
 :::
 
 ## مقارنة بُعدًا بُعدًا

@@ -234,8 +234,8 @@
       {
         "@context": "https://schema.org",
         "@type": "WebPage",
-        "name": "Cartosketch Pricing",
-        "url": "https://cartosketch.com/pricing",
+        "name": "Cartosketch 定价",
+        "url": "https://cartosketch.com/zh/pricing",
         "inLanguage": "zh",
         "description": "Cartosketch 起步价 $5。Credit Pack（5积分，最高 2K，永不过期）、Plus（$10/月，30积分，最高 2K）、Pro（$20/月，100积分，最高 2K）。每个新账号免费赠送 1 积分，无需绑定信用卡。",
         "offers": {
@@ -251,7 +251,7 @@
               "description": "每包5积分",
               "price": "5",
               "priceCurrency": "USD",
-              "url": "https://cartosketch.com/pricing"
+              "url": "https://cartosketch.com/zh/pricing"
             },
             {
               "@type": "Offer",
@@ -259,7 +259,7 @@
               "description": "每月30积分",
               "price": "10.00",
               "priceCurrency": "USD",
-              "url": "https://cartosketch.com/pricing"
+              "url": "https://cartosketch.com/zh/pricing"
             },
             {
               "@type": "Offer",
@@ -267,7 +267,7 @@
               "description": "每月100积分",
               "price": "20.00",
               "priceCurrency": "USD",
-              "url": "https://cartosketch.com/pricing"
+              "url": "https://cartosketch.com/zh/pricing"
             }
           ]
         }
@@ -276,29 +276,29 @@
   },
   "/privacy": {
     "title": "隐私政策",
-    "description": "How Cartosketch collects, uses, and protects your data when you turn photos, maps and GPS routes into AI art.",
+    "description": "当您将照片、地图和 GPS 路线转换为 AI Art 时，Cartosketch 如何收集、使用和保护您的数据。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI 驱动的真实地图与 GPX 路线艺术生成器",
-    "canonical": "https://cartosketch.com/privacy",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/zh/privacy",
+    "alternates": true,
     "schemas": []
   },
   "/terms": {
     "title": "服务条款",
-    "description": "The terms that govern your use of Cartosketch, including licensing of the art you generate.",
+    "description": "管理您使用 Cartosketch 的条款，包括您生成的艺术品的许可。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI 驱动的真实地图与 GPX 路线艺术生成器",
-    "canonical": "https://cartosketch.com/terms",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/zh/terms",
+    "alternates": true,
     "schemas": []
   },
   "/refund": {
     "title": "退款政策",
-    "description": "Cartosketch&#39;s refund policy for subscriptions and one-off credit packs.",
+    "description": "Cartosketch 订阅和一次性信用包的退款政策。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI 驱动的真实地图与 GPX 路线艺术生成器",
-    "canonical": "https://cartosketch.com/refund",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/zh/refund",
+    "alternates": true,
     "schemas": []
   },
   "/about": {
@@ -314,7 +314,7 @@
         "@type": "Person",
         "@id": "https://cartosketch.com/#jack-pan",
         "name": "Jack Pan",
-        "url": "https://cartosketch.com/about",
+        "url": "https://cartosketch.com/zh/about",
         "jobTitle": "Founder",
         "description": "独立开发者、设计师与地图爱好者。Cartosketch 创始人，这是一款 AI 地图风格化工具，致力于将真实世界的 Mapbox 地理数据转化为艺术画作。",
         "worksFor": {
@@ -340,8 +340,8 @@
         "@context": "https://schema.org",
         "@type": "AboutPage",
         "@id": "https://cartosketch.com/about#aboutpage",
-        "url": "https://cartosketch.com/about",
-        "name": "About Cartosketch",
+        "url": "https://cartosketch.com/zh/about",
+        "name": "关于 Cartosketch",
         "description": "关于 Cartosketch 的建站故事——由 Jack Pan 独立打造 of AI 地图风格化工具。",
         "inLanguage": "zh",
         "mainEntity": {
@@ -360,15 +360,15 @@
     "description": "Cartosketch 的所有重要更新——新增风格、新功能与问题修复，按时间倒序排列。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI 驱动的真实地图与 GPX 路线艺术生成器",
-    "canonical": "https://cartosketch.com/changelog",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/zh/changelog",
+    "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "@id": "https://cartosketch.com/changelog#changelog",
-        "url": "https://cartosketch.com/changelog",
-        "name": "Cartosketch Changelog",
+        "url": "https://cartosketch.com/zh/changelog",
+        "name": "Cartosketch 变更日志",
         "description": "Cartosketch 的所有重要更新——新增风格、新功能与问题修复，按时间倒序排列。",
         "inLanguage": "zh",
         "isPartOf": {
@@ -392,7 +392,7 @@
         "@type": "CollectionPage",
         "name": "城市微缩景观与插画风格",
         "description": "转动三座城市的微缩模型，看看屋顶背后的街道。往下浏览照片、地图和 GPS 路线可用的插画风格。",
-        "url": "https://cartosketch.com/gallery",
+        "url": "https://cartosketch.com/zh/gallery",
         "inLanguage": "zh",
         "mainEntity": {
           "@type": "ItemList",
@@ -557,7 +557,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "家",
             "item": "https://cartosketch.com/zh"
           },
           {
@@ -591,7 +591,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "家",
             "item": "https://cartosketch.com/zh"
           },
           {
@@ -625,7 +625,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "家",
             "item": "https://cartosketch.com/zh"
           },
           {
@@ -697,7 +697,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "家",
             "item": "https://cartosketch.com/zh"
           },
           {
@@ -777,7 +777,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "家",
             "item": "https://cartosketch.com/zh"
           },
           {
@@ -846,7 +846,7 @@
     "title": "重现熟悉的街区 · Minecraft World",
     "description": "从常走的路口开始。256 米适合聚焦一条街，切换到 512 米可以把周围几个街区也放进来。",
     "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
-    "alt": "World · Prague · 3D",
+    "alt": "World · 布拉格 · 3D",
     "canonical": "https://cartosketch.com/zh/use-cases/minecraft-neighborhoods",
     "alternates": true,
     "schemas": []
@@ -866,7 +866,7 @@
           {
             "@type": "ListItem",
             "position": 1,
-            "name": "Home",
+            "name": "家",
             "item": "https://cartosketch.com/zh"
           },
           {
@@ -903,7 +903,7 @@
     "title": "从一座地标开始搭建 · Minecraft World",
     "description": "把桥梁或广场放在地图中央，留出通往地标的街道。建筑轮廓取决于当地地图数据的完整度。",
     "image": "https://cartosketch.com/content-examples/2026-12/world/nyc.webp",
-    "alt": "World · New York · 3D",
+    "alt": "World · 纽约 · 3D",
     "canonical": "https://cartosketch.com/zh/use-cases/minecraft-landmark-builds",
     "alternates": true,
     "schemas": []
@@ -912,7 +912,7 @@
     "title": "沿着河岸看地形 · Minecraft World",
     "description": "让河流两岸同时入镜。旋转 3D 预览，看看街道如何从水边向高处延伸。",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
-    "alt": "World · Lucerne · 3D",
+    "alt": "World · 卢塞恩·3D",
     "canonical": "https://cartosketch.com/zh/use-cases/minecraft-real-terrain",
     "alternates": true,
     "schemas": []
@@ -922,8 +922,8 @@
     "description": "在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。",
     "image": "https://cdn.cartosketch.com/examples/route/marathon/sketch/watercolor-annecy-marathon.jpg",
     "alt": "Cartosketch — AI 驱动的真实地图与 GPX 路线艺术生成器",
-    "canonical": "https://cartosketch.com/gpx-route-art-generator",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/zh/gpx-route-art-generator",
+    "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
@@ -932,7 +932,7 @@
         "description": "在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
-        "url": "https://cartosketch.com/gpx-route-art-generator",
+        "url": "https://cartosketch.com/zh/gpx-route-art-generator",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -946,15 +946,15 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Does Cartosketch change my route shape?",
+            "name": "Cartosketch 会改变我的路线形状吗？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "The uploaded coordinates define a separate route overlay, drawn after the AI styles the basemap. The route geometry is preserved; the artistic background can differ from the source map."
+              "text": "上传的坐标定义了一个单独的路线叠加层，绘制在 AI 样式的底图之后。 路线几何被保留； 艺术背景可能与源地图不同。"
             }
           },
           {
             "@type": "Question",
-            "name": "Which file formats are supported?",
+            "name": "支持哪些文件格式？",
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "在 Route 导入不超过 25 MB 的 GPX 或 FIT，保存项目，在 Adjust map 检查完整轨迹。线路按上传的坐标绘制，赛事统计请另行添加。"
@@ -962,18 +962,18 @@
           },
           {
             "@type": "Question",
-            "name": "Can I use a route exported from Strava or Garmin?",
+            "name": "我可以使用从 Strava 或 garmin 导出的路由吗？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Export the activity as GPX or FIT, then upload that file to Cartosketch."
+              "text": "是的。 将活动导出为 GPX 或 FIT，然后将该文件上传到 Cartosketch。"
             }
           },
           {
             "@type": "Question",
-            "name": "Is running or cycling handled differently?",
+            "name": "跑步或骑自行车的处理方式是否不同？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No separate product is required. Runs, rides, hikes and race courses all use the same GPX Route Art workflow."
+              "text": "不需要单独的产品。 跑步、骑行、远足和赛马场都使用相同的 GPX Route 艺术工作流程。"
             }
           }
         ]
@@ -985,8 +985,8 @@
     "description": "搜索任意真实地点，将街道、海岸线和地标变成可打印的 AI 地图艺术作品。",
     "image": "https://cdn.cartosketch.com/examples/map/landmarks/sketch/ligne-claire-eiffel-tower-sketch.jpg",
     "alt": "Cartosketch — AI 驱动的真实地图与 GPX 路线艺术生成器",
-    "canonical": "https://cartosketch.com/ai-map-art-generator",
-    "alternates": false,
+    "canonical": "https://cartosketch.com/zh/ai-map-art-generator",
+    "alternates": true,
     "schemas": [
       {
         "@context": "https://schema.org",
@@ -995,7 +995,7 @@
         "description": "搜索任意真实地点，将街道、海岸线和地标变成可打印的 AI 地图艺术作品。",
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
-        "url": "https://cartosketch.com/ai-map-art-generator",
+        "url": "https://cartosketch.com/zh/ai-map-art-generator",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -1009,34 +1009,34 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "Is this a fantasy map generator?",
+            "name": "这是一个幻想地图生成器吗？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch starts from a real Mapbox view. AI interprets that view as art, so individual streets, buildings and labels may change. The result is an illustration, not a navigation or survey map."
+              "text": "Cartosketch 从一个真实的 Mapbox 视图开始。 人工智能将这种观点解释为艺术，因此个别街道、建筑物和标签可能会发生变化。 结果是一个插图，而不是导航或调查地图。"
             }
           },
           {
             "@type": "Question",
-            "name": "Can I search for an address or landmark?",
+            "name": "我可以搜索地址或地标吗？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Search for a place, then pan and zoom the map until the composition is right."
+              "text": "是的。 搜索一个地方，然后平移和缩放地图，直到合成正确。"
             }
           },
           {
             "@type": "Question",
-            "name": "What resolution can I download?",
+            "name": "我可以下载什么分辨率？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Free access generates 1K with a watermarked JPEG download. Plus, Pro or a remaining Credit Pack balance unlocks 1K/2K at 1/2 credits per successful generation or edit. Clean PNG downloads require paid access or an existing artwork entitlement. Print size depends on actual pixels and print density."
+              "text": "免费访问通过带水印的 JPEG 下载生成 1K。 此外，PRO 或剩余的 Credit Pack 余额以每成功生成或编辑的 1/2 积分解锁 1K/2K。 干净的 PNG 下载需要付费访问权限或现有的艺术品权利。 打印尺寸取决于实际像素和打印密度。"
             }
           },
           {
             "@type": "Question",
-            "name": "Can I use the result commercially?",
+            "name": "我可以在商业上使用结果吗？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch outputs include commercial usage rights, subject to the Terms of Service."
+              "text": "Cartosketch 输出包括商业使用权，但须遵守服务条款。"
             }
           }
         ]
@@ -1047,7 +1047,7 @@
     "title": "把真实地点变成 Minecraft 方块世界",
     "description": "用真实地图数据还原街道、建筑和地形。在浏览器中旋转查看 3D 地表，下载 ZIP 格式的 Java 版存档。",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
-    "alt": "World · Lucerne · 3D",
+    "alt": "World · 卢塞恩·3D",
     "canonical": "https://cartosketch.com/zh/real-world-minecraft-generator",
     "alternates": true,
     "schemas": []

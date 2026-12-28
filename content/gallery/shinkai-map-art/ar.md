@@ -20,7 +20,7 @@ updated: '2026-12-26'
 
 ## نبذة تاريخية عن أسلوب شينكاي
 
-Makoto Shinkai is a Japanese animator, filmmaker, and author, best known for directing record-breaking anime feature films like *Your Name.* (2016) and *Weathering with You* (2019). Throughout his career, Shinkai revolutionized modern anime background art. Rather than relying on simple hand-drawn illustrations, his films feature hyper-detailed backdrops, emotionally charged skies filled with towering cumulus clouds, dramatic lens flares, and a meticulously studied play of light and shadow. The style is deeply evocative, turning ordinary everyday environments into sites of profound emotion and cosmic scale.
+ماكوتو شينكاي هو رسام رسوم متحركة وصانع أفلام ومؤلف ياباني ، اشتهر بإخراج الأفلام الروائية الروائية مثلك * اسمك. * (2016) و * التجوية معك * (2019). طوال حياته المهنية ، أحدث شينكاي ثورة في فن خلفية الرسوم المتحركة الحديثة. بدلاً من الاعتماد على الرسوم التوضيحية البسيطة المرسومة باليد ، تتميز أفلامه بخلفيات مفصلة للغاية ، وسماء مشحونة عاطفياً مليئة بالغيوم الركامية الشاهقة ، ومشاعل العدسات الدرامية ، ولعبة الضوء والظل المدروسة بدقة. الأسلوب مثير للذكريات بعمق ، حيث يحول البيئات اليومية العادية إلى مواقع ذات عاطفة عميقة وحجم كوني.
 
 ## لماذا يصلح أسلوب شينكاي على الخريطة
 

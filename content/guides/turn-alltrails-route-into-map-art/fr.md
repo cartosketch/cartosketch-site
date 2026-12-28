@@ -35,12 +35,12 @@ Les itinéraires de randonnée peuvent contenir beaucoup de lacets et de petits 
 2. Dans Artwork, choisissez le style et la résolution. Vérifiez le coût sur Generate. Les libellés et les bâtiments peuvent différer de la carte.
 3. Choisissez une version, décrivez un changement dans Edit selected version et vérifiez le coût sur Edit. Make current rétablit une version antérieure.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Enregistrer le projet" size="compact"
 :::
 
 Cartosketch dessine le tracé à partir des coordonnées GPX ou FIT sous forme de calque séparé et déterministe sur le fond artistique généré par IA. L’IA ne redessine ni n’invente la ligne. Les erreurs GPS de la source restent pertinentes ; rues, relief et littoral artistiques peuvent différer de la réalité. Le résultat n’est pas une carte de navigation.
 
-:::compare before="/examples/route/marathon/input/ink-wash-china-coast-marathon.png" after="/examples/route/marathon/sketch/ink-wash-china-coast-marathon.jpg" alt="Itinéraire côtier en style ink wash" caption="Les routes avec relief et littoral fonctionnent bien comme souvenir lorsque la ligne GPS reste exacte." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/ink-wash-china-coast-marathon.png" after="/examples/route/marathon/sketch/ink-wash-china-coast-marathon.jpg" alt="Itinéraire côtier en style ink wash" caption="Les routes avec relief et littoral fonctionnent bien comme souvenir lorsque la ligne GPS reste exacte." beforeLabel="GPX sur Mapbox"
 :::
 
 ## Meilleurs styles pour les sentiers

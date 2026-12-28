@@ -6,7 +6,7 @@ category: Stil-Guide
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 Aquarell begann als praktisches Medium für Naturforscher und Landvermesser. Im britischen 18. und 19. Jahrhundert machten Turner und Thomas Girtin seine leuchtenden Lasuren zur großen Landschaftskunst; ostasiatische Tuschemalerei erforschte Wasser, Pigment und Leerraum schon seit Jahrhunderten. Diese Verbindung aus Topografie und Atmosphäre passt ideal zur Karte.
@@ -23,6 +23,9 @@ Dies sind vorhandene Stilbeispiele, keine Aufnahmen des neuen Chat-Ablaufs. Stra
 :::compare before="/examples/map/styles/watercolor-venice-input.png" after="/examples/map/styles/watercolor-venice-sketch.jpg" alt="Venedig im Aquarellstil" caption="Venedig — Kanäle und Laguneninseln in Nass-in-Nass-Technik." beforeLabel="Mapbox"
 :::
 
+:::youtube key="venice"
+:::
+
 :::compare before="/examples/map/styles/watercolor-lake-como-input.png" after="/examples/map/styles/watercolor-lake-como-sketch.jpg" alt="Comer See im Aquarellstil" caption="Comer See — der verzweigte See und alpine Ufer in sanftem Blaugrün." beforeLabel="Mapbox"
 :::
 
@@ -35,7 +38,7 @@ Vergleiche Sichtbarkeit der Linie, Umgebung und Freiraum um die Route. Diese Bei
 
 Siehe die [Marathon-Anleitung](/guides/turn-your-marathon-gpx-into-wall-art), den [Garmin-Export](/guides/export-gpx-from-garmin-to-map-art) und die [Druckgrößen](/guides/choose-map-art-resolution-for-printing).
 
-## Watercolor · 1K
+## Aquarell · 1K
 
 :::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Beispielguthaben"
 :::

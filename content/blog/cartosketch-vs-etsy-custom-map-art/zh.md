@@ -34,7 +34,7 @@ Cartosketch 是当「联系卖家、谈规格、等、改、再等」的摩擦�
 
 在 Map 搜索地点并保存项目。平移地图、调整视角并检查四边，生成范围就是整张可见地图。 以你实际看到的地图为基础。生成后道路、建筑和标注可能发生变化。
 
-:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="达·芬奇风格的佛罗伦萨马拉松路线" caption="佛罗伦萨马拉松——Etsy 画家会描的同一份 GPX，在这里被重绘为达·芬奇式手稿研究。" beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/da-vinci-florence-marathon.png" after="/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt="达·芬奇风格的佛罗伦萨马拉松路线" caption="佛罗伦萨马拉松——Etsy 画家会描的同一份 GPX，在这里被重绘为达·芬奇式手稿研究。" beforeLabel="Mapbox 上的 GPX 轨迹"
 :::
 
 ## 逐维度对比

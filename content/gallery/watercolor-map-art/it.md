@@ -6,7 +6,7 @@ category: Guida agli stili
 date: '2026-06-10'
 author: Jack Pan
 ctaHref: "/dash/chats"
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 L'acquerello nacque come mezzo pratico per naturalisti e topografi. Nel Settecento e Ottocento britannici, Turner e Thomas Girtin ne fecero, con le sue velature luminose, grande arte paesaggistica; la pittura a inchiostro dell'Asia orientale esplorava già da secoli acqua, pigmento e spazio vuoto. Questo legame tra topografia e atmosfera si addice perfettamente alla mappa.
@@ -23,6 +23,9 @@ Sono esempi esistenti, non riprese del nuovo flusso chat. Strade, edifici e scri
 :::compare before="/examples/map/styles/watercolor-venice-input.png" after="/examples/map/styles/watercolor-venice-sketch.jpg" alt="Venedig im Aquarellstil" caption="Venezia — canali e isole della laguna in tecnica bagnato-su-bagnato." beforeLabel="Mapbox"
 :::
 
+:::youtube key="venice"
+:::
+
 :::compare before="/examples/map/styles/watercolor-lake-como-input.png" after="/examples/map/styles/watercolor-lake-como-sketch.jpg" alt="Comer See im Aquarellstil" caption="Lago di Como — il lago ramificato e le rive alpine in un morbido blu-verde." beforeLabel="Mapbox"
 :::
 
@@ -35,7 +38,7 @@ Confronta visibilità della linea, paesaggio e spazio attorno al percorso. Gli e
 
 Consulta la [guida maratona](/guides/turn-your-marathon-gpx-into-wall-art), l’[esportazione Garmin](/guides/export-gpx-from-garmin-to-map-art) e i [formati di stampa](/guides/choose-map-art-resolution-for-printing).
 
-## Watercolor · 1K
+## Acquerello · 1K
 
 :::image src="/content-examples/2026-12/studio/map.png" alt="Map · Watercolor · 1K" size="compact" caption="Saldo di esempio"
 :::

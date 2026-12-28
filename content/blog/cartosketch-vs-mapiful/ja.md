@@ -70,7 +70,7 @@ Caption: Mapiful はカスタム地図ポスターのショップです。Cartos
 
 仕事が記憶と地理なら Cartosketch です。完走したルート、実在のまま残したい街区、テンプレートショップにはないスタイルで見たい目的地に向いています。
 
-他の比較も見るなら、[Cartosketch vs. Grafomap](/blog/cartosketch-vs-grafomap)、[Cartosketch vs. Etsy custom map art](/blog/cartosketch-vs-etsy-custom-map-art)、より広い [AI map art generator comparison](/blog/best-ai-map-art-generators-2026-comparison) も参考になります。
+他の比較も見るなら、[Cartosketch vs. Grafomap](/blog/cartosketch-vs-grafomap)、[Cartosketch と Etsy のオーダーメイド地図を比較](/blog/cartosketch-vs-etsy-custom-map-art)、より広い [AI地図イラスト生成ツールの比較](/blog/best-ai-map-art-generators-2026-comparison) も参考になります。
 
 :::callout title="シンプルなルール"
 ショップに完成度の高い物理ポスターを作って発送してほしいなら Mapiful。実在の場所や GPS ルートをまずオリジナルの AI アートにしたいなら Cartosketch です。

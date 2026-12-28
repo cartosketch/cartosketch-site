@@ -35,12 +35,12 @@ Komoot 웹 앱에서 경로 또는 완료한 Tour를 열고, 내보내기 또는
 2. Artwork에서 스타일과 해상도를 선택하고 Generate의 비용을 확인하세요. 지명과 건물은 원본 지도와 다를 수 있습니다.
 3. 버전을 고르고 Edit selected version에 변경할 내용을 입력한 뒤 Edit의 비용을 확인하세요. 이전 버전은 Make current로 복원하세요.
 
-:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · Save project" size="compact"
+:::image src="/content-examples/2026-12/studio/route.png" alt="Route · GPX · 프로젝트 저장" size="compact"
 :::
 
 Cartosketch는 GPX 또는 FIT 좌표에서 경로를 별도의 결정적 레이어로 그려 AI가 만든 예술적 배경 지도 위에 합성합니다. AI가 경로 선을 다시 그리거나 만들어 내지 않습니다. 원본의 GPS 오차는 여전히 영향을 주며, 배경의 도로, 지형과 해안선은 현실과 다를 수 있습니다. 내비게이션용 지도가 아닙니다.
 
-:::compare before="/examples/route/marathon/input/vintage-map-lisbon-half-marathon.png" after="/examples/route/marathon/sketch/vintage-map-lisbon-half-marathon.jpg" alt="빈티지 지도 스타일의 GPX 경로" caption="GPX 선은 주제로 남고, AI는 그 주변 지도 마감을 바꿉니다." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/vintage-map-lisbon-half-marathon.png" after="/examples/route/marathon/sketch/vintage-map-lisbon-half-marathon.jpg" alt="빈티지 지도 스타일의 GPX 경로" caption="GPX 선은 주제로 남고, AI는 그 주변 지도 마감을 바꿉니다." beforeLabel="Mapbox 위의 GPX"
 :::
 
 ## Komoot 경로에 좋은 스타일

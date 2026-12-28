@@ -41,7 +41,7 @@ Busca un lugar en Map y guarda el proyecto. Desplaza el mapa, ajusta la cámara 
 
 Importa un GPX o FIT de hasta 25 MB en Route. Guarda el proyecto y revisa el recorrido en Adjust map. La línea sigue las coordenadas. Añade las estadísticas de carrera aparte.
 
-:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="Trazado del Maratón de París en pintura al óleo" caption="Maratón de París — el recorrido exacto renderizado sobre Mapbox, reestilizado como pintura al óleo. Sin calcar, sin plantilla." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="Trazado del Maratón de París en pintura al óleo" caption="Maratón de París — el recorrido exacto renderizado sobre Mapbox, reestilizado como pintura al óleo. Sin calcar, sin plantilla." beforeLabel="GPX en Mapbox"
 :::
 
 ## Dimensión a dimensión

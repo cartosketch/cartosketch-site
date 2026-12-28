@@ -41,7 +41,7 @@ Cherchez un lieu dans Map et enregistrez le projet. Déplacez la carte, réglez 
 
 Importez un GPX ou FIT de 25 Mo maximum dans Route. Enregistrez et vérifiez le tracé dans Adjust map. La ligne suit les coordonnées. Ajoutez les statistiques de course séparément.
 
-:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="Marathon de Paris en peinture à l'huile" caption="Marathon de Paris — le parcours exact rendu sur Mapbox, restylé en peinture à l'huile. Pas de tracé, pas de modèle." beforeLabel="GPX on Mapbox"
+:::compare before="/examples/route/marathon/input/oil-painting-paris-marathon.png" after="/examples/route/marathon/sketch/oil-painting-paris-marathon.jpg" alt="Marathon de Paris en peinture à l'huile" caption="Marathon de Paris — le parcours exact rendu sur Mapbox, restylé en peinture à l'huile. Pas de tracé, pas de modèle." beforeLabel="GPX sur Mapbox"
 :::
 
 ## Comparaison point par point

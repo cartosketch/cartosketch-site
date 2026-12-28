@@ -115,7 +115,7 @@ Cartosketch. Générez un rendu aquarelle ou croquis du quartier visité, télé
 
 Grafomap si le client souhaite une œuvre épurée contemporaine qui s'accorde au décor. Cartosketch si le client préfère une œuvre de caractère au style IA affirmé qui suscitera l'intérêt.
 
-## Frequently asked questions
+## Foire aux questions
 
 :::faq
 ### Cartosketch constitue-t-il une bonne alternative à Grafomap ?
