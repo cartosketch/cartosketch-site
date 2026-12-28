@@ -73,6 +73,75 @@ function visit(path, opt = {}, settings = env) {
   return site.fetch(new Request(origin + path, opt), settings);
 }
 const cookie = { cookie: "cs_utm=present" };
+const crawlers = [
+  "ClaudeBot",
+  "Claude-SearchBot",
+  "Claude-User",
+  "Claude-Web",
+  "anthropic-ai",
+];
+const policy = read("robots.txt").toString();
+for (const agent of crawlers) {
+  assert(policy.includes("User-agent: " + agent + "\nDisallow: /\n"), agent);
+  const headers = {
+    "User-Agent":
+      "Mozilla/5.0 (compatible; " +
+      agent.toLowerCase() +
+      "/1.0; +https://example.com/)",
+  };
+  const rules = await visit("/robots.txt?check=1", { headers });
+  assert.equal(rules.status, 200);
+  assert.equal(await rules.text(), policy);
+  for (const path of [
+    "/",
+    "/zh/guides/?utm_source=example",
+    "/gallery/watercolor-map-art",
+    "/llms.txt",
+    "/sitemap.xml",
+    "/blog/feed",
+    "/favicon.ico",
+    "/content-examples/2026-12/world/prague.webp",
+  ]) {
+    for (const method of ["GET", "HEAD"]) {
+      const denied = await visit(
+        path,
+        { method, headers },
+        {
+          ...env,
+          ASSETS: {
+            fetch() {
+              throw Error("Unexpected asset read");
+            },
+          },
+        },
+      );
+      assert.equal(denied.status, 403, agent + path);
+      assert.match(denied.headers.get("cache-control"), /no-store/);
+      assert.equal(denied.headers.get("set-cookie"), null);
+      assert.equal(await denied.text(), "");
+    }
+  }
+  assert.equal(
+    (await visit("/dash", { headers }, { ...env, MODE: "maintenance" })).status,
+    503,
+  );
+}
+for (const agent of [
+  "Googlebot",
+  "GPTBot",
+  "Claude-Agent",
+  "NotClaudeBot",
+  "ClaudeBotany",
+  "Mozilla/5.0",
+]) {
+  assert.equal(
+    (await visit("/guides", { headers: { ...cookie, "User-Agent": agent } }))
+      .status,
+    200,
+    agent,
+  );
+}
+assert.equal(calls, 0);
 for (const [path, entry] of Object.entries(routes.files)) {
   const r = await visit(path + "?t=1", { headers: cookie });
   assert.equal(r.status, 200, path);

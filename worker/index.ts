@@ -128,6 +128,15 @@ export default {
       return dynamic(request, env);
     }
     if (!["GET", "HEAD"].includes(request.method)) return empty(404);
+    // Let crawlers discover their opt-out. Apply before static redirects,
+    // asset reads and first-touch. App routes above have a separate policy.
+    if (
+      path !== "/robots.txt" &&
+      /\b(?:ClaudeBot|Claude-SearchBot|Claude-User|Claude-Web|anthropic-ai)\b/i.test(
+        request.headers.get("user-agent") || "",
+      )
+    )
+      return empty(403);
     const key = path === "/" ? path : path.replace(/\/$/, "");
     const prefix = Object.keys(routes.prefixes).find((p) => key.startsWith(p));
     const exact = Object.hasOwn(routes.redirects, key) && routes.redirects[key];

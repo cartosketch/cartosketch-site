@@ -21,3 +21,7 @@
 ## [2026-12-27] update | 作品文件同源交付
 
 [Pages 指南](astro_pages.md)补充 Worker 文件读取、续传、凭据隔离和回退顺序。
+
+## [2026-12-28] update | 营销站拒绝 Anthropic 抓取
+
+[Pages 说明](astro_pages.md)记录禁抓声明、静态请求拦截、规则文件例外及动态业务边界。增加 Worker 和预览测试。

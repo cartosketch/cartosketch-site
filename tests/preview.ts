@@ -36,6 +36,23 @@ async function visit(path: string, expected: number) {
   }
   return res;
 }
+for (const name of [
+  "ClaudeBot",
+  "Claude-SearchBot",
+  "Claude-User",
+  "Claude-Web",
+  "anthropic-ai",
+]) {
+  const headers = { "user-agent": name + "/1.0" };
+  const res = await fetch(base + "/zh/guides", { headers, redirect: "manual" });
+  assert.equal(res.status, 403, name);
+  assert.match(res.headers.get("cache-control") || "", /no-store/);
+  const policy = await fetch(base + "/robots.txt", { headers });
+  assert.equal(policy.status, 200);
+  assert(
+    (await policy.text()).includes("User-agent: " + name + "\nDisallow: /"),
+  );
+}
 for (const path of [
   "/login",
   "/dash",

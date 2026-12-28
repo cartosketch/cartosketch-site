@@ -39,4 +39,10 @@ bun run preview --ip 127.0.0.1 --port 8907
 
 发布后按[线上测试](../tests/production.ts)核对站点地图、首页索引、健康检查及匿名创建入口的登录回跳。发现问题时记录出错的 URL、语言、视口和发布版本。回退到上个已验收的 Pages 版本后，再查旧资产和创建入口。
 
+## 营销内容的爬虫规则
+
+[robots.txt](../public/robots.txt) 对 [Anthropic 的三种抓取标识](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) ClaudeBot、Claude-SearchBot、Claude-User 以及旧标识 Claude-Web、anthropic-ai 声明全站禁抓。[Pages 入口](../worker/index.ts) 按不区分大小写的 User-Agent 标识拒绝营销站 GET 和 HEAD 请求，在静态重定向、资源读取及首访归因之前返回不可缓存的 403。允许读取根目录 robots.txt。动态业务路由仍交由 App 处理。
+
+规则依赖请求方自报身份。独立域名、伪装为普通浏览器的请求、已经抓取的副本及用户操作的浏览器不在此规则覆盖范围。更新时同时检查生产模式模拟及本地预览，保留普通访客、其他爬虫与站点地图的原行为。
+
 **相关页面**: [索引](index.md) · [贡献约定](../AGENTS.md) · [内容与多语言](blog_content_and_i18n.md)
