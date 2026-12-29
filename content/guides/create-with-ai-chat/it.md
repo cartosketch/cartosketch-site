@@ -6,7 +6,7 @@ date: '2026-10-24'
 author: Jack Pan
 readingTime: "5 min di lettura"
 ctaHref: "/dash/chats"
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -20,9 +20,9 @@ Inizia una mappa con un luogo, un percorso con la tua traccia registrata o un mo
 | Un'illustrazione digitale di un luogo | Map Opera d'arte | un punto di riferimento o un indirizzo, oltre alla sua città e paese |
 | opera d'arte di una corsa, una corsa o un'escursione | Route Opera d'arte | il tuo file GPX o FIT |
 | Un modello 3D da ruotare o scaricare | Diorama | una strada o un punto di riferimento e la sua città |
-| un salvataggio giocabile | World | un punto di riferimento o una strada, oltre alla sua città e paese |
+| un salvataggio giocabile | World | Un corpo celeste e un luogo, oppure una via e la città |
 
-Un'immagine in stile Minecraft è un'opera d'arte Map. World V3 crea un salvataggio riproducibile per Minecraft Java Edition 1.20.4 in modalità creatività. Se questa distinzione è importante, dì "mondo giocabile" o "opera d'arte 2D" nel tuo primo messaggio.
+Scegli Map per un’immagine in stile Minecraft o World per un salvataggio giocabile di Minecraft Java Edition 1.20.4.
 
 ## Avvia una chat di creazione
 
@@ -39,7 +39,7 @@ Per le opere d'arte Map e Route, scegli prima lo stile e la composizione. L'acce
 
 Per un [Diorama](/guides/create-a-3d-city-diorama), chiedi un modello 3D di una strada. Passare la mappa per inquadrare l'intero modello. Scegli 256 × 256 m per 5 crediti o 512 × 512 m per 8 crediti. I preventivi sono gratuiti. Pagare solo alla consegna. Il prezzo è lo stesso per la modellazione procedurale e Astra.
 
-Per World V3, fai una panoramica della mappa per inquadrare la tua posizione. L'intera mappa che vedi diventa il tuo mondo. A **256 × 256 m** Costi mondiali **5 crediti**. Scegli **512 × 512 m** per **8 crediti** per includere più strade circostanti. Controllare di nuovo la vista dopo aver cambiato le dimensioni.
+Apri [World](/dash/worlds/new), scegli Terra, Luna o Marte e cerca un luogo. Puoi anche chiedere in [chat](/dash/chats) un mondo intorno al cratere Copernico sulla Luna o al monte Olimpo su Marte. Un mondo di 256, 512 o 1024 blocchi per lato costa rispettivamente 1, 2 o 3 crediti. La dimensione predefinita è quella intermedia.
 
 I nuovi conti ricevono 1 credito. Rivedi il preventivo e l'equilibrio visualizzati per il tuo compito particolare. Le immagini e i mondi vengono addebitati solo alla consegna riuscita. Le build World non riuscite o annullate non costano nulla.
 
@@ -83,7 +83,7 @@ Per questo flusso, esporta e carica un file GPX o FIT. Le coordinate del percors
 Diversi luoghi possono condividere un nome. Aggiungi la città e il paese, quindi controlla la partita sulla mappa. Per uno World, prova un punto di riferimento o un incrocio come punto di partenza.
 
 ### Devo iscrivermi per provarlo?
-No. Il credito di registrazione copre un'immagine 1K. Uno World richiede almeno 5 crediti. Puoi acquistare un pacchetto di credito una tantum o iscriverti. Vedi [Prezzo](/pricing).
+No. Il credito di benvenuto basta per un’immagine 1K o un mondo di 256 blocchi per lato su uno dei tre corpi celesti. [Vedi i piani](/it/pricing).
 :::
 
 Continua con [Operia di riferimento](/guides/famous-landmarks-as-map-art), [Una maratona](/guides/turn-your-marathon-gpx-into-wall-art) o [Il tuo primo World](/guides/turn-any-location-into-a-minecraft-world). Per un regalo, vedere [Regali per mappa personale](/use-cases/custom-map-gifts).

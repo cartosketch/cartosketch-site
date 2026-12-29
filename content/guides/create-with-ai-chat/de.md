@@ -6,7 +6,7 @@ date: '2026-10-24'
 author: Jack Pan
 readingTime: "5 Min. Lesezeit"
 ctaHref: "/dash/chats"
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -20,9 +20,9 @@ Starten Sie eine Karte mit einem Ort, einer Route mit Ihrem aufgezeichneten Trac
 | Eine digitale Illustration eines Ortes | Map Kunstwerk | ein Wahrzeichen oder eine Adresse sowie seine Stadt und Land |
 | Kunstwerk eines Laufs, einer Fahrt oder einer Wanderung | Route Kunstwerk | Ihre GPX- oder FIT-Datei |
 | Ein 3D-Modell zum Drehen oder Herunterladen | Diorama | eine Straße oder ein Wahrzeichen und seine Stadt |
-| Eine spielbare Speicherung | World | ein Wahrzeichen oder eine Straße sowie seine Stadt und Land |
+| Eine spielbare Speicherung | World | Himmelskörper und Ort oder Straße und Stadt |
 
-Ein Bild im Minecraft-Stil ist Map Artwork. World V3 erstellt im Creative-Modus einen abspielbaren Speicher für Minecraft Java Edition 1.20.4. Wenn diese Unterscheidung wichtig ist, sagen Sie in Ihrer ersten Nachricht "Playable World" oder "2D Artwork".
+Wähle Map für ein Bild im Minecraft-Stil oder World für einen spielbaren Spielstand in Minecraft Java Edition 1.20.4.
 
 ## Starten Sie einen Erstellungs-Chat
 
@@ -39,7 +39,7 @@ Wählen Sie für Map und Route Artwork zuerst den Stil und die Komposition. Frei
 
 Für ein [Diorama](/guides/create-a-3d-city-diorama) Fragen Sie nach einem 3D-Modell einer Straße. Schwenken Sie die Karte, um das gesamte Modell zu rahmen. Wählen Sie 256 × 256 m für 5 Credits oder 512 × 512 m für 8 Credits. Zitate sind kostenlos. Nur bei Lieferung bezahlen. Der Preis ist der gleiche für prozedurale Modellierung und Astra.
 
-Schwenken Sie für World V3 die Karte, um Ihren Standort zu gestalten. Die gesamte Karte, die Sie sehen, wird zu Ihrer Welt. Eine **256 × 256 m** Welt kostet **5 Credits**. Wählen Sie **512 × 512 m** für **8 Credits**, um mehr von den umliegenden Straßen einzuschließen. Überprüfen Sie die Ansicht erneut, nachdem Sie die Größe geändert haben.
+Öffne [World](/dash/worlds/new), wähle Erde, Mond oder Mars und suche einen Ort. Oder bitte im [Chat](/dash/chats) um eine Welt am Kopernikuskrater auf dem Mond oder am Olympus Mons auf dem Mars. Eine Welt mit 256, 512 oder 1024 Blöcken pro Seite kostet 1, 2 oder 3 Credits. Die mittlere Größe ist voreingestellt.
 
 Neue Konten erhalten 1 Guthaben. Überprüfen Sie das angezeigte Angebot und die Balance für Ihre spezielle Aufgabe. Bilder und Welten werden nur bei erfolgreicher Lieferung berechnet. Fehlgeschlagene oder abgebrochene World-Builds kosten nichts.
 
@@ -83,7 +83,7 @@ Exportieren und laden Sie für diesen Flow eine GPX- oder FIT-Datei hoch. Die Ro
 Mehrere Orte können einen Namen teilen. Fügen Sie die Stadt und das Land hinzu und überprüfen Sie das Spiel auf der Karte. Versuchen Sie für einen World einen Orientierungspunkt oder eine Kreuzung als Ausgangspunkt.
 
 ### Muss ich mich anmelden, um es zu versuchen?
-Nein. Das Anmeldeguthaben deckt ein 1K-Bild ab. Ein World benötigt mindestens 5 Credits. Sie können ein einmaliges Credit-Paket kaufen oder abonnieren. Siehe [Preis](/pricing).
+Nein. Dein Startguthaben reicht für ein 1K-Bild oder eine Welt mit 256 Blöcken pro Seite auf jedem der drei Himmelskörper. [Tarife ansehen](/de/pricing).
 :::
 
 Fahren Sie mit [Landmark Artwork](/guides/famous-landmarks-as-map-art), [Eine Marathon Route](/guides/turn-your-marathon-gpx-into-wall-art) oder [Ihrem ersten World](/guides/turn-any-location-into-a-minecraft-world) fort. Ein Geschenk finden Sie unter [Persönliche Kartengeschenke](/use-cases/custom-map-gifts).

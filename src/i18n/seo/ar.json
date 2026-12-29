@@ -844,7 +844,7 @@
   },
   "/use-cases/minecraft-neighborhoods": {
     "title": "أعد بناء حيّك · Minecraft World",
-    "description": "ابدأ من تقاطع مألوف. اختر 256 مترًا للتركيز على شارعك أو 512 مترًا لتضمين الشوارع المجاورة.",
+    "description": "على الأرض، اختر 512 مترًا لشارعك أو 1024 مترًا للحيّ أو 2048 مترًا لمسار أطول.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
     "alt": "World · براغ · 3D",
     "canonical": "https://cartosketch.com/ar/use-cases/minecraft-neighborhoods",
@@ -1044,8 +1044,8 @@
     ]
   },
   "/real-world-minecraft-generator": {
-    "title": "حوّل مكانًا حقيقيًا إلى عالم Minecraft",
-    "description": "ابنِ شوارع ومباني وتضاريس من المكعبات اعتمادًا على خرائط حقيقية. استكشف السطح ثلاثي الأبعاد في المتصفح ونزّل ملف حفظ Java Edition بصيغة ZIP.",
+    "title": "أنشئ عالم Minecraft على الأرض أو القمر أو المريخ",
+    "description": "أعد بناء شوارع حيّك أو استكشف فوهة على القمر أو تسلّق بركانًا على المريخ. عاين التضاريس بالأبعاد الثلاثة ثم نزّل ملف الحفظ لإصدار Minecraft Java Edition 1.20.4 بصيغة ZIP.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "World · لوسيرن · 3D",
     "canonical": "https://cartosketch.com/ar/real-world-minecraft-generator",

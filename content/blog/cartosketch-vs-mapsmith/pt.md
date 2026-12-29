@@ -1,11 +1,11 @@
 ---
 title: Cartosketch ou MapSmith?
-description: Compare dois tamanhos fixos com prévia no navegador e uma extensão personalizada com entrega por e-mail.
+description: "Escolha um dos três tamanhos com pré-visualização no Cartosketch ou defina uma área personalizada no MapSmith."
 category: Comparação
 date: '2026-07-16'
 author: Jack Pan
 ctaHref: /dash/worlds/new
-updated: '2026-12-26'
+updated: '2026-12-29'
 coverImage: /content-examples/2026-12/world/prague.webp
 ---
 
@@ -17,7 +17,7 @@ O [MapSmith](https://arnismc.com/mapsmith/) permite definir a extensão do mapa 
 
 Inclua as ruas que levam ao monumento. O Cartosketch define o ponto de surgimento automaticamente. Em **Worlds**, veja a superfície em 3D e baixe seu mundo Java em ZIP.
 
-Comece num cruzamento conhecido. Com 256 m pode focar a sua rua e com 512 m incluir os quarteirões vizinhos.
+Na Terra, escolha 512 m para a sua rua, 1024 m para o bairro ou 2048 m para um passeio mais longo.
 
 - [Crie um mundo de Minecraft a partir de um lugar real](/guides/turn-any-location-into-a-minecraft-world)
 - [Qual tamanho escolher para seu mundo de Minecraft?](/guides/choose-the-right-area-for-your-minecraft-world)

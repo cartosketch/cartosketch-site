@@ -6,7 +6,7 @@ date: '2026-10-24'
 author: Jack Pan
 readingTime: "5 min de lecture"
 ctaHref: "/dash/chats"
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -20,9 +20,9 @@ Démarrez une carte avec un lieu, un itinéraire avec votre piste enregistrée o
 | Une illustration numérique d'un lieu | Oeuvre Map | un point de repère ou une adresse, ainsi que sa ville et son pays |
 | Une illustration de votre course, sortie à vélo ou randonnée | Oeuvre Route | Votre fichier GPX ou FIT |
 | Un modèle 3D à faire pivoter ou à télécharger | Diorama | une rue ou un point de repère et sa ville |
-| Une sauvegarde jouable | World | un point de repère ou une rue, plus sa ville et son pays |
+| Une sauvegarde jouable | World | Un astre et un site, ou une rue et une ville |
 
-Une image de style Minecraft est une œuvre d'art Map. World V3 crée une sauvegarde jouable pour Minecraft Java Edition 1.20.4 en mode créatif. Si cette distinction est importante, dites "monde jouable" ou "oeuvre 2D" dans votre premier message.
+Choisissez Map pour une image de style Minecraft ou World pour une sauvegarde jouable dans Minecraft Java Edition 1.20.4.
 
 ## Démarrer un chat de création
 
@@ -39,7 +39,7 @@ Pour les illustrations Map et Route, choisissez d'abord le style et la compositi
 
 Pour un [Diorama](/guides/create-a-3d-city-diorama), demandez un modèle 3D d'une rue. Panoramique de la carte pour encadrer l'ensemble du modèle. Choisissez 256 × 256 m pour 5 crédits ou 512 × 512 m pour 8 crédits. Les devis sont gratuits. Payez uniquement à la livraison. Le prix est le même pour la modélisation procédurale et le Astra.
 
-Pour World V3, faites un panoramique de la carte pour encadrer votre position. La carte entière que vous voyez devient votre monde. A **256 × 256 m** COÛTE MONDIAL **5 crédits**. Choisissez **512 × 512 m** pour **8 crédits** pour inclure davantage de rues environnantes. Vérifiez à nouveau la vue après avoir modifié la taille.
+Ouvrez [World](/dash/worlds/new), choisissez la Terre, la Lune ou Mars et cherchez un lieu. Dans le [chat](/dash/chats), demandez un monde autour du cratère Copernic sur la Lune ou d’Olympus Mons sur Mars. Un monde de 256, 512 ou 1024 blocs de côté coûte respectivement 1, 2 ou 3 crédits. La taille intermédiaire est présélectionnée.
 
 Les nouveaux comptes reçoivent 1 crédit. Vérifiez le devis et le solde affichés pour votre tâche particulière. Les images et les mondes ne sont facturés que pour une livraison réussie. Les versions échouées ou annulées de World ne coûtent rien.
 
@@ -83,7 +83,7 @@ Pour ce flux, exportez et téléchargez un fichier GPX ou FIT. Les coordonnées 
 Plusieurs lieux peuvent partager un nom. Ajoutez la ville et le pays, puis vérifiez le match sur la carte. Pour un World, essayez un point de repère ou une intersection comme point de départ.
 
 ### Dois-je m'abonner pour l'essayer ?
-Non. Le crédit d'inscription couvre une image 1K. Un World nécessite au moins 5 crédits. Vous pouvez acheter un pack de crédit unique ou vous abonner. Voir [Prix](/pricing).
+Non. Le crédit de bienvenue suffit pour une image 1K ou un monde de 256 blocs de côté sur l’un des trois astres. [Voir les offres](/fr/pricing).
 :::
 
 Continuez avec [Landmark Artwork](/guides/famous-landmarks-as-map-art), [A Marathon Route](/guides/turn-your-marathon-gpx-into-wall-art), ou [Votre premier World](/guides/turn-any-location-into-a-minecraft-world). Pour un cadeau, voir [Cadeaux personnels de la carte](/use-cases/custom-map-gifts).

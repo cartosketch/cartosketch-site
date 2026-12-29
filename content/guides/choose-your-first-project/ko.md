@@ -8,7 +8,7 @@ readingTime: "읽는 시간 2분"
 ctaHref: "/dash/chats"
 coverImage: "/content-examples/2026-12/diorama/florence/0.webp"
 aiDisclosure: "피렌체 미니어처는 AI 지원 모델링을 사용합니다. 두 개의 Lucerne 뷰는 다른 프레임의 모델과 블록 표면을 보여줍니다."
-updated: "2026-12-27"
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -30,7 +30,9 @@ updated: "2026-12-27"
 :::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="루체른 미니어처의 교량 데크 및 지지대의 측면도" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Lucerne의 블록 표면 미리보기" rightLabel="World · Java ZIP" caption="루체른의 두 가지 다른 견해. 미니어처에서 다리 아래를보십시오. 표면 미리보기를 사용하여 산책을 계획한 다음 게임에서 횡단을 확인하십시오."
 :::
 
-지지대를 검사하려면 [미니어처 회전](/guides/create-a-3d-city-diorama) GLB를 ZIP에서 유지하십시오. 워터프론트를 따라 걸으려면 [마인크래프트 에디션을 확인하세요](/guides/minecraft-world-java-vs-bedrock)와 [크리에이티브 세이브 가져오기](/guides/turn-any-location-into-a-minecraft-world). 둘 다 보이는 전체 지도를 사용합니다. 256 m 정사각형은 5크레딧, 512 m 정사각형 비용은 8이며 배송 시 청구됩니다.
+[디오라마를 회전](/guides/create-a-3d-city-diorama)하고 GLB를 저장하세요. 강변을 걸으려면 [Minecraft 에디션을 확인](/guides/minecraft-world-java-vs-bedrock)한 뒤 [저장 파일을 불러오세요](/guides/turn-any-location-into-a-minecraft-world).
+
+두 유형 모두 화면에 보이는 지도 전체를 사용합니다. Diorama는 256 m에 5크레딧, 512 m에 8크레딧입니다. [World](/ko/real-world-minecraft-generator)의 지구에서는 512 m, 1024 m, 2048 m에 각각 1, 2, 3크레딧이 듭니다. 완성된 후에만 차감됩니다.
 
 선물 쇼핑? [수신자가 열 수 있는 파일 선택](/use-cases).
 

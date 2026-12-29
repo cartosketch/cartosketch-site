@@ -22,5 +22,5 @@ coverImage: /content-examples/2026-12/world/lucerne.webp
 以河湾为例，想保留地图里的两岸和街道布局，可以用 Cartosketch。想重新设计河谷的坡度和走向，可以从 WorldPainter 开始。
 
 - [把真实地点做成 Minecraft 世界](/guides/turn-any-location-into-a-minecraft-world)
-- [Minecraft 世界选 256 米还是 512 米？](/guides/choose-the-right-area-for-your-minecraft-world)
+- [Minecraft 世界该选多大？](/guides/choose-the-right-area-for-your-minecraft-world)
 - [如何把 World 存档导入 Minecraft Java 版](/guides/minecraft-world-java-vs-bedrock)

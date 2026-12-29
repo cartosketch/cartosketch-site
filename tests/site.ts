@@ -87,16 +87,49 @@ for (const lang of languages) {
       t.create,
       key,
     );
-    assert.match(
-      price.find('[data-world-size="256"]').text(),
-      /256 × 256.*5/,
+    const sizes = price
+      .find("tbody tr")
+      .toArray()
+      .map((row) =>
+        $(row)
+          .find("th, td")
+          .toArray()
+          .map((cell) => Number($(cell).text().trim().replace(/[٫,]/, "."))),
+      );
+    assert.deepEqual(
+      sizes,
+      [
+        [256, 512, 51.2, 128, 1],
+        [512, 1024, 102.4, 256, 2],
+        [1024, 2048, 204.8, 512, 3],
+      ],
       key,
     );
-    assert.match(
-      price.find('[data-world-size="512"]').text(),
-      /512 × 512.*8/,
-      key,
-    );
+    for (const label of [t.earth, t.moon, t.mars, t.credits])
+      assert(price.find("thead").text().includes(label), key);
+    if (path === worldGuide) {
+      assert.equal($("main h1").text().trim(), t.title, key);
+      assert.equal($('meta[name="description"]').attr("content"), t.intro, key);
+      for (const [body, lat, lng, size, name] of [
+        ["moon", "9.62", "-20.08", "204800", t.copernicus],
+        ["mars", "18.65", "-133.8", "512000", t.olympus],
+      ] as const) {
+        const sample = $(
+          'main a[href^="/dash/worlds/new?celestialBody=' + body + '&"]',
+        );
+        assert.equal(sample.length, 1, key);
+        const params = new URL(sample.attr("href")!, origin).searchParams;
+        assert.deepEqual(
+          Object.fromEntries(params),
+          { celestialBody: body, lat, lng, size, title: name },
+          key,
+        );
+        assert(
+          sample.closest("figure").find("img").attr("alt")?.includes(name),
+          key,
+        );
+      }
+    }
     assert(price.text().includes(t.billing), key);
     if (worldArticles.includes(path)) {
       assert(sitemap.has(origin + key), key);
@@ -171,7 +204,7 @@ for (const lang of languages) {
   }
   const changes = page("/changelog");
   assert.equal(
-    changes('time[datetime="2026-12-26"]')
+    changes('time[datetime="2026-12-28"]')
       .closest("li")
       .find("[data-world-pricing]").length,
     1,

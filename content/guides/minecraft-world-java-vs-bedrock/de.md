@@ -3,7 +3,7 @@ title: Eine World-ZIP in Minecraft Java Edition importieren
 description: World V3 erstellt nur Spielstände für Java Edition 1.20.4. So findest du den Speicherordner, behebst Anzeigeprobleme und öffnest ältere Dateien.
 category: Welt-Guide
 date: '2026-07-15'
-updated: '2026-12-26'
+updated: '2026-12-29'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
@@ -13,7 +13,7 @@ coverImage: /content-examples/2026-12/world/lucerne.webp
 
 Bewahre die ZIP als Sicherung auf. Existiert bereits ein Ordner `Cartosketch`, benenne den neuen um. Teste andere Spielversionen mit einer Kopie.
 
-Entpacke den Ordner Cartosketch in deinen Ordner saves und öffne die Welt in Minecraft Java Edition 1.20.4 im Kreativmodus.
+Entpacke den Ordner Cartosketch aus der ZIP-Datei in deinen saves-Ordner und öffne die Welt in Minecraft Java Edition 1.20.4. Statt des voreingestellten Kreativmodus kannst du vorab den Überlebens- oder Zuschauermodus wählen.
 
 **Java:** Entpacke das ZIP. Kopiere den Weltordner, der direkt `level.dat` und `region/` enthält, in `saves` deiner aktiven Spielinstallation. Standardpfade sind `%appdata%\.minecraft\saves` unter Windows, `~/Library/Application Support/minecraft/saves` unter macOS und `~/.minecraft/saves` unter Linux. Andere Launcher können eigene Verzeichnisse nutzen. Öffne Singleplayer. Fehlt die Welt, prüfe, ob du versehentlich einen zusätzlichen äußeren Ordner kopiert hast.
 

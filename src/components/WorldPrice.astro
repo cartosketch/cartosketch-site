@@ -1,17 +1,36 @@
 ---
-import type { Language } from '../lib/urls'
-import prices from "../i18n/Pricing.json"
-import { createWorld, worldContent, worldGuide } from "../lib/world"
+import type { Language } from "../lib/urls"
+import { createWorld, worldContent, worldGuide, worldSizes } from "../lib/world"
 import { localize } from "../lib/urls"
 interface Props { lang: Language; guide?: boolean }
 const { lang, guide = true } = Astro.props
 const { t } = worldContent(lang)
+const format = new Intl.NumberFormat(lang, {useGrouping:false, numberingSystem:"latn"})
 ---
 <div class="space-y-3 text-sm" data-world-pricing>
-  <ul class="flex flex-wrap gap-x-3 gap-y-2 font-semibold tabular-nums">
-    <li class="rounded-lg bg-primary/10 px-3 py-2" data-world-size="256">{prices.text256256M5Credits[lang]}</li>
-    <li class="rounded-lg bg-primary/10 px-3 py-2" data-world-size="512">{prices.text512512M8Credits[lang]}</li>
-  </ul>
+  <table class="w-full table-fixed text-center text-xs tabular-nums sm:text-sm">
+    <caption class="pb-2 text-start font-medium">{t.side} · <span class="inline-block">{t.defaultSize}</span></caption>
+    <thead class="text-muted-foreground">
+      <tr class="border-b border-border [&_th]:px-0.5 [&_th]:pb-2 [&_th]:align-bottom [&_th]:font-medium [overflow-wrap:anywhere]">
+        <th scope="col">{t.blocks}</th>
+        <th scope="col">{t.earth} <bdi class="max-sm:block">(m)</bdi></th>
+        <th scope="col">{t.moon} <bdi class="max-sm:block">(km)</bdi></th>
+        <th scope="col">{t.mars} <bdi class="max-sm:block">(km)</bdi></th>
+        <th scope="col">{t.credits}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {worldSizes.map(row => (
+        <tr data-world-size={row.blocks} class:list={["border-b border-border [&_td]:py-2",{"bg-primary/10":row.blocks===512}]}>
+          <th scope="row" class="font-semibold">{row.blocks}</th>
+          <td>{row.earth}</td>
+          <td><bdi>{format.format(row.moon)}</bdi></td>
+          <td>{row.mars}</td>
+          <td class="font-semibold">{row.credits}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
   <p class="text-muted-foreground">{t.billing}</p>
   <div class="flex flex-wrap items-center gap-4 pt-1">
     <a class="inline-flex min-h-11 items-center rounded-full bg-primary px-6 py-3 font-semibold text-primary-foreground hover:bg-primary/90" href={createWorld}>{t.create}</a>

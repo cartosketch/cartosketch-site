@@ -1,5 +1,22 @@
 [
   {
+    "date": "2026-12-28",
+    "title": {
+      "en": "Build a Minecraft world on Earth, the Moon or Mars",
+      "zh": "在 Minecraft 探索地球、月球和火星",
+      "de": "Minecraft-Welten auf der Erde, dem Mond und dem Mars",
+      "es": "Crea mundos de Minecraft en la Tierra, la Luna y Marte",
+      "fr": "Créez un monde Minecraft sur Terre, sur la Lune ou sur Mars",
+      "it": "Crea un mondo Minecraft sulla Terra, sulla Luna o su Marte",
+      "pt": "Crie um mundo de Minecraft na Terra, na Lua ou em Marte",
+      "ar": "أنشئ عالم Minecraft على الأرض أو القمر أو المريخ",
+      "ko": "지구와 달, 화성을 Minecraft 월드로 만들기",
+      "ja": "地球・月・火星を Minecraft のワールドに"
+    },
+    "world": true,
+    "sections": []
+  },
+  {
     "date": "2026-12-26",
     "title": {
       "en": "World V3 · Minecraft Java Edition 1.20.4",
@@ -13,8 +30,8 @@
       "ja": "World V3 · Minecraft Java Edition 1.20.4",
       "zh": "World V3 · Minecraft Java Edition 1.20.4"
     },
-    "world": true,
-    "sections": []
+    "sections": [],
+    "reopened": true
   },
   {
     "version": "1.10.0",

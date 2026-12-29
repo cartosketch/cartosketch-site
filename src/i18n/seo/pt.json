@@ -844,7 +844,7 @@
   },
   "/use-cases/minecraft-neighborhoods": {
     "title": "Recrie o seu bairro · Minecraft World",
-    "description": "Comece num cruzamento conhecido. Com 256 m pode focar a sua rua e com 512 m incluir os quarteirões vizinhos.",
+    "description": "Na Terra, escolha 512 m para a sua rua, 1024 m para o bairro ou 2048 m para um passeio mais longo.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
     "alt": "World · Praga · 3D",
     "canonical": "https://cartosketch.com/pt/use-cases/minecraft-neighborhoods",
@@ -1044,8 +1044,8 @@
     ]
   },
   "/real-world-minecraft-generator": {
-    "title": "Transforme um lugar real num mundo Minecraft",
-    "description": "Recrie ruas, edifícios e relevo em blocos com mapas reais. Explore a superfície em 3D no navegador e transfira o mundo para Java Edition em ZIP.",
+    "title": "Crie um mundo de Minecraft na Terra, na Lua ou em Marte",
+    "description": "Recrie o seu bairro, explore uma cratera lunar ou suba um vulcão em Marte. Veja o terreno em 3D e transfira o mundo de Minecraft Java Edition 1.20.4 num ficheiro ZIP.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "World · Lucerna · 3D",
     "canonical": "https://cartosketch.com/pt/real-world-minecraft-generator",

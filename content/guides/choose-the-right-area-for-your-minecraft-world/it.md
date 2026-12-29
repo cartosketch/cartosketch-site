@@ -1,9 +1,9 @@
 ---
-title: Quale dimensione scegliere per un mondo Minecraft?
-description: Prova 256 m per un incrocio o 512 m per seguire un fiume in città. Raddoppiando il lato, la superficie quadruplica a parità di dettaglio.
+title: "Quale dimensione scegliere per il mondo Minecraft?"
+description: "Confronta le dimensioni su Terra, Luna e Marte. L’impostazione predefinita è di 512 blocchi per lato e costa 2 crediti. Raddoppiando il lato, l’area quadruplica."
 category: Guida ai mondi
 date: '2026-07-15'
-updated: '2026-12-26'
+updated: '2026-12-29'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/prague.webp
@@ -11,9 +11,11 @@ coverImage: /content-examples/2026-12/world/prague.webp
 
 ## Ricrea il tuo quartiere
 
-Parti da un incrocio familiare. Scegli 256 m per la tua strada o 512 m per includere gli isolati vicini.
+Sulla Terra scegli 512 m per la tua strada, 1024 m per il quartiere o 2048 m per una passeggiata più lunga.
 
-Cambia dimensione mantenendo lo stesso centro. Con 2 metri per blocco ottieni 128 × 128 o 256 × 256 blocchi. Controlla che si vedano entrambe le estremità del ponte. Allargare la vista non aggiunge gli edifici mancanti in OpenStreetMap.
+Un mondo di 256, 512 o 1024 blocchi per lato costa rispettivamente 1, 2 o 3 crediti. La dimensione predefinita è quella intermedia.
+
+Un blocco misura in orizzontale 2 m sulla Terra, 200 m sulla Luna o 500 m su Marte. Mantieni fisso il centro e confronta i bordi. La scala di ogni blocco resta invariata.
 
 ## Costruisci intorno a un monumento
 

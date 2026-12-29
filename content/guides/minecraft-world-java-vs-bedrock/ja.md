@@ -3,7 +3,7 @@ title: World の ZIP を Minecraft Java Edition に読み込む
 description: World V3 の新規作成は Java Edition 1.20.4 専用です。保存先、一覧に表示されないときの対処法、以前のファイルの読み込み方を紹介します。
 category: ワールドガイド
 date: '2026-07-15'
-updated: '2026-12-26'
+updated: '2026-12-29'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
@@ -13,7 +13,7 @@ coverImage: /content-examples/2026-12/world/lucerne.webp
 
 元の ZIP はバックアップとして保管します。`Cartosketch` フォルダーがすでにある場合は新しい方の名前を変更します。別のバージョンを試すときはコピーを使います。
 
-ZIP 内の Cartosketch フォルダーを saves に展開し、Minecraft Java Edition 1.20.4 のクリエイティブモードで開きます。
+ZIP 内の Cartosketch フォルダを saves フォルダに展開し、Minecraft Java Edition 1.20.4 で開きます。初期設定はクリエイティブです。生成前にサバイバルやスペクテイターも選べます。
 
 **Java：** ZIP を展開し、`level.dat` と `region/` が直接入っているワールドフォルダーを、使用中のゲームの `saves` に移動します。標準パスは Windows が `%appdata%\.minecraft\saves`、macOS が `~/Library/Application Support/minecraft/saves`、Linux が `~/.minecraft/saves` です。別のランチャーでは専用の保存先を使う場合があります。シングルプレイを開き、表示されなければ外側のフォルダーを余分にコピーしていないか確認します。
 

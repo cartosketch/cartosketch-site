@@ -8,7 +8,7 @@ readingTime: "2 min de lectura"
 ctaHref: "/dash/chats"
 coverImage: "/content-examples/2026-12/diorama/florence/0.webp"
 aiDisclosure: "La miniatura Florence utiliza modelado asistido por IA. Las dos vistas de Lucerna muestran un modelo y una superficie de bloque con diferentes encuadres."
-updated: "2026-12-27"
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -30,7 +30,9 @@ Una tarde en Florencia podría dejarte con una fotografía, una esquina favorita
 :::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Vista lateral de la cubierta del puente y soportes en una miniatura de alfalfa" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Bloquear la vista previa de la superficie de Lucerna" rightLabel="World · Java ZIP" caption="Dos vistas diferentes de Lucerna. Mira debajo del puente en la miniatura. Use la vista previa de superficie para planificar una caminata, luego verifique el cruce en el juego."
 :::
 
-Para inspeccionar los soportes, [Girar una miniatura](/guides/create-a-3d-city-diorama) y mantener el GLB del ZIP. Para caminar por el paseo marítimo, [Compruebe su Edición de Minecraft](/guides/minecraft-world-java-vs-bedrock) e [Importe el Guardado Creativo](/guides/turn-any-location-into-a-minecraft-world). Ambos usan el mapa visible completo. Un cuadrado 256 m cuesta 5 créditos y un cuadrado 512 m cuesta 8, cobrado en la entrega.
+[Gira el diorama](/guides/create-a-3d-city-diorama) y guarda el GLB. Para pasear por la orilla, [comprueba tu edición de Minecraft](/guides/minecraft-world-java-vs-bedrock) e [importa la partida](/guides/turn-any-location-into-a-minecraft-world).
+
+Ambos usan todo el mapa visible. Diorama cuesta 5 créditos para 256 m u 8 para 512 m. En la Tierra, [World](/es/real-world-minecraft-generator) cuesta 1 crédito para 512 m, 2 para 1024 m o 3 para 2048 m. Solo pagas al recibir el resultado.
 
 ¿Comprar un regalo? [Elige un archivo que el destinatario puede abrir](/use-cases).
 

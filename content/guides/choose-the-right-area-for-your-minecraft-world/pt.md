@@ -1,9 +1,9 @@
 ---
-title: Qual tamanho escolher para seu mundo de Minecraft?
-description: Experimente 256 m para uma esquina ou 512 m para seguir um rio pela cidade. Dobrar o lado quadruplica a área com o mesmo nível de detalhe.
+title: "Que tamanho escolher para o seu mundo de Minecraft?"
+description: "Compare os tamanhos na Terra, na Lua e em Marte. Por predefinição, um mundo com 512 blocos de lado custa 2 créditos. Duplicar o lado quadruplica a área."
 category: Guia de Mundos
 date: '2026-07-15'
-updated: '2026-12-26'
+updated: '2026-12-29'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/prague.webp
@@ -11,9 +11,11 @@ coverImage: /content-examples/2026-12/world/prague.webp
 
 ## Recrie o seu bairro
 
-Comece num cruzamento conhecido. Com 256 m pode focar a sua rua e com 512 m incluir os quarteirões vizinhos.
+Na Terra, escolha 512 m para a sua rua, 1024 m para o bairro ou 2048 m para um passeio mais longo.
 
-Alterne os tamanhos mantendo o centro. Com 2 metros por bloco, você terá 128 × 128 ou 256 × 256 blocos. Confira se as duas pontas da ponte aparecem. Ampliar a vista não acrescenta edifícios ausentes no OpenStreetMap.
+Um mundo com 256, 512 ou 1024 blocos de lado custa 1, 2 ou 3 créditos, respetivamente. O tamanho intermédio está predefinido.
+
+Na horizontal, cada bloco representa 2 m na Terra, 200 m na Lua ou 500 m em Marte. Mantenha o centro fixo e compare as margens. A escala por bloco mantém-se.
 
 ## Construa em torno de um monumento
 

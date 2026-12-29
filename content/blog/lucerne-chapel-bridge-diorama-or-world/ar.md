@@ -3,6 +3,7 @@ title: "جسر كابيل في لوسيرن من الأعلى وعلى الأق�
 description: "أين يتحول الجسر؟ أين يمكنك رؤية النهر من خلال الأعمدة؟ جرب طريقتين لاستكشاف معبر مغطى في لوسيرن."
 category: "ملاحظات ميدانية"
 date: "2026-12-28"
+updated: '2026-12-29'
 author: "Jack Pan"
 readingTime: "وقت القراءة بالدقائق: 3"
 coverImage: "/content-examples/2026-12/diorama/lucerne-side.jpg"
@@ -37,6 +38,8 @@ aiDisclosure: "المنمنمات لديها تفاصيل بمساعدة الذ�
 
 ## ما الملف الذي يجب أن ترسله؟
 
-إذا أراد صديقك تشغيل الجسر على الشاشة، فأرسل Diorama ZIP مع GLB. للنزهة معًا، تحقق [من إصدار Minecraft](/guides/minecraft-world-java-vs-bedrock) قبل اختيار World ZIP. يستخدم أي من المشروعين الخريطة المرئية بالكامل. تبلغ تكلفة مربع 256 m 5 أرصدة وتكاليف مربع 512 m 8. عروض الأسعار مجانية ويتم احتساب الأرصدة عند التسليم.
+لمشاركة النموذج أرسل ملف Diorama المضغوط مع GLB. لعبور الجسر معًا، [تحقّق من إصدار Minecraft](/guides/minecraft-world-java-vs-bedrock) قبل إرسال ملف World المضغوط.
+
+يستخدم كلاهما كامل الخريطة الظاهرة. يكلف Diorama خمسة أرصدة لمساحة طول ضلعها 256 مترًا وثمانية أرصدة لطول 512 مترًا. على الأرض، يكلف [World](/ar/real-world-minecraft-generator) رصيدًا واحدًا لطول 512 مترًا ورصيدين لطول 1024 مترًا وثلاثة أرصدة لطول 2048 مترًا. تُخصم الأرصدة عند التسليم فقط.
 
 Map ومصادر التضاريس © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

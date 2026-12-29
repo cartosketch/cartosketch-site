@@ -8,7 +8,7 @@ readingTime: "2 Min. Lesezeit"
 ctaHref: "/dash/chats"
 coverImage: "/content-examples/2026-12/diorama/florence/0.webp"
 aiDisclosure: "Die Florence Miniatur verwendet KI-unterstützte Modellierung. Die beiden Luzerner Ansichten zeigen ein Modell und eine Blockoberfläche mit unterschiedlichem Rahmen."
-updated: "2026-12-27"
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -30,7 +30,9 @@ An einem Nachmittag in Florenz könnten Sie ein Foto, eine Lieblingsstraßenecke
 :::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Seitenansicht des Brückendecks und unterstützt in einer Luzerner Miniatur" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Blockoberflächenvorschau von Luzern" rightLabel="World · Java ZIP" caption="Zwei verschiedene Ansichten von Luzern. Schauen Sie in der Miniatur unter die Brücke. Planen Sie einen Spaziergang mit der Oberflächenvorschau und überprüfen Sie die Kreuzung im Spiel."
 :::
 
-Um die Stützen zu inspizieren, [Eine Miniatur drehen](/guides/create-a-3d-city-diorama) und das GLB vom ZIP fernhalten. Um entlang der Uferpromenade zu gehen, [Überprüfen Sie Ihre Minecraft Edition](/guides/minecraft-world-java-vs-bedrock) und [Importieren Sie das kreative Speichern](/guides/turn-any-location-into-a-minecraft-world). Beide verwenden die vollständige sichtbare Karte. Ein 256 m-Platz kostet 5 Credits und ein 512 m-Platz 8, bei Lieferung in Rechnung gestellt.
+[Drehe das Diorama](/guides/create-a-3d-city-diorama) und speichere die GLB-Datei. Für einen Spaziergang am Ufer [prüfe deine Minecraft-Edition](/guides/minecraft-world-java-vs-bedrock) und [importiere den Spielstand](/guides/turn-any-location-into-a-minecraft-world).
+
+Beide nutzen die gesamte sichtbare Karte. Diorama kostet 5 Credits für 256 m oder 8 für 512 m. Bei [World](/de/real-world-minecraft-generator) kosten auf der Erde 512 m, 1024 m und 2048 m jeweils 1, 2 und 3 Credits. Abgerechnet wird bei Lieferung.
 
 Einkaufen für ein Geschenk? [Datei auswählen Der Empfänger kann](/use-cases) öffnen.
 

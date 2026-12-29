@@ -844,7 +844,7 @@
   },
   "/use-cases/minecraft-neighborhoods": {
     "title": "Dein Viertel aus Blöcken · Minecraft World",
-    "description": "Beginne an einer vertrauten Kreuzung. Mit 256 m siehst du deine Straße, mit 512 m auch die umliegenden Häuserblocks.",
+    "description": "Auf der Erde reichen 512 m für deine Straße. Mit 1024 m erfasst du die Nachbarstraßen, mit 2048 m einen längeren Spaziergang.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
     "alt": "World · Prag · 3D",
     "canonical": "https://cartosketch.com/de/use-cases/minecraft-neighborhoods",
@@ -1044,8 +1044,8 @@
     ]
   },
   "/real-world-minecraft-generator": {
-    "title": "Ein echter Ort als Minecraft-Welt",
-    "description": "Aus echten Kartendaten entstehen Straßen, Gebäude und Gelände aus Blöcken. Erkunde die Oberfläche im Browser in 3D und lade den Spielstand für die Java Edition als ZIP herunter.",
+    "title": "Minecraft-Welten auf der Erde, dem Mond und dem Mars",
+    "description": "Baue Straßen und Häuser nach, erkunde einen Mondkrater oder besteige einen Marsvulkan. Sieh dir das Gelände in 3D an und lade den Spielstand für Minecraft Java Edition 1.20.4 als ZIP herunter.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "World · Luzern · 3D",
     "canonical": "https://cartosketch.com/de/real-world-minecraft-generator",

@@ -3,6 +3,7 @@ title: "Le pont de la Chapelle à Lucerne, vu du ciel et à pied"
 description: "Où tourne le pont ? Où pouvez-vous voir la rivière à travers les poteaux ? Essayez deux façons d'explorer une traversée couverte à Lucerne."
 category: "Notes de terrain"
 date: "2026-12-28"
+updated: '2026-12-29'
 author: "Jack Pan"
 readingTime: "3 min de lecture"
 coverImage: "/content-examples/2026-12/diorama/lucerne-side.jpg"
@@ -37,6 +38,8 @@ Un aperçu de la surface montre le toit. Pour tester le passage en dessous, [Cr�
 
 ## Quel fichier faut-il envoyer ?
 
-Si votre ami veut tourner le pont sur l'écran, envoyez le Diorama ZIP avec le GLB. Pour une promenade ensemble, [Vérifiez leur Minecraft Edition](/guides/minecraft-world-java-vs-bedrock) avant de choisir le World ZIP. L'un ou l'autre des projets utilise la carte entière visible. Un carré 256 m coûte 5 crédits et un carré 512 m coûte 8. Les devis sont gratuits et les crédits sont facturés à la livraison.
+Pour partager le modèle, envoyez le ZIP Diorama avec son GLB. Pour traverser le pont ensemble, [vérifiez l’édition de Minecraft](/guides/minecraft-world-java-vs-bedrock) avant d’envoyer le ZIP World.
+
+Les deux utilisent toute la carte visible. Diorama coûte 5 crédits pour 256 m ou 8 pour 512 m. Sur Terre, [World](/fr/real-world-minecraft-generator) coûte 1 crédit pour 512 m, 2 pour 1024 m ou 3 pour 2048 m. Les crédits sont débités à la livraison.
 
 Map et sources de terrain © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

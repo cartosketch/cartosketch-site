@@ -3,6 +3,7 @@ title: "El puente de la Capilla de Lucerna desde el aire y a pie"
 description: "¿Dónde gira el puente? ¿Dónde puedes ver el río a través de los postes? Trate de dos formas de explorar un cruce cubierto en Lucerna."
 category: "Notas de campo"
 date: "2026-12-28"
+updated: '2026-12-29'
 author: "Jack Pan"
 readingTime: "3 min de lectura"
 coverImage: "/content-examples/2026-12/diorama/lucerne-side.jpg"
@@ -37,6 +38,8 @@ Una vista previa de la superficie muestra el techo. Para probar el pasaje debajo
 
 ## ¿Qué archivo debe enviar?
 
-Si tu amigo quiere encender el puente en pantalla, envía el Diorama ZIP con el GLB. Para caminar juntos, [Revise su edición de Minecraft](/guides/minecraft-world-java-vs-bedrock) antes de elegir el World ZIP. Cualquier proyecto utiliza todo el mapa visible. Un cuadrado 256 m cuesta 5 créditos y un cuadrado 512 m cuesta 8. Las cotizaciones son gratuitas y los créditos se cobran en la entrega.
+Para compartir el modelo, envía el ZIP de Diorama con el GLB. Para cruzar juntos el puente, [comprueba la edición de Minecraft](/guides/minecraft-world-java-vs-bedrock) antes de enviar el ZIP de World.
+
+Ambos usan todo el mapa visible. Diorama cuesta 5 créditos para 256 m u 8 para 512 m. En la Tierra, [World](/es/real-world-minecraft-generator) cuesta 1 crédito para 512 m, 2 para 1024 m o 3 para 2048 m. Solo pagas al recibir el resultado.
 
 Map y fuentes de terreno © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

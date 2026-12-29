@@ -3,7 +3,7 @@ title: استيراد ملف World المضغوط إلى Minecraft Java Edition
 description: ينشئ World V3 ملفات حفظ لإصدار Java Edition 1.20.4 فقط. تعرّف على مجلد الحفظ وكيفية إظهار عالم مفقود وفتح الملفات القديمة.
 category: دليل العوالم
 date: '2026-07-15'
-updated: '2026-12-26'
+updated: '2026-12-29'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
@@ -13,7 +13,7 @@ coverImage: /content-examples/2026-12/world/lucerne.webp
 
 احتفظ بملف ZIP الأصلي كنسخة احتياطية. إذا وجدت مجلدًا باسم `Cartosketch` فغيّر اسم المجلد الجديد. جرّب الإصدارات الأخرى على نسخة.
 
-استخرج مجلد Cartosketch إلى مجلد saves ثم افتح العالم في الوضع الإبداعي في Minecraft Java Edition 1.20.4.
+استخرج مجلد Cartosketch من ملف ZIP وضعه في مجلد saves ثم افتح العالم في Minecraft Java Edition 1.20.4. الوضع الافتراضي هو الإبداعي ويمكنك اختيار وضع البقاء أو المشاهدة قبل الإنشاء.
 
 **Java:** فك ضغط ZIP. انسخ مجلد العالم الذي يحتوي مباشرة على `level.dat` و`region/` إلى مجلد `saves` في تثبيت اللعبة المستخدم. المسارات الافتراضية هي `%appdata%\.minecraft\saves` على Windows، و`~/Library/Application Support/minecraft/saves` على macOS، و`~/.minecraft/saves` على Linux. قد تستخدم برامج التشغيل الأخرى مجلدات مختلفة. افتح اللعب الفردي؛ إن لم يظهر العالم، فتحقق من أنك لم تنسخ مجلدًا خارجيًا إضافيًا.
 

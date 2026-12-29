@@ -3,6 +3,7 @@ title: "ルツェルンのカペル橋を上空から眺め、歩いて渡る"
 description: "橋はどこを曲がる？ ポストを通して川はどこに見えますか? ルツェルンで覆われた交差点を探索するには、2 つの方法を試してください。"
 category: "観察ノート"
 date: "2026-12-28"
+updated: '2026-12-29'
 author: "Jack Pan"
 readingTime: "読了時間 約3分"
 coverImage: "/content-examples/2026-12/diorama/lucerne-side.jpg"
@@ -37,6 +38,8 @@ aiDisclosure: "ミニチュアには AI 支援の詳細があります。 ウォ
 
 ## どのファイルを送信する必要がありますか?
 
-友人がブリッジを画面上で回したい場合は、GLB と一緒に Diorama ZIP を送信します。 [は、World ZIP を選択する前に、Minecraft Edition](/guides/minecraft-world-java-vs-bedrock) を確認してください。 どちらのプロジェクトも、目に見えるマップ全体を使用します。 256 m Square は 5 クレジット、512 m Square は 8 です。見積もりは無料で、クレジットは配送時に課金されます。
+模型を共有するには GLB を含む Diorama の ZIP を送ります。一緒に橋を渡るには、[相手の Minecraft エディションを確認](/guides/minecraft-world-java-vs-bedrock)してから World の ZIP を送ります。
+
+どちらも表示中の地図全体を使います。Diorama は 256 m で 5 クレジット、512 m で 8 クレジットです。[World](/ja/real-world-minecraft-generator) の地球では 512 m、1024 m、2048 m の順に 1、2、3 クレジットです。完成時にのみ消費します。
 
 Map と地形のソース © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

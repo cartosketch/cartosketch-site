@@ -8,7 +8,7 @@ readingTime: "読了時間 約2分"
 ctaHref: "/dash/chats"
 coverImage: "/content-examples/2026-12/diorama/florence/0.webp"
 aiDisclosure: "フローレンス ミニチュアは、AI 支援モデリングを使用しています。 2 つのルツェルン ビューは、モデルとブロック サーフェスが異なるフレーミングを示しています。"
-updated: "2026-12-27"
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -30,7 +30,9 @@ updated: "2026-12-27"
 :::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="ブリッジ デッキの側面図とルツェルンのミニチュアでのサポート" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Lucerne のブロック サーフェス プレビュー" rightLabel="World · Java ZIP" caption="ルツェルンの 2 つの異なるビュー。 ミニチュアの橋の下を見てください。 Surface プレビューを使用してウォークを計画し、ゲーム内の交差点を確認します。"
 :::
 
-サポートを検査するために、 [はミニチュア](/guides/create-a-3d-city-diorama) を回転させ、GLB を ZIP から遠ざけます。 ウォーターフロントに沿って歩くには、 [Minecraft Edition](/guides/minecraft-world-java-vs-bedrock) と [をチェックして、クリエイティブ セーブ](/guides/turn-any-location-into-a-minecraft-world) をインポートします。 どちらも完全に表示されるマップを使用します。 256 m Square は 5 クレジット、512 m Square は 8 コストで、配送料がかかります。
+[ジオラマを回転](/guides/create-a-3d-city-diorama)して GLB を保存できます。岸辺を歩くには [Minecraft のエディションを確認](/guides/minecraft-world-java-vs-bedrock)し、[セーブデータを読み込みます](/guides/turn-any-location-into-a-minecraft-world)。
+
+どちらも表示中の地図全体を使います。Diorama は 256 m で 5 クレジット、512 m で 8 クレジットです。[World](/ja/real-world-minecraft-generator) の地球では 512 m、1024 m、2048 m の順に 1、2、3 クレジットです。完成時にのみ消費します。
 
 ギフトを買いますか？ [受信者が開くことができるファイルを選択してください](/use-cases)
 

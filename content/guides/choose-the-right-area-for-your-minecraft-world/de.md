@@ -1,9 +1,9 @@
 ---
 title: Welche Größe passt zu deiner Minecraft-Welt?
-description: Für eine Straßenecke reichen oft 256 m. Mit 512 m kannst du einem Fluss durch mehrere Viertel folgen. Die Fläche vervierfacht sich bei gleichem Detailgrad.
+description: "Vergleiche die Größen für Erde, Mond und Mars. Standard sind 512 Blöcke pro Seite für 2 Credits. Die doppelte Seitenlänge ergibt die vierfache Fläche."
 category: Welt-Guide
 date: '2026-07-15'
-updated: '2026-12-26'
+updated: '2026-12-29'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/prague.webp
@@ -11,9 +11,11 @@ coverImage: /content-examples/2026-12/world/prague.webp
 
 ## Dein Viertel aus Blöcken
 
-Beginne an einer vertrauten Kreuzung. Mit 256 m siehst du deine Straße, mit 512 m auch die umliegenden Häuserblocks.
+Auf der Erde reichen 512 m für deine Straße. Mit 1024 m erfasst du die Nachbarstraßen, mit 2048 m einen längeren Spaziergang.
 
-Wechsle die Größe bei gleichem Mittelpunkt. Bei 2 Metern pro Block erhältst du 128 × 128 oder 256 × 256 Blöcke. Prüfe, ob beide Brückenenden sichtbar sind. In OpenStreetMap fehlende Gebäude ergänzt ein größerer Ausschnitt nicht.
+Eine Welt mit 256, 512 oder 1024 Blöcken pro Seite kostet 1, 2 oder 3 Credits. Die mittlere Größe ist voreingestellt.
+
+Ein Block entspricht horizontal 2 m auf der Erde, 200 m auf dem Mond oder 500 m auf dem Mars. Vergleiche die Ränder bei gleichem Mittelpunkt. Der Maßstab pro Block bleibt gleich.
 
 ## Rund um ein Wahrzeichen bauen
 

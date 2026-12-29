@@ -844,7 +844,7 @@
   },
   "/use-cases/minecraft-neighborhoods": {
     "title": "重现熟悉的街区 · Minecraft World",
-    "description": "从常走的路口开始。256 米适合聚焦一条街，切换到 512 米可以把周围几个街区也放进来。",
+    "description": "在地球上，想走一遍家门口的街道，可以选 512 米。要带上周围的街区，选 1024 米。想沿河走得更远，选 2048 米。",
     "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
     "alt": "World · 布拉格 · 3D",
     "canonical": "https://cartosketch.com/zh/use-cases/minecraft-neighborhoods",
@@ -1044,8 +1044,8 @@
     ]
   },
   "/real-world-minecraft-generator": {
-    "title": "把真实地点变成 Minecraft 方块世界",
-    "description": "用真实地图数据还原街道、建筑和地形。在浏览器中旋转查看 3D 地表，下载 ZIP 格式的 Java 版存档。",
+    "title": "在 Minecraft 探索地球、月球和火星",
+    "description": "还原地球上的街区，走进月球的环形山，或登上火星的奥林匹斯山。生成后可旋转查看 3D 地表，再下载 Minecraft Java 版 1.20.4 存档。",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "World · 卢塞恩·3D",
     "canonical": "https://cartosketch.com/zh/real-world-minecraft-generator",

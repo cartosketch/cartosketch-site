@@ -1,9 +1,9 @@
 ---
 title: Quelle taille choisir pour votre monde Minecraft ?
-description: Essayez 256 m pour un carrefour ou 512 m pour suivre une rivière en ville. Doubler le côté quadruple la surface avec le même niveau de détail.
+description: "Comparez les étendues sur Terre, sur la Lune et sur Mars. Par défaut, un carré de 512 blocs de côté coûte 2 crédits. Doubler le côté quadruple la surface."
 category: Guide des mondes
 date: '2026-07-15'
-updated: '2026-12-26'
+updated: '2026-12-29'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/prague.webp
@@ -11,9 +11,11 @@ coverImage: /content-examples/2026-12/world/prague.webp
 
 ## Recréez votre quartier
 
-Partez d’un carrefour familier. Avec 256 m, cadrez votre rue. Avec 512 m, incluez plusieurs pâtés de maisons.
+Sur Terre, choisissez 512 m pour votre rue, 1024 m pour le quartier ou 2048 m pour une promenade plus longue.
 
-Changez de taille en gardant le même centre. À 2 mètres par bloc, vous obtenez 128 × 128 ou 256 × 256 blocs. Vérifiez que les deux bouts du pont sont visibles. Élargir la vue ne rajoute pas les bâtiments absents d’OpenStreetMap.
+Un monde de 256, 512 ou 1024 blocs de côté coûte respectivement 1, 2 ou 3 crédits. La taille intermédiaire est présélectionnée.
+
+Un bloc mesure horizontalement 2 m sur Terre, 200 m sur la Lune ou 500 m sur Mars. Gardez le même centre et comparez les bords. L’échelle par bloc reste identique.
 
 ## Construisez autour d’un monument
 

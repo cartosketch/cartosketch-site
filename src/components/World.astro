@@ -2,8 +2,9 @@
 import {videoCard} from "../lib/videos"
 import type { Language } from '../lib/urls'
 import {catalogue} from "../lib/articles"
-import {worldContent, createWorld, worldGuides} from "../lib/world"
+import {worldContent, createWorld, worldGuide, worldGuides} from "../lib/world"
 import {localize} from "../lib/urls"
+import WorldPlanets from "./WorldPlanets.astro"
 import WorldIntro from "./WorldIntro.astro"
 import WorldCases from "./WorldCases.astro"
 import pricing from "../i18n/Pricing.json"
@@ -14,13 +15,15 @@ const articles=await catalogue()
 ---
 <main class="mx-auto max-w-6xl space-y-12 px-5 pt-10 pb-16 md:pt-16 md:space-y-16">
   <WorldIntro {lang} {path}/>
+  {path === worldGuide && <WorldPlanets {lang}/>}
   {path === "/use-cases/minecraft-neighborhoods" && <Fragment set:html={videoCard("tower",lang)}/>}
   <section class="space-y-5">
     <h2 class="font-heading text-2xl font-bold">{t.guide}</h2>
     <div class="grid gap-6 rounded-2xl border border-border bg-card p-6 md:grid-cols-2">
       <div class="space-y-2">
-        <h3 class="font-semibold">01 · 256 m / 512 m</h3>
+        <h3 class="font-semibold">01 · {t.location}</h3>
         <p class="leading-relaxed text-muted-foreground">{t.frame}</p>
+        <p class="leading-relaxed text-muted-foreground">{t.scale}</p>
       </div>
       <div class="space-y-2">
         <h3 class="font-semibold">02 · Java Edition 1.20.4</h3>

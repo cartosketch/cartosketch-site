@@ -8,7 +8,7 @@ readingTime: "2 分钟阅读"
 ctaHref: "/dash/chats"
 coverImage: "/content-examples/2026-12/diorama/florence/0.webp"
 aiDisclosure: "佛罗伦萨微缩模型使用了 AI 辅助建模。卢塞恩的两张图分别展示模型与方块地表，取景不同。"
-updated: "2026-12-27"
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -30,7 +30,9 @@ updated: "2026-12-27"
 :::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="从侧面看卢塞恩微缩模型的桥面和支撑" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="卢塞恩方块世界的地表预览" rightLabel="World · Java ZIP" caption="两张图取景不同。左图可以观察桥下的空隙，右图是地表预览，实际通行情况要在游戏里检查。"
 :::
 
-想看清桥墩，按[微缩模型教程](/guides/create-a-3d-city-diorama)旋转模型，下载 ZIP 中的 GLB。想沿岸散步，先[核对游戏版本](/guides/minecraft-world-java-vs-bedrock)，再[导入创造模式存档](/guides/turn-any-location-into-a-minecraft-world)。两种作品都使用整张可见地图，256 米和 512 米的正方形分别在交付时扣 5 和 8 积分。
+想看清桥墩，可以[旋转微缩模型](/guides/create-a-3d-city-diorama)，把 GLB 下载到本地。想沿岸散步，先[核对游戏版本](/guides/minecraft-world-java-vs-bedrock)，再[导入存档](/guides/turn-any-location-into-a-minecraft-world)。
+
+两种作品都使用整张可见地图。Diorama 的 256 米和 512 米档分别需要 5 和 8 积分。[World](/zh/real-world-minecraft-generator) 的地球档位为 512 米、1024 米和 2048 米，分别需要 1、2 和 3 积分。成功交付才扣点。
 
 还没决定送什么？[按收礼人能打开的文件来选](/use-cases)。
 

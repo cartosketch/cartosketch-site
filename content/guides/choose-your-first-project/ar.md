@@ -8,7 +8,7 @@ readingTime: "وقت القراءة بالدقائق: 2"
 ctaHref: "/dash/chats"
 coverImage: "/content-examples/2026-12/diorama/florence/0.webp"
 aiDisclosure: "تستخدم منمنمة فلورنسا النمذجة بمساعدة الذكاء الاصطناعي. يُظهر عرضا لوسيرن نموذجًا وسطحًا بلوكًا بإطارات مختلفة."
-updated: "2026-12-27"
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -30,7 +30,9 @@ updated: "2026-12-27"
 :::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="منظر جانبي لسطح الجسر ويدعم في منمنمة لوسيرن" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="معاينة سطح كتلة لوسيرن" rightLabel="World · Java ZIP" caption="وجهتان مختلفتان من لوسيرن. انظر تحت الجسر في المنمنمات. استخدم معاينة السطح للتخطيط للمشي، ثم تحقق من التقاطع في اللعبة."
 :::
 
-لفحص الدعامات، [أدر المجسّم](/guides/create-a-3d-city-diorama) واحتفظ بملف GLB الموجود في أرشيف ZIP. وللمشي على ضفة النهر، [تحقق من إصدار Minecraft](/guides/minecraft-world-java-vs-bedrock) ثم [استورد ملف الحفظ الإبداعي](/guides/turn-any-location-into-a-minecraft-world). يشمل الخياران كامل الخريطة الظاهرة. يُخصم عند التسليم 5 أرصدة لمربع ضلعه 256 م أو 8 أرصدة لمربع ضلعه 512 م.
+[أدر المجسّم](/guides/create-a-3d-city-diorama) واحتفظ بملف GLB. للتنزه على الضفة، [تحقّق من إصدار Minecraft](/guides/minecraft-world-java-vs-bedrock) ثم [استورد ملف الحفظ](/guides/turn-any-location-into-a-minecraft-world).
+
+يستخدم كلاهما كامل الخريطة الظاهرة. يكلف Diorama خمسة أرصدة لمساحة طول ضلعها 256 مترًا وثمانية أرصدة لطول 512 مترًا. على الأرض، يكلف [World](/ar/real-world-minecraft-generator) رصيدًا واحدًا لطول 512 مترًا ورصيدين لطول 1024 مترًا وثلاثة أرصدة لطول 2048 مترًا. تُخصم الأرصدة عند التسليم فقط.
 
 التسوق للحصول على هدية؟ [اختر ملفًا يمكن للمستلم فتحه](/use-cases).
 

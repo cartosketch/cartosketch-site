@@ -844,7 +844,7 @@
   },
   "/use-cases/minecraft-neighborhoods": {
     "title": "Recrea tu barrio · Minecraft World",
-    "description": "Empieza en un cruce conocido. Con 256 m puedes centrarte en tu calle y con 512 m incluir varias manzanas.",
+    "description": "En la Tierra, elige 512 m para tu calle, 1024 m para el barrio o 2048 m para un paseo más largo.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
     "alt": "World · Praga · 3D",
     "canonical": "https://cartosketch.com/es/use-cases/minecraft-neighborhoods",
@@ -1044,8 +1044,8 @@
     ]
   },
   "/real-world-minecraft-generator": {
-    "title": "Convierte un lugar real en un mundo de Minecraft",
-    "description": "Recrea calles, edificios y terreno con bloques a partir de mapas reales. Explora la superficie en 3D en el navegador y descarga la partida de Java Edition en ZIP.",
+    "title": "Crea mundos de Minecraft en la Tierra, la Luna y Marte",
+    "description": "Recrea tu barrio, explora un cráter lunar o sube a un volcán marciano. Revisa el terreno en 3D y descarga la partida de Minecraft Java Edition 1.20.4 en un ZIP.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "World · Lucerna · 3D",
     "canonical": "https://cartosketch.com/es/real-world-minecraft-generator",

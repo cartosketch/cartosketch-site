@@ -3,7 +3,7 @@ title: World ZIP을 Minecraft Java Edition으로 가져오기
 description: World V3에서는 Java Edition 1.20.4용 저장 파일만 만듭니다. 저장 폴더를 찾고 목록에 없는 월드와 이전 파일을 불러오는 방법을 알아보세요.
 category: 월드 가이드
 date: '2026-07-15'
-updated: '2026-12-26'
+updated: '2026-12-29'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
@@ -13,7 +13,7 @@ coverImage: /content-examples/2026-12/world/lucerne.webp
 
 원본 ZIP을 백업으로 보관하세요. 기존 `Cartosketch` 폴더가 있으면 새 폴더 이름을 바꾸세요. 다른 버전은 복사본으로 시험하세요.
 
-ZIP의 Cartosketch 폴더를 saves 폴더에 풀고 Minecraft Java Edition 1.20.4에서 크리에이티브 모드로 여세요.
+ZIP의 Cartosketch 폴더를 saves 폴더에 풀고 Minecraft Java Edition 1.20.4에서 여세요. 기본값은 크리에이티브 모드이며 생성 전에 서바이벌이나 관전 모드도 선택할 수 있습니다.
 
 **Java:** ZIP을 풀고 `level.dat`와 `region/`이 바로 들어 있는 월드 폴더를 현재 게임 설치의 `saves`에 넣으세요. 기본 경로는 Windows의 `%appdata%\.minecraft\saves`, macOS의 `~/Library/Application Support/minecraft/saves`, Linux의 `~/.minecraft/saves`입니다. 별도 런처는 다른 경로를 사용할 수 있습니다. 싱글플레이를 열고, 월드가 없으면 바깥 폴더를 한 겹 더 복사했는지 확인하세요.
 

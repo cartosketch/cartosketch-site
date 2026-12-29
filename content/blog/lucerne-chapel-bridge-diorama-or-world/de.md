@@ -3,6 +3,7 @@ title: "Luzerns Kapellbrücke aus der Vogelperspektive und zu Fuß"
 description: "Wohin dreht sich die Brücke? Wo kann man den Fluss durch die Pfosten sehen? Versuchen Sie, eine überdachte Kreuzung in Luzern zu erkunden."
 category: "Beobachtungen"
 date: "2026-12-28"
+updated: '2026-12-29'
 author: "Jack Pan"
 readingTime: "3 Min. Lesezeit"
 coverImage: "/content-examples/2026-12/diorama/lucerne-side.jpg"
@@ -37,6 +38,8 @@ Eine Oberflächenvorschau zeigt das Dach. Um die darunter liegende Passage zu te
 
 ## Welche Datei sollten Sie senden?
 
-Wenn Ihr Freund die Bridge auf dem Bildschirm schalten möchte, senden Sie das Diorama ZIP mit dem GLB. Für einen gemeinsamen Spaziergang [Überprüfen Sie die Minecraft-Edition](/guides/minecraft-world-java-vs-bedrock), bevor Sie sich für den World ZIP entscheiden. Jedes Projekt verwendet die gesamte sichtbare Karte. Ein 256 m Square kostet 5 Credits und ein 512 m Square 8. Angebote sind kostenlos und Credits werden bei Lieferung berechnet.
+Verschicke für das Modell die Diorama-ZIP mit der GLB-Datei. Wollt ihr gemeinsam über die Brücke gehen, [prüft die Minecraft-Edition](/guides/minecraft-world-java-vs-bedrock), bevor ihr die World-ZIP teilt.
+
+Beide nutzen die gesamte sichtbare Karte. Diorama kostet 5 Credits für 256 m oder 8 für 512 m. Bei [World](/de/real-world-minecraft-generator) kosten auf der Erde 512 m, 1024 m und 2048 m jeweils 1, 2 und 3 Credits. Abgerechnet wird bei Lieferung.
 
 Map und Geländequellen © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

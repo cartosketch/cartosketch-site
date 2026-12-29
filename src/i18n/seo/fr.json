@@ -844,7 +844,7 @@
   },
   "/use-cases/minecraft-neighborhoods": {
     "title": "Recréez votre quartier · Minecraft World",
-    "description": "Partez d’un carrefour familier. Avec 256 m, cadrez votre rue. Avec 512 m, incluez plusieurs pâtés de maisons.",
+    "description": "Sur Terre, choisissez 512 m pour votre rue, 1024 m pour le quartier ou 2048 m pour une promenade plus longue.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
     "alt": "World · Prague · 3D",
     "canonical": "https://cartosketch.com/fr/use-cases/minecraft-neighborhoods",
@@ -1044,8 +1044,8 @@
     ]
   },
   "/real-world-minecraft-generator": {
-    "title": "Transformez un lieu réel en monde Minecraft",
-    "description": "Recréez rues, bâtiments et relief en blocs à partir de cartes réelles. Explorez la surface en 3D dans votre navigateur puis téléchargez la sauvegarde Java Edition au format ZIP.",
+    "title": "Créez un monde Minecraft sur Terre, sur la Lune ou sur Mars",
+    "description": "Recréez votre quartier, explorez un cratère lunaire ou grimpez sur un volcan martien. Observez le relief en 3D puis téléchargez la sauvegarde Minecraft Java Edition 1.20.4 au format ZIP.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "World · Lucerne · 3D",
     "canonical": "https://cartosketch.com/fr/real-world-minecraft-generator",

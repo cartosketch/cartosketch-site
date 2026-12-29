@@ -20,5 +20,5 @@ coverImage: /content-examples/2026-12/world/nyc.webp
 如果想围绕真实地标搭建，建议把通往地标的街道一起放进画面。Cartosketch 自动设置出生点，生成独立的 Java 存档。到 **Worlds** 旋转查看 3D 地表，再下载 ZIP。
 
 - [把真实地点做成 Minecraft 世界](/guides/turn-any-location-into-a-minecraft-world)
-- [Minecraft 世界选 256 米还是 512 米？](/guides/choose-the-right-area-for-your-minecraft-world)
+- [Minecraft 世界该选多大？](/guides/choose-the-right-area-for-your-minecraft-world)
 - [如何把 World 存档导入 Minecraft Java 版](/guides/minecraft-world-java-vs-bedrock)

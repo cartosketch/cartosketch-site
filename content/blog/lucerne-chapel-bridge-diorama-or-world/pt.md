@@ -3,6 +3,7 @@ title: "A Ponte da Capela de Lucerna vista do alto e a pé"
 description: "Para onde gira a ponte? Onde você pode ver o rio através dos postes? Experimente duas maneiras de explorar uma travessia coberta em Lucerna."
 category: "Notas de campo"
 date: "2026-12-28"
+updated: '2026-12-29'
 author: "Jack Pan"
 readingTime: "3 min de leitura"
 coverImage: "/content-examples/2026-12/diorama/lucerne-side.jpg"
@@ -37,6 +38,8 @@ Uma prévia da superfície mostra o telhado. Para testar a passagem abaixo dela,
 
 ## Qual arquivo você deve enviar?
 
-Se seu amigo quiser virar a ponte na tela, envie o Diorama ZIP com o GLB. Para uma caminhada juntos, [Verifique sua edição do Minecraft](/guides/minecraft-world-java-vs-bedrock) antes de escolher o World ZIP. Qualquer projeto usa todo o mapa visível. Um quadrado 256 m custa 5 créditos e um quadrado 512 m custa 8. As cotações são gratuitas e os créditos são cobrados na entrega.
+Para partilhar o modelo, envie o ZIP de Diorama com o GLB. Para atravessarem a ponte juntos, [confirme a edição de Minecraft](/guides/minecraft-world-java-vs-bedrock) antes de enviar o ZIP de World.
+
+Ambos usam todo o mapa visível. Diorama custa 5 créditos para 256 m ou 8 para 512 m. Na Terra, [World](/pt/real-world-minecraft-generator) custa 1 crédito para 512 m, 2 para 1024 m ou 3 para 2048 m. Só paga na entrega.
 
 Map e fontes do terreno © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

@@ -8,7 +8,7 @@ readingTime: "2 min de lecture"
 ctaHref: "/dash/chats"
 coverImage: "/content-examples/2026-12/diorama/florence/0.webp"
 aiDisclosure: "La miniature de Florence utilise une modélisation assistée par l'IA. Les deux vues de Lucerne montrent un modèle et une surface de bloc avec un encadrement différent."
-updated: "2026-12-27"
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -30,7 +30,9 @@ Un après-midi à Florence pourrait vous laisser une photo, un coin de rue préf
 :::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Vue latérale du tablier du pont et des supports dans une miniature de Lucerne" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Aperçu de la surface de bloc de Lucerne" rightLabel="World · Java ZIP" caption="Deux vues différentes de Lucerne. Regardez sous le pont dans la miniature. Utilisez l'aperçu de la surface pour planifier une promenade, puis vérifiez le passage à niveau dans le jeu."
 :::
 
-Pour inspecter les supports, [faites pivoter un](/guides/create-a-3d-city-diorama) miniature et conservez le GLB du ZIP. Pour marcher le long du front de mer, [vérifie votre édition Minecraft](/guides/minecraft-world-java-vs-bedrock) et [. Importez la création](/guides/turn-any-location-into-a-minecraft-world). Les deux utilisent la carte visible complète. Un carré 256 m coûte 5 crédits et un carré 512 m coûte 8, facturé à la livraison.
+[Faites pivoter le diorama](/guides/create-a-3d-city-diorama) et conservez le GLB. Pour marcher sur la rive, [vérifiez votre édition de Minecraft](/guides/minecraft-world-java-vs-bedrock) et [importez la sauvegarde](/guides/turn-any-location-into-a-minecraft-world).
+
+Les deux utilisent toute la carte visible. Diorama coûte 5 crédits pour 256 m ou 8 pour 512 m. Sur Terre, [World](/fr/real-world-minecraft-generator) coûte 1 crédit pour 512 m, 2 pour 1024 m ou 3 pour 2048 m. Les crédits sont débités à la livraison.
 
 Vous recherchez un cadeau ? [Choisissez un fichier que le destinataire peut ouvrir](/use-cases).
 

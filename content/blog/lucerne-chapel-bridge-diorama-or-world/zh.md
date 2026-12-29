@@ -3,6 +3,7 @@ title: "卢塞恩卡佩尔桥，转着看还是走进去？"
 description: "桥在哪里转弯？走到哪里能从立柱间看见河水？用两段短片，试试从桥外和桥里观察同一座廊桥。"
 category: "模型观察"
 date: "2026-12-28"
+updated: '2026-12-29'
 author: "Jack Pan"
 readingTime: "阅读约 3 分钟"
 coverImage: "/content-examples/2026-12/diorama/lucerne-side.jpg"
@@ -37,6 +38,8 @@ aiDisclosure: "微缩模型的部分细节由 AI 辅助生成。步行镜头根�
 
 ## 送给朋友，该选哪份文件？
 
-朋友想在屏幕上转动整座桥，就把包含 GLB 的 Diorama 压缩包发给他。想让朋友进桥里走一趟，先[核对 Minecraft 版本](/guides/minecraft-world-java-vs-bedrock)，再选 World 存档 ZIP。两种作品都使用整张可见地图，边长 256 米为 5 积分，512 米为 8 积分。报价免费，交付时扣费。
+想让朋友旋转查看模型，发送含 GLB 的 Diorama 压缩包。想一起在游戏里走过这座桥，先[核对朋友的 Minecraft 版本](/guides/minecraft-world-java-vs-bedrock)，再发送 World 存档。
+
+两种作品都使用整张可见地图。Diorama 的 256 米和 512 米档分别需要 5 和 8 积分。[World](/zh/real-world-minecraft-generator) 的地球档位为 512 米、1024 米和 2048 米，分别需要 1、2 和 3 积分。成功交付才扣点。
 
 地图与地形来源 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

@@ -8,7 +8,7 @@ readingTime: "2 min read"
 ctaHref: "/dash/chats"
 coverImage: "/content-examples/2026-12/diorama/florence/0.webp"
 aiDisclosure: "The Florence miniature uses AI-assisted modelling. The two Lucerne views show a model and a block surface with different framing."
-updated: "2026-12-27"
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -30,7 +30,9 @@ One afternoon in Florence could leave you with a photograph, a favourite street 
 :::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Side view of the bridge deck and supports in a Lucerne miniature" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Block surface preview of Lucerne" rightLabel="World · Java ZIP" caption="Two different views of Lucerne. Look under the bridge in the miniature. Use the surface preview to plan a walk, then check the crossing in the game."
 :::
 
-To inspect the supports, [rotate a miniature](/guides/create-a-3d-city-diorama) and keep the GLB from the ZIP. To walk along the waterfront, [check your Minecraft edition](/guides/minecraft-world-java-vs-bedrock) and [import the Creative save](/guides/turn-any-location-into-a-minecraft-world). Both use the full visible map. A 256 m square costs 5 credits and a 512 m square costs 8, charged on delivery.
+For a 3D model, [rotate the Diorama](/guides/create-a-3d-city-diorama) and keep its GLB. To explore on foot, [check your Minecraft edition](/guides/minecraft-world-java-vs-bedrock) and [import the save](/guides/turn-any-location-into-a-minecraft-world).
+
+Both use the entire visible map. Diorama costs 5 credits for 256 m or 8 for 512 m. On Earth, [World](/real-world-minecraft-generator) costs 1 credit for 512 m, 2 for 1024 m or 3 for 2048 m. Pay on delivery.
 
 Shopping for a gift? [Choose a file the recipient can open](/use-cases).
 

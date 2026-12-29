@@ -3,6 +3,7 @@ title: "Lucerne’s Chapel Bridge from above and on foot"
 description: "Where does the bridge turn? Where can you see the river through the posts? Try two ways to explore a covered crossing in Lucerne."
 category: "Field notes"
 date: "2026-12-28"
+updated: '2026-12-29'
 author: "Jack Pan"
 readingTime: "3 min read"
 coverImage: "/content-examples/2026-12/diorama/lucerne-side.jpg"
@@ -37,6 +38,8 @@ A surface preview shows the roof. To test the passage beneath it, [create a Worl
 
 ## Which file should you send?
 
-If your friend wants to turn the bridge on screen, send the Diorama ZIP with the GLB. For a walk together, [check their Minecraft edition](/guides/minecraft-world-java-vs-bedrock) before choosing the World ZIP. Either project uses the whole visible map. A 256 m square costs 5 credits and a 512 m square costs 8. Quotes are free and credits are charged on delivery.
+To share a model, send the Diorama ZIP with its GLB. To walk the bridge together, [check your friend’s Minecraft edition](/guides/minecraft-world-java-vs-bedrock) before sending the World ZIP.
+
+Both use the entire visible map. Diorama costs 5 credits for 256 m or 8 for 512 m. On Earth, [World](/real-world-minecraft-generator) costs 1 credit for 512 m, 2 for 1024 m or 3 for 2048 m. Pay on delivery.
 
 Map and terrain sources © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

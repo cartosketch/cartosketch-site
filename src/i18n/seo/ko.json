@@ -844,7 +844,7 @@
   },
   "/use-cases/minecraft-neighborhoods": {
     "title": "우리 동네 재현하기 · Minecraft World",
-    "description": "익숙한 교차로에서 시작하세요. 256m는 거리 하나에, 512m는 주변 여러 구역을 담기에 적합합니다.",
+    "description": "지구에서 집 앞 거리는 512 m, 주변 동네는 1024 m, 긴 산책로는 2048 m를 선택해 보세요.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
     "alt": "World · 프라하 · 3D",
     "canonical": "https://cartosketch.com/ko/use-cases/minecraft-neighborhoods",
@@ -1044,8 +1044,8 @@
     ]
   },
   "/real-world-minecraft-generator": {
-    "title": "실제 장소를 Minecraft 월드로 만들기",
-    "description": "실제 지도 데이터를 바탕으로 거리와 건물, 지형을 블록으로 재현하세요. 브라우저에서 지표면을 3D로 둘러보고 Java Edition 저장 파일을 ZIP으로 다운로드하세요.",
+    "title": "지구와 달, 화성을 Minecraft 월드로 만들기",
+    "description": "익숙한 동네를 재현하고 달의 크레이터를 걷거나 화성의 화산에 올라 보세요. 지형을 3D로 확인한 뒤 Minecraft Java Edition 1.20.4 저장 파일을 ZIP으로 다운로드할 수 있습니다.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "World · 루체른 · 3D",
     "canonical": "https://cartosketch.com/ko/real-world-minecraft-generator",

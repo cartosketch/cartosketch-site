@@ -6,7 +6,7 @@ date: '2026-10-24'
 author: Jack Pan
 readingTime: 5 min read
 ctaHref: "/dash/chats"
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -20,9 +20,9 @@ Start a map with a place, a route with your recorded track or a world with a lan
 | A digital illustration of a place | Map artwork | A landmark or address, plus its city and country |
 | Artwork of a run, ride or hike | Route artwork | Your GPX or FIT file |
 | A 3D model to rotate or download | Diorama | A street or landmark and its city |
-| A playable save | World | A landmark or street, plus its city and country |
+| A playable save | World | A planet and landmark, or a street and city |
 
-A Minecraft-style picture is Map artwork. World V3 creates a playable save for Minecraft Java Edition 1.20.4 in Creative mode. If that distinction matters, say “playable world” or “2D artwork” in your first message.
+Choose Map for a Minecraft-style picture or World for a playable Minecraft Java Edition 1.20.4 save.
 
 ## Start a creation chat
 
@@ -39,7 +39,7 @@ For Map and Route artwork, choose the style and composition first. Free access g
 
 For a [Diorama](/guides/create-a-3d-city-diorama), ask for a 3D model of a street. Pan the map to frame the whole model. Choose 256 × 256 m for 5 credits or 512 × 512 m for 8 credits. Quotes are free. Pay only on delivery. The price is the same for procedural modeling and Astra.
 
-For World V3, pan the map to frame your location. The entire map you see becomes your world. A **256 × 256 m** world costs **5 credits**. Choose **512 × 512 m** for **8 credits** to include more of the surrounding streets. Check the view again after changing the size.
+Open [World](/dash/worlds/new) and choose Earth, the Moon or Mars. Search for a landmark, or ask in [chat](/dash/chats) for a World around Copernicus crater on the Moon or Olympus Mons on Mars. A World has 256, 512 or 1024 blocks per side for 1, 2 or 3 credits. The middle size is the default.
 
 New accounts receive 1 credit. Review the displayed quote and balance for your particular task. Images and worlds are charged only on successful delivery. Failed or cancelled World builds cost nothing.
 
@@ -83,7 +83,7 @@ For this flow, export and upload a GPX or FIT file. The route coordinates come f
 Several places may share a name. Add the city and country, then check the match on the map. For a World, try a landmark or intersection as your starting point.
 
 ### Do I have to subscribe to try it?
-No. The signup credit covers a 1K image. A World requires at least 5 credits. You can buy a one-time credit pack or subscribe. See [pricing](/pricing).
+No. Your signup credit covers one 1K image or a World with 256 blocks per side on any of the three bodies. See [plans](/pricing).
 :::
 
 Continue with [landmark artwork](/guides/famous-landmarks-as-map-art), [a marathon route](/guides/turn-your-marathon-gpx-into-wall-art), or [your first World](/guides/turn-any-location-into-a-minecraft-world). For a gift, see [personal map gifts](/use-cases/custom-map-gifts).

@@ -3,7 +3,7 @@ title: Import a World ZIP into Minecraft Java Edition
 description: New World V3 downloads are for Java Edition 1.20.4 only. Find the right saves folder, fix a missing world and recover older downloads.
 category: World Guide
 date: '2026-07-15'
-updated: '2026-12-26'
+updated: '2026-12-29'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
@@ -13,7 +13,7 @@ coverImage: /content-examples/2026-12/world/lucerne.webp
 
 Keep the ZIP as a backup. If a folder named `Cartosketch` already exists, give the new folder a unique name. Test other game versions on a copy.
 
-Extract the Cartosketch folder into your saves folder. Open it in Minecraft Java Edition 1.20.4 in Creative mode.
+Extract the Cartosketch folder from the ZIP into your saves folder. Open it in Minecraft Java Edition 1.20.4. Creative is the default. You can also choose Survival or Spectator before building.
 
 **Java:** unzip the archive. Copy the world folder that directly contains `level.dat` and `region/` into the active game installation's `saves` folder. Default locations are `%appdata%\.minecraft\saves` on Windows, `~/Library/Application Support/minecraft/saves` on macOS and `~/.minecraft/saves` on Linux. Custom launchers may use another game directory. Open Singleplayer. If the world is missing, check that you did not copy an extra outer folder.
 

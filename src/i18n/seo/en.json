@@ -844,7 +844,7 @@
   },
   "/use-cases/minecraft-neighborhoods": {
     "title": "Explore your neighbourhood · Minecraft World",
-    "description": "Start at a familiar intersection. Use 256 m to keep your street in view or 512 m to include the next few blocks.",
+    "description": "On Earth, try 512 m for your street, 1024 m for the surrounding blocks or 2048 m for a longer walk.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
     "alt": "World · Prague · 3D",
     "canonical": "https://cartosketch.com/use-cases/minecraft-neighborhoods",
@@ -1044,8 +1044,8 @@
     ]
   },
   "/real-world-minecraft-generator": {
-    "title": "Turn a real place into a Minecraft world",
-    "description": "Build a block version of streets, buildings and terrain from real map data. Explore the surface in 3D in your browser, then download your Java Edition save as a ZIP.",
+    "title": "Build a Minecraft world on Earth, the Moon or Mars",
+    "description": "Recreate streets and buildings on Earth, explore a lunar crater or climb a Martian volcano. Preview the surface in 3D and download a Minecraft Java Edition 1.20.4 save as a ZIP.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "World · Lucerne · 3D",
     "canonical": "https://cartosketch.com/real-world-minecraft-generator",

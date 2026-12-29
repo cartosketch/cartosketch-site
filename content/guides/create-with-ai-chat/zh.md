@@ -6,7 +6,7 @@ date: '2026-10-24'
 author: Jack Pan
 readingTime: 5 分钟阅读
 ctaHref: "/dash/chats"
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -20,9 +20,9 @@ updated: '2026-12-26'
 | 地点的数字插画 | Map 地图作品 | 地标或地址，以及城市和国家 |
 | 跑步、骑行或徒步纪念图 | Route 路线作品 | 你的 GPX 或 FIT 文件 |
 | 可旋转、下载的三维模型 | Diorama 微缩景观 | 街道或地标，以及所在城市 |
-| 可玩的游戏存档 | World 世界 | 地标或街道名称，以及所在城市和国家 |
+| 可玩的游戏存档 | World 世界 | 星球和地标，或街道和城市 |
 
-Minecraft 风格图片属于 Map；World V3 生成的是 Minecraft Java Edition 1.20.4 创造模式存档。第一条消息可以明确说“可玩的世界”或“二维艺术图”，帮助对话区分。
+想要 Minecraft 风格的图片，选择 Map。想在游戏里探索，选择 World，生成 Minecraft Java 版 1.20.4 的可玩存档。
 
 ## 开始创建对话
 
@@ -39,7 +39,7 @@ Map 和 Route 先选风格与构图。免费权限生成 1K；Plus/Pro 或有积
 
 制作 [Diorama 微缩景观](/zh/guides/create-a-3d-city-diorama)时，可以直接说想做哪条街的三维模型。平移地图，整张可见地图就是模型范围。256 × 256 米需要 5 积分，512 × 512 米需要 8 积分。报价免费，成功交付才扣点。程序化建模和 Astra 价格相同。
 
-创建 World V3 时，平移地图调整取景，整张可见地图就是生成范围。**256 × 256 米** 需要 **5 积分**。想把周边街道也纳入画面，可以选 **512 × 512 米**，需要 **8 积分**。切换尺寸后，再核对一次地图范围。
+打开 [World](/dash/worlds/new)，选择地球、月球或火星并搜索地标。也可以在[创作对话](/dash/chats)里说“创建月球哥白尼环形山的 World”或“生成火星奥林匹斯山的 World”。平移地图，让整张可见地图覆盖想生成的区域。每边可选 256、512 或 1024 个方块，分别消耗 1、2 或 3 积分。默认每边 512 个方块。
 
 新账户赠送 1 个积分。以具体任务显示的报价和余额为准。图片和 World 均在成功交付时扣费。World 生成失败或取消不扣积分。
 
@@ -83,7 +83,7 @@ World V3 新建存档仅支持 Java Edition。如果你有旧版 Bedrock 的 `.m
 可能有多个同名地点。补充城市和国家，再对照地图确认位置。创建 World 时，可以从一个地标或路口开始。
 
 ### 试用一定要订阅吗？
-不需要。注册赠送的 1 个积分可以生成一张 1K 图片。创建 World 至少需要 5 个积分，可以一次性购买积分包，也可以订阅。详见[价格说明](/zh/pricing)。
+不用。注册赠送的 1 积分可以生成一张 1K 图片，也可以在任一星球上生成一份每边 256 个方块的 World。查看[套餐](/zh/pricing)。
 :::
 
 继续阅读[地标作品](/zh/guides/famous-landmarks-as-map-art)、[马拉松路线](/zh/guides/turn-your-marathon-gpx-into-wall-art)或[第一个 World](/zh/guides/turn-any-location-into-a-minecraft-world)。准备礼物可看[个性地图礼物](/zh/use-cases/custom-map-gifts)。

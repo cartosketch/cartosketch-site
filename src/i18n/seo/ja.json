@@ -844,7 +844,7 @@
   },
   "/use-cases/minecraft-neighborhoods": {
     "title": "身近な街並みを再現 · Minecraft World",
-    "description": "いつもの交差点から始めましょう。通りを中心にするなら256メートル、周辺の街区まで含めるなら512メートルを選びます。",
+    "description": "地球では、身近な通りなら 512 m、周辺の街区まで含めるなら 1024 m、長めの散歩なら 2048 m がおすすめです。",
     "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
     "alt": "World · プラハ · 3D",
     "canonical": "https://cartosketch.com/ja/use-cases/minecraft-neighborhoods",
@@ -1044,8 +1044,8 @@
     ]
   },
   "/real-world-minecraft-generator": {
-    "title": "実在の場所を Minecraft のワールドに",
-    "description": "実際の地図データから街路や建物、地形をブロックで再現。ブラウザで地表を3D表示し、Java Edition のセーブデータを ZIP でダウンロードできます。",
+    "title": "地球・月・火星を Minecraft のワールドに",
+    "description": "地球の街並みを再現したり、月のクレーターを歩いたり、火星の火山に登ったりできます。地表を 3D で確認し、Minecraft Java Edition 1.20.4 のセーブデータを ZIP でダウンロードできます。",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "World · ルツェルン · 3D",
     "canonical": "https://cartosketch.com/ja/real-world-minecraft-generator",

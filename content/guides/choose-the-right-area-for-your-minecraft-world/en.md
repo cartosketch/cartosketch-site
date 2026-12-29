@@ -1,9 +1,9 @@
 ---
 title: Which World size fits your Minecraft build?
-description: Use 256 m for a street corner or 512 m to follow a river through town. Doubling the side covers four times the ground at the same level of detail.
+description: "Compare World sizes across Earth, the Moon and Mars. The default is 512 blocks per side for 2 credits. Doubling the side covers four times the area."
 category: World Guide
 date: '2026-07-15'
-updated: '2026-12-26'
+updated: '2026-12-29'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/prague.webp
@@ -11,9 +11,11 @@ coverImage: /content-examples/2026-12/world/prague.webp
 
 ## Explore your neighbourhood
 
-Start at a familiar intersection. Use 256 m to keep your street in view or 512 m to include the next few blocks.
+On Earth, try 512 m for your street, 1024 m for the surrounding blocks or 2048 m for a longer walk.
 
-Switch sizes around the same centre. At 2 metres per block, the two footprints measure 128 × 128 and 256 × 256 blocks. Check both ends of a bridge before starting. A wider view cannot add buildings missing from OpenStreetMap.
+A World has 256, 512 or 1024 blocks per side for 1, 2 or 3 credits. The middle size is the default.
+
+Each block spans 2 m on Earth, 200 m on the Moon or 500 m on Mars. Keep the same centre and compare the edges. A larger view covers more ground at the same horizontal scale.
 
 ## Build around a landmark
 

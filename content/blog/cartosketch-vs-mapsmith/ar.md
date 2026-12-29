@@ -1,11 +1,11 @@
 ---
 title: مقارنة بين Cartosketch وMapSmith
-description: قارن بين حجمين ثابتين مع معاينة في المتصفح ونطاق مخصص مع رابط تنزيل عبر البريد الإلكتروني.
+description: "اختر أحد ثلاثة أحجام مع معاينة في المتصفح في Cartosketch أو حدّد نطاقًا مخصصًا في MapSmith."
 category: مقارنة
 date: '2026-07-16'
 author: Jack Pan
 ctaHref: /dash/worlds/new
-updated: '2026-12-26'
+updated: '2026-12-29'
 coverImage: /content-examples/2026-12/world/prague.webp
 ---
 
@@ -17,7 +17,7 @@ coverImage: /content-examples/2026-12/world/prague.webp
 
 أظهر الشوارع المؤدية إلى المعلم في المشهد. يحدد Cartosketch نقطة الظهور تلقائيًا. في **Worlds** يمكنك معاينة السطح بالأبعاد الثلاثة وتنزيل ملف حفظ Java بصيغة ZIP.
 
-ابدأ من تقاطع مألوف. اختر 256 مترًا للتركيز على شارعك أو 512 مترًا لتضمين الشوارع المجاورة.
+على الأرض، اختر 512 مترًا لشارعك أو 1024 مترًا للحيّ أو 2048 مترًا لمسار أطول.
 
 - [أنشئ عالم Minecraft من مكان حقيقي](/guides/turn-any-location-into-a-minecraft-world)
 - [أي حجم يناسب عالمك في Minecraft؟](/guides/choose-the-right-area-for-your-minecraft-world)

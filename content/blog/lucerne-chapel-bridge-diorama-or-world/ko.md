@@ -3,6 +3,7 @@ title: "루체른 카펠교, 위에서 보고 직접 걸어 보기"
 description: "다리는 어디로 가나요? 포스트를 통해 강을 어디에서 볼 수 있습니까? 루체른에서 덮인 횡단을 탐험하는 두 가지 방법을 시도하십시오."
 category: "관찰 기록"
 date: "2026-12-28"
+updated: '2026-12-29'
 author: "Jack Pan"
 readingTime: "읽는 시간 3분"
 coverImage: "/content-examples/2026-12/diorama/lucerne-side.jpg"
@@ -37,6 +38,8 @@ aiDisclosure: "미니어처에는 AI 지원 세부 정보가 있습니다. 워�
 
 ## 어떤 파일을 보내야 합니까?
 
-친구가 화면에서 브릿지를 켜고 싶다면 GLB와 함께 Diorama ZIP를 보내십시오. World ZIP를 선택하기 전에 [마인크래프트 에디션을 확인하세요](/guides/minecraft-world-java-vs-bedrock)를 함께 걸어보세요. 두 프로젝트 모두 보이는 지도 전체를 사용합니다. 256 m 정사각형은 5크레딧, 512 m 정사각형 비용은 8입니다. 견적은 무료이며 배송 시 크레딧이 청구됩니다.
+모형을 공유하려면 GLB가 포함된 Diorama ZIP을 보내세요. 함께 다리를 건너려면 [Minecraft 에디션을 확인](/guides/minecraft-world-java-vs-bedrock)한 후 World ZIP을 보내세요.
+
+두 유형 모두 화면에 보이는 지도 전체를 사용합니다. Diorama는 256 m에 5크레딧, 512 m에 8크레딧입니다. [World](/ko/real-world-minecraft-generator)의 지구에서는 512 m, 1024 m, 2048 m에 각각 1, 2, 3크레딧이 듭니다. 완성된 후에만 차감됩니다.
 
 Map 및 지형 소스 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

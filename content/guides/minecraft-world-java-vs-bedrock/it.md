@@ -3,7 +3,7 @@ title: Importare uno ZIP di World in Minecraft Java Edition
 description: World V3 crea salvataggi solo per Java Edition 1.20.4. Trova la cartella corretta, recupera un mondo che non appare e apri i vecchi file.
 category: Guida ai mondi
 date: '2026-07-15'
-updated: '2026-12-26'
+updated: '2026-12-29'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
@@ -13,7 +13,7 @@ coverImage: /content-examples/2026-12/world/lucerne.webp
 
 Conserva lo ZIP come backup. Se esiste già una cartella `Cartosketch`, rinomina quella nuova. Prova le altre versioni su una copia.
 
-Estrai la cartella Cartosketch in saves e apri il mondo in modalità Creativa in Minecraft Java Edition 1.20.4.
+Estrai la cartella Cartosketch dallo ZIP nella cartella saves e apri il mondo in Minecraft Java Edition 1.20.4. La modalità predefinita è Creativa. Prima di generare puoi scegliere anche Sopravvivenza o Spettatore.
 
 **Java:** estrai lo ZIP. Copia la cartella che contiene direttamente `level.dat` e `region/` nella cartella `saves` dell’installazione attiva. I percorsi predefiniti sono `%appdata%\.minecraft\saves` su Windows, `~/Library/Application Support/minecraft/saves` su macOS e `~/.minecraft/saves` su Linux. Altri launcher possono usare cartelle proprie. Apri Singleplayer; se il mondo manca, verifica di non aver copiato una cartella esterna in più.
 

@@ -34,6 +34,7 @@ const { lang } = Astro.props
     </section>
     <section class="space-y-4">
       <h2 class="font-heading text-2xl font-bold"><a href={localize(lang,worldGuide)} class="hover:underline">{worldContent(lang).t.title}</a></h2>
+      <p class="leading-relaxed text-muted-foreground">{worldContent(lang).t.intro}</p>
       <WorldCases {lang}/>
       <a class="inline-flex rounded-full bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground" href={createWorld}>{worldContent(lang).t.create}</a>
     </section>

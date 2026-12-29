@@ -278,9 +278,26 @@ try {
         .locator("[data-marketing-lightbox-image]")
         .waitFor({ state: "visible" });
       await page.keyboard.press("Escape");
+      const planets = page.locator(
+        'section[aria-labelledby="planet-samples"] button',
+      );
+      assert.equal(await planets.count(), 2);
+      for (const button of await planets.all()) {
+        await button.scrollIntoViewIfNeeded();
+        await button.locator("img").evaluate((img) => img.decode());
+        await button.click();
+        const zoom = page.locator("[data-marketing-lightbox-image]");
+        await zoom.waitFor({ state: "visible" });
+        assert.equal(
+          await zoom.getAttribute("src"),
+          await button.getAttribute("data-src"),
+        );
+        await page.keyboard.press("Escape");
+      }
       await page.goto(base + prefix + "/guides/create-with-ai-chat");
       await page.locator('article a[href$="#bedrock-luanti"]').click();
       await page.locator("#bedrock-luanti").waitFor({ state: "visible" });
+      await page.waitForLoadState("load");
       assert(
         await page
           .locator("article")

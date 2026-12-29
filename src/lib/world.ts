@@ -3,6 +3,13 @@ import copy from "../i18n/World.json";
 export const worldGuide = "/real-world-minecraft-generator";
 export const createWorld = "/dash/worlds/new";
 
+// Square side lengths in blocks, metres on Earth and kilometres on the Moon and Mars.
+export const worldSizes = [
+  { blocks: 256, earth: 512, moon: 51.2, mars: 128, credits: 1 },
+  { blocks: 512, earth: 1024, moon: 102.4, mars: 256, credits: 2 },
+  { blocks: 1024, earth: 2048, moon: 204.8, mars: 512, credits: 3 },
+] as const;
+
 export const worldGuides = [
   "/guides/turn-any-location-into-a-minecraft-world",
   "/guides/choose-the-right-area-for-your-minecraft-world",

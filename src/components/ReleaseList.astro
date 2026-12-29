@@ -16,8 +16,8 @@ const {t}=worldContent(lang)
             <h2 class="text-2xl font-bold font-heading">{release.title[lang]} {release.version && <span class="rounded-full bg-primary/10 px-2.5 py-0.5 text-xs text-primary">v{release.version}</span>}</h2>
             <time datetime={release.date} class="text-sm text-muted-foreground">{new Date(release.date).toLocaleDateString(lang,{dateStyle:"long",timeZone:"UTC"})}</time>
           </div>
+          {release.reopened && <p>{copy.reopened[lang]}</p>}
           {release.world && <div class="space-y-3">
-            <p>{copy.reopened[lang]}</p>
             <p>{t.intro}</p>
             <p>{t.install}</p>
             <WorldPrice {lang}/>
