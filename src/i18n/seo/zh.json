@@ -225,7 +225,7 @@
   },
   "/pricing": {
     "title": "定价 — Cartosketch",
-    "description": "Cartosketch 起步价 $5。Credit Pack（5积分，最高 2K，永不过期）、Plus（$10/月，30积分，最高 2K）、Pro（$20/月，100积分，最高 2K）。每个新账号免费赠送 1 积分，无需绑定信用卡。",
+    "description": "Cartosketch 起步价 $5。Credit Pack（5积分，最高 2K）、Plus（$10/月，30积分，最高 2K）、Pro（$20/月，100积分，最高 2K）。每个新账号免费赠送 1 积分，无需绑定信用卡。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI 驱动的真实地图与 GPX 路线艺术生成器",
     "canonical": "https://cartosketch.com/zh/pricing",
@@ -237,7 +237,7 @@
         "name": "Cartosketch 定价",
         "url": "https://cartosketch.com/zh/pricing",
         "inLanguage": "zh",
-        "description": "Cartosketch 起步价 $5。Credit Pack（5积分，最高 2K，永不过期）、Plus（$10/月，30积分，最高 2K）、Pro（$20/月，100积分，最高 2K）。每个新账号免费赠送 1 积分，无需绑定信用卡。",
+        "description": "Cartosketch 起步价 $5。Credit Pack（5积分，最高 2K）、Plus（$10/月，30积分，最高 2K）、Pro（$20/月，100积分，最高 2K）。每个新账号免费赠送 1 积分，无需绑定信用卡。",
         "offers": {
           "@type": "AggregateOffer",
           "priceCurrency": "USD",

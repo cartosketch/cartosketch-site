@@ -225,7 +225,7 @@
   },
   "/pricing": {
     "title": "Pricing — Cartosketch",
-    "description": "Cartosketch plans start at $5. Credit Pack (5 credits, up to 2K, never expire), Plus ($10/mo, 30 credits, up to 2K), Pro ($20/mo, 100 credits, up to 2K). Every account gets 1 free credit — no card required.",
+    "description": "Cartosketch plans start at $5. Credit Pack (5 credits, up to 2K), Plus ($10/mo, 30 credits, up to 2K), Pro ($20/mo, 100 credits, up to 2K). Every account gets 1 free credit — no card required.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
     "canonical": "https://cartosketch.com/pricing",
@@ -237,7 +237,7 @@
         "name": "Cartosketch Pricing",
         "url": "https://cartosketch.com/pricing",
         "inLanguage": "en",
-        "description": "Cartosketch plans start at $5. Credit Pack (5 credits, up to 2K, never expire), Plus ($10/mo, 30 credits, up to 2K), Pro ($20/mo, 100 credits, up to 2K). Every account gets 1 free credit — no card required.",
+        "description": "Cartosketch plans start at $5. Credit Pack (5 credits, up to 2K), Plus ($10/mo, 30 credits, up to 2K), Pro ($20/mo, 100 credits, up to 2K). Every account gets 1 free credit — no card required.",
         "offers": {
           "@type": "AggregateOffer",
           "priceCurrency": "USD",

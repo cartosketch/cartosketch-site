@@ -225,7 +225,7 @@
   },
   "/pricing": {
     "title": "料金 — Cartosketch",
-    "description": "Cartosketch は $5 から。Credit Pack（5クレジット、最大 2K、無期限）、Plus（$10/月、30クレジット、最大 2K）、Pro（$20/月、100クレジット、最大 2K)。新規アカウントは1クレジット付き、カード登録不要。",
+    "description": "Cartosketch は $5 から。Credit Pack（5クレジット、最大 2K）、Plus（$10/月、30クレジット、最大 2K）、Pro（$20/月、100クレジット、最大 2K)。新規アカウントは1クレジット付き、カード登録不要。",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
     "canonical": "https://cartosketch.com/ja/pricing",
@@ -237,7 +237,7 @@
         "name": "Cartosketch 価格",
         "url": "https://cartosketch.com/ja/pricing",
         "inLanguage": "ja",
-        "description": "Cartosketch は $5 から。Credit Pack（5クレジット、最大 2K、無期限）、Plus（$10/月、30クレジット、最大 2K）、Pro（$20/月、100クレジット、最大 2K)。新規アカウントは1クレジット付き、カード登録不要。",
+        "description": "Cartosketch は $5 から。Credit Pack（5クレジット、最大 2K）、Plus（$10/月、30クレジット、最大 2K）、Pro（$20/月、100クレジット、最大 2K)。新規アカウントは1クレジット付き、カード登録不要。",
         "offers": {
           "@type": "AggregateOffer",
           "priceCurrency": "USD",

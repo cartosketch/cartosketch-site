@@ -225,7 +225,7 @@
   },
   "/pricing": {
     "title": "Preise — Cartosketch",
-    "description": "Cartosketch-Pläne starten bei 5 $. Credit Pack (5 Credits, bis zu 2K, ohne Ablauf), Plus (10 $/Monat, 30 Credits, bis zu 2K), Pro (20 $/Monat, 100 Credits, bis zu 2K). Jedes Konto bekommt 1 Gratis-Credit — keine Karte nötig.",
+    "description": "Cartosketch-Pläne starten bei 5 $. Credit Pack (5 Credits, bis zu 2K), Plus (10 $/Monat, 30 Credits, bis zu 2K), Pro (20 $/Monat, 100 Credits, bis zu 2K). Jedes Konto bekommt 1 Gratis-Credit — keine Karte nötig.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
     "canonical": "https://cartosketch.com/de/pricing",
@@ -237,7 +237,7 @@
         "name": "Cartosketch-Preise",
         "url": "https://cartosketch.com/de/pricing",
         "inLanguage": "de",
-        "description": "Cartosketch-Pläne starten bei 5 $. Credit Pack (5 Credits, bis zu 2K, ohne Ablauf), Plus (10 $/Monat, 30 Credits, bis zu 2K), Pro (20 $/Monat, 100 Credits, bis zu 2K). Jedes Konto bekommt 1 Gratis-Credit — keine Karte nötig.",
+        "description": "Cartosketch-Pläne starten bei 5 $. Credit Pack (5 Credits, bis zu 2K), Plus (10 $/Monat, 30 Credits, bis zu 2K), Pro (20 $/Monat, 100 Credits, bis zu 2K). Jedes Konto bekommt 1 Gratis-Credit — keine Karte nötig.",
         "offers": {
           "@type": "AggregateOffer",
           "priceCurrency": "USD",

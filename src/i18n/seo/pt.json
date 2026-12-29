@@ -225,7 +225,7 @@
   },
   "/pricing": {
     "title": "Preços — Cartosketch",
-    "description": "Planos do Cartosketch começam em US$ 5. Credit Pack (5 créditos, até 2K, sem expiração), Plus (US$ 10/mês, 30 créditos, até 2K), Pro (US$ 20/mês, 100 créditos, até 2K). Toda conta ganha 1 crédito grátis — sem cartão.",
+    "description": "Planos do Cartosketch começam em US$ 5. Credit Pack (5 créditos, até 2K), Plus (US$ 10/mês, 30 créditos, até 2K), Pro (US$ 20/mês, 100 créditos, até 2K). Toda conta ganha 1 crédito grátis — sem cartão.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — Ferramenta de estilização de mapas com IA",
     "canonical": "https://cartosketch.com/pt/pricing",
@@ -237,7 +237,7 @@
         "name": "Preço Cartosketch",
         "url": "https://cartosketch.com/pt/pricing",
         "inLanguage": "pt",
-        "description": "Planos do Cartosketch começam em US$ 5. Credit Pack (5 créditos, até 2K, sem expiração), Plus (US$ 10/mês, 30 créditos, até 2K), Pro (US$ 20/mês, 100 créditos, até 2K). Toda conta ganha 1 crédito grátis — sem cartão.",
+        "description": "Planos do Cartosketch começam em US$ 5. Credit Pack (5 créditos, até 2K), Plus (US$ 10/mês, 30 créditos, até 2K), Pro (US$ 20/mês, 100 créditos, até 2K). Toda conta ganha 1 crédito grátis — sem cartão.",
         "offers": {
           "@type": "AggregateOffer",
           "priceCurrency": "USD",

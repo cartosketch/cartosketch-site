@@ -225,7 +225,7 @@
   },
   "/pricing": {
     "title": "الأسعار — Cartosketch",
-    "description": "تبدأ خطط Cartosketch من 5$. حزمة الأرصدة (5 أرصدة، حتى 2K، لا تنتهي صلاحيتها أبدًا)، Plus (10$ شهريًا، 30 رصيدًا، حتى 2K)، Pro (20$ شهريًا، 100 رصيدًا، حتى 2K). كل حساب يحصل على رصيد مجاني واحد — دون الحاجة إلى بطاقة.",
+    "description": "تبدأ خطط Cartosketch من 5$. حزمة الأرصدة (5 أرصدة، حتى 2K)، Plus (10$ شهريًا، 30 رصيدًا، حتى 2K)، Pro (20$ شهريًا، 100 رصيدًا، حتى 2K). كل حساب يحصل على رصيد مجاني واحد — دون الحاجة إلى بطاقة.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "خريطة فنية من إنشاء Cartosketch",
     "canonical": "https://cartosketch.com/ar/pricing",
@@ -237,7 +237,7 @@
         "name": "تسعير Cartosketch",
         "url": "https://cartosketch.com/ar/pricing",
         "inLanguage": "ar",
-        "description": "تبدأ خطط Cartosketch من 5$. حزمة الأرصدة (5 أرصدة، حتى 2K، لا تنتهي صلاحيتها أبدًا)، Plus (10$ شهريًا، 30 رصيدًا، حتى 2K)، Pro (20$ شهريًا، 100 رصيدًا، حتى 2K). كل حساب يحصل على رصيد مجاني واحد — دون الحاجة إلى بطاقة.",
+        "description": "تبدأ خطط Cartosketch من 5$. حزمة الأرصدة (5 أرصدة، حتى 2K)، Plus (10$ شهريًا، 30 رصيدًا، حتى 2K)، Pro (20$ شهريًا، 100 رصيدًا، حتى 2K). كل حساب يحصل على رصيد مجاني واحد — دون الحاجة إلى بطاقة.",
         "offers": {
           "@type": "AggregateOffer",
           "priceCurrency": "USD",

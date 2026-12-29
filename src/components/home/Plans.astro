@@ -8,19 +8,11 @@ const {lang}=Astro.props
 ---
 <section id="pricing" class="py-20 bg-muted/30 border-t border-border">
   <div class="container mx-auto px-4">
-    <div class="text-center mb-16">
+    <div class="text-center mb-8">
       <h2 class="text-3xl md:text-4xl font-bold font-heading mb-4 text-foreground">{copy.textPricing[lang]}</h2>
-      <p class="text-muted-foreground max-w-2xl mx-auto">
-        {copy.textFreeAccountsGenerate1KImages[lang]}
-        <span class="block">{copy.text2D1KCosts1Credit2[lang]}</span>
-        <a href={localize(lang,"/pricing#diorama-allowance")} class="block font-medium underline underline-offset-4">Diorama · {prices.text256256M5Credits[lang]} / {prices.text512512M8Credits[lang]}</a>
-        <a href={localize(lang,"/pricing#world-pricing")} class="block font-medium underline underline-offset-4">World · {prices.text256256M5Credits[lang]} / {prices.text512512M8Credits[lang]}</a>
-      </p>
     </div>
     <div class="max-w-6xl mx-auto mb-8 rounded-xl border border-primary/20 bg-primary/5 px-5 py-4 text-center text-sm text-foreground">
-      {copy.textStartFreeEveryNewAccount[lang]}
-      <strong>{copy.text1Credit[lang]}</strong>
-      {copy.textToTryCartosketchNoCredit[lang]}
+      {copy.text1FreeCreditOnSignup[lang]}
     </div>
     <div class="max-w-6xl mx-auto">
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -37,28 +29,13 @@ const {lang}=Astro.props
                 <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
                 </svg>
-                <span>{copy.text1WelcomeCredit[lang]}</span>
+                <strong class="font-semibold text-foreground tabular-nums" data-plan-credits>{prices.text1WelcomeCredit[lang]}</strong>
               </li>
               <li class="flex items-start gap-3 text-sm text-muted-foreground">
                 <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
                 </svg>
-                <span>{copy.textArtStyles[lang]}</span>
-              </li>
-              <li class="flex items-start gap-3 text-sm text-muted-foreground">
-                <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
-                </svg>
-                <span>
-                  {copy.text1KResolution[lang]}
-                  <span class="block text-xs text-muted-foreground/70 mt-0.5">{copy.textSharpOnScreensSocial[lang]}</span>
-                </span>
-              </li>
-              <li class="flex items-start gap-3 text-sm text-muted-foreground">
-                <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
-                </svg>
-                <span>{copy.textCreditNeverExpires[lang]}</span>
+                <span>{copy.text1KResolution[lang]}</span>
               </li>
               <li class="flex items-start gap-3 text-sm text-muted-foreground">
                 <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
@@ -85,28 +62,13 @@ const {lang}=Astro.props
                 <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
                 </svg>
-                <span>{copy.text5CreditsPerPack[lang]}</span>
+                <strong class="font-semibold text-foreground tabular-nums" data-plan-credits>{prices.text5CreditsPerPack[lang]}</strong>
               </li>
               <li class="flex items-start gap-3 text-sm text-muted-foreground">
                 <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
                 </svg>
-                <span>{copy.textArtStyles[lang]}</span>
-              </li>
-              <li class="flex items-start gap-3 text-sm text-muted-foreground">
-                <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
-                </svg>
-                <span>
-                  {copy.textUpTo2KResolution[lang]}
-                  <span class="block text-xs text-muted-foreground/70 mt-0.5">{copy.text1K2KFor12[lang]}</span>
-                </span>
-              </li>
-              <li class="flex items-start gap-3 text-sm text-muted-foreground">
-                <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
-                </svg>
-                <span>{copy.textCreditsNeverExpire[lang]}</span>
+                <span>{copy.textUpTo2KResolution[lang]}</span>
               </li>
               <li class="flex items-start gap-3 text-sm text-muted-foreground">
                 <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
@@ -133,22 +95,13 @@ const {lang}=Astro.props
                 <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
                 </svg>
-                <span>{copy.text30CreditsMonth[lang]}</span>
+                <strong class="font-semibold text-foreground tabular-nums" data-plan-credits>{prices.text30CreditsMonth[lang]}</strong>
               </li>
               <li class="flex items-start gap-3 text-sm text-muted-foreground">
                 <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
                 </svg>
-                <span>{copy.textArtStyles[lang]}</span>
-              </li>
-              <li class="flex items-start gap-3 text-sm text-muted-foreground">
-                <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
-                </svg>
-                <span>
-                  {copy.textUpTo2KResolution[lang]}
-                  <span class="block text-xs text-muted-foreground/70 mt-0.5">{copy.text1K2KFor12[lang]}</span>
-                </span>
+                <span>{copy.textUpTo2KResolution[lang]}</span>
               </li>
               <li class="flex items-start gap-3 text-sm text-muted-foreground">
                 <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
@@ -182,22 +135,13 @@ const {lang}=Astro.props
                 <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
                 </svg>
-                <span>{copy.text100CreditsMonth[lang]}</span>
+                <strong class="font-semibold text-foreground tabular-nums" data-plan-credits>{prices.text100CreditsMonth[lang]}</strong>
               </li>
               <li class="flex items-start gap-3 text-sm text-muted-foreground">
                 <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
                 </svg>
-                <span>{copy.textArtStyles[lang]}</span>
-              </li>
-              <li class="flex items-start gap-3 text-sm text-muted-foreground">
-                <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5"></path>
-                </svg>
-                <span>
-                  {copy.textUpTo2KResolution[lang]}
-                  <span class="block text-xs text-muted-foreground/70 mt-0.5">{copy.text1K2KFor12[lang]}</span>
-                </span>
+                <span>{copy.textUpTo2KResolution[lang]}</span>
               </li>
               <li class="flex items-start gap-3 text-sm text-muted-foreground">
                 <svg class="w-4 h-4 text-primary shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
@@ -220,7 +164,7 @@ const {lang}=Astro.props
       </div>
     </div>
     <div class="text-center mt-8">
-      <a href={localize(lang,"/pricing")} class="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors">
+      <a href={localize(lang,"/pricing#compare-plans")} class="inline-flex items-center gap-1.5 text-sm text-muted-foreground hover:text-foreground transition-colors">
         {copy.textCompareAllPlansSideBy[lang]}
         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"></path>

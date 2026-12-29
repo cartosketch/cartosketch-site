@@ -83,18 +83,6 @@
     "pt": "2D · 1K custa 1 crédito e 2K custa 2 créditos. ·",
     "zh": "2D · 1K 每张 1 积分，2K 每张 2 积分。 ·"
   },
-  "textHowMuchDoesADiorama": {
-    "en": "How much does a Diorama cost?",
-    "ar": "كم تبلغ تكلفة إنشاء Diorama؟",
-    "de": "Was kostet ein Diorama?",
-    "es": "¿Cuánto cuesta un Diorama?",
-    "fr": "Combien coûte un Diorama ?",
-    "it": "Quanto costa un Diorama?",
-    "ja": "Diorama の作成に必要なクレジットは？",
-    "ko": "Diorama 제작 비용은 얼마인가요?",
-    "pt": "Quanto custa um Diorama?",
-    "zh": "制作一件 Diorama 需要多少积分？"
-  },
   "textArtStyles": {
     "en": "Art styles",
     "ar": "أنماط فنية",
@@ -923,66 +911,6 @@
     "pt": "Preços",
     "zh": "定价"
   },
-  "textFreeAccountsGenerate1KImages": {
-    "en": "Free accounts generate 1K images in ten supported standard aspect ratios. Plus/Pro or a remaining Credit Pack balance unlocks 1K/2K and watermark-free downloads.",
-    "ar": "تولّد الحسابات المجانية صور 1K بعشر نسب أبعاد قياسية مدعومة. يتيح Plus/Pro أو وجود رصيد متبقٍ في حزمة الأرصدة 1K/2K وتنزيلات بلا علامة مائية.",
-    "de": "Kostenlose Konten erzeugen 1K-Bilder in zehn unterstützten Standard-Seitenverhältnissen. Plus/Pro oder verbleibende Pack-Credits schalten 1K/2K und Downloads ohne Wasserzeichen frei.",
-    "es": "Las cuentas gratuitas generan imágenes 1K en diez proporciones estándar compatibles. Plus/Pro o un saldo restante de Credit Pack desbloquea 1K/2K y descargas sin marca de agua.",
-    "fr": "Les comptes gratuits génèrent des images 1K dans dix formats standard pris en charge. Plus/Pro ou un solde de Credit Pack débloque le 1K/2K et les téléchargements sans filigrane.",
-    "it": "Gli account gratuiti generano immagini 1K in dieci proporzioni standard supportate. Plus/Pro o un saldo residuo del Credit Pack sblocca 1K/2K e download senza filigrana.",
-    "ja": "無料アカウントは対応する10種類の標準比率で1K画像を生成できます。Plus/Proまたはクレジットパックの残高がある場合、1K/2K、透かしなしダウンロードを利用できます。",
-    "ko": "무료 계정은 지원되는 10가지 일반 비율로 1K 이미지를 생성합니다. Plus/Pro 또는 크레딧 팩 잔액이 있으면 1K/2K 및 워터마크 없는 다운로드를 이용할 수 있습니다.",
-    "pt": "Contas gratuitas geram imagens 1K em dez proporções padrão compatíveis. Plus/Pro ou saldo restante de Credit Pack libera 1K/2K e downloads sem marca d’água.",
-    "zh": "免费账户支持 1K 和十种常规比例。Plus/Pro 或剩余积分包余额可解锁1K/2K 和无水印下载。"
-  },
-  "text2D1KCosts1Credit2": {
-    "en": "2D · 1K costs 1 credit. 2K costs 2 credits.",
-    "ar": "2D · تكلفة 1K رصيد واحد وتكلفة 2K رصيدان.",
-    "de": "2D · 1K kostet 1 Credit, 2K kostet 2 Credits.",
-    "es": "2D · 1K cuesta 1 crédito y 2K cuesta 2 créditos.",
-    "fr": "2D · 1K coûte 1 crédit et 2K coûte 2 crédits.",
-    "it": "2D · 1K costa 1 credito e 2K costa 2 crediti.",
-    "ja": "2D · 1Kは1クレジット、2Kは2クレジットです。",
-    "ko": "2D · 1K는 1크레딧, 2K는 2크레딧입니다.",
-    "pt": "2D · 1K custa 1 crédito e 2K custa 2 créditos.",
-    "zh": "2D · 1K 每张 1 积分，2K 每张 2 积分。"
-  },
-  "textStartFreeEveryNewAccount": {
-    "en": "Start free — every new account gets",
-    "ar": "ابدأ مجانًا — كل حساب جديد يحصل على",
-    "de": "Kostenlos starten — jedes neue Konto bekommt",
-    "es": "Empieza gratis — cada cuenta nueva recibe",
-    "fr": "Commencez gratuitement — chaque nouveau compte reçoit",
-    "it": "Inizia gratis — ogni nuovo account riceve",
-    "ja": "無料スタート——新規アカウントには",
-    "ko": "무료로 시작하세요 —— 신규 계정에는",
-    "pt": "Comece grátis — toda nova conta ganha",
-    "zh": "免费起步——每个新账号获得"
-  },
-  "text1Credit": {
-    "en": "1 credit",
-    "ar": "رصيد واحد",
-    "de": "1 Credit",
-    "es": "1 crédito",
-    "fr": "1 crédit",
-    "it": "1 credito",
-    "ja": "1クレジット",
-    "ko": "크레딧 1개",
-    "pt": "1 crédito",
-    "zh": "1积分"
-  },
-  "textToTryCartosketchNoCredit": {
-    "en": "to try Cartosketch, no credit card needed.",
-    "ar": "لتجربة Cartosketch، دون الحاجة إلى بطاقة ائتمان.",
-    "de": ", um Cartosketch auszuprobieren, ohne Kreditkarte.",
-    "es": "para probar Cartosketch, sin tarjeta de crédito.",
-    "fr": "pour essayer Cartosketch, sans carte bancaire.",
-    "it": "per provare Cartosketch, senza carta di credito.",
-    "ja": "、カード登録なしで Cartosketch を試せます。",
-    "ko": "가 제공되며 카드 등록 없이 Cartosketch를 체험할 수 있습니다.",
-    "pt": "para testar o Cartosketch, sem cartão de crédito.",
-    "zh": "，无需信用卡即可体验 Cartosketch。"
-  },
   "textFree": {
     "en": "Free",
     "ar": "مجاني",
@@ -1007,18 +935,6 @@
     "pt": "Experimente sem compromisso",
     "zh": "零门槛体验，无需承诺"
   },
-  "text1WelcomeCredit": {
-    "en": "1 welcome credit",
-    "ar": "رصيدان ترحيبيان",
-    "de": "2 Willkommens-Credits",
-    "es": "2 créditos de bienvenida",
-    "fr": "2 crédits de bienvenue",
-    "it": "2 crediti di benvenuto",
-    "ja": "2クレジット",
-    "ko": "크레딧 2개",
-    "pt": "2 créditos de boas-vindas",
-    "zh": "1积分"
-  },
   "text1KResolution": {
     "en": "1K resolution",
     "ar": "دقة 1K",
@@ -1030,30 +946,6 @@
     "ko": "1K 해상도",
     "pt": "Resolução 1K",
     "zh": "1K 分辨率"
-  },
-  "textSharpOnScreensSocial": {
-    "en": "Sharp on screens & social",
-    "ar": "حاد على الشاشات والتواصل الاجتماعي",
-    "de": "Ideal für Bildschirme & Social",
-    "es": "Ideal para pantallas y redes sociales",
-    "fr": "Idéal pour les écrans et les réseaux sociaux",
-    "it": "Ideale per schermi e social",
-    "ja": "画面・SNS に最適",
-    "ko": "화면 및 소셜 공유에 적합",
-    "pt": "Ideal para telas e redes sociais",
-    "zh": "屏幕展示与社交分享均清晰"
-  },
-  "textCreditNeverExpires": {
-    "en": "Credit never expires",
-    "ar": "الرصيد لا تنتهي صلاحيته أبدًا",
-    "de": "Credit verfällt nie",
-    "es": "El crédito no caduca",
-    "fr": "Le crédit n'expire jamais",
-    "it": "Il credito non scade mai",
-    "ja": "クレジット無期限",
-    "ko": "크레딧 무기한",
-    "pt": "O crédito nunca expira",
-    "zh": "积分永不过期"
   },
   "textWatermarkedJPEGDownload": {
     "en": "Watermarked JPEG download",
@@ -1115,18 +1007,6 @@
     "pt": "Para impressões pontuais e presentes",
     "zh": "适合单次打印与送礼"
   },
-  "text5CreditsPerPack": {
-    "en": "5 Credits per pack",
-    "ar": "5 أرصدة لكل حزمة",
-    "de": "5 Credits pro Pack",
-    "es": "5 créditos por pack",
-    "fr": "5 crédits par pack",
-    "it": "5 crediti per pacchetto",
-    "ja": "5クレジット / パック",
-    "ko": "팩당 크레딧 5",
-    "pt": "5 créditos por pack",
-    "zh": "每包5积分"
-  },
   "textUpTo2KResolution": {
     "en": "Up to 2K resolution",
     "ar": "دقة تصل إلى 2K",
@@ -1138,30 +1018,6 @@
     "ko": "최대 2K 해상도",
     "pt": "Até resolução 2K",
     "zh": "最高 2K 分辨率"
-  },
-  "text1K2KFor12": {
-    "en": "1K/2K for 1/2 credits",
-    "ar": "1K/2K مقابل 1/2 أرصدة",
-    "de": "1K/2K für 1/2 Credits",
-    "es": "1K/2K por 1/2 créditos",
-    "fr": "1K/2K pour 1/2 crédits",
-    "it": "1K/2K per 1/2 crediti",
-    "ja": "より1K/2Kで1/2クレジット",
-    "ko": "1K/2K에 1/2크레딧",
-    "pt": "1K/2K por 1/2 créditos",
-    "zh": "1K/2K 对应 1/2 credits"
-  },
-  "textCreditsNeverExpire": {
-    "en": "Credits never expire",
-    "ar": "الأرصدة لا تنتهي صلاحيتها أبدًا",
-    "de": "Credits verfallen nie",
-    "es": "Los créditos no caducan",
-    "fr": "Les crédits n'expirent jamais",
-    "it": "I crediti non scadono mai",
-    "ja": "クレジット無期限",
-    "ko": "크레딧 무기한",
-    "pt": "Créditos nunca expiram",
-    "zh": "积分永不过期"
   },
   "textLosslessPNGDownload": {
     "en": "Lossless PNG download",
@@ -1211,18 +1067,6 @@
     "pt": "Para criadores regulares",
     "zh": "适合稳定创作者"
   },
-  "text30CreditsMonth": {
-    "en": "30 Credits / month",
-    "ar": "30 رصيدًا / شهريًا",
-    "de": "30 Credits / Monat",
-    "es": "30 créditos / mes",
-    "fr": "30 crédits / mois",
-    "it": "30 crediti / mese",
-    "ja": "30クレジット / 月",
-    "ko": "매월 30크레딧",
-    "pt": "30 créditos / mês",
-    "zh": "每月30积分"
-  },
   "textCreditsResetMonthly": {
     "en": "Credits reset monthly",
     "ar": "الأرصدة تُعاد كل شهر",
@@ -1270,18 +1114,6 @@
     "ko": "디자이너·인쇄·클라이언트 작업용",
     "pt": "Para designers, impressão e trabalhos para clientes",
     "zh": "适合设计师、印刷与客户项目"
-  },
-  "text100CreditsMonth": {
-    "en": "100 Credits / month",
-    "ar": "100 رصيدًا / شهريًا",
-    "de": "100 Credits / Monat",
-    "es": "100 créditos / mes",
-    "fr": "100 crédits / mois",
-    "it": "100 crediti / mese",
-    "ja": "100クレジット / 月",
-    "ko": "매월 100크레딧",
-    "pt": "100 créditos / mês",
-    "zh": "每月100积分"
   },
   "textSubscribeToPro": {
     "en": "Subscribe to Pro",

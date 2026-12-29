@@ -4,6 +4,7 @@ import { load } from "cheerio";
 import { lessons, videos, type VideoKey } from "../src/lib/videos";
 import { article } from "../src/lib/markdown";
 import { languages, localize, origin } from "../src/lib/urls";
+import homeCopy from "../src/i18n/Home.json";
 import baseline from "./baseline.json";
 import { worldContent, worldGuide, worldGuides } from "../src/lib/world";
 import routes from "../worker/generated.json";
@@ -50,7 +51,6 @@ for (const lang of languages) {
   }
   for (const path of [
     "/",
-    "/pricing",
     "/gallery",
     "/guides",
     worldGuide,
@@ -178,17 +178,41 @@ for (const lang of languages) {
     lang,
   );
   const prices = page("/pricing");
-  const model = prices("[data-diorama-pricing]");
-  assert.match(model.text(), /256 × 256.*5/s, lang);
-  assert.match(model.text(), /512 × 512.*8/s, lang);
-  assert.match(model.text(), /Astra/, lang);
+  const home = page("/");
+  const amounts = ["1", "5", "30", "100"];
+  for (const [$, section] of [
+    [prices, "main"],
+    [home, "#pricing"],
+  ] as const) {
+    const plans = $(section);
+    assert(!plans.text().includes(homeCopy.textArtStyles[lang]), lang);
+    assert.doesNotMatch(
+      plans.text(),
+      /Diorama|World|256 × 256|512 × 512/i,
+      lang,
+    );
+    assert.deepEqual(
+      plans
+        .find("[data-plan-credits]")
+        .map((_, el) => {
+          const credit = $(el).text();
+          return credit.includes("واحد") ? "1" : credit.match(/\d+/)?.[0];
+        })
+        .get(),
+      amounts,
+      lang,
+    );
+  }
   assert.deepEqual(
-    prices("[data-diorama-size]")
-      .map((_, el) => prices(el).attr("data-diorama-size"))
+    prices("#compare-plans [data-plan-allowances] td")
+      .map((_, el) => prices(el).text().match(/\d+/)?.[0])
       .get(),
-    ["256", "512"],
+    amounts,
+    lang,
   );
-  assert.match(prices('[data-world-allowance="512"]').text(), /World.*512.*8/s);
+  const compare = localize(lang, "/pricing#compare-plans");
+  assert(home(`#pricing a[href="${compare}"]`).length, lang);
+  assert(page(worldGuide)(`main a[href="${compare}"]`).length, lang);
   for (const path of ["/", "/gallery", "/guides"]) {
     const $ = page(path);
     const examples = $("[data-city-views]");
@@ -212,7 +236,6 @@ for (const lang of languages) {
         );
     }
   }
-  const home = page("/");
   assert.match(
     home('meta[name="description"]').attr("content") || "",
     /26/,

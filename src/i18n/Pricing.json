@@ -11,30 +11,6 @@
     "pt": "Preços simples e transparentes",
     "zh": "简单透明的定价"
   },
-  "textFreeAccountsGenerate1KImages": {
-    "en": "Free accounts generate 1K images in ten supported standard aspect ratios. Plus/Pro or a remaining Credit Pack balance unlocks 1K/2K and watermark-free downloads.",
-    "ar": "تولّد الحسابات المجانية صور 1K بعشر نسب أبعاد قياسية مدعومة. يتيح Plus/Pro أو وجود رصيد متبقٍ في حزمة الأرصدة 1K/2K وتنزيلات بلا علامة مائية.",
-    "de": "Kostenlose Konten erzeugen 1K-Bilder in zehn unterstützten Standard-Seitenverhältnissen. Plus/Pro oder verbleibende Pack-Credits schalten 1K/2K und Downloads ohne Wasserzeichen frei.",
-    "es": "Las cuentas gratuitas generan imágenes 1K en diez proporciones estándar compatibles. Plus/Pro o un saldo restante de Credit Pack desbloquea 1K/2K y descargas sin marca de agua.",
-    "fr": "Les comptes gratuits génèrent des images 1K dans dix formats standard pris en charge. Plus/Pro ou un solde de Credit Pack débloque le 1K/2K et les téléchargements sans filigrane.",
-    "it": "Gli account gratuiti generano immagini 1K in dieci proporzioni standard supportate. Plus/Pro o un saldo residuo del Credit Pack sblocca 1K/2K e download senza filigrana.",
-    "ja": "無料アカウントは対応する10種類の標準比率で1K画像を生成できます。Plus/Proまたはクレジットパックの残高がある場合、1K/2K、透かしなしダウンロードを利用できます。",
-    "ko": "무료 계정은 지원되는 10가지 일반 비율로 1K 이미지를 생성합니다. Plus/Pro 또는 크레딧 팩 잔액이 있으면 1K/2K 및 워터마크 없는 다운로드를 이용할 수 있습니다.",
-    "pt": "Contas gratuitas geram imagens 1K em dez proporções padrão compatíveis. Plus/Pro ou saldo restante de Credit Pack libera 1K/2K e downloads sem marca d’água.",
-    "zh": "免费账户支持 1K 和十种常规比例。Plus/Pro 或剩余积分包余额可解锁1K/2K 和无水印下载。"
-  },
-  "textMapRoutePhoto1KCosts": {
-    "en": "Map · Route · Photo — 1K costs 1 credit. 2K costs 2 credits.",
-    "ar": "خريطة · مسار · Photo — تكلفة 1K رصيد واحد وتكلفة 2K رصيدان.",
-    "de": "Karte · Route · Photo — 1K kostet 1 Credit, 2K kostet 2 Credits.",
-    "es": "Mapa · Ruta · Photo — 1K cuesta 1 crédito y 2K cuesta 2 créditos.",
-    "fr": "Carte · Parcours · Photo — 1K coûte 1 crédit et 2K coûte 2 crédits.",
-    "it": "Mappa · Percorso · Photo — 1K costa 1 credito e 2K costa 2 crediti.",
-    "ja": "地図 · ルート · Photo — 1Kは1クレジット、2Kは2クレジットです。",
-    "ko": "지도 · 경로 · Photo — 1K는 1크레딧, 2K는 2크레딧입니다.",
-    "pt": "Mapa · Rota · Photo — 1K custa 1 crédito e 2K custa 2 créditos.",
-    "zh": "地图 · 路线 · Photo — 1K 每张 1 积分，2K 每张 2 积分。"
-  },
   "text256256M5Credits": {
     "en": "256 × 256 m · 5 credits",
     "ar": "256 × 256 م · 5 نقاط",
@@ -59,18 +35,6 @@
     "pt": "512 × 512 m · 8 créditos",
     "zh": "512 × 512 米 · 8 积分"
   },
-  "textCheckAnAreaForFree": {
-    "en": "Both sizes use procedural modeling or Astra depending on the buildings in view. Highlight a complete building to use Astra at no extra cost. Quotes are free. Pay only on delivery.",
-    "ar": "يُختار أسلوب النمذجة الإجرائية أو Astra تلقائيًا حسب المباني في كلا المقاسين. حدّد مبنى كاملًا لاستخدام Astra بلا تكلفة إضافية. عرض السعر مجاني والدفع عند التسليم فقط.",
-    "de": "Bei beiden Größen bestimmen die Gebäude, ob das Modell prozedural oder mit Astra erstellt wird. Markiere ein vollständiges Gebäude für Astra ohne Aufpreis. Das Angebot ist kostenlos, du zahlst erst bei Lieferung.",
-    "es": "En ambos tamaños, los edificios determinan si se usa el modelado procedural o Astra. Destaca un edificio completo para usar Astra sin coste adicional. El presupuesto es gratis y solo pagas al recibir el modelo.",
-    "fr": "Pour les deux formats, le choix entre modélisation procédurale et Astra dépend des bâtiments visibles. Mettez en avant un bâtiment entier pour utiliser Astra sans supplément. Devis gratuit, paiement à la livraison.",
-    "it": "Per entrambi i formati, gli edifici determinano la scelta tra modellazione procedurale e Astra. Evidenzia un edificio intero per usare Astra senza sovrapprezzo. Preventivo gratuito, pagamento alla consegna.",
-    "ja": "どちらのサイズでも建物に応じて自動生成方式と Astra が切り替わります。全体が収まる建物を指定すると追加料金なしで Astra を使えます。見積もりは無料で、完成時にのみ課金されます。",
-    "ko": "두 크기 모두 건물에 따라 절차적 모델링 또는 Astra를 자동으로 사용합니다. 건물 전체가 보이는 대상을 강조하면 추가 비용 없이 Astra를 사용합니다. 견적은 무료이며 완성된 모델을 받을 때만 결제합니다.",
-    "pt": "Nos dois tamanhos, os edifícios determinam a escolha entre modelagem procedural e Astra. Destaque um edifício inteiro para usar Astra sem custo extra. O orçamento é grátis e você só paga na entrega.",
-    "zh": "两档尺寸都会根据建筑情况自动选择程序化建模或 Astra。指定一栋完整入镜的重点建筑即可使用 Astra，无需加价。报价免费，成功交付才扣点。"
-  },
   "textCompareAllPlansSideBy": {
     "en": "Compare all plans side by side",
     "ar": "قارن كل الخطط جنبًا إلى جنب",
@@ -82,66 +46,6 @@
     "ko": "모든 요금제를 한눈에 비교",
     "pt": "Compare todos os planos lado a lado",
     "zh": "套餐对比一目了然"
-  },
-  "textExploreACityBlockIn": {
-    "en": "Explore a city block in 3D",
-    "ar": "استكشف حيًا ثلاثي الأبعاد",
-    "de": "Ein Stadtviertel in 3D entdecken",
-    "es": "Explora una manzana en 3D",
-    "fr": "Explorez un quartier en 3D",
-    "it": "Esplora un isolato in 3D",
-    "ja": "街の一区画を3Dで見る",
-    "ko": "도시의 한 구역을 3D로 둘러보세요",
-    "pt": "Explore um quarteirão em 3D",
-    "zh": "从八个角度看城市街区"
-  },
-  "textCreateYourFirstDiorama": {
-    "en": "Create your first Diorama",
-    "ar": "أنشئ أول نموذج Diorama",
-    "de": "Dein erstes Diorama",
-    "es": "Crea tu primer Diorama",
-    "fr": "Créez votre premier Diorama",
-    "it": "Crea il tuo primo Diorama",
-    "ja": "初めてのDiorama",
-    "ko": "첫 Diorama 만들기",
-    "pt": "Crie seu primeiro Diorama",
-    "zh": "制作第一个 Diorama"
-  },
-  "textStartFreeEveryNewAccount": {
-    "en": "Start free — every new account gets",
-    "ar": "ابدأ مجانًا — كل حساب جديد يحصل على",
-    "de": "Kostenlos starten — jedes neue Konto bekommt",
-    "es": "Empieza gratis — cada cuenta nueva recibe",
-    "fr": "Commencez gratuitement — chaque nouveau compte reçoit",
-    "it": "Inizia gratis — ogni nuovo account riceve",
-    "ja": "無料スタート —— 新規アカウントには",
-    "ko": "무료로 시작하세요 —— 신규 계정에는",
-    "pt": "Comece grátis — toda nova conta ganha",
-    "zh": "免费起步 —— 每个新账号获得"
-  },
-  "text1Credit": {
-    "en": "1 credit",
-    "ar": "رصيد واحد",
-    "de": "1 Credit",
-    "es": "1 crédito",
-    "fr": "1 crédit",
-    "it": "1 credito",
-    "ja": "1クレジット",
-    "ko": "크레딧 1개",
-    "pt": "1 crédito",
-    "zh": "1积分"
-  },
-  "textToTryCartosketchNoCredit": {
-    "en": "to try Cartosketch, no credit card needed.",
-    "ar": "لتجربة Cartosketch، دون الحاجة إلى بطاقة ائتمان.",
-    "de": ", um Cartosketch auszuprobieren, ohne Kreditkarte.",
-    "es": "para probar Cartosketch, sin tarjeta de crédito.",
-    "fr": "pour essayer Cartosketch, sans carte bancaire.",
-    "it": "per provare Cartosketch, senza carta di credito.",
-    "ja": "付き、カード登録なしで Cartosketch を試せます。",
-    "ko": "가 제공되며 카드 등록 없이 Cartosketch를 체험할 수 있습니다.",
-    "pt": "para testar o Cartosketch, sem cartão de crédito.",
-    "zh": "，无需信用卡即可体验 Cartosketch。"
   },
   "textFree": {
     "en": "Free",
@@ -169,27 +73,15 @@
   },
   "text1WelcomeCredit": {
     "en": "1 welcome credit",
-    "ar": "رصيدان ترحيبيان",
-    "de": "2 Willkommens-Credits",
-    "es": "2 créditos de bienvenida",
-    "fr": "2 crédits de bienvenue",
-    "it": "2 crediti di benvenuto",
-    "ja": "2クレジット",
-    "ko": "크레딧 2개",
-    "pt": "2 créditos de boas-vindas",
-    "zh": "1积分"
-  },
-  "textArtStyles": {
-    "en": "Art styles",
-    "ar": "أنماط فنية",
-    "de": "Kunststile",
-    "es": "Estilos artísticos",
-    "fr": "Styles artistiques",
-    "it": "Stili artistici",
-    "ja": "画風の例",
-    "ko": "그림 스타일",
-    "pt": "Estilos artísticos",
-    "zh": "画风示例"
+    "ar": "رصيد ترحيبي واحد",
+    "de": "1 Willkommens-Credit",
+    "es": "1 crédito de bienvenida",
+    "fr": "1 crédit de bienvenue",
+    "it": "1 credito di benvenuto",
+    "ja": "登録特典の1クレジット",
+    "ko": "가입 축하 크레딧 1개",
+    "pt": "1 crédito de boas-vindas",
+    "zh": "注册赠送 1 积分"
   },
   "text1KResolution": {
     "en": "1K resolution",
@@ -202,30 +94,6 @@
     "ko": "1K 해상도",
     "pt": "Resolução 1K",
     "zh": "1K 分辨率"
-  },
-  "textSharpOnScreensSocial": {
-    "en": "Sharp on screens & social",
-    "ar": "حاد على الشاشات والتواصل الاجتماعي",
-    "de": "Ideal für Bildschirme & Social",
-    "es": "Ideal para pantallas y redes sociales",
-    "fr": "Idéal pour les écrans et les réseaux sociaux",
-    "it": "Ideale per schermi e social",
-    "ja": "画面・SNS に最適",
-    "ko": "화면 및 소셜 공유에 적합",
-    "pt": "Ideal para telas e redes sociais",
-    "zh": "屏幕展示与社交分享均清晰"
-  },
-  "textCreditNeverExpires": {
-    "en": "Credit never expires",
-    "ar": "الرصيد لا تنتهي صلاحيته أبدًا",
-    "de": "Credit verfällt nie",
-    "es": "El crédito no caduca",
-    "fr": "Le crédit n'expire jamais",
-    "it": "Il credito non scade mai",
-    "ja": "クレジット無期限",
-    "ko": "크레딧 무기한",
-    "pt": "O crédito nunca expira",
-    "zh": "积分永不过期"
   },
   "textWatermarkedJPEGDownload": {
     "en": "Watermarked JPEG download",
@@ -297,7 +165,7 @@
     "ja": "5クレジット / パック",
     "ko": "팩당 크레딧 5",
     "pt": "5 créditos por pack",
-    "zh": "每包5积分"
+    "zh": "每包 5 积分"
   },
   "textUpTo2KResolution": {
     "en": "Up to 2K resolution",
@@ -310,30 +178,6 @@
     "ko": "최대 2K 해상도",
     "pt": "Até resolução 2K",
     "zh": "最高 2K 分辨率"
-  },
-  "text1K2KFor12": {
-    "en": "1K/2K for 1/2 credits",
-    "ar": "1K/2K مقابل 1/2 أرصدة",
-    "de": "1K/2K für 1/2 Credits",
-    "es": "1K/2K por 1/2 créditos",
-    "fr": "1K/2K pour 1/2 crédits",
-    "it": "1K/2K per 1/2 crediti",
-    "ja": "より1K/2Kで1/2クレジット",
-    "ko": "1K/2K에 1/2크레딧",
-    "pt": "1K/2K por 1/2 créditos",
-    "zh": "1K/2K 对应 1/2 credits"
-  },
-  "textCreditsNeverExpire": {
-    "en": "Credits never expire",
-    "ar": "الأرصدة لا تنتهي صلاحيتها أبدًا",
-    "de": "Credits verfallen nie",
-    "es": "Los créditos no caducan",
-    "fr": "Les crédits n'expirent jamais",
-    "it": "I crediti non scadono mai",
-    "ja": "クレジット無期限",
-    "ko": "크레딧 무기한",
-    "pt": "Créditos nunca expiram",
-    "zh": "积分永不过期"
   },
   "textLosslessPNGDownload": {
     "en": "Lossless PNG download",
@@ -393,7 +237,7 @@
     "ja": "30クレジット / 月",
     "ko": "매월 30크레딧",
     "pt": "30 créditos / mês",
-    "zh": "每月30积分"
+    "zh": "每月 30 积分"
   },
   "textCreditsResetMonthly": {
     "en": "Credits reset monthly",
@@ -453,7 +297,7 @@
     "ja": "100クレジット / 月",
     "ko": "매월 100크레딧",
     "pt": "100 créditos / mês",
-    "zh": "每月100积分"
+    "zh": "每月 100 积分"
   },
   "textSubscribeToPro": {
     "en": "Subscribe to Pro",
@@ -647,42 +491,6 @@
     "pt": "Modelo de imagem",
     "zh": "图像模型"
   },
-  "textCreditExpiry": {
-    "en": "Credit expiry",
-    "ar": "انتهاء صلاحية الرصيد",
-    "de": "Credit-Ablauf",
-    "es": "Caducidad de créditos",
-    "fr": "Expiration des crédits",
-    "it": "Scadenza dei crediti",
-    "ja": "有効期限",
-    "ko": "크레딧 유효기간",
-    "pt": "Expiração dos créditos",
-    "zh": "积分有效期"
-  },
-  "textNever": {
-    "en": "Never",
-    "ar": "أبدًا",
-    "de": "Nie",
-    "es": "Nunca",
-    "fr": "Jamais",
-    "it": "Mai",
-    "ja": "無期限",
-    "ko": "무기한",
-    "pt": "Nunca",
-    "zh": "永不过期"
-  },
-  "textMonthlyReset": {
-    "en": "Monthly reset",
-    "ar": "إعادة شهرية",
-    "de": "Monatlich zurückgesetzt",
-    "es": "Reinicio mensual",
-    "fr": "Remise à zéro mensuelle",
-    "it": "Rinnovo mensile",
-    "ja": "毎月リセット",
-    "ko": "매월 갱신",
-    "pt": "Renovação mensal",
-    "zh": "按月刷新"
-  },
   "textDownloads": {
     "en": "Downloads",
     "ar": "التنزيلات",
@@ -718,18 +526,6 @@
     "ko": "PNG",
     "pt": "PNG",
     "zh": "PNG"
-  },
-  "textSketchMapsAllStyles": {
-    "en": "Sketch maps (all styles)",
-    "ar": "خرائط مرسومة (كل الأنماط)",
-    "de": "Skizzierte Karten (alle Stile)",
-    "es": "Mapas de boceto (todos los estilos)",
-    "fr": "Croquis de cartes (tous les styles)",
-    "it": "Mappe sketch (tutti gli stili)",
-    "ja": "スケッチ地図（全スタイル）",
-    "ko": "스케치 지도 (다양한 스타일)",
-    "pt": "Mapas de esboço (todos os estilos)",
-    "zh": "地图风格化 (全部风格)"
   },
   "textLosslessPNGExport": {
     "en": "Lossless PNG export",
@@ -789,19 +585,7 @@
     "ja": "1クレジット無料でスタート",
     "ko": "크레딧 1개로 무료 시작",
     "pt": "Comece com 1 crédito grátis",
-    "zh": "送你2积分，免费体验"
-  },
-  "textNewAccountsReceive1Free": {
-    "en": "New accounts receive 1 free credit, with no payment card required. Use it for one 1K image in any of ten supported standard aspect ratios.",
-    "ar": "تحصل الحسابات الجديدة على رصيد مجاني واحد دون بطاقة دفع. استخدمه لإنشاء صورة واحدة بدقة 1K بإحدى نسب الأبعاد القياسية العشر المدعومة.",
-    "de": "Neue Konten erhalten einen kostenlosen Credit, ohne Kreditkarte. Damit erstellst du ein 1K-Bild in einem von zehn unterstützten Standard-Seitenverhältnissen.",
-    "es": "Las cuentas nuevas reciben 1 crédito gratis sin tarjeta. Úsalo para una imagen 1K en una de las diez proporciones estándar compatibles.",
-    "fr": "Les nouveaux comptes reçoivent 1 crédit gratuit, sans carte bancaire. Utilisez-le pour une image 1K dans l’un des dix formats standard pris en charge.",
-    "it": "I nuovi account ricevono 1 credito gratuito senza carta di credito. Usalo per un’immagine 1K in una delle dieci proporzioni standard supportate.",
-    "ja": "新規アカウントには1クレジットを無料で付与します。カード登録は不要です。対応する10種類の標準比率で1K画像1枚を試せます。",
-    "ko": "새 계정에는 카드 등록 없이 무료 1크레딧이 제공됩니다. 지원되는 10가지 일반 비율 중 하나로 1K 이미지 1장을 만들어 보세요.",
-    "pt": "Novas contas recebem 1 crédito grátis, sem cartão. Use-o para uma imagem 1K em uma das dez proporções padrão compatíveis.",
-    "zh": "新注册赠送 1 credit，无需信用卡。可以十种常规比例之一生成一张 1K 图片。"
+    "zh": "注册即送 1 积分"
   },
   "textTryItFree": {
     "en": "Try It Free",

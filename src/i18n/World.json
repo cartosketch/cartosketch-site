@@ -13,7 +13,6 @@
     "terrain": "Follow the terrain",
     "terrainTip": "Trace a river from bank to bank. Rotate the 3D preview to see how the streets climb away from the water.",
     "guide": "World guide",
-    "allowance": "Maximum builds at each size using the credits above",
     "pragueWalk": "In Prague, follow the bridge to the tower on the bank. After importing the ZIP, walk from the street through the tower to the deck. A surface preview alone cannot tell you if the passage is clear."
   },
   "zh": {
@@ -30,7 +29,6 @@
     "terrain": "沿着河岸看地形",
     "terrainTip": "让河流两岸同时入镜。旋转 3D 预览，看看街道如何从水边向高处延伸。",
     "guide": "World 使用指南",
-    "allowance": "仅用上方积分按同一尺寸生成时的最多次数",
     "pragueWalk": "在布拉格预览图里，沿桥面找到岸边的塔楼。导入 ZIP 后，从街上步行穿过塔楼，试试能否踏上桥面。仅看地表预览无法确定桥口是否通行。"
   },
   "de": {
@@ -47,7 +45,6 @@
     "terrain": "Dem Gelände folgen",
     "terrainTip": "Nimm beide Flussufer ins Bild. Drehe die 3D-Vorschau, um zu sehen, wie die Straßen vom Wasser aus ansteigen.",
     "guide": "Anleitung für World",
-    "allowance": "Maximale Anzahl pro Größe mit den oben genannten Credits",
     "pragueWalk": "Folge in Prag der Brücke bis zum Turm am Ufer. Gehe nach dem ZIP-Import von der Straße durch den Turm auf die Brücke. Ob der Weg frei ist, zeigt erst der Test im Spiel."
   },
   "es": {
@@ -64,7 +61,6 @@
     "terrain": "Sigue el relieve",
     "terrainTip": "Incluye ambas orillas del río. Gira la vista 3D para ver cómo suben las calles desde el agua.",
     "guide": "Guía de World",
-    "allowance": "Máximo de creaciones por tamaño con los créditos indicados",
     "pragueWalk": "En Praga, sigue el puente hasta la torre de la orilla. Tras importar el ZIP, intenta pasar de la calle al puente por la torre. La vista de la superficie no garantiza el paso."
   },
   "fr": {
@@ -81,7 +77,6 @@
     "terrain": "Suivez le relief",
     "terrainTip": "Cadrez les deux rives. Faites pivoter l’aperçu 3D pour voir les rues monter depuis le fleuve.",
     "guide": "Guide de World",
-    "allowance": "Nombre maximal de créations par taille avec les crédits indiqués",
     "pragueWalk": "À Prague, suivez le pont jusqu’à la tour sur la rive. Après avoir importé le ZIP, essayez de rejoindre le pont depuis la rue en passant sous la tour. Seul le jeu permet de vérifier le passage."
   },
   "it": {
@@ -98,7 +93,6 @@
     "terrain": "Segui il terreno",
     "terrainTip": "Inquadra entrambe le rive del fiume. Ruota la vista 3D per vedere le strade salire dall’acqua.",
     "guide": "Guida a World",
-    "allowance": "Numero massimo di creazioni per dimensione con i crediti indicati",
     "pragueWalk": "A Praga, segui il ponte fino alla torre sulla riva. Dopo aver importato lo ZIP, prova a raggiungere il ponte dalla strada passando sotto la torre. Verifica il passaggio nel gioco."
   },
   "pt": {
@@ -115,7 +109,6 @@
     "terrain": "Siga o relevo",
     "terrainTip": "Enquadre ambas as margens do rio. Rode a vista 3D para ver como as ruas sobem a partir da água.",
     "guide": "Guia do World",
-    "allowance": "Máximo de criações por tamanho com os créditos indicados",
     "pragueWalk": "Em Praga, siga a ponte até a torre na margem. Após importar o ZIP, tente ir da rua à ponte passando pela torre. Só no jogo dá para verificar se a passagem está livre."
   },
   "ar": {
@@ -132,7 +125,6 @@
     "terrain": "تتبّع التضاريس",
     "terrainTip": "اجمع ضفتي النهر في المشهد. أدر المعاينة ثلاثية الأبعاد لترى كيف ترتفع الشوارع بعيدًا عن الماء.",
     "guide": "دليل World",
-    "allowance": "الحد الأقصى لعدد عمليات الإنشاء لكل مقاس بالنقاط المذكورة أعلاه",
     "pragueWalk": "في براغ، تتبّع الجسر حتى البرج على الضفة. بعد استيراد ملف ZIP، جرّب المشي من الشارع عبر البرج إلى الجسر. لا تكفي معاينة السطح للتأكد من إمكانية العبور."
   },
   "ko": {
@@ -149,7 +141,6 @@
     "terrain": "지형 따라가기",
     "terrainTip": "강 양쪽을 화면에 담고 3D 미리보기를 돌려 강변에서 길이 어떻게 높아지는지 살펴보세요.",
     "guide": "World 가이드",
-    "allowance": "위 크레딧으로 한 가지 크기만 만들 때 최대 생성 횟수",
     "pragueWalk": "프라하의 다리를 따라 강가의 탑을 찾아보세요. ZIP을 가져온 뒤 거리에서 탑을 지나 다리까지 걸어 보세요. 지표면 미리보기만으로는 통행 여부를 알 수 없어요."
   },
   "ja": {
@@ -166,7 +157,6 @@
     "terrain": "地形をたどる",
     "terrainTip": "川の両岸を収めて3Dプレビューを回すと、水辺から坂道が続く様子を確認できます。",
     "guide": "World ガイド",
-    "allowance": "上記のクレジットを同じサイズだけに使った場合の最大作成数",
     "pragueWalk": "プラハの橋を岸の塔までたどります。ZIP の読み込み後、通りから塔を抜けて橋に出られるかゲーム内で確かめましょう。地表プレビューだけでは通れるか分かりません。"
   }
 }

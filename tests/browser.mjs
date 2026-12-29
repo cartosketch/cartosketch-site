@@ -75,7 +75,7 @@ try {
       r.request().postDataJSON().event === "marketing_cta_click",
   );
   await page.evaluate(() => {
-    const a = document.querySelector('a[href^="/dash/dioramas/new"]');
+    const a = document.querySelector('main a[href="/dash/billing"]');
     a.addEventListener("click", (e) => e.preventDefault());
     a.click();
   });
@@ -92,7 +92,7 @@ try {
   );
   assert.equal(
     metrics.find((x) => x.event === "marketing_cta_click").subject,
-    "diorama",
+    "dashboard",
   );
   const view = page.waitForResponse(
     (r) =>

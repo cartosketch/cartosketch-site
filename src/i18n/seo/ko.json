@@ -225,7 +225,7 @@
   },
   "/pricing": {
     "title": "요금제 — Cartosketch",
-    "description": "Cartosketch는 $5부터 시작합니다. Credit Pack(크레딧 5, 최대 2K, 무기한), Plus($10/월, 크레딧 30, 최대 2K), Pro($20/월, 크레딧 100, 최대 2K). 신규 계정에는 무료 크레딧 1개가 제공되며 카드 등록이 필요 없습니다.",
+    "description": "Cartosketch는 $5부터 시작합니다. Credit Pack(크레딧 5, 최대 2K), Plus($10/월, 크레딧 30, 최대 2K), Pro($20/월, 크레딧 100, 최대 2K). 신규 계정에는 무료 크레딧 1개가 제공되며 카드 등록이 필요 없습니다.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — AI 기반의 실제 Map 및 GPX Route 아트 생성기",
     "canonical": "https://cartosketch.com/ko/pricing",
@@ -237,7 +237,7 @@
         "name": "Cartosketch 가격",
         "url": "https://cartosketch.com/ko/pricing",
         "inLanguage": "ko",
-        "description": "Cartosketch는 $5부터 시작합니다. Credit Pack(크레딧 5, 최대 2K, 무기한), Plus($10/월, 크레딧 30, 최대 2K), Pro($20/월, 크레딧 100, 최대 2K). 신규 계정에는 무료 크레딧 1개가 제공되며 카드 등록이 필요 없습니다.",
+        "description": "Cartosketch는 $5부터 시작합니다. Credit Pack(크레딧 5, 최대 2K), Plus($10/월, 크레딧 30, 최대 2K), Pro($20/월, 크레딧 100, 최대 2K). 신규 계정에는 무료 크레딧 1개가 제공되며 카드 등록이 필요 없습니다.",
         "offers": {
           "@type": "AggregateOffer",
           "priceCurrency": "USD",

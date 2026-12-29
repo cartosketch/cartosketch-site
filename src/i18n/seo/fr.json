@@ -225,7 +225,7 @@
   },
   "/pricing": {
     "title": "Tarifs — Cartosketch",
-    "description": "Les formules Cartosketch démarrent à 5 $. Credit Pack (5 crédits, jusqu'à 2K, sans expiration), Plus (10 $/mois, 30 crédits, jusqu'à 2K), Pro (20 $/mois, 100 crédits, jusqu'à 2K). Chaque compte reçoit 1 crédit gratuit — sans carte.",
+    "description": "Les formules Cartosketch démarrent à 5 $. Credit Pack (5 crédits, jusqu'à 2K), Plus (10 $/mois, 30 crédits, jusqu'à 2K), Pro (20 $/mois, 100 crédits, jusqu'à 2K). Chaque compte reçoit 1 crédit gratuit — sans carte.",
     "image": "https://cartosketch.com/og/cartosketch.jpg",
     "alt": "Cartosketch — Outil de stylisation de cartes par IA",
     "canonical": "https://cartosketch.com/fr/pricing",
@@ -237,7 +237,7 @@
         "name": "Tarifs Cartosketch",
         "url": "https://cartosketch.com/fr/pricing",
         "inLanguage": "fr",
-        "description": "Les formules Cartosketch démarrent à 5 $. Credit Pack (5 crédits, jusqu'à 2K, sans expiration), Plus (10 $/mois, 30 crédits, jusqu'à 2K), Pro (20 $/mois, 100 crédits, jusqu'à 2K). Chaque compte reçoit 1 crédit gratuit — sans carte.",
+        "description": "Les formules Cartosketch démarrent à 5 $. Credit Pack (5 crédits, jusqu'à 2K), Plus (10 $/mois, 30 crédits, jusqu'à 2K), Pro (20 $/mois, 100 crédits, jusqu'à 2K). Chaque compte reçoit 1 crédit gratuit — sans carte.",
         "offers": {
           "@type": "AggregateOffer",
           "priceCurrency": "USD",
