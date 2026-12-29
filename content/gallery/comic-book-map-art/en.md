@@ -5,7 +5,7 @@ description: Turn a real city, neighbourhood, or downtown into comic book map ar
   Mapbox geography, print-ready up to 2K.
 category: Style Guide
 date: '2026-06-15'
-updated: '2026-12-28'
+updated: '2026-12-29'
 author: Jack Pan
 readingTime: 5 min read
 ctaHref: "/dash/maps/new"
@@ -43,7 +43,7 @@ Pick an intersection in the comic and count the blocks to the river. Now look be
 :::image src="/content-examples/2026-12/diorama/chicago/0.webp" alt="An oblique view of Chicago with streets disappearing behind the nearest towers" caption="Same city, different frames. This miniature spans 512 m. [Change angles to look between the towers](/guides#diorama-examples)."
 :::
 
-[Map](/dash/maps/new) · [Diorama](/dash/dioramas/new?lat=41.8816&lng=-87.6318&size=512) · Pan the map to frame the whole model. Choose 256 × 256 m for 5 credits or 512 × 512 m for 8 credits. Quotes are free. Pay only on delivery.
+[Map](/dash/maps/new) · [Diorama](/dash/dioramas/new?lat=41.8816&lng=-87.6318&size=512) · The whole visible map becomes your model. Get a free recommendation and choose either mode. Pay only on delivery. At 256 m, Standard costs 2 credits and Detailed costs 5. At 512 m, the prices are 3 and 8 credits respectively.
 
 Miniature map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). [Mapzen terrain credits](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
 

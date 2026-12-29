@@ -32,7 +32,7 @@ updated: '2026-12-29'
 
 [디오라마를 회전](/guides/create-a-3d-city-diorama)하고 GLB를 저장하세요. 강변을 걸으려면 [Minecraft 에디션을 확인](/guides/minecraft-world-java-vs-bedrock)한 뒤 [저장 파일을 불러오세요](/guides/turn-any-location-into-a-minecraft-world).
 
-두 유형 모두 화면에 보이는 지도 전체를 사용합니다. Diorama는 256 m에 5크레딧, 512 m에 8크레딧입니다. [World](/ko/real-world-minecraft-generator)의 지구에서는 512 m, 1024 m, 2048 m에 각각 1, 2, 3크레딧이 듭니다. 완성된 후에만 차감됩니다.
+두 유형 모두 화면에 보이는 지도 전체를 사용합니다. Diorama · 256 m와 512 m의 표준 모델링은 각각 2, 3크레딧이며 정밀 모델링은 각각 5, 8크레딧입니다. [World](/ko/real-world-minecraft-generator)의 지구에서는 512 m, 1024 m, 2048 m에 각각 1, 2, 3크레딧이 듭니다. 완성된 후에만 차감됩니다.
 
 선물 쇼핑? [수신자가 열 수 있는 파일 선택](/use-cases).
 

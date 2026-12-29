@@ -32,7 +32,7 @@ updated: '2026-12-29'
 
 想看清桥墩，可以[旋转微缩模型](/guides/create-a-3d-city-diorama)，把 GLB 下载到本地。想沿岸散步，先[核对游戏版本](/guides/minecraft-world-java-vs-bedrock)，再[导入存档](/guides/turn-any-location-into-a-minecraft-world)。
 
-两种作品都使用整张可见地图。Diorama 的 256 米和 512 米档分别需要 5 和 8 积分。[World](/zh/real-world-minecraft-generator) 的地球档位为 512 米、1024 米和 2048 米，分别需要 1、2 和 3 积分。成功交付才扣点。
+两种作品都使用整张可见地图。 Diorama · 256 米和 512 米两档，标准建模分别需 2、3 积分，精细建模分别需 5、8 积分。[World](/zh/real-world-minecraft-generator) 的地球档位为 512 米、1024 米和 2048 米，分别需要 1、2 和 3 积分。成功交付才扣点。
 
 还没决定送什么？[按收礼人能打开的文件来选](/use-cases)。
 

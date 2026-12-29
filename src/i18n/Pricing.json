@@ -11,30 +11,6 @@
     "pt": "Preços simples e transparentes",
     "zh": "简单透明的定价"
   },
-  "text256256M5Credits": {
-    "en": "256 × 256 m · 5 credits",
-    "ar": "256 × 256 م · 5 نقاط",
-    "de": "256 × 256 m · 5 Credits",
-    "es": "256 × 256 m · 5 créditos",
-    "fr": "256 × 256 m · 5 crédits",
-    "it": "256 × 256 m · 5 crediti",
-    "ja": "256 × 256 m · 5 クレジット",
-    "ko": "256 × 256m · 5크레딧",
-    "pt": "256 × 256 m · 5 créditos",
-    "zh": "256 × 256 米 · 5 积分"
-  },
-  "text512512M8Credits": {
-    "en": "512 × 512 m · 8 credits",
-    "ar": "512 × 512 م · 8 نقاط",
-    "de": "512 × 512 m · 8 Credits",
-    "es": "512 × 512 m · 8 créditos",
-    "fr": "512 × 512 m · 8 crédits",
-    "it": "512 × 512 m · 8 crediti",
-    "ja": "512 × 512 m · 8 クレジット",
-    "ko": "512 × 512m · 8크레딧",
-    "pt": "512 × 512 m · 8 créditos",
-    "zh": "512 × 512 米 · 8 积分"
-  },
   "textCompareAllPlansSideBy": {
     "en": "Compare all plans side by side",
     "ar": "قارن كل الخطط جنبًا إلى جنب",
@@ -610,5 +586,41 @@
     "ko": "버전 편집",
     "pt": "Editar versão",
     "zh": "编辑作品版本"
+  },
+  "dioramaSmall": {
+    "en": "256 × 256 m · Standard 2 credits · Detailed 5 credits",
+    "zh": "256 × 256 米 · 标准 2 积分 · 精细 5 积分",
+    "de": "256 × 256 m · Standard 2 Credits · Detailliert 5 Credits",
+    "es": "256 × 256 m · Estándar 2 créditos · Detallado 5 créditos",
+    "fr": "256 × 256 m · Standard 2 crédits · Détaillé 5 crédits",
+    "it": "256 × 256 m · Standard 2 crediti · Dettagliato 5 crediti",
+    "pt": "256 × 256 m · Padrão 2 créditos · Detalhado 5 créditos",
+    "ar": "256 × 256 m · قياسي 2 أرصدة · مفصّل 5 أرصدة",
+    "ko": "256 × 256 m · 표준 2 크레딧 · 정밀 5 크레딧",
+    "ja": "256 × 256 m · 標準 2 クレジット · 詳細 5 クレジット"
+  },
+  "dioramaLarge": {
+    "en": "512 × 512 m · Standard 3 credits · Detailed 8 credits",
+    "zh": "512 × 512 米 · 标准 3 积分 · 精细 8 积分",
+    "de": "512 × 512 m · Standard 3 Credits · Detailliert 8 Credits",
+    "es": "512 × 512 m · Estándar 3 créditos · Detallado 8 créditos",
+    "fr": "512 × 512 m · Standard 3 crédits · Détaillé 8 crédits",
+    "it": "512 × 512 m · Standard 3 crediti · Dettagliato 8 crediti",
+    "pt": "512 × 512 m · Padrão 3 créditos · Detalhado 8 créditos",
+    "ar": "512 × 512 m · قياسي 3 أرصدة · مفصّل 8 أرصدة",
+    "ko": "512 × 512 m · 표준 3 크레딧 · 정밀 8 크레딧",
+    "ja": "512 × 512 m · 標準 3 クレジット · 詳細 8 クレジット"
+  },
+  "dioramaIntro": {
+    "en": "Standard builds streets, terrain and buildings procedurally. Detailed uses Astra to refine roofs and facades. Get a free recommendation for the whole map in view, then choose your mode. Pay only on delivery.",
+    "zh": "标准建模用程序生成街道、地形和建筑。精细建模用 Astra 丰富屋顶和立面细节。整张可见地图就是模型范围，免费预检后可按推荐或自行选择，成功交付才扣积分。",
+    "de": "Standard erstellt Straßen, Gelände und Gebäude prozedural. Detailliert verfeinert Dächer und Fassaden mit Astra. Lass dir für den gesamten Kartenausschnitt kostenlos einen Modus empfehlen und wähle selbst. Du zahlst erst bei Lieferung.",
+    "es": "El modo estándar genera calles, terreno y edificios mediante algoritmos. El detallado usa Astra para afinar fachadas y tejados. Recibe una recomendación gratuita para todo el mapa visible y elige el modo. Solo pagas al recibir el modelo.",
+    "fr": "Le mode standard génère les rues, le relief et les bâtiments par calcul. Le mode détaillé affine les toits et façades avec Astra. Obtenez une recommandation gratuite pour toute la carte visible, puis choisissez. Paiement à la livraison.",
+    "it": "La modalità standard genera strade, terreno ed edifici con algoritmi. Quella dettagliata usa Astra per rifinire tetti e facciate. Ricevi un consiglio gratuito per tutta la mappa visibile e scegli la modalità. Paghi solo alla consegna.",
+    "pt": "O modo padrão gera ruas, terreno e edifícios por algoritmos. O modo detalhado usa o Astra para refinar telhados e fachadas. Receba uma recomendação gratuita para todo o mapa visível e escolha o modo. Só paga na entrega.",
+    "ar": "يولّد الوضع القياسي الشوارع والتضاريس والمباني برمجيًا، ويستخدم الوضع المفصّل Astra لإضافة تفاصيل الأسطح والواجهات. احصل على توصية مجانية لكامل الخريطة الظاهرة واختر الوضع بنفسك. لا تُخصم الأرصدة إلا عند التسليم.",
+    "ko": "표준은 도로와 지형, 건물을 절차적으로 생성하고 정밀은 Astra로 지붕과 외벽의 디테일을 더합니다. 보이는 지도 전체를 무료로 확인한 후 추천을 참고해 방식을 선택하세요. 완성된 모델을 받을 때만 크레딧이 차감됩니다.",
+    "ja": "標準では道路、地形、建物をプログラムで生成し、詳細では Astra で屋根や外壁を細かく仕上げます。表示中の地図全体が対象です。無料の事前チェックでおすすめを確認し、モードを選べます。クレジットは完成時にのみ消費します。"
   }
 }

@@ -72,7 +72,7 @@ const recent=[...articles.keys()].filter(path=>path.startsWith('/guides/')&&!cur
       <header class="max-w-2xl space-y-2">
         <p class="text-xs font-semibold uppercase tracking-widest text-primary">Diorama</p>
         <h2 id="diorama-heading" class="font-heading text-3xl font-bold tracking-tight">{copy.textExploreACityBlockIn[lang]}</h2>
-        <p class="text-muted-foreground">{copy.textTurnTheModelToSee[lang]}</p>
+        <p class="text-muted-foreground">{prices.dioramaIntro[lang]}</p>
       </header>
       <div class="grid gap-5 md:grid-cols-3">
         <article class="flex min-w-0 flex-col overflow-hidden rounded-2xl border border-border bg-card" data-city-views data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DLondonNottingHill[lang]}>
@@ -96,7 +96,7 @@ const recent=[...articles.keys()].filter(path=>path.startsWith('/guides/')&&!cur
             </div>
             <h3 class="text-lg font-semibold tracking-tight">{copy.dataaltNottingHillLondon[lang]}</h3>
             <p class="grow text-sm text-muted-foreground">{copy.datacaptionFollowTheTerracesAroundThe[lang]}</p>
-            <p class="text-sm font-medium">{copy.text256256M5Credits[lang]}</p>
+            <p class="text-sm font-medium">{prices.dioramaSmall[lang]}</p>
             <a class="rounded-full bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground hover:bg-primary/90" href="/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256" aria-label={copy.arialabelUseThisAreaNottingHill[lang]}>{copy.textUseThisArea[lang]}</a>
           </div>
         </article>
@@ -121,7 +121,7 @@ const recent=[...articles.keys()].filter(path=>path.startsWith('/guides/')&&!cur
             </div>
             <h3 class="text-lg font-semibold tracking-tight">{copy.dataaltTheLoopChicago[lang]}</h3>
             <p class="grow text-sm text-muted-foreground">{copy.datacaptionFindTheStreetHiddenBehind[lang]}</p>
-            <p class="text-sm font-medium">{prices.text512512M8Credits[lang]}</p>
+            <p class="text-sm font-medium">{prices.dioramaLarge[lang]}</p>
             <a class="rounded-full bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground hover:bg-primary/90" href="/dash/dioramas/new?lat=41.8816&lng=-87.6318&size=512" aria-label={copy.arialabelUseThisAreaTheLoop[lang]}>{copy.textUseThisArea[lang]}</a>
           </div>
         </article>
@@ -146,7 +146,7 @@ const recent=[...articles.keys()].filter(path=>path.startsWith('/guides/')&&!cur
             </div>
             <h3 class="text-lg font-semibold tracking-tight">{copy.dataaltPonteVecchioFlorence[lang]}</h3>
             <p class="grow text-sm text-muted-foreground">{copy.datacaptionTraceTheShopsAcrossThe[lang]}</p>
-            <p class="text-sm font-medium">{prices.text512512M8Credits[lang]}</p>
+            <p class="text-sm font-medium">{prices.dioramaLarge[lang]}</p>
             <a class="rounded-full bg-primary px-4 py-3 text-center text-sm font-semibold text-primary-foreground hover:bg-primary/90" href="/dash/dioramas/new?lat=43.768&lng=11.2531&size=512" aria-label={copy.arialabelUseThisAreaPonteVecchio[lang]}>{copy.textUseThisArea[lang]}</a>
           </div>
         </article>
@@ -256,7 +256,7 @@ const recent=[...articles.keys()].filter(path=>path.startsWith('/guides/')&&!cur
         <section id="diorama" class="rounded-lg border border-border bg-card p-5 shadow-xs" data-guides-search-section>
           <div class="space-y-1">
             <h3 class="font-heading text-xl font-bold text-foreground">Diorama · 3D</h3>
-            <p class="text-sm leading-relaxed text-muted-foreground">{copy.textTurnTheModelToSee[lang]}</p>
+            <p class="text-sm leading-relaxed text-muted-foreground">{prices.dioramaIntro[lang]}</p>
           </div>
           <div class="mt-5 space-y-3">
             <a href={localize(lang,"/guides/inspect-bridges-in-a-diorama")} class="group block rounded-md border border-border/60 bg-background p-3 transition-colors hover:border-primary/50" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextDiorama3DWhyABridge[lang]}>
@@ -437,7 +437,7 @@ const recent=[...articles.keys()].filter(path=>path.startsWith('/guides/')&&!cur
               <path stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"></path>
             </svg>
           </summary>
-          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">{copy.text256256M5Credits2[lang]}</p>
+          <p class="mt-3 text-sm leading-relaxed text-muted-foreground">{copy.dioramaAnswer[lang]}</p>
         </details>
         <details class="group rounded-lg border border-border bg-card p-4 shadow-xs" data-guides-search-item data-guides-search-text={copy.dataguidessearchtextHowDoCartosketchCreditsWork[lang]}>
           <summary class="flex cursor-pointer list-none items-start justify-between gap-3 text-sm font-semibold text-foreground">

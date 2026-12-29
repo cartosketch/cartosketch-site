@@ -37,7 +37,7 @@ Choose Map for a Minecraft-style picture or World for a playable Minecraft Java 
 
 For Map and Route artwork, choose the style and composition first. Free access generates at 1K. Plus/Pro or a remaining credit-pack balance unlocks 2K; 1K and 2K cost 1 and 2 credits per successful image generation respectively. Every account can select the supported regular aspect ratios.
 
-For a [Diorama](/guides/create-a-3d-city-diorama), ask for a 3D model of a street. Pan the map to frame the whole model. Choose 256 × 256 m for 5 credits or 512 × 512 m for 8 credits. Quotes are free. Pay only on delivery. The price is the same for procedural modeling and Astra.
+[Diorama](/guides/create-a-3d-city-diorama) · Ask for a 3D model of a street. The whole visible map becomes your model. Get a free recommendation and choose either mode. Pay only on delivery. At 256 m, Standard costs 2 credits and Detailed costs 5. At 512 m, the prices are 3 and 8 credits respectively.
 
 Open [World](/dash/worlds/new) and choose Earth, the Moon or Mars. Search for a landmark, or ask in [chat](/dash/chats) for a World around Copernicus crater on the Moon or Olympus Mons on Mars. A World has 256, 512 or 1024 blocks per side for 1, 2 or 3 credits. The middle size is the default.
 

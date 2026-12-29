@@ -40,6 +40,6 @@ aiDisclosure: "ミニチュアには AI 支援の詳細があります。 ウォ
 
 模型を共有するには GLB を含む Diorama の ZIP を送ります。一緒に橋を渡るには、[相手の Minecraft エディションを確認](/guides/minecraft-world-java-vs-bedrock)してから World の ZIP を送ります。
 
-どちらも表示中の地図全体を使います。Diorama は 256 m で 5 クレジット、512 m で 8 クレジットです。[World](/ja/real-world-minecraft-generator) の地球では 512 m、1024 m、2048 m の順に 1、2、3 クレジットです。完成時にのみ消費します。
+どちらも表示中の地図全体を使います。 Diorama · 256 m、512 m の順に、標準は 2、3 クレジット、詳細は 5、8 クレジットです。[World](/ja/real-world-minecraft-generator) の地球では 512 m、1024 m、2048 m の順に 1、2、3 クレジットです。完成時にのみ消費します。
 
 Map と地形のソース © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

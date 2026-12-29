@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-29",
+    "title": {
+      "en": "Diorama · Standard modeling / Detailed modeling",
+      "zh": "Diorama · 标准建模 / 精细建模",
+      "de": "Diorama · Standardmodellierung / Detailmodellierung",
+      "es": "Diorama · Modelado estándar / Modelado detallado",
+      "fr": "Diorama · Modélisation standard / Modélisation détaillée",
+      "it": "Diorama · Modellazione standard / Modellazione dettagliata",
+      "pt": "Diorama · Modelação padrão / Modelação detalhada",
+      "ar": "Diorama · نمذجة قياسية / نمذجة مفصّلة",
+      "ko": "Diorama · 표준 모델링 / 정밀 모델링",
+      "ja": "Diorama · 標準モデリング / 詳細モデリング"
+    },
+    "summary": {
+      "en": "The whole visible map becomes your model. Get a free recommendation and choose either mode. Pay only on delivery. At 256 m, Standard costs 2 credits and Detailed costs 5. At 512 m, the prices are 3 and 8 credits respectively.",
+      "zh": "整张可见地图就是模型范围。免费预检后，系统给出推荐，你可以自行选择建模方式。成功交付才扣积分。 256 米和 512 米两档，标准建模分别需 2、3 积分，精细建模分别需 5、8 积分。",
+      "de": "Der gesamte sichtbare Kartenausschnitt wird zum Modell. Nach der kostenlosen Empfehlung wählst du den Modus selbst. Du zahlst erst bei Lieferung. Für 256 m und 512 m kostet Standard 2 bzw. 3 Credits, die Detailmodellierung 5 bzw. 8 Credits.",
+      "es": "Todo el mapa visible se convierte en tu modelo. Recibe una recomendación gratuita y elige el modo. Solo pagas al recibirlo. Para 256 m y 512 m, el modo estándar cuesta 2 y 3 créditos respectivamente, y el detallado 5 y 8 créditos.",
+      "fr": "Toute la carte visible devient votre modèle. Après la recommandation gratuite, choisissez votre mode. Vous payez à la livraison. Pour 256 m et 512 m, le mode standard coûte respectivement 2 et 3 crédits, le mode détaillé 5 et 8 crédits.",
+      "it": "Il modello comprende tutta la mappa visibile. Dopo il controllo gratuito, valuta il suggerimento e scegli la modalità. Paghi solo alla consegna. Per 256 m e 512 m, la modalità standard costa rispettivamente 2 e 3 crediti, quella dettagliata 5 e 8 crediti.",
+      "pt": "Toda a área visível do mapa passa para o modelo. Após a recomendação gratuita, escolha o modo. Só paga na entrega. Para 256 m e 512 m, o modo padrão custa 2 e 3 créditos, respetivamente, e o modo detalhado custa 5 e 8 créditos.",
+      "ar": "يشمل النموذج كامل الخريطة الظاهرة. راجع التوصية المجانية واختر الوضع المناسب لك. لا تُخصم الأرصدة إلا عند التسليم. لمقاسي 256 و512 مترًا على الترتيب، تكلّف النمذجة القياسية رصيدين و3 أرصدة، والمفصّلة 5 و8 أرصدة.",
+      "ko": "지도에 보이는 전체 영역이 모델이 됩니다. 무료 확인 후 추천을 참고해 원하는 방식을 선택하세요. 완성된 모델을 받을 때만 결제됩니다. 256 m와 512 m의 표준 모델링은 각각 2, 3크레딧이며 정밀 모델링은 각각 5, 8크레딧입니다.",
+      "ja": "地図に表示された範囲全体が模型になります。無料チェック後におすすめを確認し、モードを選べます。完成時にのみ課金されます。 256 m、512 m の順に、標準は 2、3 クレジット、詳細は 5、8 クレジットです。"
+    },
+    "sections": []
+  },
+  {
     "date": "2026-12-28",
     "title": {
       "en": "Build a Minecraft world on Earth, the Moon or Mars",
@@ -65,16 +93,16 @@
         "tag": "feature",
         "items": [
           {
-            "en": "Diorama introduced square map framing. Today, Get quote is free and delivery costs 5 credits for 256 × 256 m or 8 credits for 512 × 512 m. The ZIP includes the GLB and preview.",
-            "fr": "Diorama a introduit le cadrage de la carte carrée. Aujourd'hui, Get quote est gratuit et la livraison coûte 5 crédits pour 256 × 256 m ou 8 crédits pour 512 × 512 m. Le ZIP comprend le GLB et l'aperçu.",
-            "de": "Diorama führte quadratische Kartenrahmen ein. Heute ist Get quote kostenlos und die Lieferung kostet 5 Credits für 256 × 256 m oder 8 Credits für 512 × 512 m. Das ZIP enthält das GLB und die Vorschau.",
-            "es": "Diorama introdujo el marco de mapa cuadrado. Hoy, Get quote es gratuito y la entrega cuesta 5 créditos para 256 × 256 m o 8 créditos para 512 × 512 m. El ZIP incluye el GLB y la vista previa.",
-            "it": "Diorama ha introdotto l'inquadratura della mappa quadrata. Oggi, Get quote è gratuito e costa 5 crediti per 256 × 256 m o 8 crediti per 512 × 512 m. Lo ZIP include GLB e Anteprima.",
-            "pt": "Diorama introduziu o enquadramento de mapas quadrados. Hoje, o Get quote é gratuito e a entrega custa 5 créditos para 256 × 256 m ou 8 créditos para 512 × 512 m. O ZIP inclui o GLB e o Preview.",
-            "ar": "قدم Diorama تأطير خريطة مربعة. اليوم ، Get quote مجاني ويكلف التوصيل 5 أرصدة لـ 256 × 256 m أو 8 أرصدة لـ 512 × 512 m. يتضمن ZIP GLB ومعاينة.",
-            "ko": "Diorama는 정사각형 맵 프레임을 도입했습니다. 오늘날 Get quote는 무료이며 배송료는 256 × 256 m의 경우 5크레딧 또는 512 × 512 m의 경우 8크레딧입니다. ZIP에는 GLB 및 미리보기가 포함되어 있습니다.",
-            "ja": "Diorama は、スクエア マップ フレーミングを導入しました。 現在、Get quote は無料で、配送料は 256 × 256 m の場合は 5 クレジット、512 × 512 m の場合は 8 クレジットです。 ZIP には、GLB とプレビューが含まれています。",
-            "zh": "Diorama 引入了正方形地图框架。 今天，Get quote 是免费的，256 × 256 m 的交付费用为 5 个积分，512 × 512 m 的交付费用为 8 个积分。 ZIP 包括 GLB 和预览。"
+            "en": "Diorama introduced square map framing. The ZIP includes the GLB and preview.",
+            "fr": "Diorama a introduit le cadrage de la carte carrée. Le ZIP comprend le GLB et l'aperçu.",
+            "de": "Diorama führte quadratische Kartenrahmen ein. Das ZIP enthält das GLB und die Vorschau.",
+            "es": "Diorama introdujo el marco de mapa cuadrado. El ZIP incluye el GLB y la vista previa.",
+            "it": "Diorama ha introdotto l'inquadratura della mappa quadrata. Lo ZIP include GLB e Anteprima.",
+            "pt": "Diorama introduziu o enquadramento de mapas quadrados. O ZIP inclui o GLB e o Preview.",
+            "ar": "قدم Diorama تأطير خريطة مربعة. يتضمن ZIP GLB ومعاينة.",
+            "ko": "Diorama는 정사각형 맵 프레임을 도입했습니다. ZIP에는 GLB 및 미리보기가 포함되어 있습니다.",
+            "ja": "Diorama は、スクエア マップ フレーミングを導入しました。 ZIP には、GLB とプレビューが含まれています。",
+            "zh": "Diorama 引入了正方形地图框架。 ZIP 包括 GLB 和预览。"
           },
           {
             "en": "London, Chicago and Florence have eight sample views each. Open a location to frame your own 256 m or 512 m model.",

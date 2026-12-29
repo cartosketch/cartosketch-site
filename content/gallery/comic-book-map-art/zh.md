@@ -4,7 +4,7 @@ description: 把真实的城市、街区或市中心变成漫画风格的地图�
   2K 打印。
 category: 风格指南
 date: '2026-06-15'
-updated: '2026-12-28'
+updated: '2026-12-29'
 author: Jack Pan
 readingTime: 约 5 分钟阅读
 ctaHref: "/dash/maps/new"
@@ -42,7 +42,7 @@ ctaHref: "/dash/maps/new"
 :::image src="/content-examples/2026-12/diorama/chicago/0.webp" alt="芝加哥高楼之间的道路从斜上方看去，部分被前排建筑遮住" caption="同一座城，两处不同的取景。这里是边长 512 米的芝加哥微缩模型。[转动视角看楼间的街道](/guides#diorama-examples)。"
 :::
 
-[Map](/dash/maps/new) · [Diorama](/dash/dioramas/new?lat=41.8816&lng=-87.6318&size=512) · 平移地图，整张可见地图就是模型范围。256 × 256 米需要 5 积分，512 × 512 米需要 8 积分。报价免费，成功交付才扣点。
+[Map](/dash/maps/new) · [Diorama](/dash/dioramas/new?lat=41.8816&lng=-87.6318&size=512) · 整张可见地图就是模型范围。免费预检后，系统给出推荐，你可以自行选择建模方式。成功交付才扣积分。 256 米和 512 米两档，标准建模分别需 2、3 积分，精细建模分别需 5、8 积分。
 
 地图数据 © [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright)。[Mapzen 地形署名](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)。
 

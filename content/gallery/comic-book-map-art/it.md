@@ -3,7 +3,7 @@ title: 'Mappe a fumetti: trasforma una città in una tavola pop'
 description: 'Segui il fiume di Chicago tra contorni neri, colori piatti e retini. Crea una mappa a fumetti e scegli la risoluzione per la stampa.'
 category: Guida agli stili
 date: '2026-06-15'
-updated: '2026-12-28'
+updated: '2026-12-29'
 author: Jack Pan
 readingTime: 3 min di lettura
 ctaHref: "/dash/maps/new"
@@ -40,7 +40,7 @@ Scegli un incrocio e conta gli isolati fino al fiume. Abbassa lo sguardo all’a
 :::image src="/content-examples/2026-12/diorama/chicago/0.webp" alt="Vista obliqua di Chicago con le strade nascoste dalle torri in primo piano" caption="Due inquadrature della stessa città. La miniatura misura 512 m per lato. [Cambia angolazione per vedere tra le torri](/guides#diorama-examples)."
 :::
 
-Apri [Map](/dash/maps/new) per l’illustrazione o [Diorama](/dash/dioramas/new?lat=41.8816&lng=-87.6318&size=512) per il modello. Sposta la mappa fino a inquadrare l’intera scena. Il preventivo è gratuito. Alla consegna paghi 5 crediti per 256 × 256 m o 8 per 512 × 512 m.
+Apri [Map](/dash/maps/new) per l’illustrazione o [Diorama](/dash/dioramas/new?lat=41.8816&lng=-87.6318&size=512) · Il modello comprende tutta la mappa visibile. Dopo il controllo gratuito, valuta il suggerimento e scegli la modalità. Paghi solo alla consegna. Per 256 m e 512 m, la modalità standard costa rispettivamente 2 e 3 crediti, quella dettagliata 5 e 8 crediti.
 
 Dati della miniatura © [collaboratori di OpenStreetMap](https://www.openstreetmap.org/copyright). [Crediti per il terreno Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
 

@@ -191,18 +191,6 @@
     "pt": "Solução de problemas",
     "zh": "故障排查"
   },
-  "textTurnTheModelToSee": {
-    "en": "Pan the map to frame the whole model. Choose 256 × 256 m for 5 credits or 512 × 512 m for 8 credits. Quotes are free. Pay only on delivery.",
-    "ar": "حرّك الخريطة لتأطير النموذج بأكمله. اختر 256 × 256 م مقابل 5 أرصدة أو 512 × 512 م مقابل 8 أرصدة. عرض السعر مجاني والدفع عند التسليم فقط.",
-    "de": "Verschiebe die Karte, bis der Ausschnitt passt. Die gesamte Ansicht wird zum Modell. 256 × 256 m kosten 5 Credits, 512 × 512 m kosten 8 Credits. Das Angebot ist kostenlos. Du zahlst erst bei Lieferung.",
-    "es": "Mueve el mapa para encuadrar el modelo completo. Elige 256 × 256 m por 5 créditos o 512 × 512 m por 8 créditos. El presupuesto es gratis. Solo pagas al recibir el modelo.",
-    "fr": "Déplacez la carte pour cadrer le modèle entier. Choisissez 256 × 256 m pour 5 crédits ou 512 × 512 m pour 8 crédits. Le devis est gratuit. Vous payez uniquement à la livraison.",
-    "it": "Sposta la mappa per inquadrare l’intero modello. Scegli 256 × 256 m per 5 crediti o 512 × 512 m per 8 crediti. Il preventivo è gratuito. Paghi solo alla consegna.",
-    "ja": "地図を動かして構図を決めると、表示範囲全体が模型になります。256 × 256 m は 5 クレジット、512 × 512 m は 8 クレジットです。見積もりは無料で、完成時にのみ課金されます。",
-    "ko": "지도를 움직여 구도를 잡으세요. 화면에 보이는 지도 전체가 모델이 됩니다. 256 × 256 m는 5크레딧, 512 × 512 m는 8크레딧입니다. 견적은 무료이며 완성된 모델을 받을 때만 결제합니다.",
-    "pt": "Mova o mapa para enquadrar o modelo inteiro. Escolha 256 × 256 m por 5 créditos ou 512 × 512 m por 8 créditos. O orçamento é grátis. Você só paga na entrega.",
-    "zh": "平移地图，整张可见地图就是模型范围。256 × 256 米需要 5 积分，512 × 512 米需要 8 积分。报价免费，成功交付才扣点。"
-  },
   "dataguidessearchtextDiorama3DLondonNottingHill": {
     "en": "Diorama 3D london Notting Hill, London Follow the terraces around the bend. 256",
     "ar": "Diorama 3D london نوتينغ هيل، لندن تتبّع صفوف المنازل عند المنعطف. 256",
@@ -298,18 +286,6 @@
     "ko": "다음 시점 · 런던 노팅힐",
     "pt": "Próxima vista · Notting Hill, Londres",
     "zh": "下一个视角 · 伦敦 · 诺丁山"
-  },
-  "text256256M5Credits": {
-    "en": "256 × 256 m · 5 credits",
-    "ar": "256 × 256 م · 5 نقاط",
-    "de": "256 × 256 m · 5 Credits",
-    "es": "256 × 256 m · 5 créditos",
-    "fr": "256 × 256 m · 5 crédits",
-    "it": "256 × 256 m · 5 crediti",
-    "ja": "256 × 256 m · 5 クレジット",
-    "ko": "256 × 256m · 5크레딧",
-    "pt": "256 × 256 m · 5 créditos",
-    "zh": "256 × 256 米 · 5 积分"
   },
   "arialabelUseThisAreaNottingHill": {
     "en": "Open this location · Notting Hill, London",
@@ -648,16 +624,16 @@
     "zh": "从地图选区到下载第一个 3D 城市模型"
   },
   "textTryALondonStreetRead": {
-    "en": "Both sizes use procedural modeling or Astra depending on the buildings in view. Highlight a complete building to use Astra at no extra cost. Quotes are free. Pay only on delivery.",
-    "ar": "يُختار أسلوب النمذجة الإجرائية أو Astra تلقائيًا حسب المباني في كلا المقاسين. حدّد مبنى كاملًا لاستخدام Astra بلا تكلفة إضافية. عرض السعر مجاني والدفع عند التسليم فقط.",
-    "de": "Bei beiden Größen bestimmen die Gebäude, ob das Modell prozedural oder mit Astra erstellt wird. Markiere ein vollständiges Gebäude für Astra ohne Aufpreis. Das Angebot ist kostenlos, du zahlst erst bei Lieferung.",
-    "es": "En ambos tamaños, los edificios determinan si se usa el modelado procedural o Astra. Destaca un edificio completo para usar Astra sin coste adicional. El presupuesto es gratis y solo pagas al recibir el modelo.",
-    "fr": "Pour les deux formats, le choix entre modélisation procédurale et Astra dépend des bâtiments visibles. Mettez en avant un bâtiment entier pour utiliser Astra sans supplément. Devis gratuit, paiement à la livraison.",
-    "it": "Per entrambi i formati, gli edifici determinano la scelta tra modellazione procedurale e Astra. Evidenzia un edificio intero per usare Astra senza sovrapprezzo. Preventivo gratuito, pagamento alla consegna.",
-    "ja": "どちらのサイズでも建物に応じて自動生成方式と Astra が切り替わります。全体が収まる建物を指定すると追加料金なしで Astra を使えます。見積もりは無料で、完成時にのみ課金されます。",
-    "ko": "두 크기 모두 건물에 따라 절차적 모델링 또는 Astra를 자동으로 사용합니다. 건물 전체가 보이는 대상을 강조하면 추가 비용 없이 Astra를 사용합니다. 견적은 무료이며 완성된 모델을 받을 때만 결제합니다.",
-    "pt": "Nos dois tamanhos, os edifícios determinam a escolha entre modelagem procedural e Astra. Destaque um edifício inteiro para usar Astra sem custo extra. O orçamento é grátis e você só paga na entrega.",
-    "zh": "两档尺寸都会根据建筑情况自动选择程序化建模或 Astra。指定一栋完整入镜的重点建筑即可使用 Astra，无需加价。报价免费，成功交付才扣点。"
+    "en": "After the free check, review our recommendation and choose either mode. Selecting a building switches to Detailed. Standard clears the selection.",
+    "ar": "بعد الفحص المجاني، راجع التوصية واختر الوضع الذي تفضّله. يؤدي تحديد مبنى إلى تفعيل النمذجة المفصّلة. يمسح الوضع القياسي التحديد.",
+    "de": "Nach der kostenlosen Prüfung erhältst du eine Empfehlung und kannst frei wählen. Die Gebäudeauswahl aktiviert die Detailmodellierung. Standard hebt die Auswahl auf.",
+    "es": "Tras la comprobación gratuita, consulta nuestra recomendación y elige el modo que prefieras. Elegir un edificio activa el modo detallado. El modo estándar borra la selección.",
+    "fr": "Après la vérification gratuite, consultez notre recommandation et choisissez votre mode. Choisir un bâtiment active le mode détaillé. Le mode standard efface la sélection.",
+    "it": "Dopo il controllo gratuito, leggi il consiglio e scegli la modalità che preferisci. Selezionando un edificio attivi la modalità dettagliata. La modalità standard annulla la selezione.",
+    "ja": "無料チェック後におすすめを確認し、どちらのモードでも選べます。 建物を指定すると詳細モードに切り替わります。標準に戻すと指定が解除されます。",
+    "ko": "무료 확인 후 추천을 참고해 원하는 방식을 선택하세요. 건물을 지정하면 정밀 모델링으로 전환됩니다. 표준 모델링을 선택하면 지정이 해제됩니다.",
+    "pt": "Após a verificação gratuita, consulte a recomendação e escolha o modo que preferir. Selecionar um edifício ativa o modo detalhado. O modo padrão limpa a seleção.",
+    "zh": "免费预检后，系统会推荐一种建模方式，你可以自行选择。 指定重点建筑会切换到精细建模。改选标准建模会取消指定。"
   },
   "textHowToReadA3D": {
     "en": "How to Read a 3D City Diorama",
@@ -1080,40 +1056,40 @@
     "zh": "Diorama · 3D 微缩模型里，为什么桥下像被堵住了？ 从佛罗伦萨老桥的俯视图降到水面，再看卢塞恩和阿姆斯特丹的桥。学习区分桥面、桥墩和水面附近的遮挡。 Diorama 实验手记"
   },
   "dataguidessearchtextDiorama3DMakeYourFirst": {
-    "en": "Both sizes use procedural modeling or Astra depending on the buildings in view. Highlight a complete building to use Astra at no extra cost. Quotes are free. Pay only on delivery.",
-    "ar": "يُختار أسلوب النمذجة الإجرائية أو Astra تلقائيًا حسب المباني في كلا المقاسين. حدّد مبنى كاملًا لاستخدام Astra بلا تكلفة إضافية. عرض السعر مجاني والدفع عند التسليم فقط.",
-    "de": "Bei beiden Größen bestimmen die Gebäude, ob das Modell prozedural oder mit Astra erstellt wird. Markiere ein vollständiges Gebäude für Astra ohne Aufpreis. Das Angebot ist kostenlos, du zahlst erst bei Lieferung.",
-    "es": "En ambos tamaños, los edificios determinan si se usa el modelado procedural o Astra. Destaca un edificio completo para usar Astra sin coste adicional. El presupuesto es gratis y solo pagas al recibir el modelo.",
-    "fr": "Pour les deux formats, le choix entre modélisation procédurale et Astra dépend des bâtiments visibles. Mettez en avant un bâtiment entier pour utiliser Astra sans supplément. Devis gratuit, paiement à la livraison.",
-    "it": "Per entrambi i formati, gli edifici determinano la scelta tra modellazione procedurale e Astra. Evidenzia un edificio intero per usare Astra senza sovrapprezzo. Preventivo gratuito, pagamento alla consegna.",
-    "ja": "どちらのサイズでも建物に応じて自動生成方式と Astra が切り替わります。全体が収まる建物を指定すると追加料金なしで Astra を使えます。見積もりは無料で、完成時にのみ課金されます。",
-    "ko": "두 크기 모두 건물에 따라 절차적 모델링 또는 Astra를 자동으로 사용합니다. 건물 전체가 보이는 대상을 강조하면 추가 비용 없이 Astra를 사용합니다. 견적은 무료이며 완성된 모델을 받을 때만 결제합니다.",
-    "pt": "Nos dois tamanhos, os edifícios determinam a escolha entre modelagem procedural e Astra. Destaque um edifício inteiro para usar Astra sem custo extra. O orçamento é grátis e você só paga na entrega.",
-    "zh": "两档尺寸都会根据建筑情况自动选择程序化建模或 Astra。指定一栋完整入镜的重点建筑即可使用 Astra，无需加价。报价免费，成功交付才扣点。"
+    "en": "After the free check, review our recommendation and choose either mode. Selecting a building switches to Detailed. Standard clears the selection.",
+    "ar": "بعد الفحص المجاني، راجع التوصية واختر الوضع الذي تفضّله. يؤدي تحديد مبنى إلى تفعيل النمذجة المفصّلة. يمسح الوضع القياسي التحديد.",
+    "de": "Nach der kostenlosen Prüfung erhältst du eine Empfehlung und kannst frei wählen. Die Gebäudeauswahl aktiviert die Detailmodellierung. Standard hebt die Auswahl auf.",
+    "es": "Tras la comprobación gratuita, consulta nuestra recomendación y elige el modo que prefieras. Elegir un edificio activa el modo detallado. El modo estándar borra la selección.",
+    "fr": "Après la vérification gratuite, consultez notre recommandation et choisissez votre mode. Choisir un bâtiment active le mode détaillé. Le mode standard efface la sélection.",
+    "it": "Dopo il controllo gratuito, leggi il consiglio e scegli la modalità che preferisci. Selezionando un edificio attivi la modalità dettagliata. La modalità standard annulla la selezione.",
+    "ja": "無料チェック後におすすめを確認し、どちらのモードでも選べます。 建物を指定すると詳細モードに切り替わります。標準に戻すと指定が解除されます。",
+    "ko": "무료 확인 후 추천을 참고해 원하는 방식을 선택하세요. 건물을 지정하면 정밀 모델링으로 전환됩니다. 표준 모델링을 선택하면 지정이 해제됩니다.",
+    "pt": "Após a verificação gratuita, consulte a recomendação e escolha o modo que preferir. Selecionar um edifício ativa o modo detalhado. O modo padrão limpa a seleção.",
+    "zh": "免费预检后，系统会推荐一种建模方式，你可以自行选择。 指定重点建筑会切换到精细建模。改选标准建模会取消指定。"
   },
   "dataguidessearchtextDiorama3D256MOr": {
-    "en": "Diorama · 3D 256 m or 512 m? Frame a street before you build Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits. Diorama guide",
-    "ar": "Diorama · 3D 256 m أو 512 m؟ قم بتأطير شارع قبل الإنشاء، استخدم نقطة مركزية واحدة لمعرفة ما يناسبك، وتجنب الأسطح المقطوعة وتحديد ما إذا كانت المربع الأكبر يستحق ثلاثة أرصدة أخرى. دليل Diorama",
-    "de": "Diorama · 3D 256 m oder 512 m? Stellen Sie eine Straße vor dem Bau ein, um zu sehen, was passt, vermeiden Sie geschnittene Dächer und entscheiden Sie, ob der größere Platz drei weitere Credits wert ist. Diorama-Anleitung",
-    "es": "Diorama · 3D 256 m o 512 m? Encuadre una calle antes de construir Use un solo punto central para ver qué cabe, evite los techos en rodajas y decida si el cuadrado más grande vale tres créditos más. Guía Diorama",
-    "fr": "Diorama · 3D 256 m ou 512 m ? Encadrez une rue avant de construire, utilisez un seul point central pour voir ce qui convient, évitez les toits en tranches et décidez si la plus grande place vaut trois crédits supplémentaires. Guide Diorama",
-    "it": "Diorama · 3D 256 m O 512 m? Incornicia una strada prima di costruire Usa un unico punto centrale per vedere cosa si adatta, evita i tetti a fette e decidi se il quadrato più grande vale tre crediti in più. Guida Diorama",
-    "ja": "Diorama · 3D 256 m または 512 m? ビルドする前に通りを額装する 1 つの中心点を使用して、何が収まるかを確認し、スライスされた屋根を避け、より大きな正方形がさらに 3 クレジットの価値があるかどうかを判断します。 Diorama ガイド",
-    "ko": "Diorama · 3D 256 m 또는 512 m? 건물을 짓기 전에 거리를 꾸미십시오. 단일 중심점을 사용하여 어떤 것이 맞는지 확인하고, 얇게 썬 옥상을 피하고, 더 큰 광장이 3크레딧을 더 가치가 있는지 여부를 결정하십시오. Diorama 가이드",
-    "pt": "Diorama · 3D 256 m ou 512 m? Emoldure uma rua antes de construir, use um único ponto central para ver o que se encaixa, evite telhados fatiados e decida se o quadrado maior vale mais três créditos. Guia Diorama",
-    "zh": "Diorama · 3D 街角还是街区？如何选 256 米或 512 米 保持地图中心不变，切换尺寸看看屋顶和路口是否完整入镜，再判断是否值得多花 3 积分。 Diorama 取景"
+    "en": "Diorama · 3D 256 m or 512 m? Frame a street before you build Doubling the side covers four times the area. The larger model costs 1 extra credit in Standard or 3 extra in Detailed. Diorama guide",
+    "ar": "Diorama · 3D تتضاعف المساحة أربع مرات عند مضاعفة طول الضلع. تزيد التكلفة رصيدًا واحدًا في الوضع القياسي و3 أرصدة في الوضع المفصّل.",
+    "de": "Diorama · 3D Die doppelte Seitenlänge ergibt die vierfache Fläche. Standard kostet dann 1 Credit mehr, der Detailmodus 3 Credits mehr.",
+    "es": "Diorama · 3D 256 m o 512 m? Encuadre una calle antes de construir Duplicar el lado cuadruplica la superficie. El coste aumenta 1 crédito en modo estándar o 3 en detallado. Guía Diorama",
+    "fr": "Diorama · 3D Doubler le côté quadruple la surface. Comptez 1 crédit de plus en mode standard ou 3 en mode détaillé.",
+    "it": "Diorama · 3D 256 m O 512 m? Incornicia una strada prima di costruire Raddoppiando il lato, l’area quadruplica. La modalità standard costa 1 credito in più, quella dettagliata 3 in più. Guida Diorama",
+    "ja": "Diorama · 3D 256 m または 512 m? ビルドする前に通りを額装する 一辺が 2 倍になると面積は 4 倍になります。標準では 1 クレジット、詳細では 3 クレジット増えます。 Diorama ガイド",
+    "ko": "Diorama · 3D 한 변이 두 배가 되면 면적은 네 배가 됩니다. 표준은 1크레딧, 정밀은 3크레딧이 추가됩니다.",
+    "pt": "Diorama · 3D Duplicar o lado quadruplica a área. O modo padrão custa mais 1 crédito e o detalhado mais 3 créditos.",
+    "zh": "Diorama · 3D 街角还是街区？如何选 256 米或 512 米 边长翻倍，覆盖面积变为四倍。标准建模多 1 积分，精细建模多 3 积分。 Diorama 取景"
   },
   "textUseASingleCentrePoint": {
-    "en": "Use a single centre point to see what fits, avoid sliced rooftops and decide whether the larger square is worth three more credits.",
-    "ar": "استخدم نقطة مركزية واحدة لمعرفة ما يناسبك، وتجنب الأسطح المقطوعة وقرر ما إذا كانت المربع الأكبر يستحق ثلاثة أرصدة أخرى.",
-    "de": "Verwenden Sie einen einzelnen Mittelpunkt, um zu sehen, was passt, vermeiden Sie in Scheiben geschnittene Dächer und entscheiden Sie, ob der größere Platz drei weitere Credits wert ist.",
-    "es": "Use un solo punto central para ver qué cabe, evite los techos en rodajas y decida si el cuadrado más grande vale tres créditos más.",
-    "fr": "Utilisez un seul point central pour voir ce qui vous convient, évitez les toits tranchés et décidez si le plus grand carré vaut trois crédits supplémentaires.",
-    "it": "Usa un unico punto centrale per vedere cosa si adatta, evita i tetti a fette e decidi se il quadrato più grande vale tre crediti in più.",
-    "ja": "1 つの中心点を使用して、何が収まるかを確認し、スライスされた屋根を避け、より大きな正方形がさらに 3 クレジットの価値があるかどうかを判断します。",
-    "ko": "단일 중심점을 사용하여 어떤 것이 맞는지 확인하고, 얇게 썬 옥상을 피하고, 더 큰 정사각형이 3크레딧의 가치가 있는지 여부를 결정하십시오.",
-    "pt": "Use um único ponto central para ver o que se encaixa, evite telhados fatiados e decida se o quadrado maior vale mais três créditos.",
-    "zh": "保持地图中心不变，切换尺寸看看屋顶和路口是否完整入镜，再判断是否值得多花 3 积分。"
+    "en": "Doubling the side covers four times the area. The larger model costs 1 extra credit in Standard or 3 extra in Detailed.",
+    "ar": "تتضاعف المساحة أربع مرات عند مضاعفة طول الضلع. تزيد التكلفة رصيدًا واحدًا في الوضع القياسي و3 أرصدة في الوضع المفصّل.",
+    "de": "Die doppelte Seitenlänge ergibt die vierfache Fläche. Standard kostet dann 1 Credit mehr, der Detailmodus 3 Credits mehr.",
+    "es": "Duplicar el lado cuadruplica la superficie. El coste aumenta 1 crédito en modo estándar o 3 en detallado.",
+    "fr": "Doubler le côté quadruple la surface. Comptez 1 crédit de plus en mode standard ou 3 en mode détaillé.",
+    "it": "Raddoppiando il lato, l’area quadruplica. La modalità standard costa 1 credito in più, quella dettagliata 3 in più.",
+    "ja": "一辺が 2 倍になると面積は 4 倍になります。標準では 1 クレジット、詳細では 3 クレジット増えます。",
+    "ko": "한 변이 두 배가 되면 면적은 네 배가 됩니다. 표준은 1크레딧, 정밀은 3크레딧이 추가됩니다.",
+    "pt": "Duplicar o lado quadruplica a área. O modo padrão custa mais 1 crédito e o detalhado mais 3 créditos.",
+    "zh": "边长翻倍，覆盖面积变为四倍。标准建模多 1 积分，精细建模多 3 积分。"
   },
   "dataguidessearchtextDiorama3DHowToRead": {
     "en": "Diorama · 3D How to Read a 3D City Diorama Drag four sliders to see which details come from a map and which ones the artist infers, from the skyline of Frankfurt to the spires of Milan Cathedral. Field Notes",
@@ -1476,16 +1452,16 @@
     "zh": "关于 Cartosketch 工作流、计费和输出的简短答案。"
   },
   "dataguidessearchtextHowMuchDoesADiorama": {
-    "en": "How much does a Diorama cost? 256 × 256 m · 5 credits · 512 × 512 m · 8 credits · Check an area for free. Pay once on delivery for the 3D model, preview and ZIP. Repeat downloads are free.",
-    "ar": "كم تبلغ تكلفة إنشاء Diorama؟ 256 × 256 م · 5 نقاط · 512 × 512 م · 8 نقاط · تحقّق من المنطقة مجانًا. تُخصم النقاط مرة واحدة عند تسليم النموذج ثلاثي الأبعاد والمعاينة وملف ZIP. إعادة التنزيل مجانية.",
-    "de": "Was kostet ein Diorama? 256 × 256 m · 5 Credits · 512 × 512 m · 8 Credits · Prüfe ein Gebiet kostenlos. Das 3D-Modell, das Vorschaubild und die ZIP-Datei werden erst bei Lieferung einmalig berechnet. Erneute Downloads sind kostenlos.",
-    "es": "¿Cuánto cuesta un Diorama? 256 × 256 m · 5 créditos · 512 × 512 m · 8 créditos · Comprueba la zona gratis. Paga una sola vez al recibir el modelo 3D, la vista previa y el ZIP. Las descargas posteriores son gratuitas.",
-    "fr": "Combien coûte un Diorama ? 256 × 256 m · 5 crédits · 512 × 512 m · 8 crédits · Vérifiez la zone gratuitement. Le modèle 3D, l’aperçu et le ZIP sont facturés une seule fois à la livraison. Les téléchargements suivants sont gratuits.",
-    "it": "Quanto costa un Diorama? 256 × 256 m · 5 crediti · 512 × 512 m · 8 crediti · Verifica l’area gratuitamente. Paga una sola volta alla consegna del modello 3D, dell’anteprima e dello ZIP. I download successivi sono gratuiti.",
-    "ja": "Diorama の作成に必要なクレジットは？ 256 × 256 m · 5 クレジット · 512 × 512 m · 8 クレジット · エリアの確認は無料です。3Dモデル、プレビュー、ZIPの納品時に一度だけ課金されます。再ダウンロードは無料です。",
-    "ko": "Diorama 제작 비용은 얼마인가요? 256 × 256m · 5크레딧 · 512 × 512m · 8크레딧 · 무료로 구역을 확인하세요. 3D 모델, 미리보기, ZIP 파일이 준비되면 한 번만 결제됩니다. 다시 다운로드하는 것은 무료입니다.",
-    "pt": "Quanto custa um Diorama? 256 × 256 m · 5 créditos · 512 × 512 m · 8 créditos · Verifique a área gratuitamente. Pague uma única vez na entrega do modelo 3D, da prévia e do ZIP. Os próximos downloads são gratuitos.",
-    "zh": "制作一件 Diorama 需要多少积分？ 256 × 256 米 · 5 积分 · 512 × 512 米 · 8 积分 · 免费获取整张地图的报价，成功交付 3D 模型、预览图和 ZIP 时扣一次积分，重复下载免费。"
+    "en": "How much does a Diorama cost? At 256 m, Standard costs 2 credits and Detailed costs 5. At 512 m, the prices are 3 and 8 credits respectively. Check an area for free. Pay once on delivery for the 3D model, preview and ZIP. Repeat downloads are free.",
+    "ar": "كم تبلغ تكلفة إنشاء Diorama؟ لمقاسي 256 و512 مترًا على الترتيب، تكلّف النمذجة القياسية رصيدين و3 أرصدة، والمفصّلة 5 و8 أرصدة. تحقّق من المنطقة مجانًا. تُخصم النقاط مرة واحدة عند تسليم النموذج ثلاثي الأبعاد والمعاينة وملف ZIP. إعادة التنزيل مجانية.",
+    "de": "Was kostet ein Diorama? Für 256 m und 512 m kostet Standard 2 bzw. 3 Credits, die Detailmodellierung 5 bzw. 8 Credits. Prüfe ein Gebiet kostenlos. Das 3D-Modell, das Vorschaubild und die ZIP-Datei werden erst bei Lieferung einmalig berechnet. Erneute Downloads sind kostenlos.",
+    "es": "¿Cuánto cuesta un Diorama? Para 256 m y 512 m, el modo estándar cuesta 2 y 3 créditos respectivamente, y el detallado 5 y 8 créditos. Comprueba la zona gratis. Paga una sola vez al recibir el modelo 3D, la vista previa y el ZIP. Las descargas posteriores son gratuitas.",
+    "fr": "Combien coûte un Diorama ? Pour 256 m et 512 m, le mode standard coûte respectivement 2 et 3 crédits, le mode détaillé 5 et 8 crédits. Vérifiez la zone gratuitement. Le modèle 3D, l’aperçu et le ZIP sont facturés une seule fois à la livraison. Les téléchargements suivants sont gratuits.",
+    "it": "Quanto costa un Diorama? Per 256 m e 512 m, la modalità standard costa rispettivamente 2 e 3 crediti, quella dettagliata 5 e 8 crediti. Verifica l’area gratuitamente. Paga una sola volta alla consegna del modello 3D, dell’anteprima e dello ZIP. I download successivi sono gratuiti.",
+    "ja": "Diorama の作成に必要なクレジットは？ 256 m、512 m の順に、標準は 2、3 クレジット、詳細は 5、8 クレジットです。 エリアの確認は無料です。3Dモデル、プレビュー、ZIPの納品時に一度だけ課金されます。再ダウンロードは無料です。",
+    "ko": "Diorama 제작 비용은 얼마인가요? 256 m와 512 m의 표준 모델링은 각각 2, 3크레딧이며 정밀 모델링은 각각 5, 8크레딧입니다. 무료로 구역을 확인하세요. 3D 모델, 미리보기, ZIP 파일이 준비되면 한 번만 결제됩니다. 다시 다운로드하는 것은 무료입니다.",
+    "pt": "Quanto custa um Diorama? Para 256 m e 512 m, o modo padrão custa 2 e 3 créditos, respetivamente, e o modo detalhado custa 5 e 8 créditos. Verifique a área gratuitamente. Pague uma única vez na entrega do modelo 3D, da prévia e do ZIP. Os próximos downloads são gratuitos.",
+    "zh": "制作一件 Diorama 需要多少积分？ 256 米和 512 米两档，标准建模分别需 2、3 积分，精细建模分别需 5、8 积分。 免费预检选区，成功交付 3D 模型、预览图和 ZIP 时扣一次积分，重复下载免费。"
   },
   "textHowMuchDoesADiorama": {
     "en": "How much does a Diorama cost?",
@@ -1498,18 +1474,6 @@
     "ko": "Diorama 제작 비용은 얼마인가요?",
     "pt": "Quanto custa um Diorama?",
     "zh": "制作一件 Diorama 需要多少积分？"
-  },
-  "text256256M5Credits2": {
-    "en": "256 × 256 m · 5 credits · 512 × 512 m · 8 credits · Check an area for free. Pay once on delivery for the 3D model, preview and ZIP. Repeat downloads are free.",
-    "ar": "256 × 256 م · 5 نقاط · 512 × 512 م · 8 نقاط · تحقّق من المنطقة مجانًا. تُخصم النقاط مرة واحدة عند تسليم النموذج ثلاثي الأبعاد والمعاينة وملف ZIP. إعادة التنزيل مجانية.",
-    "de": "256 × 256 m · 5 Credits · 512 × 512 m · 8 Credits · Prüfe ein Gebiet kostenlos. Das 3D-Modell, das Vorschaubild und die ZIP-Datei werden erst bei Lieferung einmalig berechnet. Erneute Downloads sind kostenlos.",
-    "es": "256 × 256 m · 5 créditos · 512 × 512 m · 8 créditos · Comprueba la zona gratis. Paga una sola vez al recibir el modelo 3D, la vista previa y el ZIP. Las descargas posteriores son gratuitas.",
-    "fr": "256 × 256 m · 5 crédits · 512 × 512 m · 8 crédits · Vérifiez la zone gratuitement. Le modèle 3D, l’aperçu et le ZIP sont facturés une seule fois à la livraison. Les téléchargements suivants sont gratuits.",
-    "it": "256 × 256 m · 5 crediti · 512 × 512 m · 8 crediti · Verifica l’area gratuitamente. Paga una sola volta alla consegna del modello 3D, dell’anteprima e dello ZIP. I download successivi sono gratuiti.",
-    "ja": "256 × 256 m · 5 クレジット · 512 × 512 m · 8 クレジット · エリアの確認は無料です。3Dモデル、プレビュー、ZIPの納品時に一度だけ課金されます。再ダウンロードは無料です。",
-    "ko": "256 × 256m · 5크레딧 · 512 × 512m · 8크레딧 · 무료로 구역을 확인하세요. 3D 모델, 미리보기, ZIP 파일이 준비되면 한 번만 결제됩니다. 다시 다운로드하는 것은 무료입니다.",
-    "pt": "256 × 256 m · 5 créditos · 512 × 512 m · 8 créditos · Verifique a área gratuitamente. Pague uma única vez na entrega do modelo 3D, da prévia e do ZIP. Os próximos downloads são gratuitos.",
-    "zh": "256 × 256 米 · 5 积分 · 512 × 512 米 · 8 积分 · 免费获取整张地图的报价，成功交付 3D 模型、预览图和 ZIP 时扣一次积分，重复下载免费。"
   },
   "dataguidessearchtextHowDoCartosketchCreditsWork": {
     "en": "How do Cartosketch credits work? 1K costs 1 credit. 2K costs 2 credits.",
@@ -1750,5 +1714,17 @@
     "ko": "256m와 512m 중 내 거리에 맞는 범위 고르기",
     "pt": "256 m ou 512 m? Enquadre a rua antes de criar a maquete",
     "zh": "街角还是街区？如何选 256 米或 512 米"
+  },
+  "dioramaAnswer": {
+    "en": "At 256 m, Standard costs 2 credits and Detailed costs 5. At 512 m, the prices are 3 and 8 credits respectively. Check an area for free. Pay once on delivery for the 3D model, preview and ZIP. Repeat downloads are free.",
+    "ar": "لمقاسي 256 و512 مترًا على الترتيب، تكلّف النمذجة القياسية رصيدين و3 أرصدة، والمفصّلة 5 و8 أرصدة. تحقّق من المنطقة مجانًا. تُخصم النقاط مرة واحدة عند تسليم النموذج ثلاثي الأبعاد والمعاينة وملف ZIP. إعادة التنزيل مجانية.",
+    "de": "Für 256 m und 512 m kostet Standard 2 bzw. 3 Credits, die Detailmodellierung 5 bzw. 8 Credits. Prüfe ein Gebiet kostenlos. Das 3D-Modell, das Vorschaubild und die ZIP-Datei werden erst bei Lieferung einmalig berechnet. Erneute Downloads sind kostenlos.",
+    "es": "Para 256 m y 512 m, el modo estándar cuesta 2 y 3 créditos respectivamente, y el detallado 5 y 8 créditos. Comprueba la zona gratis. Paga una sola vez al recibir el modelo 3D, la vista previa y el ZIP. Las descargas posteriores son gratuitas.",
+    "fr": "Pour 256 m et 512 m, le mode standard coûte respectivement 2 et 3 crédits, le mode détaillé 5 et 8 crédits. Vérifiez la zone gratuitement. Le modèle 3D, l’aperçu et le ZIP sont facturés une seule fois à la livraison. Les téléchargements suivants sont gratuits.",
+    "it": "Per 256 m e 512 m, la modalità standard costa rispettivamente 2 e 3 crediti, quella dettagliata 5 e 8 crediti. Verifica l’area gratuitamente. Paga una sola volta alla consegna del modello 3D, dell’anteprima e dello ZIP. I download successivi sono gratuiti.",
+    "ja": "256 m、512 m の順に、標準は 2、3 クレジット、詳細は 5、8 クレジットです。 エリアの確認は無料です。3Dモデル、プレビュー、ZIPの納品時に一度だけ課金されます。再ダウンロードは無料です。",
+    "ko": "256 m와 512 m의 표준 모델링은 각각 2, 3크레딧이며 정밀 모델링은 각각 5, 8크레딧입니다. 무료로 구역을 확인하세요. 3D 모델, 미리보기, ZIP 파일이 준비되면 한 번만 결제됩니다. 다시 다운로드하는 것은 무료입니다.",
+    "pt": "Para 256 m e 512 m, o modo padrão custa 2 e 3 créditos, respetivamente, e o modo detalhado custa 5 e 8 créditos. Verifique a área gratuitamente. Pague uma única vez na entrega do modelo 3D, da prévia e do ZIP. Os próximos downloads são gratuitos.",
+    "zh": "256 米和 512 米两档，标准建模分别需 2、3 积分，精细建模分别需 5、8 积分。 免费预检选区，成功交付 3D 模型、预览图和 ZIP 时扣一次积分，重复下载免费。"
   }
 }

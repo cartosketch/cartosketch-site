@@ -40,6 +40,6 @@ aiDisclosure: "المنمنمات لديها تفاصيل بمساعدة الذ�
 
 لمشاركة النموذج أرسل ملف Diorama المضغوط مع GLB. لعبور الجسر معًا، [تحقّق من إصدار Minecraft](/guides/minecraft-world-java-vs-bedrock) قبل إرسال ملف World المضغوط.
 
-يستخدم كلاهما كامل الخريطة الظاهرة. يكلف Diorama خمسة أرصدة لمساحة طول ضلعها 256 مترًا وثمانية أرصدة لطول 512 مترًا. على الأرض، يكلف [World](/ar/real-world-minecraft-generator) رصيدًا واحدًا لطول 512 مترًا ورصيدين لطول 1024 مترًا وثلاثة أرصدة لطول 2048 مترًا. تُخصم الأرصدة عند التسليم فقط.
+يستخدم كلاهما كامل الخريطة الظاهرة. Diorama · لمقاسي 256 و512 مترًا على الترتيب، تكلّف النمذجة القياسية رصيدين و3 أرصدة، والمفصّلة 5 و8 أرصدة. على الأرض، يكلف [World](/ar/real-world-minecraft-generator) رصيدًا واحدًا لطول 512 مترًا ورصيدين لطول 1024 مترًا وثلاثة أرصدة لطول 2048 مترًا. تُخصم الأرصدة عند التسليم فقط.
 
 Map ومصادر التضاريس © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

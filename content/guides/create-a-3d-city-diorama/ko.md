@@ -1,9 +1,9 @@
 ---
 title: "지도로 첫 3D 도시 미니어처 만들기"
-description: "지도를 움직여 원하는 범위를 화면에 담으세요. 256 × 256 m는 5크레딧, 512 × 512 m는 8크레딧입니다. 견적은 무료이며 모델이 전달될 때만 크레딧이 차감됩니다."
+description: "지도에 보이는 전체 영역이 모델이 됩니다. 무료 확인 후 추천을 참고해 원하는 방식을 선택하세요. 완성된 모델을 받을 때만 결제됩니다. 256 m와 512 m의 표준 모델링은 각각 2, 3크레딧이며 정밀 모델링은 각각 5, 8크레딧입니다."
 category: "Diorama 가이드"
 date: "2026-12-15"
-updated: '2026-12-28'
+updated: '2026-12-29'
 author: "Jack Pan"
 useCaseSlug: neighborhood-diorama
 ctaHref: "/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256"
@@ -21,18 +21,18 @@ coverImage: "/content-examples/2026-12/diorama/london/0.webp"
 
 [Notting Hill, London](/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256) 를 열거나 [New](/dash/chats) 에서 **Diorama**를 선택하고 런던을 시도하십시오. 51.51290, −0.20260 근처의 거리에서 굽힘을 중앙에 놓습니다. 지붕 뒤에 공간을 남겨두고 반대편의 녹색을 확인하십시오.
 
-지도를 움직여 원하는 범위를 화면에 담으세요. 256 × 256 m는 5크레딧, 512 × 512 m는 8크레딧입니다. 견적은 무료이며 모델이 전달될 때만 크레딧이 차감됩니다.
+지도에 보이는 전체 영역이 모델이 됩니다. 무료 확인 후 추천을 참고해 원하는 방식을 선택하세요. 완성된 모델을 받을 때만 결제됩니다. 256 m와 512 m의 표준 모델링은 각각 2, 3크레딧이며 정밀 모델링은 각각 5, 8크레딧입니다.
 
 ## 2. 견적 확인하기
 
 무료로 **Get quote**를 선택하십시오. 중앙과 네 모서리를 모두 확인하십시오. 견적이 준비되면 15분 동안 확인할 수 있습니다. 크기를 이동하거나 전환하려면 **Change view**를 선택하고 새로운 견적을 받으십시오.
 
-두 크기 모두에서 볼 수 있는 건물은 모델이 절차적 모델링 또는 Astra를 사용할지 여부를 결정합니다. 랜드마크를 표시하려면 완전히 보이는 건물을 강조 표시하십시오. 이것은 동일한 가격에 Astra를 선택합니다. 하이라이트를 변경하면 원래 카운트다운이 유지됩니다.
+표준 모델링은 건물, 거리, 지형을 절차적으로 생성합니다. 정밀 모델링은 Astra로 외벽과 지붕을 세밀하게 표현합니다. 전체가 보이는 건물을 지정하면 정밀 모드로 전환되며 표준으로 돌아가면 지정이 해제됩니다. 확정 전에 비용을 확인하세요. 최초 15분의 제한 시간은 계속 흐릅니다.
 
-:::image src="/content-examples/2026-12/studio/quote-256.png" alt="5 크레딧 확인 버튼이 있는 256 m 모델 견적" caption="이 256 m 거리 장면의 경우 견적을 검토한 후 Confirm 5 credits를 선택합니다."
+:::image src="/content-examples/2026-12/studio/quote-256.png" size="compact" alt="256 m · 표준 모델링 · Confirm 2 credits" caption="256 m · 표준 모델링 · Confirm 2 credits"
 :::
 
-:::image src="/content-examples/2026-12/studio/quote-512.png" alt="8 크레딧 확인 버튼이 있는 Astra를 사용하는 512 m 모델의 견적" caption="이 512 m 지역의 경우 Confirm 8 credits를 선택합니다. 두 스크린샷 모두 균형과 건물 수를 보여줍니다."
+:::image src="/content-examples/2026-12/studio/quote-512.png" size="compact" alt="512 m · 정밀 모델링 · Confirm 8 credits" caption="512 m · 정밀 모델링 · Confirm 8 credits"
 :::
 
 실패하거나 취소된 빌드에는 비용이 들지 않습니다. 중단된 Astra 빌드가 재시도를 제공하는 경우 주문 후 1시간 이내에 한 번 다시 시도할 수 있습니다. 배송비는 한 번만 지불합니다. 배송 시 크레딧이 부족한 경우 24시간 이내에 충전하고 **Settle**를 선택하십시오.

@@ -8,7 +8,7 @@ readingTime: "4 Min. Lesezeit"
 coverImage: "/content-examples/2026-12/diorama/chicago/0.webp"
 ctaHref: "/dash/dioramas/new?lat=41.8816&lng=-87.6318&size=512"
 aiDisclosure: "Map-Abbildungen und 3D-Details sind AI-unterstützt. Die Paare zeigen dieselbe Stadt in verschiedenen Maßstäben. Sie vergleichen Verwendungszwecke, nicht Positionsgenauigkeit."
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -47,7 +47,7 @@ Für die Miniatur sind die kleinen Dächer auf der Brücke der Punkt der Geschic
 | --- | --- | --- |
 | Beste Passform | Frame einen Drucken oder senden Sie ein Bild | Drehen Sie eine Nachbarschaft um und erkunden Sie sie |
 | Installieren | Rahmen eine Ansicht, wählen Sie einen Kunststil und ein Verhältnis | Schwenken Sie die Karte und erhalten Sie ein kostenloses Angebot |
-| Preis bei Lieferung | 1K kostet 1 Guthaben, bezahlte 2K kostet 2 | 256 × 256 m kostet 5 Credits, 512 × 512 m kostet 8 Credits |
+| Preis bei Lieferung | 1K kostet 1 Guthaben, bezahlte 2K kostet 2 | Für 256 m und 512 m kostet Standard 2 bzw. 3 Credits, die Detailmodellierung 5 bzw. 8 Credits. |
 | Dateien | Wasserzeichen JPEG oder berechtigtes sauberes PNG | ZIP mit GLB, Vorschau und Credits |
 | Nächste Änderung | Bearbeiten Sie eine vorhandene Illustration oder sanieren und regenerieren Sie | frei drehen oder eine neue Bestellung für einen anderen Build bestätigen |
 

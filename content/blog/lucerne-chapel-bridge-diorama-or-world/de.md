@@ -40,6 +40,6 @@ Eine Oberflächenvorschau zeigt das Dach. Um die darunter liegende Passage zu te
 
 Verschicke für das Modell die Diorama-ZIP mit der GLB-Datei. Wollt ihr gemeinsam über die Brücke gehen, [prüft die Minecraft-Edition](/guides/minecraft-world-java-vs-bedrock), bevor ihr die World-ZIP teilt.
 
-Beide nutzen die gesamte sichtbare Karte. Diorama kostet 5 Credits für 256 m oder 8 für 512 m. Bei [World](/de/real-world-minecraft-generator) kosten auf der Erde 512 m, 1024 m und 2048 m jeweils 1, 2 und 3 Credits. Abgerechnet wird bei Lieferung.
+Beide nutzen die gesamte sichtbare Karte. Diorama · Für 256 m und 512 m kostet Standard 2 bzw. 3 Credits, die Detailmodellierung 5 bzw. 8 Credits. Bei [World](/de/real-world-minecraft-generator) kosten auf der Erde 512 m, 1024 m und 2048 m jeweils 1, 2 und 3 Credits. Abgerechnet wird bei Lieferung.
 
 Map und Geländequellen © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

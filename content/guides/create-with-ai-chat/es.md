@@ -37,7 +37,7 @@ Elige Map para una imagen de estilo Minecraft o World para una partida de Minecr
 
 Para ilustraciones Map y Route, primero elija el estilo y la composición. El acceso libre genera en 1K. Plus/Pro o un saldo restante del paquete de crédito desbloquea 2K; 1K y 2K cuestan 1 y 2 créditos por generación de imagen exitosa, respectivamente. Cada cuenta puede seleccionar las relaciones de aspecto regulares admitidas.
 
-Para un [Diorama](/guides/create-a-3d-city-diorama), solicite un modelo 3D de una calle. Pan el mapa para enmarcar todo el modelo. Elija 256 × 256 m para 5 créditos o 512 × 512 m para 8 créditos. Las cotizaciones son gratuitas. Paga solo en la entrega. El precio es el mismo para el modelado procesal y Astra.
+[Diorama](/guides/create-a-3d-city-diorama) · Pide un modelo 3D de una calle. Todo el mapa visible se convierte en tu modelo. Recibe una recomendación gratuita y elige el modo. Solo pagas al recibirlo. Para 256 m y 512 m, el modo estándar cuesta 2 y 3 créditos respectivamente, y el detallado 5 y 8 créditos.
 
 Abre [World](/dash/worlds/new), elige la Tierra, la Luna o Marte y busca un lugar. También puedes pedir en el [chat](/dash/chats) un mundo del cráter Copérnico en la Luna o del monte Olimpo en Marte. Un mundo de 256, 512 o 1024 bloques por lado cuesta 1, 2 o 3 créditos, respectivamente. El tamaño predeterminado es el mediano.
 

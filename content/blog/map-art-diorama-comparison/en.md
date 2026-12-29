@@ -8,7 +8,7 @@ readingTime: "4 min read"
 coverImage: "/content-examples/2026-12/diorama/chicago/0.webp"
 ctaHref: "/dash/dioramas/new?lat=41.8816&lng=-87.6318&size=512"
 aiDisclosure: "Map illustrations and 3D details are AI-assisted. The pairs show the same city at different scales. They compare uses, not positional accuracy."
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -47,7 +47,7 @@ For the miniature, the little roofs on the bridge are the point of the story. Yo
 | --- | --- | --- |
 | Best fit | Frame a print or send an image | Turn a neighbourhood around and explore it |
 | Set up | Frame a view, choose an art style and ratio | Pan the map and get a free quote |
-| Price on delivery | 1K costs 1 credit, paid 2K costs 2 | 256 × 256 m costs 5 credits, 512 × 512 m costs 8 credits |
+| Price on delivery | 1K costs 1 credit, paid 2K costs 2 | At 256 m, Standard costs 2 credits and Detailed costs 5. At 512 m, the prices are 3 and 8 credits respectively. |
 | Files | Watermarked JPEG or eligible clean PNG | ZIP with GLB, preview and credits |
 | Next change | Edit an existing illustration or reframe and regenerate | Rotate freely, or confirm a new order for another build |
 

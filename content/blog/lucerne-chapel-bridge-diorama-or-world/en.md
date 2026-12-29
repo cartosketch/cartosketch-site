@@ -40,6 +40,6 @@ A surface preview shows the roof. To test the passage beneath it, [create a Worl
 
 To share a model, send the Diorama ZIP with its GLB. To walk the bridge together, [check your friend’s Minecraft edition](/guides/minecraft-world-java-vs-bedrock) before sending the World ZIP.
 
-Both use the entire visible map. Diorama costs 5 credits for 256 m or 8 for 512 m. On Earth, [World](/real-world-minecraft-generator) costs 1 credit for 512 m, 2 for 1024 m or 3 for 2048 m. Pay on delivery.
+Both use the entire visible map. Diorama · At 256 m, Standard costs 2 credits and Detailed costs 5. At 512 m, the prices are 3 and 8 credits respectively. On Earth, [World](/real-world-minecraft-generator) costs 1 credit for 512 m, 2 for 1024 m or 3 for 2048 m. Pay on delivery.
 
 Map and terrain sources © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

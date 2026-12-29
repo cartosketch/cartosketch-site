@@ -155,18 +155,6 @@
     "pt": "Mantenha a volta no quadro",
     "zh": "把转角完整留在画面里"
   },
-  "textTryTheLondonExampleBelow": {
-    "en": "Pan the map to frame the whole model. Choose 256 × 256 m for 5 credits or 512 × 512 m for 8 credits. Quotes are free. Pay only on delivery.",
-    "ar": "حرّك الخريطة لتحديد مشهد المجسّم بالكامل. اختر 256 × 256 م مقابل 5 أرصدة أو 512 × 512 م مقابل 8 أرصدة. عرض السعر مجاني ولا تُخصم الأرصدة إلا عند التسليم.",
-    "de": "Verschieben Sie die Karte, bis der gesamte gewünschte Ausschnitt sichtbar ist. 256 × 256 m kosten 5 Credits, 512 × 512 m kosten 8 Credits. Das Angebot ist kostenlos. Die Abbuchung erfolgt erst bei Lieferung.",
-    "es": "Desplaza el mapa para encuadrar toda la maqueta. Elige 256 × 256 m por 5 créditos o 512 × 512 m por 8 créditos. El presupuesto es gratuito. Solo pagas al recibir el modelo.",
-    "fr": "Déplacez la carte pour cadrer la maquette entière. Un carré de 256 × 256 m coûte 5 crédits, un carré de 512 × 512 m en coûte 8. Le devis est gratuit. Les crédits sont débités à la livraison.",
-    "it": "Sposta la mappa per inquadrare l’intero modello. Scegli 256 × 256 m per 5 crediti o 512 × 512 m per 8 crediti. Il preventivo è gratuito. Paghi solo alla consegna.",
-    "ja": "地図を動かして模型にしたい範囲全体を画面に収めます。256 × 256 m は5クレジット、512 × 512 m は8クレジットです。見積もりは無料で、納品時にのみクレジットが引かれます。",
-    "ko": "지도를 움직여 원하는 범위를 화면에 담으세요. 256 × 256 m는 5크레딧, 512 × 512 m는 8크레딧입니다. 견적은 무료이며 모델이 전달될 때만 크레딧이 차감됩니다.",
-    "pt": "Desloque o mapa para enquadrar toda a maquete. Escolha 256 × 256 m por 5 créditos ou 512 × 512 m por 8 créditos. O orçamento é gratuito. Só paga na entrega.",
-    "zh": "平移地图，整张可见地图就是模型范围。256 × 256 米需要 5 积分，512 × 512 米需要 8 积分。报价免费，成功交付才扣点。"
-  },
   "textWhenTheModelIsReady": {
     "en": "When the model is ready, try to find your turn from the other side. Send the preview with a note about the walk. Save the ZIP with the model and attribution.",
     "ar": "عندما يكون النموذج جاهزًا، حاول أن تجد دورك من الجانب الآخر. أرسل المعاينة مع ملاحظة حول المشي. احفظ ZIP بالنموذج والإسناد.",

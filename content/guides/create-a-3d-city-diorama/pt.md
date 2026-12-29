@@ -1,9 +1,9 @@
 ---
 title: "Crie a sua primeira maquete urbana em 3D a partir de um mapa"
-description: "Desloque o mapa para enquadrar toda a maquete. Escolha 256 × 256 m por 5 créditos ou 512 × 512 m por 8 créditos. O orçamento é gratuito. Só paga na entrega."
+description: "Toda a área visível do mapa passa para o modelo. Após a recomendação gratuita, escolha o modo. Só paga na entrega. Para 256 m e 512 m, o modo padrão custa 2 e 3 créditos, respetivamente, e o modo detalhado custa 5 e 8 créditos."
 category: "Guia de Diorama"
 date: "2026-12-15"
-updated: '2026-12-28'
+updated: '2026-12-29'
 author: "Jack Pan"
 useCaseSlug: neighborhood-diorama
 ctaHref: "/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256"
@@ -21,18 +21,18 @@ Em Notting Hill, Londres, uma fileira de casas se curva em torno de um pequeno v
 
 Abra [Notting Hill, Londres](/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256) ou escolha **Diorama** em [New](/dash/chats) e tente Londres. Centralize a curva na rua perto de 51.51290, −0.20260. Deixe espaço atrás dos telhados e verifique o verde do lado oposto.
 
-Desloque o mapa para enquadrar toda a maquete. Escolha 256 × 256 m por 5 créditos ou 512 × 512 m por 8 créditos. O orçamento é gratuito. Só paga na entrega.
+Toda a área visível do mapa passa para o modelo. Após a recomendação gratuita, escolha o modo. Só paga na entrega. Para 256 m e 512 m, o modo padrão custa 2 e 3 créditos, respetivamente, e o modo detalhado custa 5 e 8 créditos.
 
 ## 2. Confirme o orçamento
 
 Selecione **Get quote** gratuitamente. Verifique o centro e todas as quatro arestas. Você tem 15 minutos para confirmar quando a cotação estiver pronta. Para pan ou mudar de tamanho, escolha **Change view** e obtenha uma nova cotação.
 
-Em qualquer tamanho, os edifícios em vista determinam se o modelo usa modelagem processual ou Astra. Para trazer à tona um marco, destaque um edifício que se encaixe inteiramente à vista. Isso seleciona Astra pelo mesmo preço. Alterar o destaque mantém a contagem regressiva original.
+O modo padrão gera ruas, terreno e edifícios de forma processual. O modo detalhado usa o Astra para aperfeiçoar fachadas e telhados. Selecionar um edifício totalmente visível ativa o modo detalhado. Voltar ao modo padrão limpa a seleção. Confira o preço antes de confirmar. O prazo inicial de 15 minutos mantém-se.
 
-:::image src="/content-examples/2026-12/studio/quote-256.png" alt="Cotação para um modelo 256 m com um botão de confirmação de 5 créditos" caption="Para esta cena de rua 256 m, escolha Confirm 5 credits após revisar a cotação."
+:::image src="/content-examples/2026-12/studio/quote-256.png" size="compact" alt="256 m · Modelação padrão · Confirm 2 credits" caption="256 m · Modelação padrão · Confirm 2 credits"
 :::
 
-:::image src="/content-examples/2026-12/studio/quote-512.png" alt="Cotação para um modelo 512 m usando Astra com um botão de confirmação de 8 créditos" caption="Para este bairro 512 m, escolha Confirm 8 credits. Ambas as capturas de tela mostram um exemplo de equilíbrio e contagem de construção."
+:::image src="/content-examples/2026-12/studio/quote-512.png" size="compact" alt="512 m · Modelação detalhada · Confirm 8 credits" caption="512 m · Modelação detalhada · Confirm 8 credits"
 :::
 
 Falhas ou canceladas builds não custam nada. Se uma compilação interrompida do Astra oferecer uma nova tentativa, você poderá tentar novamente uma vez dentro de uma hora após o pedido. Você paga apenas uma vez pela entrega. Se os créditos ficarem aquém da entrega, complete em 24 horas e escolha **Settle**.

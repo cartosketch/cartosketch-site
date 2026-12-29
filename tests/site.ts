@@ -258,7 +258,7 @@ for (const lang of languages) {
       assert.equal(url.searchParams.get("size"), small ? "256" : "512", link);
       assert.match(
         $(card).text(),
-        small ? /256 × 256.*5/ : /512 × 512.*8/,
+        small ? /256 × 256.*2.*5/ : /512 × 512.*3.*8/,
         lang + path,
       );
       for (const key of ["lat", "lng"])
@@ -293,7 +293,7 @@ for (const lang of languages) {
       for (const label of [
         "Get quote",
         "Change view",
-        "Confirm 5 credits",
+        "Confirm 2 credits",
         "Confirm 8 credits",
         "Astra",
         "Download ZIP",

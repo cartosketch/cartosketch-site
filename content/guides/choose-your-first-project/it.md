@@ -32,7 +32,7 @@ Un pomeriggio a Firenze potrebbe lasciarti con una fotografia, un angolo di stra
 
 [Ruota il diorama](/guides/create-a-3d-city-diorama) e conserva il GLB. Per passeggiare sulla riva, [verifica la tua edizione di Minecraft](/guides/minecraft-world-java-vs-bedrock) e [importa il salvataggio](/guides/turn-any-location-into-a-minecraft-world).
 
-Entrambi usano tutta la mappa visibile. Diorama costa 5 crediti per 256 m o 8 per 512 m. Sulla Terra, [World](/it/real-world-minecraft-generator) costa 1 credito per 512 m, 2 per 1024 m o 3 per 2048 m. Paghi alla consegna.
+Entrambi usano tutta la mappa visibile. Diorama · Per 256 m e 512 m, la modalità standard costa rispettivamente 2 e 3 crediti, quella dettagliata 5 e 8 crediti. Sulla Terra, [World](/it/real-world-minecraft-generator) costa 1 credito per 512 m, 2 per 1024 m o 3 per 2048 m. Paghi alla consegna.
 
 Stai cercando un regalo? [Scegli un file che il destinatario può aprire](/use-cases).
 

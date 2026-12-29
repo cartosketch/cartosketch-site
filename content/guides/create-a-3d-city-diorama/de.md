@@ -1,9 +1,9 @@
 ---
 title: "Das erste 3D-Stadtmodell aus einer Karte erstellen"
-description: "Verschieben Sie die Karte, bis der gesamte gewünschte Ausschnitt sichtbar ist. 256 × 256 m kosten 5 Credits, 512 × 512 m kosten 8 Credits. Das Angebot ist kostenlos. Die Abbuchung erfolgt erst bei Lieferung."
+description: "Der gesamte sichtbare Kartenausschnitt wird zum Modell. Nach der kostenlosen Empfehlung wählst du den Modus selbst. Du zahlst erst bei Lieferung. Für 256 m und 512 m kostet Standard 2 bzw. 3 Credits, die Detailmodellierung 5 bzw. 8 Credits."
 category: "Diorama-Anleitung"
 date: "2026-12-15"
-updated: '2026-12-28'
+updated: '2026-12-29'
 author: "Jack Pan"
 useCaseSlug: neighborhood-diorama
 ctaHref: "/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256"
@@ -21,18 +21,18 @@ In Notting Hill, London, biegt sich eine Reihe von Häusern um ein kleines Grün
 
 Öffnen Sie [Notting Hill, London](/dash/dioramas/new?lat=51.5129&lng=-0.2026&size=256) oder wählen Sie **Diorama** in [New](/dash/chats) und probieren Sie London aus. Zentrieren Sie die Kurve in der Straße in der Nähe von 51.51290, −0.20260. Lassen Sie den Raum hinter den Dächern und überprüfen Sie das Grün auf der gegenüberliegenden Seite.
 
-Verschieben Sie die Karte, bis der gesamte gewünschte Ausschnitt sichtbar ist. 256 × 256 m kosten 5 Credits, 512 × 512 m kosten 8 Credits. Das Angebot ist kostenlos. Die Abbuchung erfolgt erst bei Lieferung.
+Der gesamte sichtbare Kartenausschnitt wird zum Modell. Nach der kostenlosen Empfehlung wählst du den Modus selbst. Du zahlst erst bei Lieferung. Für 256 m und 512 m kostet Standard 2 bzw. 3 Credits, die Detailmodellierung 5 bzw. 8 Credits.
 
 ## 2. Angebot prüfen
 
 Wählen Sie kostenlos **Get quote** aus. Überprüfen Sie die Mitte und alle vier Kanten. Sie haben 15 Minuten Zeit, um zu bestätigen, sobald das Angebot fertig ist. Wählen Sie **Change view**, um die Größen zu schwenken oder zu wechseln, und erhalten Sie ein neues Angebot.
 
-Bei jeder Größe bestimmen die Gebäude, ob das Modell prozedurale Modellierung verwendet oder Astra. Um ein Wahrzeichen hervorzuheben, markieren Sie ein Gebäude, das vollständig in Sichtweite passt. Dies wählt Astra zum gleichen Preis aus. Das Ändern des Highlights behält den ursprünglichen Countdown bei.
+Standard erstellt Straßen, Gelände und Gebäude prozedural. Astra verfeinert im Detailmodus Fassaden und Dächer. Wählst du ein vollständig sichtbares Gebäude, wechselst du zum Detailmodus. Standard hebt die Auswahl auf. Prüfe den Preis vor der Bestätigung. Die 15 Minuten laufen weiter.
 
-:::image src="/content-examples/2026-12/studio/quote-256.png" alt="Zitat für ein 256 m-Modell mit 5-Credit-Bestätigungsknopf" caption="Wählen Sie für diese 256 m-Straßenszene Confirm 5 credits, nachdem Sie das Zitat überprüft haben."
+:::image src="/content-examples/2026-12/studio/quote-256.png" size="compact" alt="256 m · Standardmodellierung · Confirm 2 credits" caption="256 m · Standardmodellierung · Confirm 2 credits"
 :::
 
-:::image src="/content-examples/2026-12/studio/quote-512.png" alt="Zitat für ein 512 m-Modell mit Astra mit einer 8-Credit-Bestätigungsschaltfläche" caption="Wählen Sie für diese 512 m-Nachbarschaft Confirm 8 credits. Beide Screenshots zeigen eine Beispielbalance und eine Gebäudezählung."
+:::image src="/content-examples/2026-12/studio/quote-512.png" size="compact" alt="512 m · Detailmodellierung · Confirm 8 credits" caption="512 m · Detailmodellierung · Confirm 8 credits"
 :::
 
 Fehlgeschlagene oder stornierte Builds kosten nichts. Wenn ein unterbrochener Astra-Build eine Wiederholung anbietet, können Sie es innerhalb einer Stunde nach der Bestellung erneut versuchen. Sie zahlen nur einmal für die Lieferung. Wenn die Credits bei der Lieferung zu kurz kommen, füllen Sie sie innerhalb von 24 Stunden auf und wählen Sie **Settle**.

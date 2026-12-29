@@ -37,7 +37,7 @@ Wähle Map für ein Bild im Minecraft-Stil oder World für einen spielbaren Spie
 
 Wählen Sie für Map und Route Artwork zuerst den Stil und die Komposition. Freier Zugriff bei 1K. Plus/Pro oder ein verbleibendes Credit-Pack-Guthaben entsperrt 2K; 1K und 2K kosten 1 bzw. 2 Credits pro erfolgreicher Bildgenerierung. Jedes Konto kann die unterstützten regulären Seitenverhältnisse auswählen.
 
-Für ein [Diorama](/guides/create-a-3d-city-diorama) Fragen Sie nach einem 3D-Modell einer Straße. Schwenken Sie die Karte, um das gesamte Modell zu rahmen. Wählen Sie 256 × 256 m für 5 Credits oder 512 × 512 m für 8 Credits. Zitate sind kostenlos. Nur bei Lieferung bezahlen. Der Preis ist der gleiche für prozedurale Modellierung und Astra.
+[Diorama](/guides/create-a-3d-city-diorama) · Bitte um ein 3D-Modell einer Straße. Der gesamte sichtbare Kartenausschnitt wird zum Modell. Nach der kostenlosen Empfehlung wählst du den Modus selbst. Du zahlst erst bei Lieferung. Für 256 m und 512 m kostet Standard 2 bzw. 3 Credits, die Detailmodellierung 5 bzw. 8 Credits.
 
 Öffne [World](/dash/worlds/new), wähle Erde, Mond oder Mars und suche einen Ort. Oder bitte im [Chat](/dash/chats) um eine Welt am Kopernikuskrater auf dem Mond oder am Olympus Mons auf dem Mars. Eine Welt mit 256, 512 oder 1024 Blöcken pro Seite kostet 1, 2 oder 3 Credits. Die mittlere Größe ist voreingestellt.
 

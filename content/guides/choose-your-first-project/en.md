@@ -32,7 +32,7 @@ One afternoon in Florence could leave you with a photograph, a favourite street 
 
 For a 3D model, [rotate the Diorama](/guides/create-a-3d-city-diorama) and keep its GLB. To explore on foot, [check your Minecraft edition](/guides/minecraft-world-java-vs-bedrock) and [import the save](/guides/turn-any-location-into-a-minecraft-world).
 
-Both use the entire visible map. Diorama costs 5 credits for 256 m or 8 for 512 m. On Earth, [World](/real-world-minecraft-generator) costs 1 credit for 512 m, 2 for 1024 m or 3 for 2048 m. Pay on delivery.
+Both use the entire visible map. Diorama · At 256 m, Standard costs 2 credits and Detailed costs 5. At 512 m, the prices are 3 and 8 credits respectively. On Earth, [World](/real-world-minecraft-generator) costs 1 credit for 512 m, 2 for 1024 m or 3 for 2048 m. Pay on delivery.
 
 Shopping for a gift? [Choose a file the recipient can open](/use-cases).
 

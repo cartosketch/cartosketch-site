@@ -8,7 +8,7 @@ readingTime: "4 min de lectura"
 coverImage: "/content-examples/2026-12/diorama/chicago/0.webp"
 ctaHref: "/dash/dioramas/new?lat=41.8816&lng=-87.6318&size=512"
 aiDisclosure: "Las ilustraciones de Map y los detalles de 3D están asistidas por IA. Las parejas muestran la misma ciudad a diferentes escalas. Comparan usos, no precisión posicional."
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -47,7 +47,7 @@ Para la miniatura, los tejados pequeños en el puente son el punto de la histori
 | --- | --- | --- |
 | Mejor ajuste | Enmarcar una impresión o enviar una imagen | Dar la vuelta a un vecindario y explorarlo |
 | lanzar | Enmarcar una vista, elegir un estilo de arte y una proporción | Panore el mapa y obtenga una cotización gratis |
-| Precio a la entrega | 1K cuesta 1 crédito, pagado 2K cuesta 2 | 256 × 256 m cuesta 5 créditos, 512 × 512 m cuesta 8 créditos |
+| Precio a la entrega | 1K cuesta 1 crédito, pagado 2K cuesta 2 | Para 256 m y 512 m, el modo estándar cuesta 2 y 3 créditos respectivamente, y el detallado 5 y 8 créditos. |
 | archivos | JPEG con marca de agua o PNG limpio elegible | ZIP con GLB, vista previa y créditos |
 | Próximo cambio | Editar una ilustración existente o reformular y regenerar | Gire libremente o confirme un nuevo pedido para otra compilación |
 

@@ -40,6 +40,6 @@ aiDisclosure: "微缩模型的部分细节由 AI 辅助生成。步行镜头根�
 
 想让朋友旋转查看模型，发送含 GLB 的 Diorama 压缩包。想一起在游戏里走过这座桥，先[核对朋友的 Minecraft 版本](/guides/minecraft-world-java-vs-bedrock)，再发送 World 存档。
 
-两种作品都使用整张可见地图。Diorama 的 256 米和 512 米档分别需要 5 和 8 积分。[World](/zh/real-world-minecraft-generator) 的地球档位为 512 米、1024 米和 2048 米，分别需要 1、2 和 3 积分。成功交付才扣点。
+两种作品都使用整张可见地图。 Diorama · 256 米和 512 米两档，标准建模分别需 2、3 积分，精细建模分别需 5、8 积分。[World](/zh/real-world-minecraft-generator) 的地球档位为 512 米、1024 米和 2048 米，分别需要 1、2 和 3 积分。成功交付才扣点。
 
 地图与地形来源 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

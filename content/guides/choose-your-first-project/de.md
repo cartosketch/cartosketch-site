@@ -32,7 +32,7 @@ An einem Nachmittag in Florenz könnten Sie ein Foto, eine Lieblingsstraßenecke
 
 [Drehe das Diorama](/guides/create-a-3d-city-diorama) und speichere die GLB-Datei. Für einen Spaziergang am Ufer [prüfe deine Minecraft-Edition](/guides/minecraft-world-java-vs-bedrock) und [importiere den Spielstand](/guides/turn-any-location-into-a-minecraft-world).
 
-Beide nutzen die gesamte sichtbare Karte. Diorama kostet 5 Credits für 256 m oder 8 für 512 m. Bei [World](/de/real-world-minecraft-generator) kosten auf der Erde 512 m, 1024 m und 2048 m jeweils 1, 2 und 3 Credits. Abgerechnet wird bei Lieferung.
+Beide nutzen die gesamte sichtbare Karte. Diorama · Für 256 m und 512 m kostet Standard 2 bzw. 3 Credits, die Detailmodellierung 5 bzw. 8 Credits. Bei [World](/de/real-world-minecraft-generator) kosten auf der Erde 512 m, 1024 m und 2048 m jeweils 1, 2 und 3 Credits. Abgerechnet wird bei Lieferung.
 
 Einkaufen für ein Geschenk? [Datei auswählen Der Empfänger kann](/use-cases) öffnen.
 

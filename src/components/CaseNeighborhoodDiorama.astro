@@ -1,5 +1,6 @@
 ---
 import type { Language } from '../lib/urls'
+import prices from "../i18n/Pricing.json"
 import copy from "../i18n/CaseNeighborhoodDiorama.json"
 import {localize} from "../lib/urls"
 interface Props {lang: Language; path: string}
@@ -35,7 +36,11 @@ const { lang } = Astro.props
         </figcaption>
       </figure>
       <h2 id={copy.idKeepTheTurnInThe[lang]} class="text-2xl font-bold font-heading text-foreground scroll-mt-24 pt-4">{copy.textKeepTheTurnInThe[lang]}</h2>
-      <p class="leading-relaxed text-muted-foreground">{copy.textTryTheLondonExampleBelow[lang]}</p>
+      <p class="leading-relaxed text-muted-foreground">{prices.dioramaIntro[lang]}</p>
+      <ul class="space-y-1 text-sm font-medium">
+        <li>{prices.dioramaSmall[lang]}</li>
+        <li>{prices.dioramaLarge[lang]}</li>
+      </ul>
       <p class="leading-relaxed text-muted-foreground">
         {copy.textWhenTheModelIsReady[lang]}
         <a class="font-medium text-primary underline-offset-4 hover:underline" href={localize(lang,"/guides/create-a-3d-city-diorama")}>{copy.textSeeTheFullLondonWalkthrough[lang]}</a>

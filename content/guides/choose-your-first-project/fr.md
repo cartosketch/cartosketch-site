@@ -32,7 +32,7 @@ Un après-midi à Florence pourrait vous laisser une photo, un coin de rue préf
 
 [Faites pivoter le diorama](/guides/create-a-3d-city-diorama) et conservez le GLB. Pour marcher sur la rive, [vérifiez votre édition de Minecraft](/guides/minecraft-world-java-vs-bedrock) et [importez la sauvegarde](/guides/turn-any-location-into-a-minecraft-world).
 
-Les deux utilisent toute la carte visible. Diorama coûte 5 crédits pour 256 m ou 8 pour 512 m. Sur Terre, [World](/fr/real-world-minecraft-generator) coûte 1 crédit pour 512 m, 2 pour 1024 m ou 3 pour 2048 m. Les crédits sont débités à la livraison.
+Les deux utilisent toute la carte visible. Diorama · Pour 256 m et 512 m, le mode standard coûte respectivement 2 et 3 crédits, le mode détaillé 5 et 8 crédits. Sur Terre, [World](/fr/real-world-minecraft-generator) coûte 1 crédit pour 512 m, 2 pour 1024 m ou 3 pour 2048 m. Les crédits sont débités à la livraison.
 
 Vous recherchez un cadeau ? [Choisissez un fichier que le destinataire peut ouvrir](/use-cases).
 

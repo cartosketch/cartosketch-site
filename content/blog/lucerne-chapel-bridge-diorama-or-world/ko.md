@@ -40,6 +40,6 @@ aiDisclosure: "미니어처에는 AI 지원 세부 정보가 있습니다. 워�
 
 모형을 공유하려면 GLB가 포함된 Diorama ZIP을 보내세요. 함께 다리를 건너려면 [Minecraft 에디션을 확인](/guides/minecraft-world-java-vs-bedrock)한 후 World ZIP을 보내세요.
 
-두 유형 모두 화면에 보이는 지도 전체를 사용합니다. Diorama는 256 m에 5크레딧, 512 m에 8크레딧입니다. [World](/ko/real-world-minecraft-generator)의 지구에서는 512 m, 1024 m, 2048 m에 각각 1, 2, 3크레딧이 듭니다. 완성된 후에만 차감됩니다.
+두 유형 모두 화면에 보이는 지도 전체를 사용합니다. Diorama · 256 m와 512 m의 표준 모델링은 각각 2, 3크레딧이며 정밀 모델링은 각각 5, 8크레딧입니다. [World](/ko/real-world-minecraft-generator)의 지구에서는 512 m, 1024 m, 2048 m에 각각 1, 2, 3크레딧이 듭니다. 완성된 후에만 차감됩니다.
 
 Map 및 지형 소스 © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

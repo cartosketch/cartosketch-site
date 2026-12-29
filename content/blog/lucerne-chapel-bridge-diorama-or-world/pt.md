@@ -40,6 +40,6 @@ Uma prévia da superfície mostra o telhado. Para testar a passagem abaixo dela,
 
 Para partilhar o modelo, envie o ZIP de Diorama com o GLB. Para atravessarem a ponte juntos, [confirme a edição de Minecraft](/guides/minecraft-world-java-vs-bedrock) antes de enviar o ZIP de World.
 
-Ambos usam todo o mapa visível. Diorama custa 5 créditos para 256 m ou 8 para 512 m. Na Terra, [World](/pt/real-world-minecraft-generator) custa 1 crédito para 512 m, 2 para 1024 m ou 3 para 2048 m. Só paga na entrega.
+Ambos usam todo o mapa visível. Diorama · Para 256 m e 512 m, o modo padrão custa 2 e 3 créditos, respetivamente, e o modo detalhado custa 5 e 8 créditos. Na Terra, [World](/pt/real-world-minecraft-generator) custa 1 crédito para 512 m, 2 para 1024 m ou 3 para 2048 m. Só paga na entrega.
 
 Map e fontes do terreno © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright) · [Mapzen](https://github.com/tilezen/joerd/blob/master/docs/attribution.md)

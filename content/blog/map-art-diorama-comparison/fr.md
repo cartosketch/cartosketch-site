@@ -8,7 +8,7 @@ readingTime: "4 min de lecture"
 coverImage: "/content-examples/2026-12/diorama/chicago/0.webp"
 ctaHref: "/dash/dioramas/new?lat=41.8816&lng=-87.6318&size=512"
 aiDisclosure: "Les illustrations Map et les détails 3D sont assistées par l'IA. Les paires montrent la même ville à différentes échelles. Ils comparent les utilisations, pas la précision de position."
-updated: '2026-12-26'
+updated: '2026-12-29'
 ---
 
 :::lead
@@ -47,7 +47,7 @@ Pour la miniature, les petits toits du pont sont le point de l'histoire. Vous po
 | --- | --- | --- |
 | Meilleur ajustement | Encadrer une impression ou envoyer une image | Retournez un quartier et explorez-le |
 | Installer | Encadrez une vue, choisissez un style artistique et un ratio | Panoramique sur la carte et obtenez un devis gratuit |
-| Prix à la livraison | 1K coûte 1 crédit, payé 2K Coûts 2 | 256 × 256 m coûte 5 crédits, 512 × 512 m coûte 8 crédits |
+| Prix à la livraison | 1K coûte 1 crédit, payé 2K Coûts 2 | Pour 256 m et 512 m, le mode standard coûte respectivement 2 et 3 crédits, le mode détaillé 5 et 8 crédits. |
 | Fichiers | JPEG ou PNG Clean en filigrane | ZIP avec GLB, prévisualisation et crédits |
 | Prochain changement | Modifier une illustration existante ou recadrer et régénérer | Tournez librement ou confirmez une nouvelle commande pour une autre génération |
 
