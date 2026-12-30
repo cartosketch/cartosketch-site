@@ -209,6 +209,48 @@ try {
     "ja",
   ]) {
     await page.goto(base + (locale === "en" ? "/" : "/" + locale));
+    const hero = page.locator("[data-home-hero]");
+    for (const width of [1280, 390]) {
+      await page.setViewportSize({ width, height: 844 });
+      const paths = await hero.evaluate(async (section) => {
+        const photos = Array.from(section.querySelectorAll("img"));
+        await Promise.all(photos.map((img) => img.decode()));
+        return [
+          ...photos,
+          ...section.querySelectorAll('a[href^="/dash/"]'),
+        ].map((node) => {
+          node.scrollIntoView({ block: "center", behavior: "instant" });
+          const box = node.getBoundingClientRect();
+          const hit = document.elementFromPoint(
+            box.left + box.width / 2,
+            box.top + box.height / 2,
+          );
+          return hit?.closest("a")?.getAttribute("href");
+        });
+      });
+      const prefix = locale === "en" ? "" : "/" + locale;
+      assert.deepEqual(
+        paths,
+        [
+          prefix + "/guides/create-a-3d-city-diorama",
+          prefix + "/real-world-minecraft-generator#planet-samples",
+          "/dash/dioramas/new",
+          "/dash/worlds/new",
+          "/dash/maps/new",
+          "/dash/routes/new",
+          "/dash/photos/new",
+          "/dash/chats",
+        ],
+        locale + " " + width,
+      );
+      assert(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth,
+        ),
+        locale + " " + width,
+      );
+    }
+    await page.setViewportSize({ width: 1280, height: 800 });
     const next = page.locator(".comparison-selector-btn").nth(1);
     const title = await next.getAttribute("data-title");
     const description = await next.getAttribute("data-desc");
@@ -223,7 +265,9 @@ try {
       { timeout: 4000 },
     );
   }
-  console.log("PASS localized homepage example switching in ten languages");
+  console.log(
+    "PASS homepage examples, image links and creation targets in ten languages on desktop and mobile",
+  );
   await page.goto(base + "/gallery/watercolor-map-art");
   const slider = page.locator("[data-image-comparison-slider]").first();
   await slider.evaluate((e) => {

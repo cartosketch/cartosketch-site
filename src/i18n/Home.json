@@ -1,51 +1,75 @@
 {
-  "textMakeAMiniatureOrIllustrate": {
-    "en": "Make a miniature or illustrate a place",
-    "ar": "حوّل صورك إلى لوحات فنية",
-    "de": "Kunst aus deinen Fotos",
-    "es": "Convierte tus fotos en arte",
-    "fr": "Transformez vos photos en œuvres d’art",
-    "it": "Trasforma le tue foto in arte",
-    "ja": "写真をアートに",
-    "ko": "사진을 예술 작품으로",
-    "pt": "Transforme suas fotos em arte",
-    "zh": "把熟悉的地方做成微缩景观或插画"
+  "miniatureHeadline": {
+    "en": "Build a miniature.",
+    "zh": "做一座微缩城市",
+    "ar": "اصنع مجسمًا.",
+    "de": "Baue eine Miniatur.",
+    "es": "Crea una maqueta.",
+    "fr": "Créez une maquette.",
+    "it": "Crea un plastico.",
+    "ja": "街をミニチュアに。",
+    "ko": "도시를 미니어처로.",
+    "pt": "Crie uma maquete."
   },
-  "textExploreACityBlockIn": {
-    "en": "Build a 3D city block or turn a map, GPS track or photo into artwork in 26 styles.",
-    "ar": "أنشئ مجسمًا ثلاثي الأبعاد للحي أو حوّل الخرائط ومسارات GPS والصور إلى رسوم باستخدام 26 نمطًا.",
-    "de": "Erstelle ein 3D-Stadtmodell oder verwandle Karten, GPS-Tracks und Fotos in Kunst in 26 Stilen.",
-    "es": "Crea una maqueta urbana 3D o transforma mapas, rutas GPS y fotos en ilustraciones con 26 estilos.",
-    "fr": "Créez une maquette urbaine 3D ou illustrez vos cartes, tracés GPS et photos dans 26 styles.",
-    "it": "Crea un plastico urbano 3D o trasforma mappe, tracce GPS e foto in illustrazioni con 26 stili.",
-    "ja": "街並みを 3D 模型にしたり、地図や GPS 軌跡、写真を 26 種類のスタイルでイラストにしたりできます。",
-    "ko": "거리의 3D 모형을 만들거나 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요.",
-    "pt": "Crie uma maquete urbana 3D ou transforme mapas, trajetos GPS e fotos em ilustrações com 26 estilos.",
-    "zh": "把街区做成 3D 模型，或用 26 种风格将地图、GPS 轨迹和照片变成插画。"
+  "worldHeadline": {
+    "en": "Explore a world.",
+    "zh": "探索一个世界",
+    "ar": "استكشف عالمًا.",
+    "de": "Erkunde eine Welt.",
+    "es": "Explora un mundo.",
+    "fr": "Explorez un monde.",
+    "it": "Esplora un mondo.",
+    "ja": "世界を冒険しよう。",
+    "ko": "새로운 세계를 탐험하세요.",
+    "pt": "Explore um mundo."
   },
-  "textCreateA3DMiniatureWith": {
-    "en": "Create a 3D miniature with Diorama →",
-    "ar": "أنشئ مجسمًا ثلاثي الأبعاد باستخدام Diorama →",
-    "de": "Mit Diorama ein 3D-Modell erstellen →",
-    "es": "Crear una miniatura 3D con Diorama →",
-    "fr": "Créer une miniature 3D avec Diorama →",
-    "it": "Crea una miniatura 3D con Diorama →",
-    "ja": "Diorama 3D →",
-    "ko": "Diorama로 3D 미니어처 만들기 →",
-    "pt": "Criar uma miniatura 3D com Diorama →",
-    "zh": "用 Diorama 创建 3D 微缩景观 →"
+  "placesIntro": {
+    "en": "Turn your neighbourhood into a 3D model or create a Minecraft Java world on Earth, the Moon or Mars.",
+    "zh": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 世界。",
+    "ar": "حوّل حيّك إلى مجسم ثلاثي الأبعاد أو أنشئ عالم Minecraft Java على الأرض أو القمر أو المريخ.",
+    "de": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Minecraft-Java-Welt auf der Erde, dem Mond oder dem Mars.",
+    "es": "Convierte tu barrio en un modelo 3D o crea un mundo de Minecraft Java en la Tierra, la Luna o Marte.",
+    "fr": "Transformez votre quartier en maquette 3D ou créez un monde Minecraft Java sur Terre, sur la Lune ou sur Mars.",
+    "it": "Trasforma il tuo quartiere in un modello 3D o crea un mondo di Minecraft Java sulla Terra, sulla Luna o su Marte.",
+    "ja": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版のワールドを作ったりできます。",
+    "ko": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 월드를 만들어 보세요.",
+    "pt": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java na Terra, na Lua ou em Marte."
   },
-  "textStartWithAPhoto": {
-    "en": "Start with a photo",
-    "ar": "ابدأ بصورة",
-    "de": "Mit Foto starten",
-    "es": "Empezar con una foto",
-    "fr": "Commencer avec une photo",
-    "it": "Inizia da una foto",
-    "ja": "写真から始める",
-    "ko": "사진으로 시작",
-    "pt": "Começar com uma foto",
-    "zh": "用照片创作"
+  "createMiniature": {
+    "en": "Create a miniature",
+    "zh": "创建微缩景观",
+    "ar": "أنشئ مجسمًا",
+    "de": "Miniatur erstellen",
+    "es": "Crear una maqueta",
+    "fr": "Créer une maquette",
+    "it": "Crea un plastico",
+    "ja": "模型を作成",
+    "ko": "미니어처 만들기",
+    "pt": "Criar maquete"
+  },
+  "photo": {
+    "en": "Photo",
+    "zh": "照片",
+    "ar": "صورة",
+    "de": "Foto",
+    "es": "Foto",
+    "fr": "Photo",
+    "it": "Foto",
+    "ja": "写真",
+    "ko": "사진",
+    "pt": "Foto"
+  },
+  "startChat": {
+    "en": "Start with a chat",
+    "zh": "对话创建",
+    "ar": "ابدأ بمحادثة",
+    "de": "Im Chat starten",
+    "es": "Empezar en el chat",
+    "fr": "Créer par chat",
+    "it": "Inizia dalla chat",
+    "ja": "チャットで作成",
+    "ko": "채팅으로 만들기",
+    "pt": "Começar no chat"
   },
   "textMap": {
     "en": "Map",
@@ -70,18 +94,6 @@
     "ko": "경로",
     "pt": "Rota",
     "zh": "路线"
-  },
-  "text2D1KCosts1Credit": {
-    "en": "2D · 1K costs 1 credit. 2K costs 2 credits. ·",
-    "ar": "2D · تكلفة 1K رصيد واحد وتكلفة 2K رصيدان. ·",
-    "de": "2D · 1K kostet 1 Credit, 2K kostet 2 Credits. ·",
-    "es": "2D · 1K cuesta 1 crédito y 2K cuesta 2 créditos. ·",
-    "fr": "2D · 1K coûte 1 crédit et 2K coûte 2 crédits. ·",
-    "it": "2D · 1K costa 1 credito e 2K costa 2 crediti. ·",
-    "ja": "2D · 1Kは1クレジット、2Kは2クレジットです。 ·",
-    "ko": "2D · 1K는 1크레딧, 2K는 2크레딧입니다. ·",
-    "pt": "2D · 1K custa 1 crédito e 2K custa 2 créditos. ·",
-    "zh": "2D · 1K 每张 1 积分，2K 每张 2 积分。 ·"
   },
   "textArtStyles": {
     "en": "Art styles",
@@ -1127,18 +1139,6 @@
     "pt": "Perguntas frequentes",
     "zh": "常见问题"
   },
-  "textEverythingYouNeedToKnow": {
-    "en": "Everything you need to know about Cartosketch and AI-powered map styling.",
-    "ar": "كل ما تحتاج معرفته عن Cartosketch وتنميق الخرائط بالذكاء الاصطناعي.",
-    "de": "Alles Wichtige zu Cartosketch und KI-gestütztem Karten-Styling.",
-    "es": "Todo lo que necesitas saber sobre Cartosketch y el estilizado de mapas con IA.",
-    "fr": "Tout ce qu'il faut savoir sur Cartosketch et la stylisation de cartes par IA.",
-    "it": "Tutto ciò che conta su Cartosketch e sullo styling cartografico basato sull'IA.",
-    "ja": "Cartosketch と AI 地図スタイリングについて知りたいことはここに。",
-    "ko": "Cartosketch와 AI 지도 스타일링에 대해 알아야 할 모든 것.",
-    "pt": "Tudo o que você precisa saber sobre o Cartosketch e a estilização de mapas com IA.",
-    "zh": "关于 Cartosketch 和 AI 地图风格化，你想知道的都在这里。"
-  },
   "textWhatIsCartosketch": {
     "en": "What is Cartosketch?",
     "ar": "ما هو Cartosketch؟",
@@ -1152,16 +1152,16 @@
     "zh": "Cartosketch 是什么？"
   },
   "textCartosketchIsAnAIPowered": {
-    "en": "Cartosketch is an AI-powered real map and GPS route art generator. It transforms real Mapbox views and GPX routes into artistic visual assets — watercolors, oil paintings, cyberpunk neon maps, pixel art, blueprints, and more. Unlike fantasy map generators that invent imaginary worlds, Cartosketch works with actual geographic data, making it useful for map posters, race route art, game maps, presentations, and visual storytelling.",
-    "ar": "Cartosketch أداة لتنميق الخرائط بالذكاء الاصطناعي تحوّل بيانات الخرائط الواقعية من Mapbox إلى أصول بصرية فنية — ألوان مائية، لوحات زيتية، خرائط سايبربانك نيون، فن بكسل، مخططات زرقاء، والمزيد. على عكس مولّدات الخرائط الخيالية التي تخترع عوالم وهمية، يعمل Cartosketch مع بيانات جغرافية فعلية، ما يجعله مثاليًا لمصممي الألعاب وصانعي العروض ورواة القصص البصرية الذين يحتاجون خرائط منمّقة لأماكن حقيقية.",
-    "de": "Cartosketch ist ein KI-gestütztes Karten-Styling-Tool, das echte Kartendaten aus Mapbox in künstlerische Visuals verwandelt — Aquarelle, Ölgemälde, neonleuchtende Cyberpunk-Karten, Pixel Art, Baupläne und mehr. Anders als Fantasy-Kartengeneratoren, die imaginäre Welten erfinden, arbeitet Cartosketch mit echten Geodaten — ideal für Game Designer, Präsentations-Ersteller und visuelle Storyteller, die stilisierte Karten echter Orte brauchen.",
-    "es": "Cartosketch es una herramienta de estilizado de mapas con IA que transforma datos cartográficos reales de Mapbox en activos visuales artísticos — acuarelas, óleos, mapas ciberpunk de neón, pixel art, planos técnicos y más. A diferencia de los generadores de mapas fantásticos que inventan mundos imaginarios, Cartosketch trabaja con datos geográficos reales, lo que lo hace perfecto para diseñadores de videojuegos, creadores de presentaciones y narradores visuales que necesitan mapas estilizados de lugares reales.",
-    "fr": "Cartosketch est un outil de stylisation de cartes par IA qui transforme de vraies données cartographiques Mapbox en assets visuels artistiques — aquarelles, peintures à l'huile, cartes cyberpunk au néon, pixel art, plans techniques et plus. Contrairement aux générateurs de cartes fantasy qui inventent des mondes imaginaires, Cartosketch travaille avec de vraies données géographiques, ce qui le rend parfait pour les game designers, les créateurs de présentations et les conteurs visuels qui ont besoin de cartes stylisées de lieux réels.",
-    "it": "Cartosketch è uno strumento di styling cartografico basato sull'IA che trasforma dati cartografici reali di Mapbox in immagini artistiche — acquerelli, dipinti a olio, mappe cyberpunk al neon, pixel art, cianografie e altro. A differenza dei generatori di mappe fantasy, che inventano mondi immaginari, Cartosketch lavora con dati geografici reali — ideale per game designer, autori di presentazioni e narratori visivi che hanno bisogno di mappe stilizzate di luoghi reali.",
-    "ja": "Cartosketch は AI による地図スタイリングツールで、Mapbox の実在する地図データを水彩・油絵・サイバーパンクのネオン地図・ピクセルアート・ブループリントなどのアート素材に変換します。空想世界を生成する AI ファンタジー地図ツールと異なり、Cartosketch は実際の地理データを扱うため、実在の場所のスタイリッシュな地図が必要なゲームデザイナー、プレゼン制作者、ビジュアルストーリーテラーに最適です。",
-    "ko": "Cartosketch는 AI 기반 지도 스타일링 도구로, Mapbox의 실제 지도 데이터를 수채화·유화·사이버펑크 네온 지도·픽셀 아트·블루프린트 등 예술 비주얼 자산으로 변환합니다. 가상의 세계를 만들어내는 AI 판타지 지도 생성기와 달리, Cartosketch는 실제 지리 데이터를 사용하므로 실제 위치의 스타일링된 지도가 필요한 게임 디자이너·프레젠테이션 제작자·비주얼 스토리텔러에게 이상적입니다.",
-    "pt": "O Cartosketch é uma ferramenta de estilização de mapas com IA que transforma dados cartográficos reais do Mapbox em ativos visuais artísticos — aquarelas, óleos, mapas cyberpunk em neon, pixel art, plantas técnicas e mais. Diferente dos geradores de mapas de fantasia que inventam mundos imaginários, o Cartosketch trabalha com dados geográficos reais, perfeito para game designers, criadores de apresentações e narradores visuais que precisam de mapas estilizados de lugares reais.",
-    "zh": "Cartosketch 是一款 AI 驱动的真实地图与 GPS 路线艺术生成器。它把真实 Mapbox 视图和 GPX 路线变成艺术化视觉素材——水彩、油画、赛博朋克霓虹地图、像素艺术、蓝图等等。和那些凭空生成虚构世界的奇幻地图生成器不同，Cartosketch 基于真实地理数据工作，适合地图海报、完赛路线艺术、游戏地图、演示与视觉叙事。"
+    "en": "Turn your neighbourhood into a 3D model or create a Minecraft Java world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles.",
+    "ar": "حوّل حيّك إلى مجسم ثلاثي الأبعاد أو أنشئ عالم Minecraft Java على الأرض أو القمر أو المريخ. حوّل خريطة أو مسار GPS أو صورة إلى رسم بأحد 26 أسلوبًا.",
+    "de": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Minecraft-Java-Welt auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen.",
+    "es": "Convierte tu barrio en un modelo 3D o crea un mundo de Minecraft Java en la Tierra, la Luna o Marte. Ilustra un mapa, una ruta GPS o una foto en 26 estilos.",
+    "fr": "Transformez votre quartier en maquette 3D ou créez un monde Minecraft Java sur Terre, sur la Lune ou sur Mars. Illustrez une carte, un parcours GPS ou une photo dans 26 styles.",
+    "it": "Trasforma il tuo quartiere in un modello 3D o crea un mondo di Minecraft Java sulla Terra, sulla Luna o su Marte. Illustra una mappa, un percorso GPS o una foto in 26 stili.",
+    "ja": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版のワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。",
+    "ko": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 월드를 만들어 보세요. 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요.",
+    "pt": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java na Terra, na Lua ou em Marte. Ilustre um mapa, percurso GPS ou foto em 26 estilos.",
+    "zh": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 世界。用 26 种画风把地图、GPS 路线或照片变成插画。"
   },
   "textHowIsCartosketchDifferentFrom": {
     "en": "How is Cartosketch different from AI fantasy map generators?",
@@ -1368,16 +1368,16 @@
     "zh": "Cartosketch 可以免费试用吗？"
   },
   "textYesEveryNewAccountGets": {
-    "en": "Yes. Every new account gets 1 free credit on signup — no credit card required. That's enough to try out a style and framing before deciding to upgrade. If you want more credits, Credit Packs are $5 for 5 credits, or you can subscribe for $10–$20/mo for 30–100 credits per month.",
-    "ar": "نعم. كل حساب جديد يحصل على رصيد مجاني واحد عند التسجيل — دون الحاجة إلى بطاقة ائتمان. هذا كافٍ لتجربة نمط وتأطير قبل اتخاذ قرار الترقية. وإن أردت المزيد من الأرصدة، حزم الأرصدة بـ 5$ مقابل 5 أرصدة، أو يمكنك الاشتراك بـ 10$–20$ شهريًا للحصول على 30–100 رصيدًا شهريًا.",
-    "de": "Ja. Jedes neue Konto bekommt bei der Registrierung 1 Gratis-Credit — keine Kreditkarte nötig. Genug, um Stil und Bildausschnitt zu testen, bevor du upgradest. Wenn du mehr Credits willst, kostet ein Credit Pack 5 $ für 5 Credits, oder du abonnierst für 10–20 $/Monat und bekommst 30–100 Credits monatlich.",
-    "es": "Sí. Cada cuenta nueva recibe 1 crédito gratis al registrarse — sin tarjeta de crédito. Es suficiente para probar un estilo y un encuadre antes de decidir mejorar el plan. Si quieres más créditos, el Credit Pack cuesta $5 por 5 créditos, o puedes suscribirte por $10–$20/mes para obtener 30–100 créditos al mes.",
-    "fr": "Oui. Chaque nouveau compte reçoit 1 crédit gratuit à l'inscription — sans carte bancaire. C'est suffisant pour essayer un style et un cadrage avant de décider de passer à une formule payante. Si vous voulez plus de crédits, le Credit Pack coûte 5 $ pour 5 crédits, ou vous pouvez souscrire à 10–20 $/mois pour 30–100 crédits par mois.",
-    "it": "Sì. Ogni nuovo account riceve 1 credito gratuito alla registrazione — nessuna carta di credito necessaria. Abbastanza per testare stile e inquadratura prima di fare l'upgrade. Se vuoi più crediti, un Credit Pack costa 5 $ per 5 crediti, oppure ti abboni a 10–20 $/mese e ricevi 30–100 crediti al mese.",
-    "ja": "はい。新規アカウントには登録時に1クレジット無料——カード登録は不要です。スタイルとフレーミングを試してアップグレードを判断するのに十分な量です。さらに必要な場合は、Credit Pack は $5 で 5 クレジット、または $10〜$20/月のサブスクリプションで毎月 30〜100 クレジットが利用できます。",
-    "ko": "예. 신규 계정에는 가입 시 무료 크레딧 1개가 제공됩니다——카드 등록 불필요. 스타일과 프레이밍을 체험해보고 업그레이드를 결정하기에 충분합니다. 더 많은 크레딧이 필요하면 Credit Pack은 $5에 5 크레딧이며, 또는 $10–$20/월 구독으로 매월 30–100 크레딧을 사용할 수 있습니다.",
-    "pt": "Sim. Toda conta nova ganha 1 crédito grátis no cadastro — sem cartão de crédito. É suficiente para testar um estilo e enquadramento antes de decidir fazer upgrade. Se quiser mais créditos, os Credit Packs custam US$ 5 por 5 créditos, ou você pode assinar por US$ 10–20/mês para receber 30–100 créditos por mês.",
-    "zh": "可以。每个新账号注册即送 1 积分——无需信用卡。足够你体验一个风格和取景再决定要不要升级。需要更多积分时，Credit Pack 价格为 $5 / 5积分，或者以 $10–$20/月订阅，每月获得30–100积分。"
+    "en": "New accounts get 1 free credit. Use it for a 256-block World or a 1K illustration. A Diorama quote is free. Models start at 2 credits.",
+    "zh": "注册即送 1 积分，可生成边长 256 格的 World 或一张 1K 插画。Diorama 免费报价，建模 2 积分起。",
+    "ar": "تحصل عند التسجيل على رصيد واحد يكفي لعالم بطول ضلع 256 مكعبًا أو رسم بدقة 1K. عرض سعر Diorama مجاني وتبدأ النماذج من رصيدين.",
+    "de": "Mit 1 Gratis-Credit kannst du eine Welt mit 256 Blöcken Seitenlänge oder ein 1K-Bild erstellen. Das Angebot für ein Diorama ist kostenlos. Modelle gibt es ab 2 Credits.",
+    "es": "Recibes 1 crédito gratis para un mundo de 256 bloques de lado o una ilustración 1K. El presupuesto de Diorama es gratuito. Los modelos cuestan desde 2 créditos.",
+    "fr": "Vous recevez 1 crédit pour un monde de 256 blocs de côté ou une illustration 1K. Le devis Diorama est gratuit. Les maquettes coûtent au moins 2 crédits.",
+    "it": "Ricevi 1 credito per un mondo da 256 blocchi per lato o per un’illustrazione 1K. Il preventivo per Diorama è gratuito. I modelli partono da 2 crediti.",
+    "ja": "登録時の無料1クレジットで、一辺256ブロックのワールドか1Kイラストを作れます。Dioramaの見積もりは無料で、模型の作成は2クレジットからです。",
+    "ko": "가입 시 받는 무료 1크레딧으로 한 변이 256블록인 월드 또는 1K 일러스트를 만들 수 있습니다. Diorama 견적은 무료이며 모형 제작은 2크레딧부터입니다.",
+    "pt": "Ao registar-se recebe 1 crédito para um mundo com 256 blocos de lado ou uma ilustração 1K. O orçamento do Diorama é gratuito. Os modelos custam a partir de 2 créditos."
   },
   "textDescribeAPlaceAndWhat": {
     "en": "Choose a style and resolution in Artwork. Check the cost on Generate. The image can differ from the map, especially labels and buildings. Choose a version, describe one change in Edit selected version and check the cost on Edit. Use Make current to restore an earlier result.",
@@ -1596,40 +1596,16 @@
     "zh": "在 Map 搜索地点并保存项目。平移地图、调整视角并检查四边，生成范围就是整张可见地图。 在 Artwork 选择风格和分辨率，核对 Generate 按钮上的积分。图片细节可能与地图不同，尤其是标注和建筑。"
   },
   "textReadyToTurnAReal": {
-    "en": "Ready to Turn a Real Place into Art?",
-    "ar": "مستعد لتحويل خرائطك؟",
-    "de": "Bereit, deine Karten zu verwandeln?",
-    "es": "¿Listo para transformar tus mapas?",
-    "fr": "Prêt à transformer vos cartes ?",
-    "it": "Pronto a trasformare le tue mappe?",
-    "ja": "あなたの地図をアートに変えませんか？",
-    "ko": "지도를 예술로 바꿔보시겠어요?",
-    "pt": "Pronto para transformar seus mapas?",
-    "zh": "准备好把真实地点变成艺术了吗？"
-  },
-  "textCreateArtworkFromAReal": {
-    "en": "Create artwork from a real map view or an uploaded GPX/FIT route.",
-    "ar": "أنشئ فنًا من عرض خريطة حقيقية أو مسار GPX/FIT ترفعه.",
-    "de": "Erstelle Kunst aus einer echten Kartenansicht oder einer hochgeladenen GPX-/FIT-Route.",
-    "es": "Crea arte a partir de una vista real del mapa o de una ruta GPX/FIT subida.",
-    "fr": "Créez une illustration à partir d’une vue cartographique réelle ou d’un itinéraire GPX/FIT importé.",
-    "it": "Crea illustrazioni da una vista reale della mappa o da un percorso GPX/FIT caricato.",
-    "ja": "実際の地図表示やアップロードしたGPX/FITルートからアートを作成できます。",
-    "ko": "실제 지도 뷰나 업로드한 GPX/FIT 경로로 작품을 만드세요.",
-    "pt": "Crie arte a partir de uma vista real do mapa ou de uma rota GPX/FIT enviada.",
-    "zh": "将真实地图取景或上传的 GPX/FIT 路线转为艺术作品。"
-  },
-  "textTryItFree": {
-    "en": "Try It Free",
-    "ar": "جرّبه مجانًا",
-    "de": "Kostenlos testen",
-    "es": "Pruébalo gratis",
-    "fr": "Essayer gratuitement",
-    "it": "Provalo gratis",
-    "ja": "無料で試す",
-    "ko": "무료로 사용해보기",
-    "pt": "Teste grátis",
-    "zh": "免费试用"
+    "en": "Which place would you like to explore?",
+    "zh": "你想探索哪个地方？",
+    "ar": "أي مكان تود استكشافه؟",
+    "de": "Welchen Ort möchtest du erkunden?",
+    "es": "¿Qué lugar quieres explorar?",
+    "fr": "Quel lieu aimeriez-vous explorer ?",
+    "it": "Quale luogo vuoi esplorare?",
+    "ja": "どこを探検してみたいですか？",
+    "ko": "어디를 탐험해 보고 싶으세요?",
+    "pt": "Que lugar quer explorar?"
   },
   "text1FreeCreditOnSignup": {
     "en": "1 free credit on signup — no credit card required",
@@ -1714,5 +1690,29 @@
     "ko": "상징적인 21개의 머리핀이 감성적인 붓놀림으로 소용돌이치는 알프 드 휴즈(Alpe d'Huez)로 올라가는 굽이굽이 굽어집니다.",
     "ja": "アイコニックな 21 ヘアピンは、感情的なブラシ ストロークで渦巻くアルペ デュエズに登りながら曲がります。",
     "zh": "登上阿尔普迪埃经典21个发卡弯的高山赛段，在旋转、奔放的梵高式油画笔触下涌动。"
+  },
+  "miniatureStartingPrice": {
+    "en": "From 2 credits",
+    "zh": "2 积分起",
+    "ar": "بدءًا من رصيدين",
+    "de": "Ab 2 Credits",
+    "es": "Desde 2 créditos",
+    "fr": "Dès 2 crédits",
+    "it": "Da 2 crediti",
+    "ja": "2クレジットから",
+    "ko": "2크레딧부터",
+    "pt": "A partir de 2 créditos"
+  },
+  "worldStartingPrice": {
+    "en": "From 1 credit",
+    "zh": "1 积分起",
+    "ar": "بدءًا من رصيد واحد",
+    "de": "Ab 1 Credit",
+    "es": "Desde 1 crédito",
+    "fr": "Dès 1 crédit",
+    "it": "Da 1 credito",
+    "ja": "1クレジットから",
+    "ko": "1크레딧부터",
+    "pt": "A partir de 1 crédito"
   }
 }

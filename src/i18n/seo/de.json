@@ -1,9 +1,9 @@
 {
   "/": {
-    "title": "Cartosketch — Kunst aus deinen Fotos",
-    "description": "Erstelle ein 3D-Stadtmodell oder verwandle Karten, GPS-Tracks und Fotos in Kunst in 26 Stilen.",
-    "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
+    "title": "Cartosketch — 3D-Stadtmodelle und Minecraft-Java-Welten",
+    "description": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Minecraft-Java-Welt auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen.",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "Notting Hill, London · Diorama",
     "canonical": "https://cartosketch.com/de",
     "alternates": true,
     "schemas": [
@@ -14,7 +14,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "de",
-        "description": "Erstelle ein 3D-Stadtmodell oder verwandle Karten, GPS-Tracks und Fotos in Kunst in 26 Stilen.",
+        "description": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Minecraft-Java-Welt auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen.",
         "featureList": [
           "Integrierte KI-Kunststile",
           "Aquarell-Stil",
@@ -51,10 +51,10 @@
           "1K/2K für 1/2 Credits",
           "Kostenlose Downloads sind JPEGs mit Wasserzeichen. Plus/Pro, verbleibende Pack-Credits oder dauerhafte Downloadrechte für eine Version ermöglichen PNGs ohne Wasserzeichen. Diese Versionsrechte bleiben auch nach Verbrauch des Guthabens erhalten.",
           "Der gesamte sichtbare Kartenausschnitt wird zum Modell. Nach der kostenlosen Empfehlung wählst du den Modus selbst. Du zahlst erst bei Lieferung. Für 256 m und 512 m kostet Standard 2 bzw. 3 Credits, die Detailmodellierung 5 bzw. 8 Credits.",
-          "Erstelle ein 3D-Stadtmodell oder verwandle Karten, GPS-Tracks und Fotos in Kunst in 26 Stilen."
+          "Baue Straßen und Häuser nach, erkunde einen Mondkrater oder besteige einen Marsvulkan. Sieh dir das Gelände in 3D an und lade den Spielstand für Minecraft Java Edition 1.20.4 als ZIP herunter."
         ],
         "url": "https://cartosketch.com",
-        "image": "https://cartosketch.com/og/cartosketch.jpg",
+        "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
         "offers": [
           {
             "@type": "Offer",
@@ -105,7 +105,9 @@
         "logo": "https://cartosketch.com/logo.png",
         "sameAs": [
           "https://www.pinterest.com/cartosketch/",
-          "https://github.com/cartosketch"
+          "https://github.com/cartosketch",
+          "https://www.instagram.com/cartosketch/",
+          "https://www.youtube.com/channel/UCM1BEOcJbzgcW6APc-46eKA"
         ],
         "contactPoint": {
           "@type": "ContactPoint",
@@ -144,7 +146,7 @@
             "name": "Was ist Cartosketch?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch ist ein KI-gestütztes Karten-Styling-Tool, das echte Kartendaten aus Mapbox in künstlerische Visuals verwandelt — Aquarelle, Ölgemälde, neonleuchtende Cyberpunk-Karten, Pixel Art, Baupläne und mehr. Anders als Fantasy-Kartengeneratoren, die imaginäre Welten erfinden, arbeitet Cartosketch mit echten Geodaten — ideal für Game Designer, Präsentations-Ersteller und visuelle Storyteller, die stilisierte Karten echter Orte brauchen."
+              "text": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Minecraft-Java-Welt auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen."
             }
           },
           {
@@ -216,7 +218,7 @@
             "name": "Kann ich Cartosketch kostenlos testen?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Ja. Jedes neue Konto bekommt bei der Registrierung 1 Gratis-Credit — keine Kreditkarte nötig. Genug, um Stil und Bildausschnitt zu testen, bevor du upgradest. Wenn du mehr Credits willst, kostet ein Credit Pack 5 $ für 5 Credits, oder du abonnierst für 10–20 $/Monat und bekommst 30–100 Credits monatlich."
+              "text": "Mit 1 Gratis-Credit kannst du eine Welt mit 256 Blöcken Seitenlänge oder ein 1K-Bild erstellen. Das Angebot für ein Diorama ist kostenlos. Modelle gibt es ab 2 Credits."
             }
           }
         ]
@@ -303,9 +305,9 @@
   },
   "/about": {
     "title": "Über Cartosketch — Entwickelt von Jack Pan",
-    "description": "Die Geschichte hinter Cartosketch — ein von Jack Pan im Alleingang entwickeltes KI-Karten-Styling-Tool.",
-    "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — KI-gestütztes Karten-Styling-Tool",
+    "description": "Gebaut von einer Person, die Karten liebt · Jack Pan · 3D-Stadtmodelle und Minecraft-Java-Welten",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "Notting Hill, London · Diorama",
     "canonical": "https://cartosketch.com/de/about",
     "alternates": true,
     "schemas": [
@@ -316,7 +318,7 @@
         "name": "Jack Pan",
         "url": "https://cartosketch.com/de/about",
         "jobTitle": "Founder",
-        "description": "Indie-Entwickler, Designer und Karten-Enthusiast. Gründer von Cartosketch, einem KI-Karten-Styling-Tool, das echte Mapbox-Daten in Kunstwerke verwandelt.",
+        "description": "Gebaut von einer Person, die Karten liebt · Jack Pan · 3D-Stadtmodelle und Minecraft-Java-Welten",
         "worksFor": {
           "@type": "Organization",
           "name": "Cartosketch",
@@ -342,7 +344,7 @@
         "@id": "https://cartosketch.com/about#aboutpage",
         "url": "https://cartosketch.com/de/about",
         "name": "Über Cartosketch",
-        "description": "Die Geschichte hinter Cartosketch — ein von Jack Pan im Alleingang entwickeltes KI-Karten-Styling-Tool.",
+        "description": "Gebaut von einer Person, die Karten liebt · Jack Pan · 3D-Stadtmodelle und Minecraft-Java-Welten",
         "inLanguage": "de",
         "mainEntity": {
           "@id": "https://cartosketch.com/#jack-pan"

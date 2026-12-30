@@ -3,8 +3,11 @@ import type { Language } from '../../lib/urls'
 import prices from "../../i18n/Pricing.json"
 import copy from "../../i18n/Home.json"
 import {localize} from "../../lib/urls"
+import { catalogue } from "../../lib/articles"
 interface Props { lang:Language }
 const {lang}=Astro.props
+const bridge = "/blog/lucerne-chapel-bridge-diorama-or-world"
+const bridgeTitle = (await catalogue()).get(bridge)?.get(lang)?.data.title
 ---
 <div class="container mx-auto px-5">
   <section id="diorama-examples" class="scroll-mt-24 space-y-6" data-guides-search-section aria-labelledby="diorama-heading">
@@ -92,6 +95,7 @@ const {lang}=Astro.props
     </div>
     <div class="flex flex-wrap gap-x-6 gap-y-3 text-sm font-medium">
       <a class="underline underline-offset-4" href={localize(lang,"/guides/create-a-3d-city-diorama")}>{copy.textCreateYourFirstDiorama[lang]}</a>
+      {bridgeTitle && <a class="underline underline-offset-4" href={localize(lang,bridge)}>{bridgeTitle}</a>}
       <a class="underline underline-offset-4" href={localize(lang,"/blog/map-art-diorama-comparison")}>{copy.text2DMapOr3DModel[lang]}</a>
       <a class="underline underline-offset-4" href={localize(lang,"/blog/diorama-view-comparison")}>{copy.textBudapestAndBrusselsFromTwo[lang]}</a>
     </div>

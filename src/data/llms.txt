@@ -2,7 +2,7 @@
 
 > Turn a place into a 3D miniature or a playable Minecraft Java world, or make an illustration from a map, GPS route or photo.
 
-For maps and routes, choose one of 26 art styles including Watercolor, Ink Wash, Oil Painting, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Blueprint, Minecraft, Vintage Map, Cyberpunk, Ukiyo-e, Mecha, Aussie Impressionism, Stained Glass, Pencil Sketch, LEGO, Synthwave, Topographic, Islamic Geometric, Mexican Folk Art, Azulejo, and Bauhaus. The marketing site is localized into 10 languages (ar, de, en, es, fr, it, ja, ko, pt, zh). The product console is in English.
+For maps and routes, choose one of 26 art styles including Watercolor, Ink Wash, Oil Painting, Comic, Pixar, Ligne Claire, Ghibli, Shinkai, Van Gogh, Da Vinci, Blueprint, Minecraft, Vintage Map, Cyberpunk, Ukiyo-e, Mecha, Aussie Impressionism, Stained Glass, Pencil Sketch, LEGO, Synthwave, Topographic, Islamic Geometric, Mexican Folk Art, Azulejo, and Bauhaus. The marketing site is localized into 10 languages (ar, de, en, es, fr, it, ja, ko, pt, zh). The workspace is available in the same ten languages.
 
 ## Product
 
@@ -12,7 +12,7 @@ For maps and routes, choose one of 26 art styles including Watercolor, Ink Wash,
 - [Diorama](https://cartosketch.com/guides/create-a-3d-city-diorama) turns the entire visible square map into a GLB. Get a free recommendation and choose Standard (procedural, 2 credits at 256 m or 3 at 512 m) or Detailed (Astra, 5 or 8 credits respectively). Highlighting a building selects Detailed. Switching modes keeps the 15-minute quote timer. Pay only on delivery. Preview in 3D and download the ZIP.
 - [World](https://cartosketch.com/real-world-minecraft-generator) turns the entire visible map into a playable Minecraft Java Edition 1.20.4 save. Choose 256, 512 (default) or 1024 blocks per side for 1, 2 or 3 credits on delivery. Side lengths on Earth are 512, 1024 or 2048 m, on the Moon 51.2, 102.4 or 204.8 km and on Mars 128, 256 or 512 km. Choose Creative (default), Survival or Spectator. Preview the surface in 3D and download the ZIP. [Create a world](https://cartosketch.com/dash/worlds/new).
 - [GPX Route Art Generator](https://cartosketch.com/gpx-route-art-generator): Import a GPX or FIT file up to 25 MB, check the line and framing, then create a route poster.
-- [Pricing](https://cartosketch.com/pricing): Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery. Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
+- [Pricing](https://cartosketch.com/pricing): New accounts get one credit for a 256-block World or a 1K illustration. A Diorama quote is free and models start at two credits. Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery. Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 - [Gallery](https://cartosketch.com/gallery): Every built-in AI art style (watercolor, blueprint, Ghibli, cyberpunk, and more), each with an example.
 
 ## Use cases

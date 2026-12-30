@@ -1,9 +1,9 @@
 {
   "/": {
-    "title": "Cartosketch — Transforme suas fotos em arte",
-    "description": "Crie uma maquete urbana 3D ou transforme mapas, trajetos GPS e fotos em ilustrações com 26 estilos.",
-    "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — Ferramenta de estilização de mapas com IA",
+    "title": "Cartosketch — Maquetes 3D e mundos de Minecraft Java",
+    "description": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java na Terra, na Lua ou em Marte. Ilustre um mapa, percurso GPS ou foto em 26 estilos.",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "Notting Hill, Londres · Diorama",
     "canonical": "https://cartosketch.com/pt",
     "alternates": true,
     "schemas": [
@@ -14,7 +14,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "pt",
-        "description": "Crie uma maquete urbana 3D ou transforme mapas, trajetos GPS e fotos em ilustrações com 26 estilos.",
+        "description": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java na Terra, na Lua ou em Marte. Ilustre um mapa, percurso GPS ou foto em 26 estilos.",
         "featureList": [
           "Estilos de arte com IA integrados",
           "Estilo Aquarela",
@@ -51,10 +51,10 @@
           "1K/2K por 1/2 créditos",
           "Downloads gratuitos são JPEG com marca d’água. Plus/Pro, saldo restante do pacote ou direitos permanentes de uma versão permitem PNG sem marca d’água. Os direitos dessa versão continuam após o saldo acabar.",
           "Toda a área visível do mapa passa para o modelo. Após a recomendação gratuita, escolha o modo. Só paga na entrega. Para 256 m e 512 m, o modo padrão custa 2 e 3 créditos, respetivamente, e o modo detalhado custa 5 e 8 créditos.",
-          "Crie uma maquete urbana 3D ou transforme mapas, trajetos GPS e fotos em ilustrações com 26 estilos."
+          "Recrie o seu bairro, explore uma cratera lunar ou suba um vulcão em Marte. Veja o terreno em 3D e transfira o mundo de Minecraft Java Edition 1.20.4 num ficheiro ZIP."
         ],
         "url": "https://cartosketch.com",
-        "image": "https://cartosketch.com/og/cartosketch.jpg",
+        "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
         "offers": [
           {
             "@type": "Offer",
@@ -105,7 +105,9 @@
         "logo": "https://cartosketch.com/logo.png",
         "sameAs": [
           "https://www.pinterest.com/cartosketch/",
-          "https://github.com/cartosketch"
+          "https://github.com/cartosketch",
+          "https://www.instagram.com/cartosketch/",
+          "https://www.youtube.com/channel/UCM1BEOcJbzgcW6APc-46eKA"
         ],
         "contactPoint": {
           "@type": "ContactPoint",
@@ -144,7 +146,7 @@
             "name": "O que é o Cartosketch?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "O Cartosketch é uma ferramenta de estilização de mapas com IA que transforma dados cartográficos reais do Mapbox em ativos visuais artísticos — aquarelas, óleos, mapas cyberpunk em neon, pixel art, plantas técnicas e mais. Diferente dos geradores de mapas de fantasia que inventam mundos imaginários, o Cartosketch trabalha com dados geográficos reais, perfeito para game designers, criadores de apresentações e narradores visuais que precisam de mapas estilizados de lugares reais."
+              "text": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java na Terra, na Lua ou em Marte. Ilustre um mapa, percurso GPS ou foto em 26 estilos."
             }
           },
           {
@@ -216,7 +218,7 @@
             "name": "O Cartosketch é grátis para testar?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sim. Toda conta nova ganha 1 crédito grátis no cadastro — sem cartão de crédito. É suficiente para testar um estilo e enquadramento antes de decidir fazer upgrade. Se quiser mais créditos, os Credit Packs custam US$ 5 por 5 créditos, ou você pode assinar por US$ 10–20/mês para receber 30–100 créditos por mês."
+              "text": "Ao registar-se recebe 1 crédito para um mundo com 256 blocos de lado ou uma ilustração 1K. O orçamento do Diorama é gratuito. Os modelos custam a partir de 2 créditos."
             }
           }
         ]
@@ -303,9 +305,9 @@
   },
   "/about": {
     "title": "Sobre o Cartosketch — Criado por Jack Pan",
-    "description": "A história por trás do Cartosketch — uma ferramenta de estilização de mapas com IA criada sozinho por Jack Pan.",
-    "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — Ferramenta de estilização de mapas com IA",
+    "description": "Criado por uma pessoa que ama mapas · Jack Pan · Maquetes 3D e mundos de Minecraft Java",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "Notting Hill, Londres · Diorama",
     "canonical": "https://cartosketch.com/pt/about",
     "alternates": true,
     "schemas": [
@@ -316,7 +318,7 @@
         "name": "Jack Pan",
         "url": "https://cartosketch.com/pt/about",
         "jobTitle": "Founder",
-        "description": "Desenvolvedor indie, designer e entusiasta de mapas. Fundador do Cartosketch, uma ferramenta de estilização de mapas com IA que transforma dados reais do Mapbox em arte.",
+        "description": "Criado por uma pessoa que ama mapas · Jack Pan · Maquetes 3D e mundos de Minecraft Java",
         "worksFor": {
           "@type": "Organization",
           "name": "Cartosketch",
@@ -342,7 +344,7 @@
         "@id": "https://cartosketch.com/about#aboutpage",
         "url": "https://cartosketch.com/pt/about",
         "name": "Sobre Cartosketch",
-        "description": "A história por trás do Cartosketch — uma ferramenta de estilização de mapas com IA criada sozinho por Jack Pan.",
+        "description": "Criado por uma pessoa que ama mapas · Jack Pan · Maquetes 3D e mundos de Minecraft Java",
         "inLanguage": "pt",
         "mainEntity": {
           "@id": "https://cartosketch.com/#jack-pan"

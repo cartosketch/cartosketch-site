@@ -27,7 +27,13 @@
     "relief": "On the Moon and Mars, World builds terrain only, using NASA elevation data. Both examples span 1024 blocks per side. Their heights are exaggerated 4× to bring out the slopes. You can adjust the relief before generating.",
     "scale": "Each block spans 2 m on Earth, 200 m on the Moon or 500 m on Mars. Keep the same centre and compare the edges. A larger view covers more ground at the same horizontal scale.",
     "defaultSize": "Default size: 512 blocks",
-    "open": "Open in World"
+    "open": "Open in World",
+    "oneCredit": "1 credit",
+    "threeCredits": "3 credits",
+    "smallerArea": "Smaller area",
+    "shownArea": "Area shown",
+    "disclaimer": "Cartosketch is an independent service. It is not an official Minecraft service and is not approved by or associated with Mojang or Microsoft.",
+    "trial": "With 1 credit, open a smaller area centred on the same landmark, 256 blocks per side."
   },
   "zh": {
     "create": "创建 World",
@@ -57,7 +63,13 @@
     "relief": "月球和火星只生成地形，数据来自 NASA。下方两份存档每边都有 1024 个方块，地形起伏放大到实际比例的 4 倍，方便看清环形山边缘和火山坡面。生成前可以调整起伏。",
     "scale": "每个方块的边长在地球上对应 2 米，月球上对应 200 米，火星上对应 500 米。选择更大尺寸可以覆盖更大范围，水平精度保持不变。",
     "defaultSize": "默认每边 512 个方块",
-    "open": "在 World 中打开"
+    "open": "在 World 中打开",
+    "oneCredit": "1 积分",
+    "threeCredits": "3 积分",
+    "smallerArea": "小范围",
+    "shownArea": "图示范围",
+    "disclaimer": "Cartosketch 是独立服务，并非 Minecraft 官方服务，未经 Mojang 或 Microsoft 认可，与二者无关联。",
+    "trial": "想用注册赠送的 1 积分试试？选择小范围，中心不变，每边缩至 256 格。"
   },
   "de": {
     "create": "Welt erstellen",
@@ -87,7 +99,13 @@
     "relief": "Auf Mond und Mars erzeugt World ausschließlich Gelände aus Höhendaten der NASA. Beide Beispiele haben 1024 Blöcke pro Seite. Die vierfache Überhöhung macht die Hänge besser sichtbar. Du kannst sie vor der Erstellung anpassen.",
     "scale": "Ein Block entspricht horizontal 2 m auf der Erde, 200 m auf dem Mond oder 500 m auf dem Mars. Vergleiche die Ränder bei gleichem Mittelpunkt. Der Maßstab pro Block bleibt gleich.",
     "defaultSize": "Standardgröße: 512 Blöcke",
-    "open": "In World öffnen"
+    "open": "In World öffnen",
+    "oneCredit": "1 Credit",
+    "threeCredits": "3 Credits",
+    "smallerArea": "Kleinerer Bereich",
+    "shownArea": "Gezeigter Bereich",
+    "disclaimer": "Cartosketch ist kein offizieller Minecraft-Dienst und steht weder mit Mojang noch mit Microsoft in Verbindung oder unter deren Schirmherrschaft.",
+    "trial": "Für 1 Credit kannst du einen kleineren Ausschnitt mit demselben Mittelpunkt und 256 Blöcken pro Seite öffnen."
   },
   "es": {
     "create": "Crear un mundo",
@@ -117,7 +135,13 @@
     "relief": "En la Luna y Marte, World solo genera el terreno a partir de datos de elevación de la NASA. Ambos ejemplos tienen 1024 bloques por lado y un relieve amplificado 4 veces para resaltar las pendientes. Puedes ajustarlo antes de generar el mundo.",
     "scale": "Cada bloque equivale en horizontal a 2 m en la Tierra, 200 m en la Luna o 500 m en Marte. Mantén el mismo centro y compara los bordes. La escala por bloque no cambia.",
     "defaultSize": "Por defecto, 512 bloques",
-    "open": "Abrir en World"
+    "open": "Abrir en World",
+    "oneCredit": "1 crédito",
+    "threeCredits": "3 créditos",
+    "smallerArea": "Zona más pequeña",
+    "shownArea": "Zona de la imagen",
+    "disclaimer": "Cartosketch no es un servicio oficial de Minecraft. No cuenta con la aprobación de Mojang ni de Microsoft ni está afiliado a estas empresas.",
+    "trial": "Con 1 crédito puedes abrir una zona más pequeña con el mismo centro y 256 bloques por lado."
   },
   "fr": {
     "create": "Créer un monde",
@@ -147,7 +171,13 @@
     "relief": "Sur la Lune et Mars, World génère uniquement le terrain à partir des données altimétriques de la NASA. Ces deux exemples font 1024 blocs de côté. Le relief est amplifié 4 fois pour faire ressortir les pentes. Vous pouvez le régler avant la génération.",
     "scale": "Un bloc mesure horizontalement 2 m sur Terre, 200 m sur la Lune ou 500 m sur Mars. Gardez le même centre et comparez les bords. L’échelle par bloc reste identique.",
     "defaultSize": "Par défaut, 512 blocs",
-    "open": "Ouvrir dans World"
+    "open": "Ouvrir dans World",
+    "oneCredit": "1 crédit",
+    "threeCredits": "3 crédits",
+    "smallerArea": "Zone réduite",
+    "shownArea": "Zone illustrée",
+    "disclaimer": "Cartosketch n’est pas un service officiel de Minecraft. Il n’est ni approuvé par Mojang ou Microsoft, ni affilié à ces sociétés.",
+    "trial": "Avec 1 crédit, choisissez une zone de 256 blocs de côté autour du même point."
   },
   "it": {
     "create": "Crea un mondo",
@@ -177,7 +207,13 @@
     "relief": "Sulla Luna e su Marte, World genera solo il terreno usando i dati altimetrici della NASA. Entrambi gli esempi hanno 1024 blocchi per lato e dislivelli amplificati di 4 volte per evidenziare i pendii. Puoi regolare il rilievo prima di generare il mondo.",
     "scale": "Un blocco misura in orizzontale 2 m sulla Terra, 200 m sulla Luna o 500 m su Marte. Mantieni fisso il centro e confronta i bordi. La scala di ogni blocco resta invariata.",
     "defaultSize": "Misura predefinita di 512 blocchi",
-    "open": "Apri in World"
+    "open": "Apri in World",
+    "oneCredit": "1 credito",
+    "threeCredits": "3 crediti",
+    "smallerArea": "Area ridotta",
+    "shownArea": "Area mostrata",
+    "disclaimer": "Cartosketch non è un servizio ufficiale di Minecraft. Non è approvato da Mojang o Microsoft né è affiliato a tali aziende.",
+    "trial": "Con 1 credito puoi aprire un’area più piccola con lo stesso centro e 256 blocchi per lato."
   },
   "pt": {
     "create": "Criar um mundo",
@@ -207,7 +243,13 @@
     "relief": "Na Lua e em Marte, o World gera apenas o terreno com base nos dados de elevação da NASA. Ambos os exemplos têm 1024 blocos de lado e um relevo ampliado 4 vezes para realçar as encostas. Pode ajustar o relevo antes de gerar o mundo.",
     "scale": "Na horizontal, cada bloco representa 2 m na Terra, 200 m na Lua ou 500 m em Marte. Mantenha o centro fixo e compare as margens. A escala por bloco mantém-se.",
     "defaultSize": "Por padrão, 512 blocos",
-    "open": "Abrir no World"
+    "open": "Abrir no World",
+    "oneCredit": "1 crédito",
+    "threeCredits": "3 créditos",
+    "smallerArea": "Área menor",
+    "shownArea": "Área da imagem",
+    "disclaimer": "O Cartosketch não é um serviço oficial de Minecraft. Não é aprovado pela Mojang ou pela Microsoft nem está associado a estas empresas.",
+    "trial": "Com 1 crédito pode abrir uma área menor com o mesmo centro e 256 blocos de lado."
   },
   "ar": {
     "create": "أنشئ عالمًا",
@@ -237,7 +279,13 @@
     "relief": "على القمر والمريخ، يُنشئ World التضاريس فقط باستخدام بيانات الارتفاع من ناسا. يبلغ طول كل ضلع في المثالين 1024 مكعبًا، وقد ضاعفنا فروق الارتفاع أربع مرات لإبراز المنحدرات. يمكنك ضبط التضاريس قبل إنشاء العالم.",
     "scale": "يمثل كل مكعب مسافة أفقية تبلغ مترين على الأرض و200 متر على القمر و500 متر على المريخ. ثبّت المركز وقارن الحواف. يبقى مقياس المكعب ثابتًا عند توسيع النطاق.",
     "defaultSize": "الحجم الافتراضي 512 كتلة",
-    "open": "فتح في World"
+    "open": "فتح في World",
+    "oneCredit": "رصيد واحد",
+    "threeCredits": "3 أرصدة",
+    "smallerArea": "مساحة أصغر",
+    "shownArea": "المساحة المعروضة",
+    "disclaimer": "Cartosketch خدمة مستقلة وليست خدمة Minecraft رسمية، ولا تعتمدها Mojang أو Microsoft ولا ترتبط بأي منهما.",
+    "trial": "برصيد واحد يمكنك فتح مساحة أصغر حول المعلم نفسه، طول ضلعها 256 مكعبًا."
   },
   "ko": {
     "create": "월드 만들기",
@@ -267,7 +315,13 @@
     "relief": "달과 화성에서는 NASA 고도 데이터를 바탕으로 지형만 생성합니다. 두 예시 모두 한 변이 1024블록이며 경사가 잘 보이도록 높낮이를 4배로 강조했습니다. 생성 전에 지형의 기복을 조절할 수 있습니다.",
     "scale": "한 블록의 가로 길이는 지구에서 2 m, 달에서 200 m, 화성에서 500 m입니다. 중심을 고정하고 가장자리를 비교하세요. 범위가 넓어져도 블록당 거리는 같습니다.",
     "defaultSize": "기본 크기 512블록",
-    "open": "World에서 열기"
+    "open": "World에서 열기",
+    "oneCredit": "1크레딧",
+    "threeCredits": "3크레딧",
+    "smallerArea": "중심부만",
+    "shownArea": "사진 속 영역",
+    "disclaimer": "Cartosketch는 Minecraft 공식 서비스가 아니며 Mojang 또는 Microsoft의 승인이나 제휴 관계가 없습니다.",
+    "trial": "1크레딧으로 체험하려면 중심은 그대로 두고 한 변이 256블록인 작은 영역을 선택하세요."
   },
   "ja": {
     "create": "ワールドを作成",
@@ -297,6 +351,12 @@
     "relief": "月と火星では、NASA の標高データから地形のみを生成します。どちらの作例も一辺 1024 ブロックで、斜面が見やすいように高低差を 4 倍にしています。起伏は生成前に調整できます。",
     "scale": "1 ブロックの水平距離は地球で 2 m、月で 200 m、火星で 500 m です。地図の中心を変えずに四辺を見比べてください。範囲を広げても縮尺は同じです。",
     "defaultSize": "初期設定は 512 ブロック",
-    "open": "World で開く"
+    "open": "World で開く",
+    "oneCredit": "1クレジット",
+    "threeCredits": "3クレジット",
+    "smallerArea": "中心部のみ",
+    "shownArea": "画像の範囲",
+    "disclaimer": "Cartosketch は Minecraft の公式サービスではありません。Mojang および Microsoft の承認を受けておらず、両社との提携関係もありません。",
+    "trial": "1クレジットで試すには、中心を変えずに一辺256ブロックの小さな範囲を選んでください。"
   }
 }

@@ -110,14 +110,21 @@ for (const lang of languages) {
     if (path === worldGuide) {
       assert.equal($("main h1").text().trim(), t.title, key);
       assert.equal($('meta[name="description"]').attr("content"), t.intro, key);
-      for (const [body, lat, lng, size, name] of [
-        ["moon", "9.62", "-20.08", "204800", t.copernicus],
-        ["mars", "18.65", "-133.8", "512000", t.olympus],
+      for (const [body, lat, lng, size, name, price] of [
+        ["moon", "9.62", "-20.08", "204800", t.copernicus, t.threeCredits],
+        ["moon", "9.62", "-20.08", "51200", t.copernicus, t.oneCredit],
+        ["mars", "18.65", "-133.8", "512000", t.olympus, t.threeCredits],
+        ["mars", "18.65", "-133.8", "128000", t.olympus, t.oneCredit],
       ] as const) {
         const sample = $(
-          'main a[href^="/dash/worlds/new?celestialBody=' + body + '&"]',
+          'main a[href^="/dash/worlds/new?celestialBody=' +
+            body +
+            '&"][href*="&size=' +
+            size +
+            '&"]',
         );
         assert.equal(sample.length, 1, key);
+        assert(sample.text().includes(price), key);
         const params = new URL(sample.attr("href")!, origin).searchParams;
         assert.deepEqual(
           Object.fromEntries(params),
@@ -212,6 +219,44 @@ for (const lang of languages) {
   );
   const prices = page("/pricing");
   const home = page("/");
+  const hero = home("[data-home-hero]");
+  assert(
+    hero.find("h1").text().includes(homeCopy.miniatureHeadline[lang]),
+    lang,
+  );
+  assert(hero.find("h1").text().includes(homeCopy.worldHeadline[lang]), lang);
+  assert.match(home("title").text(), /Minecraft/, lang);
+  assert.deepEqual(
+    hero
+      .find('a[href^="/dash/"]')
+      .toArray()
+      .map((a) => home(a).attr("href")),
+    [
+      "/dash/dioramas/new",
+      "/dash/worlds/new",
+      "/dash/maps/new",
+      "/dash/routes/new",
+      "/dash/photos/new",
+      "/dash/chats",
+    ],
+    lang,
+  );
+  for (const path of [
+    "/guides/create-a-3d-city-diorama",
+    worldGuide + "#planet-samples",
+  ]) {
+    assert.equal(
+      hero.find('a[href="' + localize(lang, path) + '"]').length,
+      1,
+      lang,
+    );
+  }
+  assert.equal(hero.find("img").length, 2, lang);
+  assert.equal(
+    home('#gallery a[href^="/dash/photos/new?style="]').length,
+    5,
+    lang,
+  );
   const amounts = ["1", "5", "30", "100"];
   for (const [$, section] of [
     [prices, "main"],

@@ -1,9 +1,9 @@
 {
   "/": {
-    "title": "Cartosketch — 把熟悉的地方做成微缩景观或插画",
-    "description": "把街区做成 3D 模型，或用 26 种风格将地图、GPS 轨迹和照片变成插画。",
-    "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI 驱动的真实地图与 GPX 路线艺术生成器",
+    "title": "Cartosketch — 3D 城市微缩模型与 Minecraft Java 世界",
+    "description": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 世界。用 26 种画风把地图、GPS 路线或照片变成插画。",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "伦敦 · 诺丁山 · Diorama",
     "canonical": "https://cartosketch.com/zh",
     "alternates": true,
     "schemas": [
@@ -14,7 +14,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "zh",
-        "description": "把街区做成 3D 模型，或用 26 种风格将地图、GPS 轨迹和照片变成插画。",
+        "description": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 世界。用 26 种画风把地图、GPS 路线或照片变成插画。",
         "featureList": [
           "多种内置 AI 艺术风格",
           "水彩风格",
@@ -51,10 +51,10 @@
           "1K/2K 对应 1/2 credits",
           "免费下载为带水印 JPEG。Plus/Pro、剩余积分包余额或已获永久下载权益的作品版本可下载无水印 PNG。该版本的永久权益在余额用完后仍保留。",
           "整张可见地图就是模型范围。免费预检后，系统给出推荐，你可以自行选择建模方式。成功交付才扣积分。 256 米和 512 米两档，标准建模分别需 2、3 积分，精细建模分别需 5、8 积分。",
-          "把街区做成 3D 模型，或用 26 种风格将地图、GPS 轨迹和照片变成插画。"
+          "还原地球上的街区，走进月球的环形山，或登上火星的奥林匹斯山。生成后可旋转查看 3D 地表，再下载 Minecraft Java 版 1.20.4 存档。"
         ],
         "url": "https://cartosketch.com",
-        "image": "https://cartosketch.com/og/cartosketch.jpg",
+        "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
         "offers": [
           {
             "@type": "Offer",
@@ -105,7 +105,9 @@
         "logo": "https://cartosketch.com/logo.png",
         "sameAs": [
           "https://www.pinterest.com/cartosketch/",
-          "https://github.com/cartosketch"
+          "https://github.com/cartosketch",
+          "https://www.instagram.com/cartosketch/",
+          "https://www.youtube.com/channel/UCM1BEOcJbzgcW6APc-46eKA"
         ],
         "contactPoint": {
           "@type": "ContactPoint",
@@ -144,7 +146,7 @@
             "name": "Cartosketch 是什么？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch 是一款 AI 驱动的真实地图与 GPS 路线艺术生成器。它把真实 Mapbox 视图和 GPX 路线变成艺术化视觉素材——水彩、油画、赛博朋克霓虹地图、像素艺术、蓝图等等。和那些凭空生成虚构世界的奇幻地图生成器不同，Cartosketch 基于真实地理数据工作，适合地图海报、完赛路线艺术、游戏地图、演示与视觉叙事。"
+              "text": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 世界。用 26 种画风把地图、GPS 路线或照片变成插画。"
             }
           },
           {
@@ -216,7 +218,7 @@
             "name": "Cartosketch 可以免费试用吗？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "可以。每个新账号注册即送 1 积分——无需信用卡。足够你体验一个风格和取景再决定要不要升级。需要更多积分时，Credit Pack 价格为 $5 / 5积分，或者以 $10–$20/月订阅，每月获得30–100积分。"
+              "text": "注册即送 1 积分，可生成边长 256 格的 World 或一张 1K 插画。Diorama 免费报价，建模 2 积分起。"
             }
           }
         ]
@@ -303,9 +305,9 @@
   },
   "/about": {
     "title": "关于 Cartosketch — 由 Jack Pan 独立开发",
-    "description": "关于 Cartosketch 的建站故事——由 Jack Pan 独立打造 of AI 地图风格化工具。",
-    "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI 驱动的真实地图与 GPX 路线艺术生成器",
+    "description": "由一个热爱地图的人独立打造 · Jack Pan · 3D 城市微缩模型与 Minecraft Java 世界",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "伦敦 · 诺丁山 · Diorama",
     "canonical": "https://cartosketch.com/zh/about",
     "alternates": true,
     "schemas": [
@@ -316,7 +318,7 @@
         "name": "Jack Pan",
         "url": "https://cartosketch.com/zh/about",
         "jobTitle": "Founder",
-        "description": "独立开发者、设计师与地图爱好者。Cartosketch 创始人，这是一款 AI 地图风格化工具，致力于将真实世界的 Mapbox 地理数据转化为艺术画作。",
+        "description": "由一个热爱地图的人独立打造 · Jack Pan · 3D 城市微缩模型与 Minecraft Java 世界",
         "worksFor": {
           "@type": "Organization",
           "name": "Cartosketch",
@@ -342,7 +344,7 @@
         "@id": "https://cartosketch.com/about#aboutpage",
         "url": "https://cartosketch.com/zh/about",
         "name": "关于 Cartosketch",
-        "description": "关于 Cartosketch 的建站故事——由 Jack Pan 独立打造 of AI 地图风格化工具。",
+        "description": "由一个热爱地图的人独立打造 · Jack Pan · 3D 城市微缩模型与 Minecraft Java 世界",
         "inLanguage": "zh",
         "mainEntity": {
           "@id": "https://cartosketch.com/#jack-pan"

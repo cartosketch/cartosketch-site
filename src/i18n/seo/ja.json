@@ -1,9 +1,9 @@
 {
   "/": {
-    "title": "Cartosketch — 写真をアートに",
-    "description": "街並みを 3D 模型にしたり、地図や GPS 軌跡、写真を 26 種類のスタイルでイラストにしたりできます。",
-    "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
+    "title": "Cartosketch — 街の3D模型と Minecraft Java 版のワールド",
+    "description": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版のワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "ロンドン・ノッティングヒル · Diorama",
     "canonical": "https://cartosketch.com/ja",
     "alternates": true,
     "schemas": [
@@ -14,7 +14,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "ja",
-        "description": "街並みを 3D 模型にしたり、地図や GPS 軌跡、写真を 26 種類のスタイルでイラストにしたりできます。",
+        "description": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版のワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。",
         "featureList": [
           "組み込みAIアートスタイル",
           "水彩スタイル",
@@ -51,10 +51,10 @@
           "より1K/2Kで1/2クレジット",
           "無料ダウンロードは透かし付きJPEGです。Plus/Pro、パック残高、またはバージョンごとの永続的なダウンロード権がある場合は、透かしなしPNGを利用できます。そのバージョンの権利は残高を使い切った後も維持されます。",
           "地図に表示された範囲全体が模型になります。無料チェック後におすすめを確認し、モードを選べます。完成時にのみ課金されます。 256 m、512 m の順に、標準は 2、3 クレジット、詳細は 5、8 クレジットです。",
-          "街並みを 3D 模型にしたり、地図や GPS 軌跡、写真を 26 種類のスタイルでイラストにしたりできます。"
+          "地球の街並みを再現したり、月のクレーターを歩いたり、火星の火山に登ったりできます。地表を 3D で確認し、Minecraft Java Edition 1.20.4 のセーブデータを ZIP でダウンロードできます。"
         ],
         "url": "https://cartosketch.com",
-        "image": "https://cartosketch.com/og/cartosketch.jpg",
+        "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
         "offers": [
           {
             "@type": "Offer",
@@ -105,7 +105,9 @@
         "logo": "https://cartosketch.com/logo.png",
         "sameAs": [
           "https://www.pinterest.com/cartosketch/",
-          "https://github.com/cartosketch"
+          "https://github.com/cartosketch",
+          "https://www.instagram.com/cartosketch/",
+          "https://www.youtube.com/channel/UCM1BEOcJbzgcW6APc-46eKA"
         ],
         "contactPoint": {
           "@type": "ContactPoint",
@@ -144,7 +146,7 @@
             "name": "Cartosketch とは？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch は AI による地図スタイリングツールで、Mapbox の実在する地図データを水彩・油絵・サイバーパンクのネオン地図・ピクセルアート・ブループリントなどのアート素材に変換します。空想世界を生成する AI ファンタジー地図ツールと異なり、Cartosketch は実際の地理データを扱うため、実在の場所のスタイリッシュな地図が必要なゲームデザイナー、プレゼン制作者、ビジュアルストーリーテラーに最適です。"
+              "text": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版のワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。"
             }
           },
           {
@@ -216,7 +218,7 @@
             "name": "Cartosketch は無料で試せますか？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "はい。新規アカウントには登録時に1クレジット無料——カード登録は不要です。スタイルとフレーミングを試してアップグレードを判断するのに十分な量です。さらに必要な場合は、Credit Pack は $5 で 5 クレジット、または $10〜$20/月のサブスクリプションで毎月 30〜100 クレジットが利用できます。"
+              "text": "登録時の無料1クレジットで、一辺256ブロックのワールドか1Kイラストを作れます。Dioramaの見積もりは無料で、模型の作成は2クレジットからです。"
             }
           }
         ]
@@ -303,9 +305,9 @@
   },
   "/about": {
     "title": "Cartosketchについて — Jack Panが制作しました",
-    "description": "Cartosketchの誕生秘話 — Jack Panが個人で開発したAI地図スタイリングツールです。",
-    "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI 搭載の実際の Map および GPX Route アート ジェネレーター",
+    "description": "地図を愛する一人の手で作られています · Jack Pan · 街の3D模型と Minecraft Java 版のワールド",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "ロンドン・ノッティングヒル · Diorama",
     "canonical": "https://cartosketch.com/ja/about",
     "alternates": true,
     "schemas": [
@@ -316,7 +318,7 @@
         "name": "Jack Pan",
         "url": "https://cartosketch.com/ja/about",
         "jobTitle": "Founder",
-        "description": "インディー開発者、デザイナー、そして地図オタク。実世界のMapboxデータをアートワークへと変換するAI地図スタイリングツール「Cartosketch」の創設者です。",
+        "description": "地図を愛する一人の手で作られています · Jack Pan · 街の3D模型と Minecraft Java 版のワールド",
         "worksFor": {
           "@type": "Organization",
           "name": "Cartosketch",
@@ -342,7 +344,7 @@
         "@id": "https://cartosketch.com/about#aboutpage",
         "url": "https://cartosketch.com/ja/about",
         "name": "Cartosketch について",
-        "description": "Cartosketchの誕生秘話 — Jack Panが個人で開発したAI地図スタイリングツールです。",
+        "description": "地図を愛する一人の手で作られています · Jack Pan · 街の3D模型と Minecraft Java 版のワールド",
         "inLanguage": "ja",
         "mainEntity": {
           "@id": "https://cartosketch.com/#jack-pan"

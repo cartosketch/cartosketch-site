@@ -9,31 +9,39 @@ const samples = [
   { body:"mars", label:t.mars, name:t.olympus, file:"olympus-mons", source:"MGS · MOLA", lat:18.65, lng:-133.8 }
 ] as const
 const format = new Intl.NumberFormat(lang, {useGrouping:false, numberingSystem:"latn"})
-const size = worldSizes[2]
+const [small, , full] = worldSizes
 ---
 <section class="space-y-5" aria-labelledby="planet-samples">
-  <h2 id="planet-samples" class="font-heading text-2xl font-bold">{t.explore}</h2>
-  <p class="max-w-3xl text-muted-foreground leading-relaxed">{t.relief}</p>
+  <h2 id="planet-samples" class="scroll-mt-24 font-heading text-2xl font-bold">{t.explore}</h2>
+  <div class="max-w-4xl space-y-2 leading-relaxed">
+    <p class="text-muted-foreground">{t.relief}</p>
+    <p class="font-medium">{t.trial}</p>
+  </div>
   <div class="grid gap-6 md:grid-cols-2">
     {samples.map(sample => {
       const src = "/content-examples/2026-12/world/"+sample.file+".jpg"
       const alt = sample.label+" · "+sample.name+" · Minecraft"
-      const km = size[sample.body]
-      const params = new URLSearchParams({
+      const link = (distance: number) => createWorld+"?"+new URLSearchParams({
         celestialBody:sample.body, lat:String(sample.lat), lng:String(sample.lng),
-        size:String(km*1000), title:sample.name
+        size:String(Math.round(distance*1000)), title:sample.name
       })
       return (
         <figure class="overflow-hidden rounded-2xl border border-border bg-card">
           <button type="button" data-marketing-lightbox-trigger data-src={src} data-alt={alt} class="block w-full cursor-zoom-in">
             <img class="w-full" width="680" height="556" src={src} alt={alt} loading="lazy"/>
           </button>
-          <figcaption class="flex flex-wrap items-center justify-between gap-3 p-5">
-            <div>
-              <h3 class="font-heading text-lg font-semibold">{sample.label} · {sample.name}</h3>
-              <p class="mt-1 text-xs text-muted-foreground"><bdi>{format.format(km)} km</bdi> · <bdi>NASA PDS · {sample.source}</bdi></p>
-            </div>
-            <a href={createWorld+"?"+params} class="inline-flex min-h-11 items-center rounded-full border border-border px-4 text-sm font-semibold hover:bg-muted" aria-label={t.open+" · "+sample.name}>{t.open}<span class="ms-2 rtl:-scale-x-100" aria-hidden="true">→</span></a>
+          <figcaption class="space-y-3 p-4 sm:p-5">
+            <h3 class="font-heading text-lg font-semibold">{sample.label} · {sample.name}</h3>
+            <p class="text-xs text-muted-foreground"><bdi>NASA PDS · {sample.source}</bdi></p>
+            {[
+              {size:full, label:t.shownArea, price:t.threeCredits},
+              {size:small, label:t.smallerArea, price:t.oneCredit}
+            ].map(({size,label,price})=>(
+              <a href={link(size[sample.body])} class="flex min-h-12 flex-wrap items-center justify-between gap-2 rounded-xl border border-border px-4 py-3 text-sm hover:bg-muted" aria-label={[t.open,sample.name,label,format.format(size[sample.body])+" km",price].join(" · ")}>
+                <span>{label} · <bdi>{format.format(size[sample.body])} km</bdi></span>
+                <span class="font-semibold text-primary">{price}<span class="ms-2 inline-block rtl:-scale-x-100">→</span></span>
+              </a>
+            ))}
           </figcaption>
         </figure>
       )

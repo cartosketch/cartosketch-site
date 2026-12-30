@@ -119,6 +119,7 @@ const { lang } = Astro.props
         <span class="mx-2 text-muted-foreground/40">·</span>
         <button type="button" class="cookie-preferences-link hover:text-foreground transition-colors underline underline-offset-2">{copy.textCookiePreferences[lang]}</button>
       </p>
+      <p class="mx-auto mt-3 max-w-3xl text-xs">{worldContent(lang).t.disclaimer}</p>
       <p class="mt-2 text-xs text-muted-foreground/70">
         {copy.textBuiltBy[lang]}
         <a href={localize(lang,"/about")} class="hover:text-foreground transition-colors underline underline-offset-2">Jack Pan</a>

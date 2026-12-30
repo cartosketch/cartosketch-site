@@ -1,9 +1,9 @@
 {
   "/": {
-    "title": "Cartosketch — Trasforma le tue foto in arte",
-    "description": "Crea un plastico urbano 3D o trasforma mappe, tracce GPS e foto in illustrazioni con 26 stili.",
-    "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — Strumento di styling cartografico con IA",
+    "title": "Cartosketch — Modelli 3D di città e mondi Minecraft Java",
+    "description": "Trasforma il tuo quartiere in un modello 3D o crea un mondo di Minecraft Java sulla Terra, sulla Luna o su Marte. Illustra una mappa, un percorso GPS o una foto in 26 stili.",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "Notting Hill, Londra · Diorama",
     "canonical": "https://cartosketch.com/it",
     "alternates": true,
     "schemas": [
@@ -14,7 +14,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "it",
-        "description": "Crea un plastico urbano 3D o trasforma mappe, tracce GPS e foto in illustrazioni con 26 stili.",
+        "description": "Trasforma il tuo quartiere in un modello 3D o crea un mondo di Minecraft Java sulla Terra, sulla Luna o su Marte. Illustra una mappa, un percorso GPS o una foto in 26 stili.",
         "featureList": [
           "Stili artistici con IA integrati",
           "Acquerello style",
@@ -51,10 +51,10 @@
           "1K/2K per 1/2 crediti",
           "I download gratuiti sono JPEG con filigrana. Plus/Pro, un saldo residuo del pacchetto o diritti permanenti su una versione consentono PNG senza filigrana. I diritti di quella versione restano validi anche dopo l’esaurimento del saldo.",
           "Il modello comprende tutta la mappa visibile. Dopo il controllo gratuito, valuta il suggerimento e scegli la modalità. Paghi solo alla consegna. Per 256 m e 512 m, la modalità standard costa rispettivamente 2 e 3 crediti, quella dettagliata 5 e 8 crediti.",
-          "Crea un plastico urbano 3D o trasforma mappe, tracce GPS e foto in illustrazioni con 26 stili."
+          "Ricrea il tuo quartiere, esplora un cratere lunare o sali su un vulcano marziano. Osserva il terreno in 3D e scarica il salvataggio di Minecraft Java Edition 1.20.4 in formato ZIP."
         ],
         "url": "https://cartosketch.com",
-        "image": "https://cartosketch.com/og/cartosketch.jpg",
+        "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
         "offers": [
           {
             "@type": "Offer",
@@ -105,7 +105,9 @@
         "logo": "https://cartosketch.com/logo.png",
         "sameAs": [
           "https://www.pinterest.com/cartosketch/",
-          "https://github.com/cartosketch"
+          "https://github.com/cartosketch",
+          "https://www.instagram.com/cartosketch/",
+          "https://www.youtube.com/channel/UCM1BEOcJbzgcW6APc-46eKA"
         ],
         "contactPoint": {
           "@type": "ContactPoint",
@@ -144,7 +146,7 @@
             "name": "Cos'è Cartosketch?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch è uno strumento di styling cartografico basato sull'IA che trasforma dati cartografici reali di Mapbox in immagini artistiche — acquerelli, dipinti a olio, mappe cyberpunk al neon, pixel art, cianografie e altro. A differenza dei generatori di mappe fantasy, che inventano mondi immaginari, Cartosketch lavora con dati geografici reali — ideale per game designer, autori di presentazioni e narratori visivi che hanno bisogno di mappe stilizzate di luoghi reali."
+              "text": "Trasforma il tuo quartiere in un modello 3D o crea un mondo di Minecraft Java sulla Terra, sulla Luna o su Marte. Illustra una mappa, un percorso GPS o una foto in 26 stili."
             }
           },
           {
@@ -216,7 +218,7 @@
             "name": "Posso provare Cartosketch gratuitamente?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Sì. Ogni nuovo account riceve 1 credito gratuito alla registrazione — nessuna carta di credito necessaria. Abbastanza per testare stile e inquadratura prima di fare l'upgrade. Se vuoi più crediti, un Credit Pack costa 5 $ per 5 crediti, oppure ti abboni a 10–20 $/mese e ricevi 30–100 crediti al mese."
+              "text": "Ricevi 1 credito per un mondo da 256 blocchi per lato o per un’illustrazione 1K. Il preventivo per Diorama è gratuito. I modelli partono da 2 crediti."
             }
           }
         ]
@@ -303,9 +305,9 @@
   },
   "/about": {
     "title": "Informazioni su Cartosketch — Sviluppato da Jack Pan",
-    "description": "La storia dietro Cartosketch — uno strumento di styling cartografico con IA sviluppato in solitaria da Jack Pan.",
-    "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — Strumento di styling cartografico con IA",
+    "description": "Creato da una persona che ama le mappe · Jack Pan · Modelli 3D di città e mondi Minecraft Java",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "Notting Hill, Londra · Diorama",
     "canonical": "https://cartosketch.com/it/about",
     "alternates": true,
     "schemas": [
@@ -316,7 +318,7 @@
         "name": "Jack Pan",
         "url": "https://cartosketch.com/it/about",
         "jobTitle": "Founder",
-        "description": "Sviluppatore indie, designer e appassionato di mappe. Fondatore di Cartosketch, uno strumento di styling cartografico con IA che trasforma dati Mapbox reali in opere d'arte.",
+        "description": "Creato da una persona che ama le mappe · Jack Pan · Modelli 3D di città e mondi Minecraft Java",
         "worksFor": {
           "@type": "Organization",
           "name": "Cartosketch",
@@ -342,7 +344,7 @@
         "@id": "https://cartosketch.com/about#aboutpage",
         "url": "https://cartosketch.com/it/about",
         "name": "A proposito di Cartosketch",
-        "description": "La storia dietro Cartosketch — uno strumento di styling cartografico con IA sviluppato in solitaria da Jack Pan.",
+        "description": "Creato da una persona che ama le mappe · Jack Pan · Modelli 3D di città e mondi Minecraft Java",
         "inLanguage": "it",
         "mainEntity": {
           "@id": "https://cartosketch.com/#jack-pan"

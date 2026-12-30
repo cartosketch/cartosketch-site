@@ -1,9 +1,9 @@
 {
   "/": {
-    "title": "Cartosketch — حوّل صورك إلى لوحات فنية",
-    "description": "أنشئ مجسمًا ثلاثي الأبعاد للحي أو حوّل الخرائط ومسارات GPS والصور إلى رسوم باستخدام 26 نمطًا.",
-    "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "خريطة فنية من إنشاء Cartosketch",
+    "title": "Cartosketch — مجسمات مدن ثلاثية الأبعاد وعوالم Minecraft Java",
+    "description": "حوّل حيّك إلى مجسم ثلاثي الأبعاد أو أنشئ عالم Minecraft Java على الأرض أو القمر أو المريخ. حوّل خريطة أو مسار GPS أو صورة إلى رسم بأحد 26 أسلوبًا.",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "نوتينغ هيل، لندن · Diorama",
     "canonical": "https://cartosketch.com/ar",
     "alternates": true,
     "schemas": [
@@ -14,7 +14,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "ar",
-        "description": "أنشئ مجسمًا ثلاثي الأبعاد للحي أو حوّل الخرائط ومسارات GPS والصور إلى رسوم باستخدام 26 نمطًا.",
+        "description": "حوّل حيّك إلى مجسم ثلاثي الأبعاد أو أنشئ عالم Minecraft Java على الأرض أو القمر أو المريخ. حوّل خريطة أو مسار GPS أو صورة إلى رسم بأحد 26 أسلوبًا.",
         "featureList": [
           "أنماط فنية مدمجة بالذكاء الاصطناعي",
           "نمط ألوان مائية",
@@ -51,10 +51,10 @@
           "1K/2K مقابل 1/2 أرصدة",
           "التنزيلات المجانية بصيغة JPEG مع علامة مائية. يتيح Plus/Pro أو رصيد الحزمة المتبقي أو حقوق التنزيل الدائمة لإصدار معين تنزيل PNG بلا علامة مائية. تبقى حقوق ذلك الإصدار بعد نفاد الرصيد.",
           "يشمل النموذج كامل الخريطة الظاهرة. راجع التوصية المجانية واختر الوضع المناسب لك. لا تُخصم الأرصدة إلا عند التسليم. لمقاسي 256 و512 مترًا على الترتيب، تكلّف النمذجة القياسية رصيدين و3 أرصدة، والمفصّلة 5 و8 أرصدة.",
-          "أنشئ مجسمًا ثلاثي الأبعاد للحي أو حوّل الخرائط ومسارات GPS والصور إلى رسوم باستخدام 26 نمطًا."
+          "أعد بناء شوارع حيّك أو استكشف فوهة على القمر أو تسلّق بركانًا على المريخ. عاين التضاريس بالأبعاد الثلاثة ثم نزّل ملف الحفظ لإصدار Minecraft Java Edition 1.20.4 بصيغة ZIP."
         ],
         "url": "https://cartosketch.com",
-        "image": "https://cartosketch.com/og/cartosketch.jpg",
+        "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
         "offers": [
           {
             "@type": "Offer",
@@ -105,7 +105,9 @@
         "logo": "https://cartosketch.com/logo.png",
         "sameAs": [
           "https://www.pinterest.com/cartosketch/",
-          "https://github.com/cartosketch"
+          "https://github.com/cartosketch",
+          "https://www.instagram.com/cartosketch/",
+          "https://www.youtube.com/channel/UCM1BEOcJbzgcW6APc-46eKA"
         ],
         "contactPoint": {
           "@type": "ContactPoint",
@@ -144,7 +146,7 @@
             "name": "ما هو Cartosketch؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch أداة لتنميق الخرائط بالذكاء الاصطناعي تحوّل بيانات الخرائط الواقعية من Mapbox إلى أصول بصرية فنية — ألوان مائية، لوحات زيتية، خرائط سايبربانك نيون، فن بكسل، مخططات زرقاء، والمزيد. على عكس مولّدات الخرائط الخيالية التي تخترع عوالم وهمية، يعمل Cartosketch مع بيانات جغرافية فعلية، ما يجعله مثاليًا لمصممي الألعاب وصانعي العروض ورواة القصص البصرية الذين يحتاجون خرائط منمّقة لأماكن حقيقية."
+              "text": "حوّل حيّك إلى مجسم ثلاثي الأبعاد أو أنشئ عالم Minecraft Java على الأرض أو القمر أو المريخ. حوّل خريطة أو مسار GPS أو صورة إلى رسم بأحد 26 أسلوبًا."
             }
           },
           {
@@ -216,7 +218,7 @@
             "name": "هل تجربة Cartosketch مجانية؟",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "نعم. كل حساب جديد يحصل على رصيد مجاني واحد عند التسجيل — دون الحاجة إلى بطاقة ائتمان. هذا كافٍ لتجربة نمط وتأطير قبل اتخاذ قرار الترقية. وإن أردت المزيد من الأرصدة، حزم الأرصدة بـ 5$ مقابل 5 أرصدة، أو يمكنك الاشتراك بـ 10$–20$ شهريًا للحصول على 30–100 رصيدًا شهريًا."
+              "text": "تحصل عند التسجيل على رصيد واحد يكفي لعالم بطول ضلع 256 مكعبًا أو رسم بدقة 1K. عرض سعر Diorama مجاني وتبدأ النماذج من رصيدين."
             }
           }
         ]
@@ -303,9 +305,9 @@
   },
   "/about": {
     "title": "حول Cartosketch — من إبداع Jack Pan",
-    "description": "القصة وراء Cartosketch — أداة تنميق خرائط بالذكاء الاصطناعي بناها Jack Pan بمفرده.",
-    "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "خريطة فنية من إنشاء Cartosketch",
+    "description": "صُنع بواسطة شخص واحد يعشق الخرائط · Jack Pan · مجسمات مدن ثلاثية الأبعاد وعوالم Minecraft Java",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "نوتينغ هيل، لندن · Diorama",
     "canonical": "https://cartosketch.com/ar/about",
     "alternates": true,
     "schemas": [
@@ -316,7 +318,7 @@
         "name": "Jack Pan",
         "url": "https://cartosketch.com/ar/about",
         "jobTitle": "Founder",
-        "description": "مطوّر ومصمم مستقل وعاشق للخرائط. مؤسس Cartosketch، أداة تنميق خرائط بالذكاء الاصطناعي تحوّل بيانات Mapbox الواقعية إلى عمل فني.",
+        "description": "صُنع بواسطة شخص واحد يعشق الخرائط · Jack Pan · مجسمات مدن ثلاثية الأبعاد وعوالم Minecraft Java",
         "worksFor": {
           "@type": "Organization",
           "name": "Cartosketch",
@@ -342,7 +344,7 @@
         "@id": "https://cartosketch.com/about#aboutpage",
         "url": "https://cartosketch.com/ar/about",
         "name": "حول Cartosketch",
-        "description": "القصة وراء Cartosketch — أداة تنميق خرائط بالذكاء الاصطناعي بناها Jack Pan بمفرده.",
+        "description": "صُنع بواسطة شخص واحد يعشق الخرائط · Jack Pan · مجسمات مدن ثلاثية الأبعاد وعوالم Minecraft Java",
         "inLanguage": "ar",
         "mainEntity": {
           "@id": "https://cartosketch.com/#jack-pan"

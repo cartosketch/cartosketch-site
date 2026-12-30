@@ -12,7 +12,7 @@ const { lang, path } = Astro.props
       <div class="relative w-8 h-8">
         <img src="/logo.png" alt="Cartosketch" class="w-8 h-8 object-contain" />
       </div>
-      <span class="hidden sm:inline text-xl font-bold font-heading bg-clip-text text-transparent bg-linear-to-r from-foreground to-foreground/60">Cartosketch</span>
+      <span class="hidden min-[375px]:inline text-base sm:text-xl font-bold font-heading bg-clip-text text-transparent bg-linear-to-r from-foreground to-foreground/60">Cartosketch</span>
     </a>
     <nav class="hidden md:flex items-center gap-8 text-sm font-medium font-heading text-muted-foreground">
       <a href={localize(lang,"/gallery")} class={"hover:text-foreground transition-colors " + (path === "/gallery" ? "text-foreground font-semibold" : "")}>{copy.textGallery[lang]}</a>

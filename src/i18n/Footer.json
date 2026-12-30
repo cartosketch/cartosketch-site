@@ -1,15 +1,15 @@
 {
   "textExploreAPlaceIn3D": {
-    "en": "Explore a place in 3D or turn a map, GPS route or photo into an illustration.",
-    "ar": "توليد خرائط بالذكاء الاصطناعي لصنّاع المحتوى العصريين.",
-    "de": "KI-gestützte Kunst aus echten Karten und GPS-Routen für moderne Kreative.",
-    "es": "Arte de mapas reales y rutas GPS con IA para creadores modernos.",
-    "fr": "Art de cartes réelles et d'itinéraires GPS par IA pour les créateurs modernes.",
-    "it": "Generazione di mappe con IA per i creativi di oggi.",
-    "ja": "現代のクリエイターのための、実際の地図と GPS ルートの AI アート。",
-    "ko": "현대 창작자를 위한 실제 지도와 GPS 경로 AI 아트.",
-    "pt": "Arte de mapas reais e rotas GPS com IA para criadores modernos.",
-    "zh": "用 3D 微缩景观探索街区，把地图、GPS 路线和照片做成插画。"
+    "en": "Turn your neighbourhood into a 3D model or create a Minecraft Java world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles.",
+    "ar": "حوّل حيّك إلى مجسم ثلاثي الأبعاد أو أنشئ عالم Minecraft Java على الأرض أو القمر أو المريخ. حوّل خريطة أو مسار GPS أو صورة إلى رسم بأحد 26 أسلوبًا.",
+    "de": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Minecraft-Java-Welt auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen.",
+    "es": "Convierte tu barrio en un modelo 3D o crea un mundo de Minecraft Java en la Tierra, la Luna o Marte. Ilustra un mapa, una ruta GPS o una foto en 26 estilos.",
+    "fr": "Transformez votre quartier en maquette 3D ou créez un monde Minecraft Java sur Terre, sur la Lune ou sur Mars. Illustrez une carte, un parcours GPS ou une photo dans 26 styles.",
+    "it": "Trasforma il tuo quartiere in un modello 3D o crea un mondo di Minecraft Java sulla Terra, sulla Luna o su Marte. Illustra una mappa, un percorso GPS o una foto in 26 stili.",
+    "ja": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版のワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。",
+    "ko": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 월드를 만들어 보세요. 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요.",
+    "pt": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java na Terra, na Lua ou em Marte. Ilustre um mapa, percurso GPS ou foto em 26 estilos.",
+    "zh": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 世界。用 26 种画风把地图、GPS 路线或照片变成插画。"
   },
   "textProduct": {
     "en": "Product",

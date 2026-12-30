@@ -1,9 +1,9 @@
 {
   "/": {
-    "title": "Cartosketch — Make a miniature or illustrate a place",
-    "description": "Build a 3D city block or turn a map, GPS track or photo into artwork in 26 styles.",
-    "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "title": "Cartosketch — 3D city miniatures and Minecraft Java worlds",
+    "description": "Turn your neighbourhood into a 3D model or create a Minecraft Java world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles.",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "Notting Hill, London · Diorama",
     "canonical": "https://cartosketch.com/",
     "alternates": true,
     "schemas": [
@@ -14,7 +14,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "en",
-        "description": "Build a 3D city block or turn a map, GPS track or photo into artwork in 26 styles.",
+        "description": "Turn your neighbourhood into a 3D model or create a Minecraft Java world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles.",
         "featureList": [
           "built-in AI art styles",
           "Watercolor style",
@@ -51,10 +51,10 @@
           "1K/2K for 1/2 credits",
           "Free downloads are watermarked JPEGs. Plus/Pro, a remaining pack balance or a version with permanent download rights provides watermark-free PNGs. Those version-specific rights remain after the balance is used up.",
           "The whole visible map becomes your model. Get a free recommendation and choose either mode. Pay only on delivery. At 256 m, Standard costs 2 credits and Detailed costs 5. At 512 m, the prices are 3 and 8 credits respectively.",
-          "Build a 3D city block or turn a map, GPS track or photo into artwork in 26 styles."
+          "Recreate streets and buildings on Earth, explore a lunar crater or climb a Martian volcano. Preview the surface in 3D and download a Minecraft Java Edition 1.20.4 save as a ZIP."
         ],
         "url": "https://cartosketch.com",
-        "image": "https://cartosketch.com/og/cartosketch.jpg",
+        "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
         "offers": [
           {
             "@type": "Offer",
@@ -105,7 +105,9 @@
         "logo": "https://cartosketch.com/logo.png",
         "sameAs": [
           "https://www.pinterest.com/cartosketch/",
-          "https://github.com/cartosketch"
+          "https://github.com/cartosketch",
+          "https://www.instagram.com/cartosketch/",
+          "https://www.youtube.com/channel/UCM1BEOcJbzgcW6APc-46eKA"
         ],
         "contactPoint": {
           "@type": "ContactPoint",
@@ -144,7 +146,7 @@
             "name": "What is Cartosketch?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Cartosketch is an AI-powered real map and GPS route art generator. It transforms real Mapbox views and GPX routes into artistic visual assets — watercolors, oil paintings, cyberpunk neon maps, pixel art, blueprints, and more. Unlike fantasy map generators that invent imaginary worlds, Cartosketch works with actual geographic data, making it useful for map posters, race route art, game maps, presentations, and visual storytelling."
+              "text": "Turn your neighbourhood into a 3D model or create a Minecraft Java world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles."
             }
           },
           {
@@ -216,7 +218,7 @@
             "name": "Is Cartosketch free to try?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes. Every new account gets 1 free credit on signup — no credit card required. That's enough to try out a style and framing before deciding to upgrade. If you want more credits, Credit Packs are $5 for 5 credits, or you can subscribe for $10–$20/mo for 30–100 credits per month."
+              "text": "New accounts get 1 free credit. Use it for a 256-block World or a 1K illustration. A Diorama quote is free. Models start at 2 credits."
             }
           }
         ]
@@ -303,9 +305,9 @@
   },
   "/about": {
     "title": "About Cartosketch — Built by Jack Pan",
-    "description": "The story behind Cartosketch — a solo-built AI map styling tool by Jack Pan.",
-    "image": "https://cartosketch.com/og/cartosketch.jpg",
-    "alt": "Cartosketch — AI-Powered Real Map and GPX Route Art Generator",
+    "description": "Built by one person who loves maps · Jack Pan · 3D city miniatures and Minecraft Java worlds",
+    "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
+    "alt": "Notting Hill, London · Diorama",
     "canonical": "https://cartosketch.com/about",
     "alternates": true,
     "schemas": [
@@ -316,7 +318,7 @@
         "name": "Jack Pan",
         "url": "https://cartosketch.com/about",
         "jobTitle": "Founder",
-        "description": "Indie developer, designer, and map nerd. Founder of Cartosketch, an AI map styling tool that turns real-world Mapbox data into artwork.",
+        "description": "Built by one person who loves maps · Jack Pan · 3D city miniatures and Minecraft Java worlds",
         "worksFor": {
           "@type": "Organization",
           "name": "Cartosketch",
@@ -342,7 +344,7 @@
         "@id": "https://cartosketch.com/about#aboutpage",
         "url": "https://cartosketch.com/about",
         "name": "About Cartosketch",
-        "description": "The story behind Cartosketch — a solo-built AI map styling tool by Jack Pan.",
+        "description": "Built by one person who loves maps · Jack Pan · 3D city miniatures and Minecraft Java worlds",
         "inLanguage": "en",
         "mainEntity": {
           "@id": "https://cartosketch.com/#jack-pan"

@@ -105,16 +105,16 @@
     "pt": "— a rua onde cresci, o bairro para onde um amigo estava prestes a se mudar, o trecho exato de litoral em um conto que eu estava escrevendo. Nenhum dos geradores de fantasia conseguia fazer isso, porque nenhum partia de dados geográficos reais."
   },
   "textCartosketchIsTheVersionI": {
-    "en": "Cartosketch is the version I wanted to exist. It pulls a real Mapbox render of the place you pick, then runs that render through an AI model that restyles it — watercolor, ink wash, cartoon sketch, or whatever you describe. The geometry is real. The styling is generated. You get a map of an actual place on Earth, rendered as art.",
-    "ar": "Cartosketch هو النسخة التي تمنيت وجودها. يجلب تصيير Mapbox حقيقي للمكان الذي تختاره، ثم يمرر ذلك التصيير عبر نموذج ذكاء اصطناعي يعيد تنميقه — ألوان مائية، حبر صيني، رسم كرتوني، أو أي شيء تصفه. الهندسة حقيقية. التنميق مُولَّد. تحصل على خريطة لمكان فعلي على الأرض، مُقدَّمة كعمل فني.",
-    "de": "Cartosketch ist die Version, die ich mir gewünscht habe. Es lädt ein echtes Mapbox-Rendering des von dir ausgewählten Ortes und lässt dieses Rendering dann durch ein KI-Modell laufen, das es neu gestaltet — als Aquarell, Tuschezeichnung, Cartoon-Skizze oder was auch immer du beschreibst. Die Geometrie ist echt. Das Styling ist generiert. Du erhältst eine Karte eines tatsächlichen Ortes auf der Erde, dargestellt als Kunstwerk.",
-    "es": "Cartosketch es la versión que yo quería que existiera. Extrae un renderizado real de Mapbox del lugar que elijas y luego pasa ese renderizado por un modelo de IA que cambia su estilo: acuarela, aguada de tinta, boceto de dibujos animados o lo que sea que describas. La geometría es real. El estilo es generado. Obtienes un mapa de un lugar real de la Tierra, plasmado como arte.",
-    "fr": "Cartosketch est la version que je voulais voir exister. L'outil récupère un rendu Mapbox réel du lieu que vous choisissez, puis passe ce rendu dans un modèle d'IA qui le restylise — aquarelle, lavis d'encre, cartoon, ou tout autre style que vous décrivez. La géométrie est réelle. Le style est généré. Vous obtenez une carte d'un véritable lieu sur Terre, sublimée sous forme d'œuvre d'art.",
-    "it": "Cartosketch è la versione che avrei voluto avere. Carica un rendering Mapbox reale del luogo che scegli e poi fa passare quel rendering attraverso un modello di IA che lo reinterpreta — come acquerello, disegno a inchiostro, schizzo cartoon o qualunque cosa tu descriva. La geometria è reale. Lo stile è generato. Ottieni una mappa di un luogo che esiste davvero sulla Terra, resa come opera d'arte.",
-    "ja": "Cartosketchは、まさに私が存在してほしいと望んでいたものです。あなたが選んだ場所の実際のMapboxレンダリングを取得し、それをAIモデルに通して、水彩、水墨、カートゥーンスケッチ、またはあなたが表現した通りのスタイルに再スタイリングします。形状は実在のものです。スタイリングは生成されたものです。地球上の実在する場所の地図を、アートとして手に入れることができます。",
-    "ko": "Cartosketch는 제가 세상에 존재하기를 바랐던 바로 그 서비스입니다. 선택한 장소의 실제 Mapbox 렌더링을 가져와 AI 모델을 거쳐 수채화, 수묵화, 만화 스케치 등 사용자가 설명하는 스타일로 재탄생시킵니다. 지리적 형태는 실제 그대로이며, 스타일만 새롭게 생성되는 것이죠. 지구상에 존재하는 실제 장소의 지도를 하나의 예술 작품으로 소장해 보세요.",
-    "pt": "O Cartosketch é a versão que eu queria que existisse. Ele puxa uma renderização real do Mapbox do lugar que você escolhe e então passa essa renderização por um modelo de IA que a reestiliza — aquarela, nanquim, esboço cartoon ou o que você descrever. A geometria é real. A estilização é gerada. Você obtém um mapa de um lugar real na Terra, renderizado como arte.",
-    "zh": "Cartosketch 就是那个我渴望它存在的版本。它拉取你选择地点的真实 Mapbox 渲染图，然后将其送入 AI 模型重绘——无论是水彩、水墨、卡通素描，还是你描述的任何效果。它的几何轮廓是真实的，艺术风格是生成的。你得到的是一个地球上真实存在的地点的艺术地图。"
+    "en": "Turn your neighbourhood into a 3D model or create a Minecraft Java world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles.",
+    "ar": "حوّل حيّك إلى مجسم ثلاثي الأبعاد أو أنشئ عالم Minecraft Java على الأرض أو القمر أو المريخ. حوّل خريطة أو مسار GPS أو صورة إلى رسم بأحد 26 أسلوبًا.",
+    "de": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Minecraft-Java-Welt auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen.",
+    "es": "Convierte tu barrio en un modelo 3D o crea un mundo de Minecraft Java en la Tierra, la Luna o Marte. Ilustra un mapa, una ruta GPS o una foto en 26 estilos.",
+    "fr": "Transformez votre quartier en maquette 3D ou créez un monde Minecraft Java sur Terre, sur la Lune ou sur Mars. Illustrez une carte, un parcours GPS ou une photo dans 26 styles.",
+    "it": "Trasforma il tuo quartiere in un modello 3D o crea un mondo di Minecraft Java sulla Terra, sulla Luna o su Marte. Illustra una mappa, un percorso GPS o una foto in 26 stili.",
+    "ja": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版のワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。",
+    "ko": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 월드를 만들어 보세요. 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요.",
+    "pt": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java na Terra, na Lua ou em Marte. Ilustre um mapa, percurso GPS ou foto em 26 estilos.",
+    "zh": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 世界。用 26 种画风把地图、GPS 路线或照片变成插画。"
   },
   "textWhatICareAbout": {
     "en": "What I care about",
@@ -237,16 +237,16 @@
     "zh": "免费体验"
   },
   "textEveryNewAccountGets1": {
-    "en": "Every new account gets 1 credit to try Cartosketch — no credit card required.",
-    "ar": "كل حساب جديد يحصل على رصيد واحد لتجربة Cartosketch — دون الحاجة إلى بطاقة ائتمان.",
-    "de": "Jedes neue Konto erhält 1 Credit, um Cartosketch auszuprobieren — keine Kreditkarte erforderlich.",
-    "es": "Cada cuenta nueva recibe 1 crédito para probar Cartosketch, sin necesidad de tarjeta de crédito.",
-    "fr": "Chaque nouveau compte bénéficie d’un crédit gratuit pour essayer Cartosketch — sans carte bancaire.",
-    "it": "Ogni nuovo account riceve 1 credito per provare Cartosketch — nessuna carta di credito richiesta.",
-    "ja": "すべての新規アカウントに、Cartosketchをお試しいただける1クレジットを付与します。クレジットカードは不要です。",
-    "ko": "신규 가입 시 신용카드 등록 없이 Cartosketch를 체험해 볼 수 있는 1 크레딧을 제공합니다.",
-    "pt": "Toda nova conta ganha 1 crédito para testar o Cartosketch — sem cartão de crédito.",
-    "zh": "每个新注册账号都会获得 1 积分以体验 Cartosketch —— 无需绑定信用卡。"
+    "en": "New accounts get 1 free credit. Use it for a 256-block World or a 1K illustration. A Diorama quote is free. Models start at 2 credits.",
+    "zh": "注册即送 1 积分，可生成边长 256 格的 World 或一张 1K 插画。Diorama 免费报价，建模 2 积分起。",
+    "ar": "تحصل عند التسجيل على رصيد واحد يكفي لعالم بطول ضلع 256 مكعبًا أو رسم بدقة 1K. عرض سعر Diorama مجاني وتبدأ النماذج من رصيدين.",
+    "de": "Mit 1 Gratis-Credit kannst du eine Welt mit 256 Blöcken Seitenlänge oder ein 1K-Bild erstellen. Das Angebot für ein Diorama ist kostenlos. Modelle gibt es ab 2 Credits.",
+    "es": "Recibes 1 crédito gratis para un mundo de 256 bloques de lado o una ilustración 1K. El presupuesto de Diorama es gratuito. Los modelos cuestan desde 2 créditos.",
+    "fr": "Vous recevez 1 crédit pour un monde de 256 blocs de côté ou une illustration 1K. Le devis Diorama est gratuit. Les maquettes coûtent au moins 2 crédits.",
+    "it": "Ricevi 1 credito per un mondo da 256 blocchi per lato o per un’illustrazione 1K. Il preventivo per Diorama è gratuito. I modelli partono da 2 crediti.",
+    "ja": "登録時の無料1クレジットで、一辺256ブロックのワールドか1Kイラストを作れます。Dioramaの見積もりは無料で、模型の作成は2クレジットからです。",
+    "ko": "가입 시 받는 무료 1크레딧으로 한 변이 256블록인 월드 또는 1K 일러스트를 만들 수 있습니다. Diorama 견적은 무료이며 모형 제작은 2크레딧부터입니다.",
+    "pt": "Ao registar-se recebe 1 crédito para um mundo com 256 blocos de lado ou uma ilustração 1K. O orçamento do Diorama é gratuito. Os modelos custam a partir de 2 créditos."
   },
   "textStartCreating": {
     "en": "Start Creating",
