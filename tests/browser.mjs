@@ -107,9 +107,8 @@ try {
   assert.equal(metrics.at(-1).source, "google.com");
   assert.equal(metrics.at(-1).visit, id);
   assert(!JSON.stringify(metrics).includes("private-marker"));
-  await page.evaluate(() =>
-    document.querySelector(".cookie-preferences-link").click(),
-  );
+  await page.locator("#site-footer .cookie-preferences-link").click();
+  assert(await page.locator("#cookie-consent").isVisible());
   assert.equal(
     await page.evaluate(() => sessionStorage.getItem("cs-visit")),
     null,

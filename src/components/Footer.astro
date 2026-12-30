@@ -1,130 +1,115 @@
 ---
-import type { Language } from '../lib/urls'
-import {worldContent, createWorld, worldGuide} from "../lib/world"
+import { localize, type Language } from "../lib/urls"
+import { createWorld, worldContent, worldGuide } from "../lib/world"
 import copy from "../i18n/Footer.json"
-import {localize} from "../lib/urls"
-interface Props {lang: Language; path: string}
+import home from "../i18n/Home.json"
+import header from "../i18n/Header.json"
+
+interface Props { lang: Language }
 const { lang } = Astro.props
+const { t: world } = worldContent(lang)
+
+const groups = [
+  {
+    title: copy.create[lang],
+    links: [
+      ["/dash/dioramas/new", "Diorama"],
+      [createWorld, "World"],
+      ["/dash/maps/new", home.textMap[lang]],
+      ["/dash/routes/new", home.textRoute[lang]],
+      ["/dash/photos/new", home.photo[lang]],
+      ["/dash/chats", home.startChat[lang]],
+    ],
+  },
+  {
+    title: header.textGuides[lang],
+    links: [
+      [localize(lang, "/guides/create-a-3d-city-diorama"), copy.city[lang]],
+      [localize(lang, worldGuide), copy.world[lang]],
+      [localize(lang, "/ai-map-art-generator"), copy.map[lang]],
+      [localize(lang, "/gpx-route-art-generator"), copy.route[lang]],
+      [localize(lang, "/guides/turn-a-travel-photo-into-art"), copy.photo[lang]],
+      [localize(lang, "/guides"), copy.allGuides[lang]],
+    ],
+  },
+  {
+    title: copy.explore[lang],
+    spanMobile: true,
+    links: [
+      [localize(lang, "/gallery"), header.textGallery[lang]],
+      [localize(lang, "/use-cases"), header.textUseCases[lang]],
+      [localize(lang, "/blog"), header.textBlog[lang]],
+      [localize(lang, "/changelog"), copy.textChangelog[lang]],
+      [localize(lang, "/pricing"), header.textPricing[lang]],
+      [localize(lang, "/about"), copy.textAbout[lang]],
+    ],
+  },
+]
+const social = [
+  { name: "YouTube", href: "https://www.youtube.com/channel/UCM1BEOcJbzgcW6APc-46eKA", path: "M2 6q1-2 10-2t10 2q1 2 1 6t-1 6q-1 2-10 2T2 18q-1-2-1-6t1-6m8 2v8l6-4z" },
+  { name: "Instagram", href: "https://www.instagram.com/cartosketch/", path: "M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5ZM17.5 5.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z" },
+  { name: "Pinterest", href: "https://www.pinterest.com/cartosketch/", path: "M12 2a10 10 0 0 0-3.65 19.31c-.09-.79-.17-2 .04-2.87l1.17-4.96s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.27.64 1.27 1.41 0 .86-.55 2.15-.83 3.35-.24 1 .5 1.82 1.48 1.82 1.78 0 3.14-1.87 3.14-4.58 0-2.4-1.72-4.07-4.18-4.07-2.85 0-4.52 2.14-4.52 4.35 0 .86.33 1.79.75 2.29.08.1.09.18.07.29l-.28 1.14c-.04.18-.15.22-.34.13-1.25-.58-2.03-2.4-2.03-3.86 0-3.14 2.28-6.03 6.58-6.03 3.46 0 6.14 2.46 6.14 5.75 0 3.43-2.16 6.2-5.16 6.2-1.01 0-1.96-.52-2.28-1.14l-.62 2.36c-.23.86-.83 1.94-1.24 2.6A10 10 0 1 0 12 2Z" },
+  { name: "GitHub", href: "https://github.com/cartosketch", path: "M12 2C6.477 2 2 6.477 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z" },
+]
 ---
-<footer class="py-12 border-t border-border bg-background">
-  <div class="container mx-auto px-4">
-    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
-      <div class="space-y-4">
-        <div class="flex items-center gap-2">
-          <div class="relative w-6 h-6">
-            <img src="/logo.png" alt="Cartosketch" class="w-6 h-6 object-contain" />
-          </div>
-          <span class="text-lg font-bold font-heading text-foreground">Cartosketch</span>
+<footer id="site-footer" class="border-t border-border bg-muted/25 text-sm text-muted-foreground">
+  <div class="mx-auto max-w-6xl px-5 sm:px-8">
+    <div class="grid gap-x-5 gap-y-7 py-8 sm:py-10 lg:grid-cols-[1fr_3fr] lg:py-12">
+      <div class="flex flex-wrap items-center justify-between gap-3 lg:block">
+        <div>
+          <a href={localize(lang, "/")} class="inline-flex items-center gap-2 text-lg font-bold tracking-tight text-foreground">
+            <img src="/logo.png" alt="" width="26" height="26" />
+            Cartosketch
+          </a>
+          <p class="mt-1 text-xs">{copy.credit[lang]}</p>
         </div>
-        <p class="text-sm text-muted-foreground">{copy.textExploreAPlaceIn3D[lang]}</p>
-      </div>
-      <div>
-        <h3 class="font-semibold font-heading mb-4 text-foreground">{copy.textProduct[lang]}</h3>
-        <ul class="space-y-2 text-sm text-muted-foreground">
-          <li>
-            <a href={localize(lang,"/guides/create-a-3d-city-diorama")} class="hover:text-foreground">{copy.textCreateYourFirstDiorama[lang]}</a>
-          </li>
-          <li class="flex flex-wrap gap-x-2">
-            <a href={createWorld} class="hover:text-foreground">{worldContent(lang).t.create}</a>
-            <a href={localize(lang,worldGuide)} class="underline underline-offset-4 hover:text-foreground">{worldContent(lang).t.guide}</a>
-          </li>
-          <li>
-            <a href={localize(lang,"/ai-map-art-generator")} class="hover:text-foreground transition-colors">{copy.textAIMapArt[lang]}</a>
-          </li>
-          <li>
-            <a href={localize(lang,"/gpx-route-art-generator")} class="hover:text-foreground transition-colors">{copy.textGPXRouteArt[lang]}</a>
-          </li>
-          <li class="flex flex-wrap gap-x-2">
-            <a href="/dash/photos/new" class="hover:text-foreground">{copy.textStartWithAPhoto[lang]}</a>
-            <a href={localize(lang,"/guides/turn-a-travel-photo-into-art")} class="underline underline-offset-4 hover:text-foreground">{copy.textReadGuide[lang]}</a>
-          </li>
-          <li>
-            <a href={localize(lang,"/gallery")} class="hover:text-foreground transition-colors">{copy.textGallery[lang]}</a>
-          </li>
-          <li>
-            <a href={localize(lang,"/use-cases")} class="hover:text-foreground transition-colors">{copy.textUseCases[lang]}</a>
-          </li>
-          <li>
-            <a href={localize(lang,"/guides")} class="hover:text-foreground transition-colors">{copy.textGuides[lang]}</a>
-          </li>
-          <li>
-            <a href={localize(lang,"/blog")} class="hover:text-foreground transition-colors">{copy.textBlog[lang]}</a>
-          </li>
-          <li>
-            <a href={localize(lang,"/about")} class="hover:text-foreground transition-colors">{copy.textAbout[lang]}</a>
-          </li>
-          <li>
-            <a href={localize(lang,"/pricing")} class="hover:text-foreground transition-colors">{copy.textPricing[lang]}</a>
-          </li>
-          <li>
-            <a href={localize(lang,"/changelog")} class="hover:text-foreground transition-colors">{copy.textChangelog[lang]}</a>
-          </li>
+        <ul class="-mx-2 flex lg:mt-4">
+          {social.map(({ name, href, path }) => (
+            <li>
+              <a href={href} aria-label={name} title={name} target="_blank" rel="noopener noreferrer"
+                class="grid size-10 place-items-center rounded-full transition-colors hover:bg-accent hover:text-primary">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path fill-rule="evenodd" d={path}/>
+                </svg>
+              </a>
+            </li>
+          ))}
         </ul>
       </div>
-      <div>
-        <h3 class="font-semibold font-heading mb-4 text-foreground">{copy.textLegal[lang]}</h3>
-        <ul class="space-y-2 text-sm text-muted-foreground">
-          <li>
-            <a href={localize(lang,"/terms")} class="hover:text-foreground transition-colors">{copy.textTerms[lang]}</a>
-          </li>
-          <li>
-            <a href={localize(lang,"/privacy")} class="hover:text-foreground transition-colors">{copy.textPrivacy[lang]}</a>
-          </li>
-          <li>
-            <a href={localize(lang,"/refund")} class="hover:text-foreground transition-colors">{copy.textRefundPolicy[lang]}</a>
-          </li>
-        </ul>
-      </div>
-      <div>
-        <h3 class="font-semibold font-heading mb-4 text-foreground">{copy.textConnect[lang]}</h3>
-        <ul class="space-y-2 text-sm text-muted-foreground">
-          <li>
-            <a href="https://www.pinterest.com/cartosketch/" rel="noopener noreferrer" target="_blank" class="flex items-center gap-2 hover:text-foreground transition-colors">
-              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M12 2a10 10 0 0 0-3.65 19.31c-.09-.79-.17-2 .04-2.87l1.17-4.96s-.3-.6-.3-1.49c0-1.4.81-2.44 1.82-2.44.86 0 1.27.64 1.27 1.41 0 .86-.55 2.15-.83 3.35-.24 1 .5 1.82 1.48 1.82 1.78 0 3.14-1.87 3.14-4.58 0-2.4-1.72-4.07-4.18-4.07-2.85 0-4.52 2.14-4.52 4.35 0 .86.33 1.79.75 2.29.08.1.09.18.07.29l-.28 1.14c-.04.18-.15.22-.34.13-1.25-.58-2.03-2.4-2.03-3.86 0-3.14 2.28-6.03 6.58-6.03 3.46 0 6.14 2.46 6.14 5.75 0 3.43-2.16 6.2-5.16 6.2-1.01 0-1.96-.52-2.28-1.14l-.62 2.36c-.23.86-.83 1.94-1.24 2.6A10 10 0 1 0 12 2Z"></path>
-              </svg>
-              <span>Pinterest</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.instagram.com/cartosketch/" rel="noopener noreferrer" target="_blank" class="flex items-center gap-2 hover:text-foreground transition-colors">
-              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path d="M7.75 2h8.5A5.76 5.76 0 0 1 22 7.75v8.5A5.76 5.76 0 0 1 16.25 22h-8.5A5.76 5.76 0 0 1 2 16.25v-8.5A5.76 5.76 0 0 1 7.75 2Zm0 2A3.75 3.75 0 0 0 4 7.75v8.5A3.75 3.75 0 0 0 7.75 20h8.5A3.75 3.75 0 0 0 20 16.25v-8.5A3.75 3.75 0 0 0 16.25 4h-8.5ZM17.5 5.5a1 1 0 1 1 0 2 1 1 0 0 1 0-2ZM12 7a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"></path>
-              </svg>
-              <span>Instagram</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.youtube.com/channel/UCM1BEOcJbzgcW6APc-46eKA" rel="noopener noreferrer" target="_blank" class="flex items-center gap-2 hover:text-foreground transition-colors">
-              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
-                <path fill-rule="evenodd" d="M2 6q1-2 10-2t10 2q1 2 1 6t-1 6q-1 2-10 2T2 18q-1-2-1-6t1-6m8 2v8l6-4z"></path>
-              </svg>
-              <span>YouTube</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://github.com/cartosketch" rel="noopener noreferrer" target="_blank" class="flex items-center gap-2 hover:text-foreground transition-colors">
-              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
-                <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0012 2z"></path>
-              </svg>
-              <span>GitHub</span>
-            </a>
-          </li>
-        </ul>
+      <div class="grid grid-cols-2 gap-x-5 gap-y-6 sm:grid-cols-3">
+        {groups.map(({ title, links, spanMobile }, index) => (
+          <nav aria-labelledby={"footer-group-"+index} class:list={["min-w-0", spanMobile && "col-span-full sm:col-span-1"]}>
+            <h2 id={"footer-group-"+index} class="mb-2 font-semibold text-foreground">{title}</h2>
+            <ul class:list={[spanMobile && "grid grid-cols-2 gap-x-5 sm:block"]}>
+              {links.map(([href, label]) => (
+                <li>
+                  <a href={href} class="inline-flex min-h-10 items-center py-1 hover:text-primary sm:min-h-8">{label}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        ))}
       </div>
     </div>
-    <div class="pt-8 border-t border-border text-center text-muted-foreground text-sm">
-      <p>
-        {copy.text2026CartosketchAllRightsReserved[lang].replace('{year}',String(new Date().getUTCFullYear()))}
-        <span class="mx-2 text-muted-foreground/40">·</span>
-        <button type="button" class="cookie-preferences-link hover:text-foreground transition-colors underline underline-offset-2">{copy.textCookiePreferences[lang]}</button>
-      </p>
-      <p class="mx-auto mt-3 max-w-3xl text-xs">{worldContent(lang).t.disclaimer}</p>
-      <p class="mt-2 text-xs text-muted-foreground/70">
-        {copy.textBuiltBy[lang]}
-        <a href={localize(lang,"/about")} class="hover:text-foreground transition-colors underline underline-offset-2">Jack Pan</a>
-        {copy.textDeveloperDesignerAndMapNerd[lang]}
-      </p>
+    <div class="border-t border-border pt-3 pb-6 text-xs leading-relaxed">
+      <div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+        <div class="flex flex-wrap items-center gap-x-5 sm:gap-x-6">
+          <a class="py-2 hover:text-primary" href={localize(lang, "/terms")}>{copy.textTerms[lang]}</a>
+          <a class="py-2 hover:text-primary" href={localize(lang, "/privacy")}>{copy.textPrivacy[lang]}</a>
+          <a class="py-2 hover:text-primary" href={localize(lang, "/refund")}>{copy.textRefundPolicy[lang]}</a>
+          <button type="button" class="cookie-preferences-link py-2 hover:text-primary">{copy.textCookiePreferences[lang]}</button>
+        </div>
+        <span dir="ltr" class="sm:order-first">© {new Date().getUTCFullYear()} Cartosketch</span>
+      </div>
+      <p class="mt-2">{world.disclaimer}</p>
     </div>
   </div>
 </footer>
+
+<style>
+  footer :is(a, button):focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+  }
+  nav a { overflow-wrap: anywhere; }
+</style>

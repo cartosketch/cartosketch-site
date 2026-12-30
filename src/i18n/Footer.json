@@ -1,159 +1,111 @@
 {
-  "textExploreAPlaceIn3D": {
-    "en": "Turn your neighbourhood into a 3D model or create a Minecraft Java world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles.",
-    "ar": "حوّل حيّك إلى مجسم ثلاثي الأبعاد أو أنشئ عالم Minecraft Java على الأرض أو القمر أو المريخ. حوّل خريطة أو مسار GPS أو صورة إلى رسم بأحد 26 أسلوبًا.",
-    "de": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Minecraft-Java-Welt auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen.",
-    "es": "Convierte tu barrio en un modelo 3D o crea un mundo de Minecraft Java en la Tierra, la Luna o Marte. Ilustra un mapa, una ruta GPS o una foto en 26 estilos.",
-    "fr": "Transformez votre quartier en maquette 3D ou créez un monde Minecraft Java sur Terre, sur la Lune ou sur Mars. Illustrez une carte, un parcours GPS ou une photo dans 26 styles.",
-    "it": "Trasforma il tuo quartiere in un modello 3D o crea un mondo di Minecraft Java sulla Terra, sulla Luna o su Marte. Illustra una mappa, un percorso GPS o una foto in 26 stili.",
-    "ja": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版のワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。",
-    "ko": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 월드를 만들어 보세요. 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요.",
-    "pt": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java na Terra, na Lua ou em Marte. Ilustre um mapa, percurso GPS ou foto em 26 estilos.",
-    "zh": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 世界。用 26 种画风把地图、GPS 路线或照片变成插画。"
+  "credit": {
+    "en": "Built by Jack Pan",
+    "ar": "طوّره Jack Pan",
+    "de": "Von Jack Pan",
+    "es": "Creado por Jack Pan",
+    "fr": "Créé par Jack Pan",
+    "it": "Creato da Jack Pan",
+    "ja": "Jack Pan が開発",
+    "ko": "Jack Pan 제작",
+    "pt": "Criado por Jack Pan",
+    "zh": "Jack Pan 独立开发"
   },
-  "textProduct": {
-    "en": "Product",
-    "ar": "المنتج",
-    "de": "Produkt",
-    "es": "Producto",
-    "fr": "Produit",
-    "it": "Prodotto",
-    "ja": "プロダクト",
-    "ko": "제품",
-    "pt": "Produto",
-    "zh": "产品"
+  "create": {
+    "en": "Create",
+    "ar": "إنشاء",
+    "de": "Erstellen",
+    "es": "Crear",
+    "fr": "Créer",
+    "it": "Crea",
+    "ja": "作成",
+    "ko": "만들기",
+    "pt": "Criar",
+    "zh": "开始创作"
   },
-  "textCreateYourFirstDiorama": {
-    "en": "Create your first Diorama",
-    "ar": "أنشئ أول نموذج Diorama",
-    "de": "Dein erstes Diorama",
-    "es": "Crea tu primer Diorama",
-    "fr": "Créez votre premier Diorama",
-    "it": "Crea il tuo primo Diorama",
-    "ja": "初めてのDiorama",
-    "ko": "첫 Diorama 만들기",
-    "pt": "Crie seu primeiro Diorama",
-    "zh": "制作第一个 Diorama"
+  "city": {
+    "en": "3D miniatures",
+    "ar": "مجسمات المدن",
+    "de": "3D-Stadtmodelle",
+    "es": "Maquetas 3D",
+    "fr": "Maquettes 3D",
+    "it": "Modelli 3D",
+    "ja": "街の3D模型",
+    "ko": "3D 도시 모형",
+    "pt": "Maquetes 3D",
+    "zh": "城市微缩模型"
   },
-  "textAIMapArt": {
-    "en": "AI Map Art",
-    "ar": "فن الخرائط بالذكاء الاصطناعي",
-    "de": "KI-Kartenkunst",
-    "es": "Arte de mapas con IA",
-    "fr": "Art cartographique par IA",
-    "it": "Arte cartografica con IA",
-    "ja": "AI 地図アート",
-    "ko": "AI 지도 아트",
-    "pt": "Arte de mapas com IA",
-    "zh": "AI 地图艺术"
+  "world": {
+    "en": "Minecraft worlds",
+    "ar": "عوالم Minecraft",
+    "de": "Minecraft-Welten",
+    "es": "Mundos de Minecraft",
+    "fr": "Mondes Minecraft",
+    "it": "Mondi Minecraft",
+    "ja": "Minecraft ワールド",
+    "ko": "Minecraft 월드",
+    "pt": "Mundos Minecraft",
+    "zh": "Minecraft 世界"
   },
-  "textGPXRouteArt": {
-    "en": "GPX Route Art",
-    "ar": "فن مسارات GPX",
+  "map": {
+    "en": "Map art",
+    "ar": "فن الخرائط",
+    "de": "Kartenkunst",
+    "es": "Arte con mapas",
+    "fr": "Cartes illustrées",
+    "it": "Mappe illustrate",
+    "ja": "地図イラスト",
+    "ko": "지도 일러스트",
+    "pt": "Mapas ilustrados",
+    "zh": "地图插画"
+  },
+  "route": {
+    "en": "GPX route art",
+    "ar": "رسم مسارات GPX",
     "de": "GPX-Routenkunst",
-    "es": "Arte de rutas GPX",
-    "fr": "Art de routes GPX",
-    "it": "Arte di percorsi GPX",
+    "es": "Arte con rutas GPX",
+    "fr": "Parcours GPX",
+    "it": "Percorsi GPX",
     "ja": "GPX ルートアート",
     "ko": "GPX 경로 아트",
-    "pt": "Arte de rotas GPX",
-    "zh": "GPX 路线艺术"
+    "pt": "Percursos GPX",
+    "zh": "GPX 路线图"
   },
-  "textStartWithAPhoto": {
-    "en": "Start with a photo",
-    "ar": "ابدأ بصورة",
-    "de": "Mit Foto starten",
-    "es": "Empezar con una foto",
-    "fr": "Commencer avec une photo",
-    "it": "Inizia da una foto",
-    "ja": "写真から始める",
-    "ko": "사진으로 시작",
-    "pt": "Começar com uma foto",
-    "zh": "用照片创作"
+  "photo": {
+    "en": "Photo illustration",
+    "ar": "تحويل الصور إلى رسوم",
+    "de": "Fotos illustrieren",
+    "es": "Ilustrar fotos",
+    "fr": "Photos illustrées",
+    "it": "Illustrare le foto",
+    "ja": "写真をイラストに",
+    "ko": "사진 일러스트",
+    "pt": "Ilustrar fotos",
+    "zh": "照片转插画"
   },
-  "textReadGuide": {
-    "en": "Read guide",
-    "ar": "اقرأ الدليل",
-    "de": "Anleitung lesen",
-    "es": "Leer guía",
-    "fr": "Lire le guide",
-    "it": "Leggi la guida",
-    "ja": "ガイドを読む",
-    "ko": "가이드 읽기",
-    "pt": "Ler guia",
-    "zh": "阅读指南"
+  "allGuides": {
+    "en": "All guides",
+    "ar": "كل الأدلة",
+    "de": "Alle Anleitungen",
+    "es": "Todas las guías",
+    "fr": "Tous les guides",
+    "it": "Tutte le guide",
+    "ja": "すべてのガイド",
+    "ko": "모든 가이드",
+    "pt": "Todos os guias",
+    "zh": "全部指南"
   },
-  "textGallery": {
-    "en": "Gallery",
-    "ar": "المعرض",
-    "de": "Galerie",
-    "es": "Galería",
-    "fr": "Galerie",
-    "it": "Galleria",
-    "ja": "ギャラリー",
-    "ko": "갤러리",
-    "pt": "Galeria",
-    "zh": "作品集"
-  },
-  "textUseCases": {
-    "en": "Use Cases",
-    "ar": "حالات الاستخدام",
-    "de": "Anwendungsfälle",
-    "es": "Casos de uso",
-    "fr": "Cas d'usage",
-    "it": "Casi d'uso",
-    "ja": "活用シーン",
-    "ko": "활용 사례",
-    "pt": "Casos de uso",
-    "zh": "使用场景"
-  },
-  "textGuides": {
-    "en": "Guides",
-    "ar": "الأدلة",
-    "de": "Anleitungen",
-    "es": "Guías",
-    "fr": "Guides",
-    "it": "Guide",
-    "ja": "ガイド",
-    "ko": "가이드",
-    "pt": "Guias",
-    "zh": "指南"
-  },
-  "textBlog": {
-    "en": "Blog",
-    "ar": "المدونة",
-    "de": "Blog",
-    "es": "Blog",
-    "fr": "Blog",
-    "it": "Blog",
-    "ja": "ブログ",
-    "ko": "블로그",
-    "pt": "Blog",
-    "zh": "博客"
-  },
-  "textAbout": {
-    "en": "About",
-    "ar": "حول",
-    "de": "Über uns",
-    "es": "Acerca de",
-    "fr": "À propos",
-    "it": "Chi siamo",
-    "ja": "について",
-    "ko": "소개",
-    "pt": "Sobre",
-    "zh": "关于"
-  },
-  "textPricing": {
-    "en": "Pricing",
-    "ar": "الأسعار",
-    "de": "Preise",
-    "es": "Precios",
-    "fr": "Tarifs",
-    "it": "Prezzi",
-    "ja": "料金",
-    "ko": "요금제",
-    "pt": "Preços",
-    "zh": "定价"
+  "explore": {
+    "en": "Explore",
+    "ar": "استكشف",
+    "de": "Entdecken",
+    "es": "Explorar",
+    "fr": "Explorer",
+    "it": "Esplora",
+    "ja": "見つける",
+    "ko": "둘러보기",
+    "pt": "Explorar",
+    "zh": "探索"
   },
   "textChangelog": {
     "en": "Changelog",
@@ -167,17 +119,17 @@
     "pt": "Novidades",
     "zh": "更新日志"
   },
-  "textLegal": {
-    "en": "Legal",
-    "ar": "قانوني",
-    "de": "Rechtliches",
-    "es": "Legal",
-    "fr": "Mentions légales",
-    "it": "Legale",
-    "ja": "規約",
-    "ko": "법적 고지",
-    "pt": "Legal",
-    "zh": "法律"
+  "textAbout": {
+    "en": "About",
+    "ar": "حول",
+    "de": "Über uns",
+    "es": "Acerca de",
+    "fr": "À propos",
+    "it": "Chi siamo",
+    "ja": "について",
+    "ko": "소개",
+    "pt": "Sobre",
+    "zh": "关于"
   },
   "textTerms": {
     "en": "Terms",
@@ -215,30 +167,6 @@
     "pt": "Política de reembolso",
     "zh": "退款政策"
   },
-  "textConnect": {
-    "en": "Connect",
-    "ar": "تواصل",
-    "de": "Folgen",
-    "es": "Conectar",
-    "fr": "Suivre",
-    "it": "Seguici",
-    "ja": "コネクト",
-    "ko": "연결",
-    "pt": "Conectar",
-    "zh": "联系我们"
-  },
-  "text2026CartosketchAllRightsReserved": {
-    "en": "© {year} Cartosketch. All rights reserved.",
-    "ar": "© {year} Cartosketch. جميع الحقوق محفوظة.",
-    "de": "© {year} Cartosketch. Alle Rechte vorbehalten.",
-    "es": "© {year} Cartosketch. Todos los derechos reservados.",
-    "fr": "© {year} Cartosketch. Tous droits réservés.",
-    "it": "© {year} Cartosketch. Tutti i diritti riservati.",
-    "ja": "© {year} Cartosketch. 無断転載を禁じます。",
-    "ko": "© {year} Cartosketch. 판권 소유.",
-    "pt": "© {year} Cartosketch. Todos os direitos reservados.",
-    "zh": "© {year} Cartosketch. 保留所有权利。"
-  },
   "textCookiePreferences": {
     "en": "Cookie preferences",
     "ar": "تفضيلات ملفات تعريف الارتباط",
@@ -250,29 +178,5 @@
     "ko": "쿠키 설정",
     "pt": "Preferências de cookies",
     "zh": "Cookie 设置"
-  },
-  "textBuiltBy": {
-    "en": "Built by",
-    "ar": "بناه",
-    "de": "Gebaut von",
-    "es": "Hecho por",
-    "fr": "Créé par",
-    "it": "Creato da",
-    "ja": "制作:",
-    "ko": "제작:",
-    "pt": "Feito por",
-    "zh": "由"
-  },
-  "textDeveloperDesignerAndMapNerd": {
-    "en": "— developer, designer, and map nerd.",
-    "ar": "— مطوّر ومصمم وعاشق للخرائط.",
-    "de": "— Entwickler, Designer und Karten-Nerd.",
-    "es": "— desarrollador, diseñador y entusiasta de los mapas.",
-    "fr": "— développeur, designer et passionné de cartes.",
-    "it": "— sviluppatore, designer e appassionato di mappe.",
-    "ja": "——開発者・デザイナー・地図好き。",
-    "ko": "—— 개발자·디자이너·지도 애호가.",
-    "pt": "— desenvolvedor, designer e entusiasta de mapas.",
-    "zh": "独立开发——开发者、设计师、地图爱好者。"
   }
 }

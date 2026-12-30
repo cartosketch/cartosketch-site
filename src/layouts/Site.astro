@@ -65,7 +65,7 @@ if(ga && !/^G-[A-Z0-9]{6,15}$/.test(ga))throw Error('Invalid GA identifier')
 <div class="min-h-screen bg-background text-foreground selection:bg-primary/30">
 <Header lang={lang} path={path}/>
 <slot/>
-<Footer lang={lang} path={path}/>
+<Footer lang={lang}/>
 </div>
 <Consent lang={lang} path={path}/>
 </body>

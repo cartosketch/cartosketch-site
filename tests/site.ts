@@ -226,21 +226,31 @@ for (const lang of languages) {
   );
   assert(hero.find("h1").text().includes(homeCopy.worldHeadline[lang]), lang);
   assert.match(home("title").text(), /Minecraft/, lang);
-  assert.deepEqual(
-    hero
-      .find('a[href^="/dash/"]')
-      .toArray()
-      .map((a) => home(a).attr("href")),
-    [
-      "/dash/dioramas/new",
-      "/dash/worlds/new",
-      "/dash/maps/new",
-      "/dash/routes/new",
-      "/dash/photos/new",
-      "/dash/chats",
-    ],
-    lang,
-  );
+  const footer = home("#site-footer");
+  assert.equal(footer.find("nav").length, 3, lang);
+  assert.equal(footer.find('a[target="_blank"][aria-label]').length, 4, lang);
+  const destinations = footer
+    .find("a")
+    .toArray()
+    .map((a) => home(a).attr("href"));
+  assert.equal(new Set(destinations).size, destinations.length, lang);
+  for (const section of [hero, footer]) {
+    assert.deepEqual(
+      section
+        .find('a[href^="/dash/"]')
+        .toArray()
+        .map((a) => home(a).attr("href")),
+      [
+        "/dash/dioramas/new",
+        "/dash/worlds/new",
+        "/dash/maps/new",
+        "/dash/routes/new",
+        "/dash/photos/new",
+        "/dash/chats",
+      ],
+      lang,
+    );
+  }
   for (const path of [
     "/guides/create-a-3d-city-diorama",
     worldGuide + "#planet-samples",
