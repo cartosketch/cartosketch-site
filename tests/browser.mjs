@@ -267,6 +267,48 @@ try {
   console.log(
     "PASS homepage examples, image links and creation targets in ten languages on desktop and mobile",
   );
+  for (const [prefix, width] of [
+    ["", 1280],
+    ["/zh", 390],
+    ["/ar", 320],
+    ["/de", 768],
+  ]) {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto(base + prefix + "/new-year-2027");
+    const stamps = page.locator("#city-picker button");
+    await stamps.last().waitFor({ timeout: 5000 });
+    assert(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    );
+    assert.equal(
+      await page.locator("#miniature").getAttribute("src"),
+      "/new-year-2027/new-york.webp",
+    );
+    await stamps.first().click();
+    await page
+      .locator(
+        '#city-picker button[aria-pressed=true][data-src$="sydney.webp"]',
+      )
+      .waitFor({ timeout: 4000 });
+    await stamps.first().press(prefix === "/ar" ? "ArrowLeft" : "ArrowRight");
+    await page
+      .locator('#miniature[src$="rome.webp"]')
+      .waitFor({ timeout: 4000 });
+    assert.equal(
+      await page.locator("#story").textContent(),
+      await stamps.nth(1).getAttribute("data-story"),
+    );
+    assert.equal(
+      await page.locator("#city-picker [aria-pressed=true]").count(),
+      1,
+    );
+  }
+  console.log(
+    "PASS New Year postcards, city selection and keyboard navigation including RTL",
+  );
+  await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto(base + "/gallery/watercolor-map-art");
   const slider = page.locator("[data-image-comparison-slider]").first();
   await slider.evaluate((e) => {

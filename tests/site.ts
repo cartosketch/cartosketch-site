@@ -226,6 +226,32 @@ for (const lang of languages) {
   );
   assert(hero.find("h1").text().includes(homeCopy.worldHeadline[lang]), lang);
   assert.match(home("title").text(), /Minecraft/, lang);
+  const holiday = localize(lang, "/new-year-2027");
+  assert.equal(home("#new-year-invite").attr("href"), holiday);
+  const postcard = page("/new-year-2027");
+  assert(sitemap.has(origin + holiday), holiday);
+  assert.equal(postcard("link[hreflang]").length, languages.length + 1);
+  assert.equal(postcard('main a[href="/dash/dioramas/new"]').length, 1);
+  assert.equal(
+    postcard("main .example a").attr("href"),
+    localize(lang, "/guides/create-a-3d-city-diorama"),
+  );
+  assert.equal(
+    postcard('meta[property="og:image"]').attr("content"),
+    origin + "/og/new-year-2027.jpg",
+  );
+  assert(routes.files["/og/new-year-2027.jpg"]);
+  const stamps = postcard("#city-picker button");
+  assert.equal(stamps.length, 5, holiday);
+  assert.equal(
+    stamps.filter('[aria-pressed="true"]').attr("data-src"),
+    postcard("#miniature").attr("src"),
+  );
+  for (const stamp of stamps) {
+    assert(routes.files[postcard(stamp).attr("data-src")!], holiday);
+    for (const attr of ["data-story", "data-alt", "aria-label"])
+      assert(postcard(stamp).attr(attr), holiday);
+  }
   const footer = home("#site-footer");
   assert.equal(footer.find("nav").length, 3, lang);
   assert.equal(footer.find('a[target="_blank"][aria-label]').length, 4, lang);

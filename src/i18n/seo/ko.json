@@ -1,4 +1,13 @@
 {
+  "/new-year-2027": {
+    "title": "2027 새해 인사 · 여섯 번째 도시는 당신의 도시예요 | Cartosketch",
+    "description": "시드니에서 뉴욕까지 다섯 도시의 미니어처로 2027년을 맞이합니다. 어떤 거리를 기억하고 싶으세요? 어느 각도에서나 볼 수 있는 3D 모형으로 만들어 보세요.",
+    "image": "https://cartosketch.com/og/new-year-2027.jpg",
+    "alt": "2027 · 뉴욕 · 고층 빌딩 위로 피어나는 불꽃",
+    "canonical": "https://cartosketch.com/ko/new-year-2027",
+    "alternates": true,
+    "schemas": []
+  },
   "/": {
     "title": "Cartosketch — 3D 도시 모형과 Minecraft Java 월드",
     "description": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 월드를 만들어 보세요. 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요.",

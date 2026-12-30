@@ -1,0 +1,452 @@
+{
+  "en": {
+    "greeting": "Happy New Year",
+    "title": [
+      "Five cities.",
+      "The sixth is yours."
+    ],
+    "lead": "We rang in 2027 with five miniature cities, from Sydney to New York. Which street would you like to remember? Turn it into a 3D miniature you can explore from every angle.",
+    "create": "Make my miniature",
+    "cost": "Free model check after sign-in. From 2 credits, charged on delivery.",
+    "cities": [
+      {
+        "name": "Sydney",
+        "story": "Look up at the spire. You’re almost home.",
+        "alt": "A spire above the skyline"
+      },
+      {
+        "name": "Rome",
+        "story": "Can you spot the circle among the terracotta roofs?",
+        "alt": "A round dome among tiled roofs"
+      },
+      {
+        "name": "Amsterdam",
+        "story": "Follow the canal. Who’s waiting around the bend?",
+        "alt": "Blue water winding between canal houses"
+      },
+      {
+        "name": "Lisbon",
+        "story": "Which street leads back to the window you remember?",
+        "alt": "Rows of red roofs"
+      },
+      {
+        "name": "New York",
+        "story": "Our countdown ends here. You pick the next city.",
+        "alt": "Fireworks above the skyscrapers"
+      }
+    ],
+    "choose": "Pick a city",
+    "credit": "AI-assisted, hand-finished city studies. New York is an early prototype. Fireworks are decorative.",
+    "wish": "May the new year bring you somewhere new to explore and a familiar corner to come home to.",
+    "london": "A London street in miniature",
+    "steps": "Find a place and pan the map. Everything in view goes into your model. Check the recommendation for free before you create.",
+    "guide": "See how we made London",
+    "invite": "Happy New Year · Open five city postcards",
+    "error": "Couldn't load this city. Choose a stamp to try again."
+  },
+  "zh": {
+    "greeting": "新年快乐",
+    "title": [
+      "第六座城，",
+      "留给你。"
+    ],
+    "lead": "从悉尼到纽约，我们用五座微缩城市迎接新年。你最想留住哪条街？把它做成一座可以转着看的 3D 模型。",
+    "create": "制作我的微缩街区",
+    "cost": "登录后可免费查看建模建议。生成模型 2 积分起，成功交付后扣除。",
+    "cities": [
+      {
+        "name": "悉尼",
+        "story": "抬头看见这座塔，就知道快到了。",
+        "alt": "天际线上耸立的尖塔"
+      },
+      {
+        "name": "罗马",
+        "story": "一片砖红色的屋顶里，你看见那个圆了吗？",
+        "alt": "红瓦屋顶间的圆顶"
+      },
+      {
+        "name": "阿姆斯特丹",
+        "story": "沿着水边走，下一个弯会遇见谁？",
+        "alt": "蓝色运河在窄楼间转弯"
+      },
+      {
+        "name": "里斯本",
+        "story": "你还记得，哪条路通往住过的那扇窗吗？",
+        "alt": "沿街道延伸的红瓦屋顶"
+      },
+      {
+        "name": "纽约",
+        "story": "五座城的倒数到这里结束。下一座，你来选。",
+        "alt": "高楼上空绽放的烟花"
+      }
+    ],
+    "choose": "选择一座城市",
+    "credit": "五城模型习作由 AI 辅助制作，含人工修饰。纽约为早期原型，烟花为节日插画。",
+    "wish": "愿你在新的一年，既有想去的远方，也有想回去的街角。",
+    "london": "把伦敦街角做成微缩模型",
+    "steps": "找到地点，平移地图取景。整张可见地图就是模型范围，制作前可免费查看建模建议。",
+    "guide": "看伦敦制作过程",
+    "invite": "新年快乐 · 翻开五座城市的明信片",
+    "error": "城市图片加载失败，请点击邮票重试。"
+  },
+  "de": {
+    "greeting": "Frohes neues Jahr",
+    "title": [
+      "Fünf Städte.",
+      "Die sechste ist deine."
+    ],
+    "lead": "Von Sydney bis New York begrüßen fünf Miniaturstädte das Jahr 2027. An welche Straße möchtest du dich erinnern? Gestalte ein 3D-Modell, das du von allen Seiten betrachten kannst.",
+    "create": "Meine Miniatur gestalten",
+    "cost": "Kostenlose Empfehlung nach der Anmeldung. Ab 2 Credits, fällig bei Lieferung.",
+    "cities": [
+      {
+        "name": "Sydney",
+        "story": "Siehst du die Turmspitze? Du bist fast zu Hause.",
+        "alt": "Turmspitze über der Skyline"
+      },
+      {
+        "name": "Rom",
+        "story": "Findest du den Kreis zwischen den roten Dächern?",
+        "alt": "Eine Kuppel zwischen Ziegeldächern"
+      },
+      {
+        "name": "Amsterdam",
+        "story": "Wer wartet hinter der nächsten Biegung der Gracht?",
+        "alt": "Blaues Wasser zwischen schmalen Häusern"
+      },
+      {
+        "name": "Lissabon",
+        "story": "Welche Straße führt zu dem Fenster, an das du dich erinnerst?",
+        "alt": "Reihen roter Dächer"
+      },
+      {
+        "name": "New York",
+        "story": "Hier endet unser Countdown. Welche Stadt kommt als Nächstes?",
+        "alt": "Feuerwerk über den Hochhäusern"
+      }
+    ],
+    "choose": "Stadt auswählen",
+    "credit": "Stadtstudien mit KI und Handarbeit. New York ist ein früher Prototyp. Das Feuerwerk ist eine Illustration.",
+    "wish": "Möge das neue Jahr dir ferne Orte zum Entdecken schenken und eine vertraute Ecke zum Heimkommen.",
+    "london": "Eine Londoner Straße in Miniatur",
+    "steps": "Suche einen Ort und verschiebe die Karte. Der gesamte sichtbare Ausschnitt wird zum Modell. Vorab erhältst du kostenlos eine Empfehlung.",
+    "guide": "So entstand London",
+    "invite": "Frohes neues Jahr · Fünf Stadtpostkarten öffnen",
+    "error": "Bild nicht geladen. Wähle eine Briefmarke, um es erneut zu versuchen."
+  },
+  "es": {
+    "greeting": "Feliz año nuevo",
+    "title": [
+      "Cinco ciudades.",
+      "La sexta es tuya."
+    ],
+    "lead": "Recibimos 2027 con cinco ciudades en miniatura, de Sídney a Nueva York. ¿Qué calle quieres recordar? Crea una miniatura 3D que puedas ver desde todos los ángulos.",
+    "create": "Crear mi miniatura",
+    "cost": "Recomendación gratuita al iniciar sesión. Desde 2 créditos, que se descuentan al entregar el modelo.",
+    "cities": [
+      {
+        "name": "Sídney",
+        "story": "Mira la aguja de la torre. Ya casi estás en casa.",
+        "alt": "Una aguja sobre la ciudad"
+      },
+      {
+        "name": "Roma",
+        "story": "¿Ves el círculo entre los tejados de terracota?",
+        "alt": "Una cúpula entre tejados"
+      },
+      {
+        "name": "Ámsterdam",
+        "story": "Sigue el canal. ¿Quién te espera en la curva?",
+        "alt": "Agua azul entre casas estrechas"
+      },
+      {
+        "name": "Lisboa",
+        "story": "¿Qué calle lleva a esa ventana que recuerdas?",
+        "alt": "Hileras de tejados rojos"
+      },
+      {
+        "name": "Nueva York",
+        "story": "Aquí termina la cuenta atrás. Elige la próxima ciudad.",
+        "alt": "Fuegos artificiales sobre los rascacielos"
+      }
+    ],
+    "choose": "Elige una ciudad",
+    "credit": "Estudios de ciudades con ayuda de IA y retoques a mano. Nueva York es un prototipo inicial. Los fuegos son una ilustración.",
+    "wish": "Que el año nuevo te traiga lugares por descubrir y un rincón familiar al que volver.",
+    "london": "Una calle de Londres en miniatura",
+    "steps": "Busca un lugar y mueve el mapa. El modelo incluirá todo lo que ves en el mapa. Consulta la recomendación gratuita antes de crearlo.",
+    "guide": "Cómo hicimos Londres",
+    "invite": "Feliz año nuevo · Abre las cinco postales",
+    "error": "No se pudo cargar la imagen. Elige un sello para volver a intentarlo."
+  },
+  "fr": {
+    "greeting": "Bonne année",
+    "title": [
+      "Cinq villes.",
+      "À vous la sixième."
+    ],
+    "lead": "De Sydney à New York, cinq villes miniatures accueillent 2027. De quelle rue aimeriez-vous garder un souvenir ? Créez une miniature 3D à contempler sous tous les angles.",
+    "create": "Créer ma miniature",
+    "cost": "Conseil gratuit après connexion. Dès 2 crédits, débités à la livraison.",
+    "cities": [
+      {
+        "name": "Sydney",
+        "story": "Vous apercevez la flèche ? Vous êtes presque chez vous.",
+        "alt": "Une flèche au-dessus des toits"
+      },
+      {
+        "name": "Rome",
+        "story": "Voyez-vous le cercle parmi les toits de terre cuite ?",
+        "alt": "Une coupole parmi les tuiles"
+      },
+      {
+        "name": "Amsterdam",
+        "story": "Suivez le canal. Qui vous attend au détour ?",
+        "alt": "Un canal bleu entre les maisons étroites"
+      },
+      {
+        "name": "Lisbonne",
+        "story": "Quelle rue mène à cette fenêtre dont vous vous souvenez ?",
+        "alt": "Des rangées de toits rouges"
+      },
+      {
+        "name": "New York",
+        "story": "Le compte à rebours s’achève ici. À vous de choisir la suite.",
+        "alt": "Un feu d’artifice au-dessus des gratte-ciel"
+      }
+    ],
+    "choose": "Choisir une ville",
+    "credit": "Études urbaines réalisées avec l’aide de l’IA et retouchées à la main. New York est un premier prototype. Le feu d’artifice est illustré.",
+    "wish": "Que cette année vous offre des horizons à découvrir et un coin familier où revenir.",
+    "london": "Une rue de Londres en miniature",
+    "steps": "Cherchez un lieu et déplacez la carte. Toute la zone visible fera partie du modèle. Consultez gratuitement notre recommandation avant la création.",
+    "guide": "Découvrir la création de Londres",
+    "invite": "Bonne année · Ouvrez les cinq cartes postales",
+    "error": "Image indisponible. Choisissez un timbre pour réessayer."
+  },
+  "it": {
+    "greeting": "Buon anno",
+    "title": [
+      "Cinque città.",
+      "La sesta è tua."
+    ],
+    "lead": "Da Sydney a New York, diamo il benvenuto al 2027 con cinque città in miniatura. Quale strada vuoi ricordare? Creane un modello 3D da ammirare da ogni angolazione.",
+    "create": "Crea la mia miniatura",
+    "cost": "Consiglio gratuito dopo l’accesso. Da 2 crediti, addebitati alla consegna.",
+    "cities": [
+      {
+        "name": "Sydney",
+        "story": "Guarda la guglia. Sei quasi a casa.",
+        "alt": "Una guglia sopra la città"
+      },
+      {
+        "name": "Roma",
+        "story": "Vedi il cerchio tra i tetti di terracotta?",
+        "alt": "Una cupola tra i tetti"
+      },
+      {
+        "name": "Amsterdam",
+        "story": "Segui il canale. Chi ti aspetta dietro la curva?",
+        "alt": "Un canale blu tra le case strette"
+      },
+      {
+        "name": "Lisbona",
+        "story": "Quale strada riporta a quella finestra che ricordi?",
+        "alt": "File di tetti rossi"
+      },
+      {
+        "name": "New York",
+        "story": "Il conto alla rovescia finisce qui. Scegli la prossima città.",
+        "alt": "Fuochi d’artificio sopra i grattacieli"
+      }
+    ],
+    "choose": "Scegli una città",
+    "credit": "Studi urbani realizzati con l’aiuto dell’IA e rifiniti a mano. New York è un primo prototipo. I fuochi sono un’illustrazione.",
+    "wish": "Che il nuovo anno ti porti luoghi da scoprire e un angolo familiare a cui tornare.",
+    "london": "Una strada di Londra in miniatura",
+    "steps": "Cerca un luogo e sposta la mappa. Tutta l’area visibile farà parte del modello. Consulta il consiglio gratuito prima di crearlo.",
+    "guide": "Come abbiamo creato Londra",
+    "invite": "Buon anno · Apri le cinque cartoline",
+    "error": "Immagine non disponibile. Scegli un francobollo per riprovare."
+  },
+  "pt": {
+    "greeting": "Feliz ano novo",
+    "title": [
+      "Cinco cidades.",
+      "A sexta é sua."
+    ],
+    "lead": "De Sydney a Nova Iorque, recebemos 2027 com cinco cidades em miniatura. Que rua gostaria de recordar? Crie uma miniatura 3D para ver de todos os ângulos.",
+    "create": "Criar a minha miniatura",
+    "cost": "Recomendação gratuita após iniciar sessão. A partir de 2 créditos, cobrados na entrega.",
+    "cities": [
+      {
+        "name": "Sydney",
+        "story": "Olhe para a torre. Está quase em casa.",
+        "alt": "Uma torre acima da cidade"
+      },
+      {
+        "name": "Roma",
+        "story": "Vê o círculo entre os telhados de terracota?",
+        "alt": "Uma cúpula entre telhados"
+      },
+      {
+        "name": "Amesterdão",
+        "story": "Siga o canal. Quem estará à sua espera na curva?",
+        "alt": "Água azul entre casas estreitas"
+      },
+      {
+        "name": "Lisboa",
+        "story": "Que rua leva àquela janela de que se lembra?",
+        "alt": "Filas de telhados vermelhos"
+      },
+      {
+        "name": "Nova Iorque",
+        "story": "A contagem termina aqui. Escolha a próxima cidade.",
+        "alt": "Fogo de artifício sobre os arranha-céus"
+      }
+    ],
+    "choose": "Escolha uma cidade",
+    "credit": "Estudos urbanos com apoio de IA e acabamentos manuais. Nova Iorque é um protótipo inicial. O fogo de artifício é ilustrado.",
+    "wish": "Que o ano novo lhe traga lugares para descobrir e um recanto familiar aonde regressar.",
+    "london": "Uma rua de Londres em miniatura",
+    "steps": "Procure um local e desloque o mapa. Toda a área visível fará parte do modelo. Consulte a recomendação gratuita antes de criar.",
+    "guide": "Como criámos Londres",
+    "invite": "Feliz ano novo · Abra os cinco postais",
+    "error": "Não foi possível carregar a imagem. Escolha um selo para tentar novamente."
+  },
+  "ja": {
+    "greeting": "あけましておめでとうございます",
+    "title": [
+      "6つ目の街は、",
+      "あなたの街。"
+    ],
+    "lead": "シドニーからニューヨークまで、5つの街のミニチュアで迎える2027年。あなたが覚えておきたいのはどの通りですか。好きな角度から眺められる3D模型にしてみましょう。",
+    "create": "街のミニチュアを作る",
+    "cost": "ログイン後、無料でおすすめの作り方を確認できます。制作は2クレジットから。完成時に引き落とされます。",
+    "cities": [
+      {
+        "name": "シドニー",
+        "story": "あの塔の先が見えたら、もうすぐ家。",
+        "alt": "街にそびえる尖塔"
+      },
+      {
+        "name": "ローマ",
+        "story": "赤い屋根の中に丸い形が見えますか。",
+        "alt": "瓦屋根に囲まれたドーム"
+      },
+      {
+        "name": "アムステルダム",
+        "story": "運河の曲がり角で、誰に会えるでしょう。",
+        "alt": "家々の間を曲がる青い運河"
+      },
+      {
+        "name": "リスボン",
+        "story": "あの窓まで続く道を覚えていますか。",
+        "alt": "赤い屋根の街並み"
+      },
+      {
+        "name": "ニューヨーク",
+        "story": "カウントダウンはここまで。次はあなたの街へ。",
+        "alt": "高層ビルの上に広がる花火"
+      }
+    ],
+    "choose": "街を選ぶ",
+    "credit": "AIを活用し手作業で仕上げた街の習作です。ニューヨークは初期の試作で、花火は演出です。",
+    "wish": "新しい一年に、訪れたい遠くの街と、帰りたくなる懐かしい街角がありますように。",
+    "london": "ロンドンの街角をミニチュアに",
+    "steps": "場所を検索し、地図を動かします。地図に見えている範囲すべてが模型になります。制作前におすすめの方法を無料で確認できます。",
+    "guide": "ロンドンの制作手順を見る",
+    "invite": "新年のご挨拶 · 5つの街の絵はがきを開く",
+    "error": "画像を読み込めません。切手を選んで再試行してください。"
+  },
+  "ko": {
+    "greeting": "새해 복 많이 받으세요",
+    "title": [
+      "여섯 번째 도시는",
+      "당신의 도시예요."
+    ],
+    "lead": "시드니에서 뉴욕까지 다섯 도시의 미니어처로 2027년을 맞이합니다. 어떤 거리를 기억하고 싶으세요? 어느 각도에서나 볼 수 있는 3D 모형으로 만들어 보세요.",
+    "create": "내 동네 미니어처 만들기",
+    "cost": "로그인 후 무료로 모델링 추천을 받으세요. 제작 비용은 2크레딧부터이며 완성 시 차감됩니다.",
+    "cities": [
+      {
+        "name": "시드니",
+        "story": "저 탑이 보이면 집에 거의 다 왔어요.",
+        "alt": "도시 위로 솟은 첨탑"
+      },
+      {
+        "name": "로마",
+        "story": "붉은 지붕 사이로 동그라미가 보이나요?",
+        "alt": "기와지붕 사이의 둥근 돔"
+      },
+      {
+        "name": "암스테르담",
+        "story": "운하를 따라 모퉁이를 돌면 누가 기다리고 있을까요?",
+        "alt": "좁은 건물 사이로 굽이치는 푸른 운하"
+      },
+      {
+        "name": "리스본",
+        "story": "기억 속 그 창문으로 가는 길을 아시나요?",
+        "alt": "붉은 지붕이 늘어선 거리"
+      },
+      {
+        "name": "뉴욕",
+        "story": "카운트다운은 여기까지예요. 다음 도시를 골라 보세요.",
+        "alt": "고층 빌딩 위로 피어나는 불꽃"
+      }
+    ],
+    "choose": "도시 선택",
+    "credit": "AI의 도움을 받아 손으로 다듬은 도시 습작입니다. 뉴욕은 초기 시제품이고 불꽃은 연출입니다.",
+    "wish": "새해에는 가 보고 싶은 먼 곳도, 다시 찾고 싶은 익숙한 골목도 함께하길 바랍니다.",
+    "london": "런던 거리를 미니어처로",
+    "steps": "장소를 찾고 지도를 움직이세요. 지도에 보이는 전체 영역이 모형이 됩니다. 제작 전에 추천 방식을 무료로 확인하세요.",
+    "guide": "런던 제작 과정 보기",
+    "invite": "새해 인사 · 다섯 도시의 엽서 열기",
+    "error": "이미지를 불러올 수 없습니다. 우표를 골라 다시 시도하세요."
+  },
+  "ar": {
+    "greeting": "عام سعيد",
+    "title": [
+      "خمس مدن.",
+      "والسادسة لك."
+    ],
+    "lead": "من سيدني إلى نيويورك نستقبل عام 2027 بخمس مدن مصغّرة. أيّ شارع تودّ أن تتذكّره؟ اصنع له مجسّمًا ثلاثي الأبعاد تتأمّله من كل زاوية.",
+    "create": "اصنع مجسّم حيّي",
+    "cost": "توصية مجانية بعد تسجيل الدخول. تبدأ التكلفة من رصيدين ويُخصم المبلغ عند التسليم.",
+    "cities": [
+      {
+        "name": "سيدني",
+        "story": "حين ترى قمة البرج تعرف أنك اقتربت من البيت.",
+        "alt": "برج يعلو أفق المدينة"
+      },
+      {
+        "name": "روما",
+        "story": "هل ترى الدائرة بين السطوح القرميدية؟",
+        "alt": "قبّة بين سطوح القرميد"
+      },
+      {
+        "name": "أمستردام",
+        "story": "اتبع القناة. من ينتظرك عند المنعطف؟",
+        "alt": "قناة زرقاء تلتف بين المنازل الضيّقة"
+      },
+      {
+        "name": "لشبونة",
+        "story": "أيّ شارع يعيدك إلى تلك النافذة التي تذكرها؟",
+        "alt": "صفوف من السطوح الحمراء"
+      },
+      {
+        "name": "نيويورك",
+        "story": "هنا ينتهي العد التنازلي. اختر المدينة التالية.",
+        "alt": "ألعاب نارية فوق ناطحات السحاب"
+      }
+    ],
+    "choose": "اختر مدينة",
+    "credit": "دراسات لمدن بمساعدة الذكاء الاصطناعي ولمسات يدوية. نيويورك نموذج أولي والألعاب النارية رسومات احتفالية.",
+    "wish": "نتمنى لك في العام الجديد أماكن بعيدة تكتشفها وزاوية مألوفة تحبّ العودة إليها.",
+    "london": "شارع من لندن في مجسّم صغير",
+    "steps": "ابحث عن مكان وحرّك الخريطة. يشمل المجسّم كامل المساحة الظاهرة على الخريطة. اطّلع على التوصية المجانية قبل البدء.",
+    "guide": "شاهد كيف صنعنا لندن",
+    "invite": "عام سعيد · افتح بطاقات المدن الخمس",
+    "error": "تَعذّر تحميل الصورة. اختر طابعًا للمحاولة من جديد."
+  }
+}

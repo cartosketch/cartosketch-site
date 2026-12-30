@@ -1,4 +1,13 @@
 {
+  "/new-year-2027": {
+    "title": "عام 2027 سعيد · خمس مدن والسادسة لك | Cartosketch",
+    "description": "من سيدني إلى نيويورك نستقبل عام 2027 بخمس مدن مصغّرة. أيّ شارع تودّ أن تتذكّره؟ اصنع له مجسّمًا ثلاثي الأبعاد تتأمّله من كل زاوية.",
+    "image": "https://cartosketch.com/og/new-year-2027.jpg",
+    "alt": "2027 · نيويورك · ألعاب نارية فوق ناطحات السحاب",
+    "canonical": "https://cartosketch.com/ar/new-year-2027",
+    "alternates": true,
+    "schemas": []
+  },
   "/": {
     "title": "Cartosketch — مجسمات مدن ثلاثية الأبعاد وعوالم Minecraft Java",
     "description": "حوّل حيّك إلى مجسم ثلاثي الأبعاد أو أنشئ عالم Minecraft Java على الأرض أو القمر أو المريخ. حوّل خريطة أو مسار GPS أو صورة إلى رسم بأحد 26 أسلوبًا.",

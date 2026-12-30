@@ -1,4 +1,13 @@
 {
+  "/new-year-2027": {
+    "title": "2027年のご挨拶 · 6つ目の街は、あなたの街 | Cartosketch",
+    "description": "シドニーからニューヨークまで、5つの街のミニチュアで迎える2027年。あなたが覚えておきたいのはどの通りですか。好きな角度から眺められる3D模型にしてみましょう。",
+    "image": "https://cartosketch.com/og/new-year-2027.jpg",
+    "alt": "2027 · ニューヨーク · 高層ビルの上に広がる花火",
+    "canonical": "https://cartosketch.com/ja/new-year-2027",
+    "alternates": true,
+    "schemas": []
+  },
   "/": {
     "title": "Cartosketch — 街の3D模型と Minecraft Java 版のワールド",
     "description": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版のワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。",

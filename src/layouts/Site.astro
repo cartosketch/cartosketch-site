@@ -36,7 +36,7 @@ if(ga && !/^G-[A-Z0-9]{6,15}$/.test(ga))throw Error('Invalid GA identifier')
 <meta property="og:image" content={meta.image}/>
 <meta property="og:image:secure_url" content={meta.image}/>
 <meta property="og:image:type" content={meta.image.endsWith('.png')?'image/png':meta.image.endsWith('.webp')?'image/webp':'image/jpeg'}/>
-{meta.image.endsWith('/og/cartosketch.jpg') && <><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/></>}
+{(meta.image.endsWith('/og/cartosketch.jpg') || meta.image.endsWith('/og/new-year-2027.jpg')) && <><meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/></>}
 <meta property="og:image:alt" content={meta.alt}/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content={meta.title}/>

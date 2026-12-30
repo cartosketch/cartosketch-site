@@ -1,4 +1,13 @@
 {
+  "/new-year-2027": {
+    "title": "2027 新年快乐 · 第六座城，留给你 | Cartosketch",
+    "description": "从悉尼到纽约，我们用五座微缩城市迎接新年。你最想留住哪条街？把它做成一座可以转着看的 3D 模型。",
+    "image": "https://cartosketch.com/og/new-year-2027.jpg",
+    "alt": "2027 · 纽约 · 高楼上空绽放的烟花",
+    "canonical": "https://cartosketch.com/zh/new-year-2027",
+    "alternates": true,
+    "schemas": []
+  },
   "/": {
     "title": "Cartosketch — 3D 城市微缩模型与 Minecraft Java 世界",
     "description": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 世界。用 26 种画风把地图、GPS 路线或照片变成插画。",

@@ -1,4 +1,13 @@
 {
+  "/new-year-2027": {
+    "title": "Neujahr 2027 · Fünf Städte. Die sechste ist deine. | Cartosketch",
+    "description": "Von Sydney bis New York begrüßen fünf Miniaturstädte das Jahr 2027. An welche Straße möchtest du dich erinnern? Gestalte ein 3D-Modell, das du von allen Seiten betrachten kannst.",
+    "image": "https://cartosketch.com/og/new-year-2027.jpg",
+    "alt": "2027 · New York · Feuerwerk über den Hochhäusern",
+    "canonical": "https://cartosketch.com/de/new-year-2027",
+    "alternates": true,
+    "schemas": []
+  },
   "/": {
     "title": "Cartosketch — 3D-Stadtmodelle und Minecraft-Java-Welten",
     "description": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Minecraft-Java-Welt auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen.",

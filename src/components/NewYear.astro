@@ -1,0 +1,393 @@
+---
+import { localize, type Language } from "../lib/urls"
+import copy from "../i18n/NewYear.json"
+import home from "../i18n/Home.json"
+interface Props { lang: Language }
+const { lang } = Astro.props
+const t = copy[lang]
+const ids = ["sydney", "rome", "amsterdam", "lisbon", "new-york"]
+const cities = t.cities.map((city, i) => ({
+  ...city,
+  src: "/new-year-2027/" + ids[i] + ".webp",
+  stamp: "/new-year-2027/" + ids[i] + "-stamp.webp",
+  description: city.name + " · " + city.alt,
+}))
+const start = cities.length - 1
+const first = cities[start]
+---
+<main class="postcard">
+  <div class="night">
+    <section class="hero" aria-labelledby="greeting">
+      <div class="intro">
+        <p class="occasion"><span aria-hidden="true">✦</span> {t.greeting} <span class="year" dir="ltr">2027</span></p>
+        <h1 id="greeting">{t.title[0]} <em>{t.title[1]}</em></h1>
+      </div>
+      <figure aria-live="polite" aria-atomic="true">
+        <div class="stage">
+          <img id="miniature" src={first.src} alt={first.description} fetchpriority="high" />
+        </div>
+        <figcaption>
+          <strong id="city-name">{first.name}</strong>
+          <span id="story">{first.story}</span>
+        </figcaption>
+      </figure>
+      <div id="city-picker" hidden role="group" aria-label={t.choose} data-error={t.error}>
+        {cities.map((city, i) => (
+          <button type="button" title={city.name} aria-label={city.name} aria-pressed={i === start ? "true" : "false"}
+            data-src={city.src} data-alt={city.description} data-name={city.name} data-story={city.story}>
+            <span class="stamp">
+              <span class="art">
+                <span class="number" aria-hidden="true">0{cities.length - i}</span>
+                <img src={city.stamp} width="120" height="82" alt="" />
+              </span>
+              <span class="city-label">{city.name}</span>
+            </span>
+            <span class="postmark" aria-hidden="true" dir="ltr">✦<b>01 JAN</b>2027</span>
+          </button>
+        ))}
+      </div>
+      <div class="message">
+        <p>{t.lead}</p>
+        <a class="create" href="/dash/dioramas/new">
+          {t.create}
+          <svg aria-hidden="true" class="rtl:-scale-x-100" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg>
+        </a>
+        <p class="cost">{t.cost}</p>
+      </div>
+    </section>
+    <p class="attribution">{t.credit}</p>
+  </div>
+  <section class="paper" aria-labelledby="london">
+    <div class="letter">
+      <div class="wish">
+        <svg width="56" height="38" viewBox="0 0 56 38" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">
+          <path d="M4 7h40v27H4zM4 7l20 16L44 7M4 34l15-15m10 0 15 15"/>
+          <path fill="currentColor" stroke="none" d="m48 0 1.5 6L55 8l-5.5 1.5L48 16l-2-6.5L41 8l5-2z"/>
+        </svg>
+        <p>{t.wish}</p>
+        <p class="signature" dir="ltr">Jack Pan <span>· Cartosketch</span></p>
+      </div>
+      <div class="example">
+        <img src="/content-examples/2026-12/diorama/london/0.webp" alt={home.altNottingHillLondonDiorama[lang]} loading="lazy" width="1080" height="810"/>
+        <div>
+          <h2 id="london">{t.london}</h2>
+          <p>{t.steps}</p>
+          <a href={localize(lang, "/guides/create-a-3d-city-diorama")}>{t.guide} <span class="inline-block rtl:-scale-x-100" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+    <p class="credits" dir="ltr">
+      © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL 1.0
+      <span> / </span><a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md">Mapzen Terrain</a>
+    </p>
+  </section>
+</main>
+<script>
+  const picker = document.querySelector<HTMLDivElement>("#city-picker")!
+  const photo = document.querySelector<HTMLImageElement>("#miniature")!
+  const cityName = document.querySelector("#city-name")!
+  const story = document.querySelector("#story")!
+  const stamps = picker.querySelectorAll("button")
+  let request = 0
+  if (photo.complete && !photo.naturalWidth) story.textContent = picker.dataset.error!
+  photo.addEventListener("error", () => { story.textContent = picker.dataset.error! })
+  async function select(stamp: HTMLButtonElement) {
+    const id = ++request
+    const city = stamp.dataset
+    const next = new Image()
+    next.src = city.src!
+    try {
+      await next.decode()
+    } catch {
+      if (id === request) story.textContent = picker.dataset.error!
+      return
+    }
+    if (id !== request) return
+    photo.src = next.src
+    photo.alt = city.alt!
+    cityName.textContent = city.name!
+    story.textContent = city.story!
+    for (const button of stamps) button.setAttribute("aria-pressed", String(button === stamp))
+    if (!matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      photo.animate([{ opacity: .5, transform: "translateY(5px)" }, { opacity: 1, transform: "none" }], {duration: 260})
+    }
+  }
+  stamps.forEach((stamp, index) => {
+    stamp.addEventListener("click", () => select(stamp))
+    stamp.addEventListener("keydown", (event) => {
+      if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return
+      event.preventDefault()
+      const forward = (event.key === "ArrowRight") !== (document.dir === "rtl")
+      const next = stamps[(index + (forward ? 1 : -1) + stamps.length) % stamps.length]
+      next.focus()
+      select(next)
+    })
+  })
+  picker.hidden = false
+</script>
+
+<style>
+  .postcard {
+    --cream: #fff4da;
+    --gold: #ffcf81;
+    --ink: #172d43;
+    --display: Georgia, "Times New Roman", "Songti SC", "Noto Serif CJK SC", "Yu Mincho", serif;
+    overflow-wrap: anywhere;
+    overflow: clip;
+  }
+  .postcard:lang(ar) { --display: var(--font-heading); }
+  .night {
+    background:
+      radial-gradient(ellipse at 72% 38%, #234269 0, transparent 47%),
+      linear-gradient(165deg,#0b1930 10%,#102745 66%,#09192e);
+    color: var(--cream);
+    padding: 2rem 1.5rem 2.4rem;
+    position: relative;
+  }
+  .night:dir(rtl) { background-position: right 44vw top, center; background-repeat: no-repeat; }
+  .night::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url(/new-year-2027/stars.svg);
+    mask-image: linear-gradient(90deg, #000, transparent 10% 40%, #000 58%);
+    pointer-events: none;
+  }
+  .night:dir(rtl)::before { transform: scaleX(-1); }
+  .night > * { position: relative; }
+  .hero {
+    margin-inline: auto;
+    width: min(100%, 72rem);
+    display: grid;
+    grid-template-columns: 44% 56%;
+    grid-template-rows: auto auto;
+    align-items: center;
+  }
+  .intro { align-self: end; }
+  .occasion {
+    display: flex;
+    gap: .8em;
+    align-items: center;
+    color: var(--gold);
+    text-transform: uppercase;
+    font-size: .85rem;
+    letter-spacing: .19em;
+    font-weight: 650;
+  }
+  .occasion span:first-child { font-size: 1.45em; }
+  .year { display: inline-flex; align-items: center; gap: .75em; font: 1.45rem Georgia,serif; letter-spacing: .09em; }
+  .year::before { content:""; height: 1px; width: 2.5rem; background: currentColor; opacity: .65; }
+  h1 {
+    margin: .26em 0;
+    font: 500 clamp(3rem,5.15vw,4.65rem)/1.06 var(--display);
+    letter-spacing: -.045em;
+    text-wrap: balance;
+  }
+  h1 em { display: block; color: var(--gold); }
+  h1:is(:lang(zh),:lang(ja),:lang(ko),:lang(ar)) { letter-spacing: 0; line-height: 1.2; font-weight: 650; }
+  h1:is(:lang(zh),:lang(ja),:lang(ko),:lang(ar)) em { font-style: normal; }
+  h1:is(:lang(ja),:lang(ko)) { font-size: clamp(2.3rem,4vw,3.5rem); word-break: keep-all; }
+  .occasion:is(:lang(ja),:lang(ko),:lang(ar)) { letter-spacing: normal; }
+  .message {
+    align-self: start;
+    color: #e3e8f2;
+    font-size: 1.06rem;
+    line-height: 1.74;
+    max-width: 29rem;
+    padding-inline-end: 1rem;
+  }
+  .create {
+    display: inline-flex;
+    align-items: center;
+    gap: 1.1rem;
+    background: var(--gold);
+    color: #102039;
+    font-weight: 700;
+    font-size: 1rem;
+    padding: .86rem 1.55rem;
+    border-radius: 100px;
+    margin: 1.6rem 0 .85rem;
+    transition: background .2s;
+  }
+  .create:hover { background: #ffe2a9; }
+  .cost { font-size: .82rem; color: #b1c5dd; line-height: 1.6; text-wrap: pretty; }
+  figure { grid-area: 1 / 2 / 3 / 3; text-align: center; }
+  .stage {
+    aspect-ratio: 720/530;
+    position: relative;
+    background: url(/new-year-2027/fireworks.svg) center / contain no-repeat;
+  }
+  .stage img {
+    position: absolute;
+    inset: 18% 7% 0;
+    width: 86%;
+    height: 82%;
+    object-fit: contain;
+    object-position: center bottom;
+    filter: drop-shadow(0 16px 18px #030c2285);
+  }
+  figcaption { margin-top: 1.35rem; position: relative; }
+  figcaption strong {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .8em;
+    font-size: .95rem;
+    color: var(--gold);
+    font-weight: 650;
+    letter-spacing: .1em;
+  }
+  figcaption strong::before, figcaption strong::after { content: ""; width: 1.6em; height: 1px; background: currentColor; opacity: .6; }
+  #story { display: block; font: italic 1.07rem/1.55 var(--display); color: #e0ebf5; margin-top: .25rem; }
+  #story:is(:lang(zh),:lang(ja),:lang(ko),:lang(ar)) { font: .92rem/1.6 var(--font-sans); }
+  #city-picker:not([hidden]) {
+    display: grid;
+    grid-template-columns: repeat(5,minmax(0,1fr));
+    gap: clamp(.75rem,3.5vw,3rem);
+    grid-area: 3 / 1 / 4 / 3;
+    width: min(100%, 55rem);
+    margin: 2.7rem auto 1.5rem;
+  }
+  button {
+    --tone: #336185;
+    --tint: #dfeef0;
+    position: relative;
+    min-height: 44px;
+    filter: drop-shadow(0 6px 5px #03132980);
+  }
+  button:nth-child(2) { --tone:#953d28; --tint:#ffe3c8; }
+  button:nth-child(3) { --tone:#086259; --tint:#ccede4; }
+  button:nth-child(4) { --tone:#974133; --tint:#f8d6c1; }
+  button:nth-child(5) { --tone:#1b365f; --tint:#dce4fb; }
+  .stamp {
+    display: block;
+    padding: .62rem .62rem .38rem;
+    background: #fff6e4;
+    color: var(--tone);
+    mask:
+      radial-gradient(circle at 0 50%, transparent 2px, black 2.5px) 0 0 / 100% 9px repeat round,
+      radial-gradient(circle at 100% 50%, transparent 2px, black 2.5px) 0 0 / 100% 9px repeat round,
+      radial-gradient(circle at 50% 0, transparent 2px, black 2.5px) 0 0 / 9px 100% round repeat,
+      radial-gradient(circle at 50% 100%, transparent 2px, black 2.5px) 0 0 / 9px 100% round repeat;
+    mask-composite: intersect;
+  }
+  .art {
+    display: grid;
+    align-items: end;
+    aspect-ratio: 1.28;
+    padding: 4%;
+    background: var(--tint);
+    border: 1px solid var(--tone);
+    position: relative;
+  }
+  .art img { width: 100%; height: 100%; object-fit: contain; }
+  .number { position: absolute; left: 5%; top: 3%; font: bold .85rem Georgia,serif; }
+  .city-label { display: block; line-height: 1.4; padding-block: .28rem .1rem; font-size: .82rem; font-weight: 700; }
+  .postmark {
+    display: none;
+    position: absolute;
+    right: -9px;
+    top: -21px;
+    width: 3.7rem;
+    aspect-ratio: 1;
+    border: 3px double currentColor;
+    border-radius: 50%;
+    background: #ffedceeb;
+    transform: rotate(17deg);
+    color: #ae3d30;
+    font: bold .69rem/1.12 Georgia,serif;
+    letter-spacing: .05em;
+    align-content: center;
+  }
+  .postmark b { display: block; border-block: 1px solid; margin: 1px auto; width: fit-content; }
+  button[aria-pressed=true] { transform: translateY(-.6rem) rotate(4deg); filter: drop-shadow(0 4px 13px #ffc6724d); }
+  button[aria-pressed=true] .postmark { display: grid; }
+  button[aria-pressed=true] .stamp { background: #ffdd96; }
+  .night :focus-visible { outline: 3px solid #fff7c6; outline-offset: 5px; }
+  @media (prefers-reduced-motion: no-preference) {
+    button { transition: transform .2s; }
+    button[aria-pressed=false]:hover { transform: translateY(-.42rem) rotate(-3deg); }
+  }
+  .attribution, .credits { text-align: center; font-size: .76rem; line-height: 1.6; }
+  .attribution { color: #acbfd9; }
+  .paper { background-color: #fbf2df; position: relative; padding: 4rem 2rem 1.55rem; color:var(--ink); }
+  .paper::before {
+    content: "";
+    position: absolute;
+    inset: -.47rem 0 auto;
+    height: .5rem;
+    background: radial-gradient(ellipse at 50% 100%,#fbf2df 65%,transparent 70%) 0 0 / 1rem 100%;
+  }
+  .letter { max-width: 70rem; margin: auto; display: grid; grid-template-columns: 44% 56%; align-items: center; }
+  .wish { padding-inline-end: 3rem; }
+  .wish svg { color: #b74b35; transform: rotate(-9deg); margin-bottom: 1.1rem; }
+  .wish p { font: 1.7rem/1.4 var(--display); text-wrap: pretty; }
+  .wish .signature { font: italic 1.5rem Georgia,serif; color:#94412d; margin-top: 1.4rem; }
+  .signature span { font: normal .9rem var(--font-sans); color: var(--ink); }
+  .example {
+    border-inline-start: 1px dashed #a49782;
+    padding: 1.4rem 0;
+    padding-inline-start: 3rem;
+    display: grid;
+    grid-template-columns: 39% 1fr;
+    align-items: center;
+    gap: 1.5rem;
+  }
+  .example img { transform: rotate(-5deg); background: white; border: .55rem solid #fff; box-shadow: 0 5px 16px #42372c26; }
+  .example h2 { font-size: 1.18rem; font-weight: 700; line-height: 1.35; }
+  .example p { margin-block: .65rem; font-size: .92rem; line-height: 1.68; }
+  .example a { color: #186056; font-size: .93rem; font-weight: 700; text-underline-offset: 4px; }
+  .credits { margin-top: 3.5rem; color: #596171; }
+  .credits a, .example a:hover { text-decoration: underline; text-underline-offset: 3px; }
+  @media (max-width: 960px) {
+    .message { font-size: .98rem; }
+    h1:lang(en) { font-size: 5.3vw; }
+    .postmark { right: -4px; }
+    .example { padding-inline-start: 1.8rem; grid-template-columns: 1fr; }
+    .example img { width: 10rem; }
+    .night { padding-top: 3rem; }
+    .hero { grid-template-columns: 46% 54%; }
+  }
+  @media (max-width: 760px) {
+    .night { padding: 2rem 1.15rem; }
+    .night::before { mask-image: linear-gradient(90deg,#000,transparent 17% 83%,#000); }
+    .hero { display: flex; flex-direction: column; text-align: center; max-width: 31rem; }
+    .intro, .message { align-self: center; }
+    .occasion { justify-content: center; font-size: .72rem; gap: .55em; }
+    .year { font-size: 1.18rem; }
+    .year::before { width: 1.4rem; }
+    h1, h1:lang(en) { font-size: clamp(2.3rem,10.6vw,3.4rem); }
+    h1:is(:lang(ja),:lang(ko)) { font-size: clamp(1.8rem,8vw,2.8rem); }
+    h1:lang(zh) em { display:inline; }
+    h1:lang(zh) { font-size: clamp(1.75rem,9vw,3rem); white-space: nowrap; }
+    figure { width: 100%; }
+    figcaption { margin-top: .7rem; }
+    #story { font-size: .97rem; }
+    .message { padding: 0; text-wrap: balance; }
+    .cost, .wish p { text-wrap: balance; }
+    .create { margin: 1rem 0 .7rem; padding: .7rem 1.3rem; }
+    .cost { font-size: .76rem; }
+    #city-picker:not([hidden]) { max-width: 31rem; gap: .45rem; margin-block: 2rem 1.35rem; }
+    .stamp { padding: .33rem .33rem .18rem; }
+    .number { font-size: .63rem; }
+    .art { aspect-ratio: 1; }
+    .art img { align-self: end; height: 85%; }
+    .city-label { font-size: .675rem; }
+    .postmark { top:-13px; right:-9px; width: 2.1rem; font-size:.4rem; }
+    .attribution { margin-top: 1.3rem; font-size: .69rem; text-wrap: balance; }
+    .paper { padding: 2.6rem 1.4rem 1.25rem; }
+    .letter { grid-template-columns: 1fr; max-width: 31rem; gap: 2rem; }
+    .wish { padding: 0; }
+    .wish p { font-size: 1.4rem; }
+    .example { border: 0; border-top: 1px dashed #a49782; padding: 2rem 0 0; }
+    .example img { width: 11rem; margin-inline: auto; }
+    .credits { margin-top: 2rem; }
+  }
+  @media (max-width: 640px) {
+    .stamp { padding: .31rem; }
+    .city-label { display: none; }
+    .postmark { top: -12px; right: -7px; }
+    .number { font-size: .58rem; }
+    #city-picker:not([hidden]) { margin-block: 1.9rem 1rem; }
+  }
+</style>
