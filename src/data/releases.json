@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-30",
+    "title": {
+      "en": "Diorama and World on the homepage",
+      "zh": "从首页开始创作 Diorama 和 World",
+      "de": "Diorama und World auf der Startseite",
+      "es": "Diorama y World en la página de inicio",
+      "fr": "Diorama et World sur la page d’accueil",
+      "it": "Diorama e World in home page",
+      "pt": "Diorama e World na página inicial",
+      "ar": "Diorama وWorld على الصفحة الرئيسية",
+      "ko": "홈에서 바로 시작하는 Diorama와 World",
+      "ja": "ホームから始める Diorama と World"
+    },
+    "summary": {
+      "en": "Open the London miniature or the lunar crater on the homepage to see how to make your own. For the Moon and Mars examples, you can now try a smaller area around the same center for 1 credit or recreate the full area shown for 3 credits. The footer groups creation tools, guides and other pages so you can find them from anywhere on the site.",
+      "zh": "点击首页的伦敦微缩模型或月球哥白尼环形山，就能查看对应的教程或示例。体验月球和火星示例时，可以用 1 积分试做中心区域，也可以用 3 积分生成图中展示的完整范围。每页底部的链接已按「开始创作」「指南」和「探索」分组。",
+      "de": "Klicke auf der Startseite auf das Londoner Stadtmodell oder den Mondkrater, um die Anleitung oder die Beispiele zu öffnen. Bei den Beispielen für Mond und Mars kannst du für 1 Credit einen kleineren Ausschnitt um denselben Mittelpunkt ausprobieren oder für 3 Credits das gesamte abgebildete Gebiet erstellen. In der Fußzeile sind die Links jetzt nach Erstellen, Anleitungen und Entdecken gruppiert.",
+      "es": "En la página de inicio, abre la maqueta de Londres o el cráter lunar para ver la guía o los ejemplos. En los ejemplos de la Luna y Marte puedes probar una zona más pequeña con el mismo centro por 1 crédito o recrear toda la zona de la imagen por 3 créditos. El pie de página agrupa los enlaces en Crear, Guías y Explorar.",
+      "fr": "Sur la page d’accueil, cliquez sur la maquette de Londres ou sur le cratère lunaire pour découvrir le guide ou les exemples. Pour les exemples de la Lune et de Mars, essayez une zone plus petite autour du même point central pour 1 crédit ou recréez toute la zone illustrée pour 3 crédits. Le pied de page regroupe les liens sous Créer, Guides et Explorer.",
+      "it": "Dalla home page, apri il modellino di Londra o il cratere lunare per consultare la guida o gli esempi. Per gli esempi della Luna e di Marte puoi provare un’area più piccola con lo stesso centro per 1 credito oppure ricreare l’intera area mostrata per 3 crediti. Nel piè di pagina trovi i link raggruppati in Crea, Guide ed Esplora.",
+      "pt": "Na página inicial, abra a maquete de Londres ou a cratera lunar para ver o guia ou os exemplos. Nos exemplos da Lua e de Marte, pode experimentar uma área mais pequena com o mesmo centro por 1 crédito ou recriar toda a área da imagem por 3 créditos. O rodapé organiza as ligações em Criar, Guias e Explorar.",
+      "ar": "افتح مجسّم لندن أو الفوهة القمرية من الصفحة الرئيسية للاطّلاع على الدليل أو الأمثلة. في أمثلة القمر والمريخ، يمكنك تجربة مساحة أصغر حول المركز نفسه مقابل رصيد واحد أو إنشاء كامل المساحة المعروضة مقابل 3 أرصدة. تضمّ روابط تذييل الصفحة الآن ثلاث مجموعات هي «إنشاء» و«الأدلة» و«استكشف».",
+      "ko": "홈에서 런던 미니어처나 달의 크레이터를 누르면 가이드나 예시를 볼 수 있습니다. 달과 화성 예시에서는 중심점이 같은 작은 영역을 1크레딧으로 시험해 보거나 이미지에 보이는 전체 영역을 3크레딧으로 만들 수 있습니다. 각 페이지 하단의 링크는 만들기, 가이드, 둘러보기로 나눴습니다.",
+      "ja": "ホームのロンドンのミニチュアや月のクレーターを選ぶと、作り方や作例を確認できます。月と火星の作例では、中心を変えずに範囲を狭めて 1 クレジットで試すか、画像と同じ範囲を 3 クレジットで作成できます。各ページ下部のリンクを「作成」「ガイド」「見つける」に分けました。"
+    },
+    "sections": []
+  },
+  {
     "date": "2026-12-29",
     "title": {
       "en": "Diorama · Standard modeling / Detailed modeling",
