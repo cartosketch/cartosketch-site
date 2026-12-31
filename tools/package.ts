@@ -1,7 +1,8 @@
+import { previewGuard } from "./guard";
 import { createHash } from "node:crypto";
 import { readFileSync, writeFileSync, statSync, unlinkSync } from "node:fs";
 import retired from "../src/data/noindex.json";
-import rules from "../worker/routes.json";
+import rules from "../pages/routes.json";
 
 function list() {
   return Array.from(
@@ -16,6 +17,8 @@ for (const file of list()) {
     continue;
   }
   if (file === "404.html") continue;
+  if (/^(_worker\.js|_routes\.json|functions)(\/|$)/.test(file))
+    throw Error("Executable Pages output is not permitted");
   if (
     !/^[\w/.-]+\.[\w]+$/.test(file) ||
     file.split("/").some((x) => x.startsWith(".")) ||
@@ -48,21 +51,52 @@ for (const file of list()) {
   if (
     Object.hasOwn(files, path) ||
     Object.hasOwn(rules.redirects, path) ||
-    rules.dynamic.some((p) => path === p || path.startsWith(p + "/"))
+    rules.reserved.some((p) => path === p || path.startsWith(p + "/"))
   )
     throw Error("Duplicate or reserved " + path);
   files[path] = { file, headers };
 }
-writeFileSync("worker/generated.json", JSON.stringify({ files, ...rules }));
-const built = await Bun.build({
-  entrypoints: ["worker/index.ts"],
-  target: "browser",
-  format: "esm",
-  minify: true,
-});
-if (!built.success || built.outputs.length !== 1)
-  throw Error(built.logs.join("\n"));
-await Bun.write("dist/_worker.js", built.outputs[0]);
+writeFileSync("pages/generated.json", JSON.stringify({ files, ...rules }));
+// Native Pages rules for the production artifact. The preview-only guard is
+// built separately and has no upstream, credentials or application bindings.
+const redirects = Object.entries(rules.redirects).map(
+  ([path, rule]) => path + " " + rule.to + " " + rule.status,
+);
+const headers = [
+  "https://cartosketch-marketing.pages.dev/*",
+  "  X-Robots-Tag: noindex, nofollow",
+  "/*",
+  "  X-Content-Type-Options: nosniff",
+  "  Referrer-Policy: strict-origin-when-cross-origin",
+  "  Cache-Control: public, max-age=0, must-revalidate",
+];
+for (const prefix of ["/_astro/", "/vite-static/assets/"])
+  headers.push(
+    prefix + "*",
+    "  ! Cache-Control",
+    "  Cache-Control: public, max-age=31536000, immutable",
+  );
+for (const [path, entry] of Object.entries(files)) {
+  if (entry.file.endsWith(".rss"))
+    redirects.push(path + " /" + entry.file + " 200");
+  const custom = Object.entries(entry.headers).filter(
+    ([name]) => name !== "content-type" || !entry.file.endsWith(".html"),
+  );
+  if (custom.length)
+    headers.push(
+      path,
+      ...custom.map(([name, value]) => "  " + name + ": " + value),
+    );
+}
+if (headers.filter((line) => line.startsWith("/")).length > 100)
+  throw Error("Too many Pages header rules");
+for (const [prefix, rule] of Object.entries(rules.prefixes))
+  redirects.push(prefix + "* " + rule.to + ":splat " + rule.status);
+writeFileSync("dist/_redirects", redirects.join("\n") + "\n");
+writeFileSync("dist/_headers", headers.join("\n") + "\n");
+if (process.env.PAGES_ENVIRONMENT === "pages-preview") {
+  await previewGuard("dist");
+}
 const hashes = Object.fromEntries(
   list().map((file) => [
     file,

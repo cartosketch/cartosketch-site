@@ -1,4 +1,3 @@
-import { validOrigin } from "../worker/origin";
 import assert from "node:assert/strict";
 type Run = {
   conclusion: string;
@@ -36,31 +35,45 @@ export function checkEnvironment(
 
 export function checkBindings(
   branch: string,
-  configs: Record<
-    string,
-    {
-      env_vars?: Record<string, { type?: string; value?: string }> | null;
-    }
-  >,
+  configs: Record<string, Record<string, unknown>>,
 ) {
-  const preview = configs.preview?.env_vars ?? {};
-  assert(
-    Object.keys(preview).every((key) => key === "MODE"),
-    "Unexpected preview binding",
-  );
-  if (preview.MODE) assert.equal(preview.MODE.value, "preview");
-  if (branch !== "main") return;
-  const bindings = configs.production?.env_vars ?? {};
-  assert(
-    bindings.MODE?.value === "rust" && validOrigin(bindings.RUST_ORIGIN?.value),
-    "Invalid production routing",
-  );
-  for (const name of ["ORIGIN_KEY", "SIGNER_KEY", "INDEXNOW_KEY"]) {
-    assert.equal(
-      bindings[name]?.type,
-      "secret_text",
-      "Missing Pages secret " + name,
-    );
+  for (const name of branch === "main"
+    ? ["preview", "production"]
+    : ["preview"]) {
+    assert(configs[name], "Missing Pages environment");
+    for (const binding of [
+      "env_vars",
+      "kv_namespaces",
+      "r2_buckets",
+      "d1_databases",
+      "durable_object_namespaces",
+      "services",
+      "queue_producers",
+      "hyperdrive_bindings",
+    ]) {
+      assert.equal(
+        Object.keys(configs[name][binding] ?? {}).length,
+        0,
+        "Remove Pages runtime bindings before publication",
+      );
+    }
   }
-  return bindings.RUST_ORIGIN.value;
+}
+
+export function checkArtifact(branch: string, files: string[]) {
+  for (const file of ["index.html", "404.html", "_redirects", "_headers"])
+    assert(files.includes(file), file);
+  assert(
+    !files.some(
+      (file) =>
+        file.startsWith("_worker.js/") ||
+        file.startsWith("functions/") ||
+        file === "_routes.json",
+    ),
+  );
+  assert.equal(
+    files.includes("_worker.js"),
+    branch !== "main",
+    "Only previews may include the isolation guard",
+  );
 }

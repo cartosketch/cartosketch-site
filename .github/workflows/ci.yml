@@ -48,6 +48,16 @@ jobs:
           bun run build
           bun run verify
           echo "$PAGES_ENVIRONMENT" > pages-environment.txt
+      - name: Verify the static production package with native Pages rules
+        shell: bash
+        run: |
+          if [[ "$(cat pages-environment.txt)" != pages-production ]]; then exit 0; fi
+          test ! -e dist/_worker.js
+          bun run preview:static --ip 127.0.0.1 --port 8917 > "$RUNNER_TEMP/static.log" 2>&1 &
+          pid=$!
+          trap 'kill "$pid" 2>/dev/null || true' EXIT
+          curl -fsS --retry 25 --retry-connrefused --retry-delay 1 http://127.0.0.1:8917/ -o /dev/null || { cat "$RUNNER_TEMP/static.log"; exit 1; }
+          bun tests/static.ts
       - name: Exercise Pages and Chrome against the packaged site
         shell: bash
         run: |
@@ -64,6 +74,6 @@ jobs:
             dist/
             checksums.json
             pages-environment.txt
-            worker/generated.json
+            pages/generated.json
           retention-days: 7
           if-no-files-found: error

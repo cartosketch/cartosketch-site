@@ -7,11 +7,12 @@
     "build:pages": "bun run check && bun run lint && bun run format:check && bun run build && bun run verify",
     "dev": "astro dev",
     "build": "astro build && bun tools/package.ts",
-    "preview": "wrangler pages dev dist",
+    "preview": "bun tools/preview.ts && wrangler pages dev .preview",
+    "preview:static": "wrangler pages dev dist",
     "check": "astro sync && tsc --noEmit --runExternalCode",
-    "lint": "bun lint astro.config.mjs src/content.config.ts src/lib src/scripts tools tests/*.ts tests/*.mjs worker/index.ts worker/files.ts worker/touch.js worker/origin.ts",
-    "fmt": "bun fmt astro.config.mjs src/content.config.ts src/lib src/scripts tools tests/*.ts tests/*.mjs worker/index.ts worker/files.ts worker/touch.js worker/origin.ts",
-    "verify": "bun tests/site.ts && bun tests/worker.ts dist && bun tests/target.ts",
+    "lint": "bun lint astro.config.mjs src/content.config.ts src/lib src/scripts tools tests/*.ts tests/*.mjs pages/preview.ts",
+    "fmt": "bun fmt astro.config.mjs src/content.config.ts src/lib src/scripts tools tests/*.ts tests/*.mjs pages/preview.ts",
+    "verify": "bun tests/site.ts && bun tests/pages.ts dist && bun tests/target.ts",
     "format:check": "bun run fmt --check"
   },
   "dependencies": {

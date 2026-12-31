@@ -1,9 +1,14 @@
 import assert from "node:assert/strict";
-import { readFileSync, appendFileSync, writeFileSync } from "node:fs";
+import { readFileSync, appendFileSync } from "node:fs";
 import { join } from "node:path";
 import { createHash } from "node:crypto";
 import { execFileSync } from "node:child_process";
-import { checkBindings, checkEnvironment, target } from "./target";
+import {
+  checkArtifact,
+  checkBindings,
+  checkEnvironment,
+  target,
+} from "./target";
 
 const env = process.env;
 assert(
@@ -28,7 +33,7 @@ const files = Array.from(
   }),
 );
 const hashes = JSON.parse(readFileSync("bundle/checksums.json", "utf8"));
-assert(files.includes("_worker.js") && files.includes("index.html"));
+checkArtifact(branch, files);
 assert.deepEqual(files.sort(), Object.keys(hashes).sort());
 for (const file of files) {
   assert(
@@ -65,19 +70,17 @@ assert(
     !result.source,
   "Unexpected project or production branch",
 );
-const origin = checkBindings(branch, result.deployment_configs);
+checkBindings(branch, result.deployment_configs);
 if (branch === "main") {
-  assert(origin);
+  const health = await fetch("https://cartosketch.com/up", {
+    redirect: "manual",
+    signal: AbortSignal.timeout(12000),
+  });
   assert(
-    createHash("sha256").update(origin).digest("hex") ===
-      env.RUST_ORIGIN_SHA256,
-    "Unexpected Pages origin",
+    health.status === 204 &&
+      health.headers.get("x-cartosketch-gateway") === "app",
+    "Verify the independent application gateway before switching to static Pages",
   );
-  console.log("::add-mask::" + origin);
-  // Keep the existing Pages binding out of the repository and the CI artifact.
-  const config = JSON.parse(readFileSync("wrangler.jsonc", "utf8"));
-  config.env.production = { vars: { MODE: "rust", RUST_ORIGIN: origin } };
-  writeFileSync("wrangler.jsonc", JSON.stringify(config));
 }
 assert(
   !result.domains?.some(

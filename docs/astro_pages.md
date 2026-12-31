@@ -1,6 +1,6 @@
 # Astro 营销站与 Cloudflare Pages
 
-站点使用 Astro 生成静态文件，Pages 入口负责路由、缓存和动态请求分发。开发静态站无需安装其他应用或配置正式凭据。
+站点使用 Astro 生成静态文件，正式包使用 Pages 原生重定向与响应头。业务入口由 App 独立维护，沿用原域名和链接。开发静态站无需安装其他应用或配置正式凭据。
 
 ## 修改页面
 
@@ -9,7 +9,7 @@
 | 固定页与导航 | [页面表](../src/data/pages.json)、[页面组件](../src/components/)和 [UI 翻译](../src/i18n/) |
 | 文章与画廊 | [内容集合](../src/content.config.ts)和[写作规范](blog_content_and_i18n.md) |
 | 语言、搜索摘要与分享卡片 | [页面入口](../src/pages/%5B...route%5D.astro)、[布局](../src/layouts/Site.astro)和 [URL 工具](../src/lib/urls.ts) |
-| 旧地址与退出索引 | [重定向](../worker/routes.json)、[索引例外](../src/data/noindex.json)和[原有地址基线](../tests/baseline.json) |
+| 旧地址与退出索引 | [重定向](../pages/routes.json)、[索引例外](../src/data/noindex.json)和[原有地址基线](../tests/baseline.json) |
 
 新增页面时核对页面表、标题、描述、规范网址、站内入口和分享图片。使用站内绝对路径，不把测试域名写入链接。从旧网址跳转时检查参数和语言前缀。不要通过删除基线记录掩盖失效链接。
 
@@ -19,7 +19,7 @@
 
 [行星案例](../src/components/WorldPlanets.astro)展示每边 1024 格的地形。3 积分入口打开图示范围，1 积分入口在同中心打开每边 256 格的小范围。使用[共用尺度表](../src/lib/world.ts)，显示公里，链接传米。月球两档分别传 204800 和 51200，火星分别传 512000 和 128000。保留天体、经纬度和本语言地名。回归时核对图示、边长和积分，不能把小档描述成与原图同范围。
 
-[动态路由](../worker/routes.json)将 `/api/v2/worlds` 和子路径交给 App，覆盖地形预览与创建。预览环境返回 503。新增 API 版本时，需同时核对动态前缀、请求体、会话、CSRF、幂等键和禁缓存响应。
+[路由表](../pages/routes.json)保留业务路径，避免新增静态页面占用。新增 API 版本不需要修改营销站。
 
 ## 构建与验收
 
@@ -31,24 +31,22 @@ bun run preview --ip 127.0.0.1 --port 8907
 
 另开终端执行 `bun tests/preview.ts` 和 `node tests/browser.mjs`。前者检查预览隔离、重定向和文件摘要，后者用 Chrome 检查菜单、同意控制、图片、移动端与 RTL。预览响应带 noindex，动态入口返回 503。不要在预览里尝试真实登录。
 
-[打包器](../tools/package.ts)产出 `dist/`、`worker/generated.json` 与 `checksums.json`。静态 HTML 和动态请求禁止共享缓存。发布时保留[兼容资产清单](../tools/compat.ts)中的旧地址，移除前检查兼容期和实际访问。
+[打包器](../tools/package.ts)生成 `dist/`、`pages/generated.json` 和 `checksums.json`。正式包只含静态文件、`_headers` 与 `_redirects`。用 `bun run preview:static --ip 127.0.0.1 --port 8917` 启动原生 Pages，另开终端运行 `bun tests/static.ts` 检查文件摘要、响应头、旧链接和查询参数。发布时保留[兼容资产清单](../tools/compat.ts)中的旧地址，移除前检查兼容期和实际访问。
 
-## 作品文件传输
-
-[文件处理](../worker/files.ts)沿用动态页面的同源路径。每次请求先由 App 校验权限并选择文件，Worker 只对已授权的单个对象发起短时 GET。预览环境不接入私有存储。禁止记录内部响应头、签名地址和分享令牌，禁止把浏览器凭据带到对象存储。
-
-下载和预览支持单段 Range。使用上次的 ETag 作为 If-Range，文件变化时重新取完整内容。响应禁止共享缓存。[交付测试](../tests/files.ts)检查分段重组、越界、撤销、文件替换和凭据隔离。与 App 配套变更时先部署兼容的 App，回退可先恢复旧 Pages。
+仅在 `PAGES_ENVIRONMENT=pages-preview` 时打包[预览隔离入口](../pages/preview.ts)。本地 `bun run preview` 在独立的 `.preview/` 副本中使用相同逻辑。预览不连接业务服务，不需要运行变量或私有存储。
 
 ## 发布与回退
 
 [CI](../.github/workflows/ci.yml)构建和验证上传包，[CD](../.github/workflows/cd.yml)核对来源、分支、目标项目与当前提交，通过 Wrangler 发布同一份产物。内部 PR 使用预览，外部 PR 不接触部署凭据。生产开关和回退流程见 [README](../README.md)。
 
+正式发布前须确认同域应用入口已接管、Pages 的预览和正式环境均无运行变量、正式包无可执行入口。静态版本回退时保留独立应用入口。
+
 发布后按[线上测试](../tests/production.ts)核对站点地图、首页索引、健康检查及匿名创建入口的登录回跳。发现问题时记录出错的 URL、语言、视口和发布版本。回退到上个已验收的 Pages 版本后，再查旧资产和创建入口。
 
 ## 营销内容的爬虫规则
 
-[robots.txt](../public/robots.txt) 对 [Anthropic 的三种抓取标识](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) ClaudeBot、Claude-SearchBot、Claude-User 以及旧标识 Claude-Web、anthropic-ai 声明全站禁抓。[Pages 入口](../worker/index.ts) 按不区分大小写的 User-Agent 标识拒绝营销站 GET 和 HEAD 请求，在静态重定向、资源读取及首访归因之前返回不可缓存的 403。允许读取根目录 robots.txt。动态业务路由仍交由 App 处理。
+[robots.txt](../public/robots.txt) 对 [Anthropic 的三种抓取标识](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) ClaudeBot、Claude-SearchBot、Claude-User 以及旧标识 Claude-Web、anthropic-ai 声明全站禁抓。正式域名由独立应用入口执行拦截，[预览入口](../pages/preview.ts)同步检查。命中时返回不可缓存的 403。允许读取根目录 robots.txt。
 
-规则依赖请求方自报身份。独立域名、伪装为普通浏览器的请求、已经抓取的副本及用户操作的浏览器不在此规则覆盖范围。更新时同时检查生产模式模拟及本地预览，保留普通访客、其他爬虫与站点地图的原行为。
+规则依赖请求方自报身份。独立域名、伪装为普通浏览器的请求、已经抓取的副本及用户操作的浏览器不在此规则覆盖范围。更新时同时检查正式域名和本地预览，保留普通访客、其他爬虫与站点地图的原行为。
 
 **相关页面**: [索引](index.md) · [贡献约定](../AGENTS.md) · [内容与多语言](blog_content_and_i18n.md)

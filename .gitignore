@@ -3,7 +3,7 @@
 /.wrangler/
 /dist/
 /checksums.json
-/worker/generated.json
+/pages/generated.json
 /.cache/
 /tmp/
 .env*
@@ -15,3 +15,4 @@
 .DS_Store
 
 /public/vite-static/assets/
+/.preview/

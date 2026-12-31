@@ -7,7 +7,7 @@ import { languages, localize, origin } from "../src/lib/urls";
 import homeCopy from "../src/i18n/Home.json";
 import baseline from "./baseline.json";
 import { worldContent, worldGuide, worldGuides } from "../src/lib/world";
-import routes from "../worker/generated.json";
+import routes from "../pages/generated.json";
 
 const read = (file: string) => readFileSync("dist/" + file, "utf8");
 for (const path of baseline.paths)
@@ -541,7 +541,7 @@ for (const [key, entry] of Object.entries(routes.files)) {
       url.origin !== origin ||
       routes.files[path] ||
       routes.redirects[path] ||
-      routes.dynamic.some((d) => path === d || path.startsWith(d + "/"))
+      routes.reserved.some((d) => path === d || path.startsWith(d + "/"))
     )
       continue;
     missing.add(path);

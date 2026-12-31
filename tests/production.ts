@@ -27,7 +27,10 @@ async function verify() {
   const home = await visit("/", 200);
   assert(!home.headers.get("x-robots-tag")?.includes("noindex"));
   assert((await home.text()).includes("/dash/worlds/new"));
-  await visit("/up", 204);
+  assert.equal(
+    (await visit("/up", 204)).headers.get("x-cartosketch-gateway"),
+    "app",
+  );
   const login = await visit("/login", 200);
   assert((await login.text()).includes("Google"));
   const redirect = await visit("/dash/worlds/new", 303);

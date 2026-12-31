@@ -56,9 +56,8 @@ for (const name of [
 for (const path of [
   "/login",
   "/dash",
-  "/api/v1/studio",
-  "/api/v2/worlds",
-  "/api/v2/worlds/terrain",
+  "/api",
+  "/api/example/nested",
   "/auth/github",
   "/webhooks/polar",
   "/up",
@@ -66,8 +65,7 @@ for (const path of [
 ])
   await visit(path, 503);
 for (const path of [
-  "/internal/first-touch",
-  "/internal/ready",
+  "/internal/example",
   "/.env",
   "/src/components/Home.astro",
   "/_worker.js",
@@ -81,7 +79,7 @@ assert.equal(
   "/pricing?x=1&x=2",
 );
 const files = JSON.parse(
-  readFileSync(dir + "worker/generated.json", "utf8"),
+  readFileSync(dir + "pages/generated.json", "utf8"),
 ).files;
 const sums = JSON.parse(readFileSync(dir + "checksums.json", "utf8"));
 const pages = local

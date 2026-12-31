@@ -1,5 +1,46 @@
 {
   "redirects": {
+    "/ar/login": {
+      "status": 302,
+      "to": "/login"
+    },
+    "/de/login": {
+      "status": 302,
+      "to": "/login"
+    },
+    "/en/login": {
+      "status": 302,
+      "to": "/login"
+    },
+    "/es/login": {
+      "status": 302,
+      "to": "/login"
+    },
+    "/fr/login": {
+      "status": 302,
+      "to": "/login"
+    },
+    "/it/login": {
+      "status": 302,
+      "to": "/login"
+    },
+    "/ja/login": {
+      "status": 302,
+      "to": "/login"
+    },
+    "/ko/login": {
+      "status": 302,
+      "to": "/login"
+    },
+    "/pt/login": {
+      "status": 302,
+      "to": "/login"
+    },
+    "/zh/login": {
+      "status": 302,
+      "to": "/login"
+    },
+
     "/favicon.ico": {
       "status": 301,
       "to": "/favicon/favicon.ico"
@@ -2015,10 +2056,9 @@
       "to": "/dash/"
     }
   },
-  "dynamic": [
+  "reserved": [
     "/dash",
-    "/api/v1",
-    "/api/v2/worlds",
+    "/api",
     "/auth",
     "/logout",
     "/webhooks",
@@ -2027,15 +2067,8 @@
     "/unsubscribe",
     "/rails/active_storage",
     "/indexnow",
-    "/ar/login",
-    "/de/login",
     "/login",
-    "/es/login",
-    "/fr/login",
-    "/it/login",
-    "/ja/login",
-    "/ko/login",
-    "/pt/login",
-    "/zh/login"
+    "/p2-assets",
+    "/internal"
   ]
 }

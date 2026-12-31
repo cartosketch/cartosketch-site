@@ -1,5 +1,10 @@
 import assert from "node:assert/strict";
-import { checkBindings, checkEnvironment, target } from "../tools/target";
+import {
+  checkArtifact,
+  checkBindings,
+  checkEnvironment,
+  target,
+} from "../tools/target";
 const sha = "a".repeat(40);
 const run = {
   conclusion: "success",
@@ -40,36 +45,29 @@ assert.throws(() =>
 assert.throws(() =>
   checkEnvironment("preview-main", "pages-preview", "pages-production"),
 );
-const preview = { env_vars: { MODE: { value: "preview" } } };
-const secret = { type: "secret_text" };
-const production = {
-  env_vars: {
-    MODE: { value: "rust" },
-    RUST_ORIGIN: { value: "https://app-fixture.cartosketch.com" },
-    ORIGIN_KEY: secret,
-    SIGNER_KEY: secret,
-    INDEXNOW_KEY: secret,
-  },
-};
-assert.equal(
-  checkBindings("main", { preview, production }),
-  production.env_vars.RUST_ORIGIN.value,
-);
-assert.throws(() =>
-  checkBindings("main", {
-    preview,
-    production: {
-      env_vars: {
-        ...production.env_vars,
-        RUST_ORIGIN: { value: "https://example.org" },
-      },
-    },
-  }),
-);
+const preview = { env_vars: {} };
+const production = { env_vars: null };
+const unexpected = { env_vars: { EXAMPLE: { type: "secret_text" } } };
+checkBindings("main", { preview, production });
 checkBindings("preview-main", { preview });
 assert.throws(() => checkBindings("main", { preview }));
-assert.throws(() => checkBindings("preview-main", { preview: production }));
+assert.throws(() => checkBindings("main", { preview, production: unexpected }));
+assert.throws(() => checkBindings("pr-1", { preview: unexpected }));
 assert.throws(() =>
-  checkBindings("pr-1", { preview: { env_vars: { MODE: { value: "rust" } } } }),
+  checkBindings("main", { production, preview: { services: { app: {} } } }),
 );
+assert.throws(() =>
+  checkBindings("main", { preview, production: { r2_buckets: { files: {} } } }),
+);
+const files = ["index.html", "404.html", "_headers", "_redirects"];
+checkArtifact("main", files);
+checkArtifact("preview-main", [...files, "_worker.js"]);
+assert.throws(() => checkArtifact("pr-1", files));
+for (const extra of [
+  "_worker.js",
+  "_worker.js/index.js",
+  "functions/test.js",
+  "_routes.json",
+])
+  assert.throws(() => checkArtifact("main", [...files, extra]));
 console.log("PASS deployment target, fork, failed CI and stale build guards");

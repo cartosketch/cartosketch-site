@@ -29,7 +29,7 @@ bun tests/preview.ts
 node tests/browser.mjs
 ```
 
-构建命令执行检查、打包与路由校验，产物位于 `dist`。本地及 Pages 预览禁止索引，登录、控制台与 API 等动态入口返回 503。预览和本地测试无需正式凭据。
+构建命令执行检查、打包与路由校验，默认产物为 `dist` 中的静态文件和 Pages 规则。用 `bun run preview:static --ip 127.0.0.1 --port 8917` 启动正式包，另开终端执行 `bun tests/static.ts`。本地及 Pages 预览禁止索引，登录、控制台与 API 等动态入口返回 503。预览和本地测试无需正式凭据。
 
 ## 匿名统计和搜索入口
 
@@ -45,5 +45,5 @@ node tests/browser.mjs
 
 - 外部 PR 和手动 CI 只运行检查。同仓库 PR 发布隔离预览。
 - main 推送在 `PAGES_PRODUCTION_ENABLED=true` 时发布正式站，关闭时只更新预览。改变开关后需要新的推送。关闭开关不会撤回现有版本。
-- `pages-preview` 和 `pages-production` 两个 GitHub 环境都只允许 main 分支。部署令牌仅在发布步骤注入。正式回源地址沿用现有 Pages 配置，不进入源码或构建产物。
+- `pages-preview` 和 `pages-production` 两个 GitHub 环境都只允许 main 分支。部署令牌仅在发布步骤注入。业务由独立应用入口处理。正式发布要求该入口健康、Pages 两个环境均无运行变量，且正式包不含可执行入口。
 - 预览自动核验静态文件、动态隔离和浏览器交互。正式发布后核验站点地图、首页、健康检查和匿名登录跳转。若需回退，先暂停生产发布，在 Pages 中回滚到上一份通过验收的生产部署，复核正式域名。
