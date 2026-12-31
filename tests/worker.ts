@@ -27,6 +27,13 @@ globalThis.fetch = async (input, init) => {
   const url = new URL(req.url);
   assert.equal(url.origin, backend);
   assert.equal(req.headers.get("X-CS-Origin-Key"), originKey);
+  if (url.pathname.startsWith("/api/v2/worlds")) {
+    assert.equal(req.method, "POST");
+    assert.equal(req.headers.get("cookie"), "viewer=a");
+    assert.equal(req.headers.get("X-CSRF-Token"), "test");
+    assert.equal(req.headers.get("Idempotency-Key"), "test-request");
+    assert.equal(req.headers.get("X-CS-Delivery"), null);
+  }
   if (url.pathname === "/internal/first-touch") {
     assert.equal(req.headers.get("X-CS-Landing"), "/zh/gallery");
     assert.equal(req.headers.get("X-Preview-Key"), key);
@@ -254,6 +261,33 @@ assert.equal(calls, 1);
       assert.equal(r.headers.get("set-cookie"), "a=1");
     }
   }
+  for (const path of ["/api/v2/worlds", "/api/v2/worlds/terrain"]) {
+    const body = JSON.stringify({ celestialBody: "moon", size: 102400 });
+    const options = {
+      method: "POST",
+      headers: {
+        cookie: "viewer=a",
+        "Content-Type": "application/json",
+        "X-CSRF-Token": "test",
+        "Idempotency-Key": "test-request",
+      },
+      body,
+    };
+    const response = await visit(path, options);
+    assert.equal(response.status, 200);
+    assert.equal(response.headers.get("cache-control"), "private, no-store");
+    assert.equal(await response.text(), body);
+    assert.equal(
+      (
+        await site.fetch(new Request("http://127.0.0.1" + path, options), {
+          ...env,
+          MODE: "preview",
+        })
+      ).status,
+      503,
+    );
+  }
+  assert.equal((await visit("/api/v2/worlds-extra")).status, 404);
   const raw = '{"type": "fixture"}\n';
   assert.equal(
     await (

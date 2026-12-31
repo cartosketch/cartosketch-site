@@ -2018,6 +2018,7 @@
   "dynamic": [
     "/dash",
     "/api/v1",
+    "/api/v2/worlds",
     "/auth",
     "/logout",
     "/webhooks",

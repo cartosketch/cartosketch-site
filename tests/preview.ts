@@ -57,6 +57,8 @@ for (const path of [
   "/login",
   "/dash",
   "/api/v1/studio",
+  "/api/v2/worlds",
+  "/api/v2/worlds/terrain",
   "/auth/github",
   "/webhooks/polar",
   "/up",
