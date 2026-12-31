@@ -1,4 +1,16 @@
 {
+  "menu": {
+    "en": "Main menu",
+    "ar": "القائمة الرئيسية",
+    "de": "Hauptmenü",
+    "es": "Menú principal",
+    "fr": "Menu principal",
+    "it": "Menu principale",
+    "ja": "メインメニュー",
+    "ko": "기본 메뉴",
+    "pt": "Menu principal",
+    "zh": "主菜单"
+  },
   "textGallery": {
     "en": "Gallery",
     "ar": "المعرض",

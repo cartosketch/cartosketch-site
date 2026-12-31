@@ -12,6 +12,16 @@ import copy from "../i18n/Guides.json"
 import {localize} from "../lib/urls"
 interface Props {lang: Language; path: string}
 const { lang } = Astro.props
+const shortcuts = [
+  ["#diorama-examples", copy.textExploreACityBlockIn[lang]],
+  ["/dash/photos/new", copy.textStartWithAPhoto[lang]],
+  ["/dash/chats", copy.textStartWithALocation[lang]],
+  ["/dash/routes/new", copy.textUploadARoute2[lang]],
+  [localize(lang,"/gallery"), copy.textChooseAStyle[lang]],
+  [localize(lang,"/pricing"), copy.textHowCreditsWork[lang]],
+  [localize(lang,"/guides/choose-map-art-resolution-for-printing"), copy.textDownloadPrint[lang]],
+  ["#troubleshooting", copy.textTroubleshooting[lang]],
+]
 const articles = await catalogue()
 const lookup = (path:string) => articles.get(path)?.get(lang)
 const curated = new Set([...worldGuides, "/guides/choose-a-diorama-area", "/guides/choose-map-art-resolution-for-printing", "/guides/choose-your-first-project", "/guides/create-a-3d-city-diorama", "/guides/create-with-ai-chat", "/guides/edit-map-art-with-ai-chat", "/guides/export-gpx-from-garmin-to-map-art", "/guides/famous-landmarks-as-map-art", "/guides/how-to-read-a-3d-city-diorama", "/guides/inspect-bridges-in-a-diorama", "/guides/turn-a-travel-photo-into-art", "/guides/turn-alltrails-route-into-map-art", "/guides/turn-komoot-route-into-map-art", "/guides/turn-your-marathon-gpx-into-wall-art"])
@@ -42,14 +52,11 @@ const recent=[...articles.keys()].filter(path=>path.startsWith('/guides/')&&!cur
           <input id="guides-search" type="search" data-guides-search-input class="h-full min-w-0 flex-1 bg-transparent text-sm text-foreground outline-none placeholder:text-muted-foreground" placeholder={copy.placeholderSearchGPXCreditsPrinting[lang]} />
         </div>
         <div class="mt-4 flex flex-wrap gap-2">
-          <a href="#diorama-examples" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textExploreACityBlockIn[lang]}</a>
-          <a href="/dash/photos/new" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textStartWithAPhoto[lang]}</a>
-          <a href="/dash/chats" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textStartWithALocation[lang]}</a>
-          <a href="/dash/routes/new" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textUploadARoute2[lang]}</a>
-          <a href={localize(lang,"/gallery")} class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textChooseAStyle[lang]}</a>
-          <a href={localize(lang,"/pricing")} class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textHowCreditsWork[lang]}</a>
-          <a href={localize(lang,"/guides/choose-map-art-resolution-for-printing")} class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textDownloadPrint[lang]}</a>
-          <a href="#troubleshooting" class="inline-flex items-center rounded-md border border-border/70 bg-background px-2.5 py-1.5 text-xs font-medium text-muted-foreground transition-colors hover:border-primary/50 hover:text-foreground">{copy.textTroubleshooting[lang]}</a>
+          {shortcuts.map(([href, label]) => (
+            <a href={href} class="inline-flex items-center rounded-md border border-border bg-muted px-2 py-1.5 text-sm font-medium text-slate-700 transition-colors hover:border-primary/50 hover:bg-accent hover:text-accent-foreground focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary dark:border-border/70 dark:bg-background dark:text-muted-foreground dark:hover:border-primary/50 dark:hover:text-foreground">
+              {label}
+            </a>
+          ))}
         </div>
       </aside>
     </header>

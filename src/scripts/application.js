@@ -143,21 +143,43 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   };
 
-  // Locale dropdown handler
-  const setupLocaleDropdown = () => {
-    const buttons = document.querySelectorAll(".locale-dropdown-btn");
-    buttons.forEach((btn) => {
-      const dropdown = btn.nextElementSibling;
-      if (dropdown) {
-        btn.addEventListener("click", (e) => {
-          e.stopPropagation();
-          dropdown.classList.toggle("hidden");
-        });
+  const setupHeaderMenus = () => {
+    const menu = document.querySelector("#mobile-navigation");
+    const locale = document.querySelector(".locale-dropdown-btn");
+    const languages = document.querySelector("#site-languages");
+    if (!menu || !locale || !languages) return;
 
-        document.addEventListener("click", () => {
-          dropdown.classList.add("hidden");
-        });
+    function showLanguages(open) {
+      languages.classList.toggle("hidden", !open);
+      locale.setAttribute("aria-expanded", String(open));
+    }
+    locale.addEventListener("click", () => {
+      menu.open = false;
+      showLanguages(languages.classList.contains("hidden"));
+    });
+    function dismissOutside(event) {
+      if (!menu.contains(event.target)) menu.open = false;
+      if (!locale.contains(event.target) && !languages.contains(event.target))
+        showLanguages(false);
+    }
+    menu.addEventListener("click", (event) => {
+      if (event.target.closest("a")) menu.open = false;
+    });
+    document.addEventListener("click", dismissOutside);
+    document.addEventListener("focusin", dismissOutside);
+    document.addEventListener("keydown", (event) => {
+      if (event.key !== "Escape") return;
+      if (menu.open) {
+        menu.open = false;
+        menu.querySelector("summary").focus();
+      } else if (!languages.classList.contains("hidden")) {
+        showLanguages(false);
+        locale.focus();
       }
+    });
+    window.matchMedia("(min-width: 48rem)").addEventListener("change", () => {
+      menu.open = false;
+      showLanguages(false);
     });
   };
 
@@ -337,7 +359,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   setupThemeToggle();
-  setupLocaleDropdown();
+  setupHeaderMenus();
   setupCookieConsent();
   setupMarketingCtaTracking();
   setupImageComparisons();

@@ -249,7 +249,35 @@ try {
         locale + " " + width,
       );
     }
+    const toggle = page.locator("#mobile-navigation summary");
+    const menu = page.locator("#mobile-navigation nav");
+    const prefix = locale === "en" ? "" : "/" + locale;
+    await toggle.click();
+    assert(await menu.isVisible(), locale);
+    assert.deepEqual(
+      await menu
+        .locator("a:visible")
+        .evaluateAll((links) => links.map((a) => a.pathname)),
+      [
+        prefix || "/",
+        ...[
+          "/gallery",
+          "/use-cases",
+          "/guides",
+          "/blog",
+          "/about",
+          "/pricing",
+          "/login",
+        ].map((path) => prefix + path),
+      ],
+      locale,
+    );
+    await page.keyboard.press("Escape");
+    assert(await menu.isHidden());
+    assert(await toggle.evaluate((el) => el === document.activeElement));
     await page.setViewportSize({ width: 1280, height: 800 });
+    assert(await toggle.isHidden());
+    assert.equal(await page.locator("#site-header nav:visible a").count(), 6);
     const next = page.locator(".comparison-selector-btn").nth(1);
     const title = await next.getAttribute("data-title");
     const description = await next.getAttribute("data-desc");
@@ -266,6 +294,34 @@ try {
   }
   console.log(
     "PASS homepage examples, image links and creation targets in ten languages on desktop and mobile",
+  );
+  for (const [prefix, width] of [
+    ["/zh", 390],
+    ["/ar", 320],
+  ]) {
+    await page.setViewportSize({ width, height: 700 });
+    await page.goto(base + prefix + "/new-year-2027");
+    const toggle = page.locator("#mobile-navigation summary");
+    const menu = page.locator("#mobile-navigation nav");
+    const languages = page.locator("#site-languages");
+    await toggle.click();
+    await page.locator(".locale-dropdown-btn").click();
+    assert(await menu.isHidden());
+    assert(await languages.isVisible());
+    await toggle.click();
+    assert(await languages.isHidden());
+    await menu.locator('a[href="' + prefix + '/guides"]').click();
+    await page.waitForURL(base + prefix + "/guides");
+    await toggle.click();
+    assert.equal(
+      await menu.locator('[aria-current="page"]').getAttribute("href"),
+      prefix + "/guides",
+    );
+    await page.mouse.click(2, 100);
+    assert(await menu.isHidden());
+  }
+  console.log(
+    "PASS mobile navigation, local links, dropdowns, dismissal and RTL",
   );
   for (const [prefix, width] of [
     ["", 1280],
