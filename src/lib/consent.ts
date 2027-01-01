@@ -22,6 +22,8 @@ export function writeConsent(value: ConsentValue): void {
   if (typeof window === "undefined") return;
   volatileConsent = value;
   try {
+    if (value === "denied")
+      window.localStorage.setItem("cs-consent-epoch", String(Date.now()));
     window.localStorage.setItem(CONSENT_STORAGE_KEY, value);
   } catch {
     /* Storage is optional in private browsing. */
@@ -33,6 +35,7 @@ export function clearConsent(): void {
   if (typeof window === "undefined") return;
   volatileConsent = null;
   try {
+    window.localStorage.setItem("cs-consent-epoch", String(Date.now()));
     window.localStorage.removeItem(CONSENT_STORAGE_KEY);
   } catch {
     /* Storage is optional in private browsing. */

@@ -1,6 +1,5 @@
 import common from "../i18n/Common.json";
 import { setupMarketingMetrics } from "../lib/marketing";
-import { captureAttribution } from "../lib/attribution";
 import {
   CONSENT_EVENT,
   clearConsent,
@@ -11,7 +10,6 @@ import { loadGA, trackGA } from "../lib/ga";
 import { suggestLocale } from "../lib/locale-suggestion";
 
 document.addEventListener("DOMContentLoaded", () => {
-  captureAttribution();
   const trackCta = setupMarketingMetrics();
   suggestLocale();
 

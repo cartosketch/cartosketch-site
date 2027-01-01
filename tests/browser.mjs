@@ -105,7 +105,7 @@ try {
   );
   await view;
   assert.equal(metrics.at(-1).source, "google.com");
-  assert.equal(metrics.at(-1).visit, id);
+  assert.notEqual(metrics.at(-1).visit, id);
   assert(!JSON.stringify(metrics).includes("private-marker"));
   await page.locator("#site-footer .cookie-preferences-link").click();
   assert(await page.locator("#cookie-consent").isVisible());
@@ -118,6 +118,56 @@ try {
   await page.locator("button[data-consent=denied]").click({ timeout: 5000 });
   await page.waitForTimeout(100);
   assert.equal(metrics.length, 4);
+  for (const locale of ["en", "pt", "es"]) {
+    const landing =
+      (locale === "en" ? "" : "/" + locale) + "/real-world-minecraft-generator";
+    await page.evaluate(() =>
+      localStorage.setItem("cs-analytics-consent", "granted"),
+    );
+    const viewed = () =>
+      page.waitForRequest(
+        (r) =>
+          r.url().endsWith("/api/v1/analytics/site") &&
+          r.postDataJSON().event === "Marketing Page Viewed",
+      );
+    const request = viewed();
+    await page.goto(
+      base +
+        landing +
+        "?utm_source=youtube&utm_medium=organic_social&utm_campaign=cs_2027q1&utm_content=c03&cs_placement=video&unused=private-marker",
+    );
+    const data = (await request).postDataJSON();
+    assert.equal(data.locale, locale);
+    assert.equal(data.context.session_source, "youtube");
+    assert.equal(data.context.utm_content, "c03");
+    assert.equal(data.context.entry_landing, "world_product");
+    const follow = viewed();
+    await page.goto(base + "/pricing", { referer: base + landing });
+    const next = (await follow).postDataJSON();
+    assert.equal(next.visit, data.visit);
+    assert.deepEqual(next.context, data.context);
+    const profile = viewed();
+    await page.goto(
+      base +
+        landing +
+        "?utm_source=instagram&utm_medium=organic_social&utm_campaign=cs_2027q1&cs_placement=profile&utm_content=private-marker",
+    );
+    const shared = (await profile).postDataJSON();
+    assert.notEqual(shared.visit, data.visit);
+    assert.equal(shared.context.placement, "profile");
+    assert(!shared.context.utm_content);
+    assert(!JSON.stringify(shared).includes("private-marker"));
+    assert(
+      !(
+        await page.evaluate(() =>
+          JSON.stringify([localStorage, sessionStorage]),
+        )
+      ).includes("private-marker"),
+    );
+  }
+  await page.evaluate(() =>
+    localStorage.setItem("cs-analytics-consent", "denied"),
+  );
   console.log(
     "PASS anonymous Mixpanel consent, pricing, CTA, withdrawal and payload minimization",
   );

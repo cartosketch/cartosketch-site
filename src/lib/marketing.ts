@@ -1,8 +1,7 @@
 import { CONSENT_EVENT, CONSENT_STORAGE_KEY, readConsent } from "./consent";
+import { clearEntry, clearLegacyAttribution, entry } from "./attribution";
 
-// Same tab across Site → Login. No persistent identity, full URL or provider token.
-const key = "cs-visit";
-const worldPages = new Map([
+const pages = new Map([
   ["real-world-minecraft-generator", "world_product"],
   ["guides/turn-any-location-into-a-minecraft-world", "world_create"],
   ["guides/choose-the-right-area-for-your-minecraft-world", "world_area"],
@@ -10,30 +9,18 @@ const worldPages = new Map([
   ["use-cases/minecraft-neighborhoods", "world_neighborhood"],
   ["use-cases/minecraft-landmark-builds", "world_landmark"],
   ["use-cases/minecraft-real-terrain", "world_terrain"],
+  ["guides/how-to-read-a-3d-city-diorama", "diorama_read"],
+  ["guides/create-a-3d-city-diorama", "diorama_create"],
+  ["gallery/watercolor-map-art", "watercolor"],
+  ["blog/lucerne-chapel-bridge-diorama-or-world", "diorama_world"],
+  ["new-year-2027", "new_year"],
 ]);
 
-function source() {
-  if (!document.referrer) return "direct";
-  try {
-    const url = new URL(document.referrer);
-    if (url.origin === location.origin) return "internal";
-    const domain = url.hostname.replace(/^www\./, "");
-    if (
-      ["google.com", "google.com.hk", "bing.com", "chatgpt.com"].includes(
-        domain,
-      )
-    )
-      return domain;
-  } catch {
-    /* opaque referrer */
-  }
-  return "other";
-}
-
 export function setupMarketingMetrics() {
+  clearLegacyAttribution();
   const parts = location.pathname.split("/").filter(Boolean);
   const locale = /^(ar|de|es|fr|it|ja|ko|pt|zh)$/.test(parts[0] || "")
-    ? parts.shift()
+    ? parts.shift()!
     : "en";
   const section = parts[0] || "home";
   const page = [
@@ -46,12 +33,14 @@ export function setupMarketingMetrics() {
   ].includes(section)
     ? section
     : "other";
-  let viewed = false;
+  const landing = pages.get(parts.join("/"));
+  let current: ReturnType<typeof entry> | undefined;
   function track(event: string, subject?: string) {
     try {
       if (readConsent() !== "granted") return;
-      const visit = sessionStorage.getItem(key) || crypto.randomUUID();
-      sessionStorage.setItem(key, visit);
+      if (current && Date.now() - current.at >= 1800000) current = undefined;
+      current ??= entry(locale, landing || page);
+      const { visit, context } = current;
       void fetch("/api/v1/analytics/site", {
         method: "POST",
         keepalive: true,
@@ -64,34 +53,41 @@ export function setupMarketingMetrics() {
           visit,
           id: crypto.randomUUID(),
           page,
-          source: source(),
-          landing: worldPages.get(parts.join("/")),
+          source: context.session_source,
+          context,
+          landing,
           locale,
           consent: true,
         }),
       }).catch(() => {});
     } catch {
-      /* Storage and telemetry must never block navigation. */
+      /* Telemetry must not block navigation. */
     }
   }
   function sync() {
     if (readConsent() !== "granted") {
-      viewed = false;
-      try {
-        sessionStorage.removeItem(key);
-      } catch {
-        /* Optional storage. */
-      }
-    } else if (!viewed) {
-      viewed = true;
+      current = undefined;
+      clearEntry();
+    } else if (!current) {
       track("Marketing Page Viewed");
       if (page === "pricing") track("pricing_page_view");
     }
   }
   sync();
   window.addEventListener(CONSENT_EVENT, sync);
-  window.addEventListener("storage", (event) => {
-    if (!event.key || event.key === CONSENT_STORAGE_KEY) sync();
+  window.addEventListener("storage", (e) => {
+    if (!e.key || e.key === "cs-consent-epoch") {
+      clearEntry();
+      current = undefined;
+      return;
+    }
+    if (e.key === CONSENT_STORAGE_KEY) sync();
+  });
+  window.addEventListener("pageshow", (e) => {
+    if (e.persisted) {
+      current = undefined;
+      sync();
+    }
   });
   return (subject: string) => track("marketing_cta_click", subject);
 }
