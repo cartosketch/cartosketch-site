@@ -72,6 +72,10 @@ export function entry(locale: string, landing: string) {
   const medium = q.get("utm_medium") || "";
   const campaign = q.get("utm_campaign");
   const content = q.get("utm_content") || "";
+  const rssPin =
+    source === "pinterest" &&
+    placement === "pin" &&
+    (content === "rss_blog" || content === "rss_gallery");
   const valid =
     source &&
     campaign === "cs_2027q1" &&
@@ -80,6 +84,7 @@ export function entry(locale: string, landing: string) {
       source,
     ) &&
     (placement === "profile" ||
+      rssPin ||
       (["video", "story", "pin"].includes(placement) &&
         /^c(0[1-9]|10)$/.test(content)));
   const context = {
@@ -91,9 +96,7 @@ export function entry(locale: string, landing: string) {
           utm_campaign: campaign,
           utm_medium: medium,
           placement,
-          ...(placement !== "profile" && /^c(0[1-9]|10)$/.test(content)
-            ? { utm_content: content }
-            : {}),
+          ...(placement !== "profile" ? { utm_content: content } : {}),
         }
       : {}),
   };

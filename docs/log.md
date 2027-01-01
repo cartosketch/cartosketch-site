@@ -57,3 +57,7 @@
 ## 2027-01-01 · 匿名营销访问
 
 [Pages 说明](astro_pages.md)补充同意后的入口分类、短期存储、撤回和服务端兼容顺序。通过本地路由和 Chrome 验收，未部署。
+
+## 2027-01-01 · Pinterest 专用订阅
+
+[订阅说明](blog_content_and_i18n.md)记录两条英文专用源、历史网址与配图排除规则、规范 GUID 和空频道。[匿名统计](astro_pages.md)增加两种 Pinterest Pin 归因。公共订阅保持原样。

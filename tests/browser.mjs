@@ -165,6 +165,36 @@ try {
       ).includes("private-marker"),
     );
   }
+  for (const [group, source, placement, content, valid] of [
+    ["blog", "pinterest", "pin", "rss_blog", true],
+    ["gallery", "pinterest", "pin", "rss_gallery", true],
+    ["blog", "pinterest", "pin", "c01", true],
+    ["blog", "youtube", "pin", "rss_blog", false],
+    ["gallery", "pinterest", "story", "rss_gallery", false],
+    ["blog", "pinterest", "pin", "rss_private", false],
+  ]) {
+    const request = page.waitForRequest(
+      (r) =>
+        r.url().endsWith("/api/v1/analytics/site") &&
+        r.postDataJSON().event === "Marketing Page Viewed",
+    );
+    await page.goto(
+      base +
+        "/" +
+        group +
+        "?utm_source=" +
+        source +
+        "&utm_medium=organic_social&utm_campaign=cs_2027q1&cs_placement=" +
+        placement +
+        "&utm_content=" +
+        content,
+    );
+    const { context } = (await request).postDataJSON();
+    assert.equal(context.session_source, source);
+    assert.equal(context.utm_content, valid ? content : undefined);
+    assert.equal(context.placement, valid ? placement : undefined);
+  }
+  await page.goto(base + "/real-world-minecraft-generator");
   await page.evaluate(() =>
     localStorage.setItem("cs-analytics-consent", "denied"),
   );

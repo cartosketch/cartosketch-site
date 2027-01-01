@@ -43,4 +43,10 @@ Start with a track you recorded on foot.
 
 英文地址无语言前缀，其他语言使用对应前缀。文章改名先安排旧地址跳转，再检查规范网址、语言链接、站点地图、博客与画廊订阅源。修改固定页面时同步更新导航和 UI 词条。
 
+### Pinterest 专用 RSS
+
+英文博客和画廊分别生成 `/pinterest/blog.xml` 与 `/pinterest/gallery.xml`。两者不进入站点地图或公共订阅入口。[生成器](../src/lib/rss.ts)只在条目 link 中加入渠道参数，GUID 继续使用不带参数的规范网址。首发日取英文 date，修订用 updated，保留原路径及首发日。
+
+[历史排除表](../src/data/pinterest-history.json)中的 through 是已由旧订阅覆盖的最后一天。首次切换前核对并补齐旧文章与配图路径。构建时只选择截止日后、北京时间构建日及以前的条目。缺少独立图片而使用旧默认封面的内容会被排除。相同图片路径忽略域名、查询串和锚点，跨两类内容按首发日和路径保留第一项。更换文件名或重新导出同一张图片时需人工查重。没有新条目时生成空频道，不用历史内容填充。未来日期的文章需到期重新构建。
+
 **相关页面**: [索引](index.md) · [阿拉伯语与 RTL](arabic_rtl_localization.md) · [发布验收](astro_pages.md)

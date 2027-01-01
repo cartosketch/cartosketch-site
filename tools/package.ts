@@ -46,6 +46,10 @@ for (const file of list()) {
     headers["content-type"] = "text/plain; charset=utf-8";
   if (path.endsWith(".webmanifest"))
     headers["content-type"] = "application/manifest+json";
+  if (path === "/pinterest/blog.xml" || path === "/pinterest/gallery.xml") {
+    headers["x-robots-tag"] = "noindex, nofollow";
+    headers["content-type"] = "application/rss+xml; charset=utf-8";
+  }
   if (path.endsWith("/blog/feed") || path.endsWith("/gallery/feed.xml"))
     headers["content-type"] = "application/rss+xml; charset=utf-8";
   if (

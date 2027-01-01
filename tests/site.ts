@@ -6,6 +6,8 @@ import { article } from "../src/lib/markdown";
 import { languages, localize, origin } from "../src/lib/urls";
 import homeCopy from "../src/i18n/Home.json";
 import baseline from "./baseline.json";
+import history from "../src/data/pinterest-history.json";
+import { renderFeed } from "../src/lib/rss";
 import {
   worldContent,
   worldGuide,
@@ -645,12 +647,85 @@ for (const lang of languages)
     for (const item of $("item")) {
       assert(!$(item).find("pubDate").text().includes("Invalid"));
       const link = new URL($(item).find("link").text());
+      assert.equal(link.search, "");
+      assert.equal($(item).find("guid").text(), link.href);
       assert(
         link.pathname.startsWith(localize(lang, path.split("/feed")[0]) + "/"),
       );
       assert(routes.files[link.pathname]);
     }
   }
+// Exercise both empty feeds and the first cutover with synthetic articles only.
+const pinPaths = new Set(history.paths);
+const pinImages = new Set(history.images);
+const afterCutover = (days: number) =>
+  new Date(Date.parse(history.through) + days * 86400000)
+    .toISOString()
+    .slice(0, 10);
+const fixture = (path: string, image: string, date = afterCutover(1)) => ({
+  path,
+  image: origin + image,
+  date,
+  title: "A & B",
+  description: "A < B",
+});
+const samples = [
+  fixture(history.paths[0], "/changed.jpg"),
+  fixture("/blog/renamed", history.images[0] + "?v=2"),
+  fixture("/gallery/old", "/old.jpg", history.through),
+  fixture("/blog/later", "/future.jpg", afterCutover(3)),
+  fixture("/blog/new", "/unique.jpg"),
+  fixture("/gallery/other", "/unique.jpg", afterCutover(2)),
+  fixture("/gallery/new", "/second.jpg"),
+];
+for (const group of ["blog", "gallery"] as const) {
+  const path = "/pinterest/" + group + ".xml";
+  const entry = routes.files[path];
+  assert.match(entry.headers["content-type"], /^application\/rss\+xml/);
+  assert(!sitemap.has(origin + path));
+  const query =
+    "?utm_source=pinterest&utm_medium=organic_social&utm_campaign=cs_2027q1&cs_placement=pin&utm_content=rss_" +
+    group;
+  const xml = read(entry.file);
+  const $ = load(xml, { xml: true });
+  assert.equal($("channel > language").text(), "en-us");
+  assert.equal($("channel > [rel=self]").attr("href"), origin + path);
+  assert(!xml.includes("Invalid Date"));
+  for (const item of $("item")) {
+    const guid = $(item).find("guid").text();
+    const url = new URL(guid);
+    const image = new URL($(item).find("enclosure").attr("url")!).pathname;
+    assert.equal(url.origin, origin);
+    assert(
+      url.pathname.startsWith("/" + group + "/") &&
+        !url.search &&
+        routes.files[url.pathname],
+    );
+    assert(!pinPaths.has(url.pathname) && !pinImages.has(image));
+    pinPaths.add(url.pathname);
+    pinImages.add(image);
+    assert.equal($(item).find("link").text(), guid + query);
+    assert(
+      Date.parse($(item).find("pubDate").text()) > Date.parse(history.through),
+    );
+  }
+  const build = async (date: string) =>
+    renderFeed(group, "en", samples, "pinterest", date).text();
+  const empty = await build(history.through);
+  assert(!empty.includes("<item>") && !empty.includes("Invalid Date"));
+  const first = await build(afterCutover(2));
+  assert.equal(first, await build(afterCutover(2)));
+  assert(first.includes("&amp;utm_medium="));
+  const parsed = load(first, { xml: true });
+  const canonical = origin + "/" + group + "/new";
+  assert.equal(parsed("item").length, 1);
+  assert.equal(parsed("item > guid").text(), canonical);
+  assert.equal(parsed("item > link").text(), canonical + query);
+  assert.equal(
+    parsed("item > pubDate").text(),
+    new Date(afterCutover(1)).toUTCString(),
+  );
+}
 const safe = article(
   "<script>bad()</script> [foo](javascript:bad) [test](//external.invalid) [price](/pricing)",
   "zh",

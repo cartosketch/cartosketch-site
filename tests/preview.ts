@@ -95,6 +95,8 @@ const pages = local
       "/llms.txt",
       "/gallery/feed.xml",
       "/blog/feed",
+      "/pinterest/blog.xml",
+      "/pinterest/gallery.xml",
       ...Object.keys(files).filter((k) => k.startsWith("/_astro/")),
     ];
 const count = pages.length;
