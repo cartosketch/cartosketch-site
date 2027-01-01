@@ -1,6 +1,6 @@
 ---
 import type { Language } from "../lib/urls"
-import { createWorld, worldContent, worldGuide, worldSizes } from "../lib/world"
+import { worldStory, createWorld, worldContent, worldGuide, worldSizes } from "../lib/world"
 import { localize } from "../lib/urls"
 interface Props { lang: Language; guide?: boolean }
 const { lang, guide = true } = Astro.props
@@ -34,6 +34,6 @@ const format = new Intl.NumberFormat(lang, {useGrouping:false, numberingSystem:"
   <p class="text-muted-foreground">{t.billing}</p>
   <div class="flex flex-wrap items-center gap-4 pt-1">
     <a class="inline-flex min-h-11 items-center rounded-full bg-primary px-6 py-3 font-semibold text-primary-foreground hover:bg-primary/90" href={createWorld}>{t.create}</a>
-    {guide && <a class="font-medium underline underline-offset-4" href={localize(lang,worldGuide)}>{t.guide}</a>}
+    {guide && <a class="font-medium underline underline-offset-4" href={localize(lang,worldGuide)}>{worldStory(lang)?.generator ?? t.guide}</a>}
   </div>
 </div>

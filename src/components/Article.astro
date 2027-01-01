@@ -1,7 +1,7 @@
 ---
 import common from "../i18n/Common.json"
 import type { Language } from '../lib/urls'
-import {worldContent,createWorld,worldGuide} from "../lib/world"
+import {worldStory,worldGuides,worldContent,createWorld,worldGuide} from "../lib/world"
 import WorldPreview from "./WorldPreview.astro"
 import WorldPrice from "./WorldPrice.astro"
 import Site from '../layouts/Site.astro'
@@ -21,6 +21,8 @@ if (section !== 'blog' && section !== 'gallery' && section !== 'guides') throw n
 const back={blog:t['blog_page.allArticles'],guides:t['guides_page.allGuides'],gallery:t['styles_page.allStyles']}[section]
 const related=data.useCaseSlug ? Object.entries(t.cases).find(([key]) => key === data.useCaseSlug)?.[1] : undefined
 const target=data.ctaHref||'/dash/routes/new'
+const story=worldStory(lang)
+const focusedGuide=story && worldGuides.includes(path)
 const showWorldGuide = target===createWorld || slug==='create-with-ai-chat' || slug==='minecraft-style-map-art'
 const { t:world, cases }=worldContent(lang)
 const worldGuidesWithInstall=["/guides/minecraft-world-java-vs-bedrock","/guides/turn-any-location-into-a-minecraft-world"]
@@ -58,21 +60,22 @@ const meta={title:data.title, description,canonical:url,image:absolute(image||'/
       <p class="text-lg text-muted-foreground leading-relaxed">{description}</p>
       <p class="text-sm italic text-muted-foreground/80 border-t border-border pt-4">{data.aiDisclosure||t['blog_page.aiDisclosure']}</p>
     </header>
+    {focusedGuide && <div class="space-y-6 break-words" set:html={result.html}/>}
     {showWorldGuide &&
       <aside lang={lang} class="space-y-4 rounded-2xl border bg-card p-5" data-world-area-pricing>
         <h2 class="font-heading text-xl font-semibold">World V3 · Minecraft Java Edition 1.20.4</h2>
-        <p>{world.intro}</p>
+        {!focusedGuide && <p>{world.intro}</p>}
         <p>{world.frame}</p>
-        {!worldGuidesWithInstall.includes(path) && <p>{world.install}</p>}
+        {!focusedGuide && !worldGuidesWithInstall.includes(path) && <p>{world.install}</p>}
         <WorldPrice {lang}/>
       </aside>
     }
-    <div class="space-y-6 break-words" set:html={result.html}/>
-    {preview && <WorldPreview city={preview.city} image={preview.image}/>}
+    {!focusedGuide && <div class="space-y-6 break-words" set:html={result.html}/>}
+    {preview && <WorldPreview city={story?.[preview.image].city ?? preview.city} image={preview.image} alt={story?.[preview.image].alt}/>}
     <div class="pt-6 flex flex-col sm:flex-row gap-3 items-start sm:items-center border-t border-border">
       <a href={target} class="inline-flex items-center justify-center rounded-full bg-primary text-primary-foreground px-8 h-12 text-sm font-semibold font-heading hover:bg-primary/90 transition-colors">{target===createWorld?world.create:city?t['photo.diorama']:photo?'Photo':t['blog_page.tryFree']}</a>
       <p class="text-sm text-muted-foreground">{target===createWorld?world.billing:city?t['diorama_pricing.details']:t['blog_page.noCardRequired']}
-        {detail&&<a href={localize(lang,detail)} class="ms-1 font-medium text-primary hover:underline">{target===createWorld?world.guide:common[lang].details}</a>}
+        {detail&&<a href={localize(lang,detail)} class="ms-1 font-medium text-primary hover:underline">{target===createWorld?(story?.generator ?? world.guide):common[lang].details}</a>}
       </p>
     </div>
     {related&&<section class="pt-6 space-y-3 border-t border-border">

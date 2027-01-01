@@ -1,13 +1,16 @@
 ---
 title: Import a World ZIP into Minecraft Java Edition
-description: New World V3 downloads are for Java Edition 1.20.4 only. Find the right saves folder, fix a missing world and recover older downloads.
+description: "New worlds download as Minecraft Java Edition 1.20.4 ZIPs. Find the saves folder, fix missing worlds and open older Bedrock or Luanti files."
 category: World Guide
 date: '2026-07-15'
-updated: '2026-12-29'
+updated: '2027-01-01'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
+aiDisclosure: "Check the whole visible map before you create the world. The 3D preview shows the surface of the finished save."
 ---
+
+For a new ZIP, follow the Java steps below. If you already have a Bedrock or Luanti download, [jump to the older formats](#bedrock-luanti).
 
 ## Minecraft Java Edition 1.20.4
 

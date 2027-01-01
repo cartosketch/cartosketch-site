@@ -6,7 +6,12 @@ import { article } from "../src/lib/markdown";
 import { languages, localize, origin } from "../src/lib/urls";
 import homeCopy from "../src/i18n/Home.json";
 import baseline from "./baseline.json";
-import { worldContent, worldGuide, worldGuides } from "../src/lib/world";
+import {
+  worldContent,
+  worldGuide,
+  worldGuides,
+  worldStory,
+} from "../src/lib/world";
 import routes from "../pages/generated.json";
 
 const read = (file: string) => readFileSync("dist/" + file, "utf8");
@@ -79,6 +84,68 @@ for (const lang of languages) {
           key,
         );
       });
+    }
+    const story = worldStory(lang);
+    if (story && (searchRoutes.includes(path) || path === "/")) {
+      const schemas = $('script[type="application/ld+json"]')
+        .toArray()
+        .map((el) => JSON.parse($(el).html()!));
+      assert(
+        read("sitemap.xml").includes(
+          "<loc>" + origin + key + "</loc><lastmod>",
+        ),
+        key,
+      );
+      if (path === "/") {
+        const faq = schemas.find((item) => item["@type"] === "FAQPage");
+        assert(
+          faq.mainEntity.some(
+            (q: { name: string; acceptedAnswer: { text: string } }) =>
+              q.name === story.expand && q.acceptedAnswer.text === story.answer,
+          ),
+          key,
+        );
+        assert($("#faq").text().includes(story.answer), key);
+        assert(
+          $('[data-home-hero] a[href="' + localize(lang, worldGuides[0]) + '"]')
+            .length,
+          key,
+        );
+      } else if (worldGuides.includes(path)) {
+        assert(
+          $("article [data-world-area-pricing]").prevAll().find("h2").length,
+          key,
+        );
+        assert(!$("article header").text().includes("Mapbox"), key);
+        if (path !== importGuide)
+          assert($("article").text().includes("Expand"), key);
+      } else {
+        const crumbs = schemas.find(
+          (item) => item["@type"] === "BreadcrumbList",
+        ).itemListElement;
+        assert.equal(crumbs.at(-1).item, origin + key, key);
+        assert.deepEqual(
+          $("main nav li")
+            .toArray()
+            .map((el) => $(el).children("a,span[aria-current]").text()),
+          crumbs.map((c: { name: string }) => c.name),
+          key,
+        );
+        if (path === worldGuide)
+          assert($("main").text().includes(story.answer), key);
+        else {
+          const study = story[cases.find((c) => c.path === path)!.image];
+          assert.equal($("[data-world-walk] .pin").length, 3, key);
+          study.points.forEach(([, text], i) =>
+            assert(
+              $("#stop-" + (i + 1))
+                .text()
+                .includes(text),
+              key,
+            ),
+          );
+        }
+      }
     }
     const price = $("main [data-world-pricing]");
     assert.equal(price.length, 1, key);

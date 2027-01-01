@@ -2,24 +2,53 @@
 import {videoCard} from "../lib/videos"
 import type { Language } from '../lib/urls'
 import {catalogue} from "../lib/articles"
-import {worldContent, createWorld, worldGuide, worldGuides} from "../lib/world"
+import {worldStory,worldTrail,worldContent, createWorld, worldGuide, worldGuides} from "../lib/world"
 import {localize} from "../lib/urls"
 import WorldPlanets from "./WorldPlanets.astro"
+import WorldWalk from "./WorldWalk.astro"
+import WorldPrice from "./WorldPrice.astro"
 import WorldIntro from "./WorldIntro.astro"
 import WorldCases from "./WorldCases.astro"
 import pricing from "../i18n/Pricing.json"
 interface Props {lang:Language; path:string}
 const {lang,path}=Astro.props
-const {t}=worldContent(lang)
+const {t,cases}=worldContent(lang)
+const trail=worldTrail(lang,path)
+const story=worldStory(lang)
+const example=story && cases.find(c=>c.path===path)
 const articles=await catalogue()
 ---
 <main class="mx-auto max-w-6xl space-y-12 px-5 pt-10 pb-16 md:pt-16 md:space-y-16">
-  <WorldIntro {lang} {path}/>
+  {trail.length>0 && <nav aria-label={story?.generator} class="mb-6 text-sm">
+    <ol class="flex flex-wrap items-baseline gap-x-2 gap-y-1 text-muted-foreground">
+      {trail.map(({name,href},i)=><li class="inline-flex items-baseline gap-2">
+        {i>0 && <span aria-hidden="true" class="opacity-60">/</span>}
+        {i===trail.length-1 ? <span aria-current="page">{name}</span> : <a class="hover:text-primary hover:underline" href={href}>{name}</a>}
+      </li>)}
+    </ol>
+  </nav>}
+  {example ? <WorldWalk {lang} image={example.image} title={example.title}/> : <WorldIntro {lang} {path}/>}
+  {story && path===worldGuide && <section class="flex flex-col gap-5 rounded-3xl border border-primary/25 bg-primary/5 p-6 md:flex-row md:items-center md:gap-10 md:p-8">
+    <div class="shrink-0 font-mono text-xl font-bold tracking-tight text-primary md:text-2xl" dir="ltr">512 m → 1024 m</div>
+    <div class="space-y-2">
+      <h2 class="text-xl font-semibold">{story.expand}</h2>
+      <p class="leading-relaxed text-muted-foreground">{story.answer}</p>
+      <a class="inline-block font-medium text-primary underline underline-offset-4" href={localize(lang,worldGuides[1])}>{story.sizes}</a>
+    </div>
+  </section>}
   {path === worldGuide && <WorldPlanets {lang}/>}
   {path === "/use-cases/minecraft-neighborhoods" && <Fragment set:html={videoCard("tower",lang)}/>}
+  {example && story && <section class="grid items-center gap-6 rounded-3xl border border-border bg-card p-6 md:grid-cols-2 md:gap-10 md:p-8">
+    <div class="space-y-3">
+      <h2 class="text-2xl font-bold">{story.price}</h2>
+      <p class="leading-relaxed">{story[example.image].tip}</p>
+      <p class="leading-relaxed text-muted-foreground">{t.frame}</p>
+    </div>
+    <WorldPrice {lang}/>
+  </section>}
   <section class="space-y-5">
     <h2 class="font-heading text-2xl font-bold">{t.guide}</h2>
-    <div class="grid gap-6 rounded-2xl border border-border bg-card p-6 md:grid-cols-2">
+    {!example && <div class="grid gap-6 rounded-2xl border border-border bg-card p-6 md:grid-cols-2">
       <div class="space-y-2">
         <h3 class="font-semibold">01 · {t.location}</h3>
         <p class="leading-relaxed text-muted-foreground">{t.frame}</p>
@@ -29,8 +58,8 @@ const articles=await catalogue()
         <h3 class="font-semibold">02 · Java Edition 1.20.4</h3>
         <p class="leading-relaxed text-muted-foreground">{t.install}</p>
       </div>
-    </div>
-    {path === "/use-cases/minecraft-neighborhoods" &&
+    </div>}
+    {!example && path === "/use-cases/minecraft-neighborhoods" &&
       <p class="border-s-2 border-primary ps-4 leading-relaxed">{t.pragueWalk}</p>}
     <ul class="space-y-2">
       {worldGuides.map(guide=><li><a class="text-primary underline underline-offset-4" href={localize(lang,guide)}>{articles.get(guide)?.get(lang)?.data.title}</a></li>)}

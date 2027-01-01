@@ -1,3 +1,6 @@
+import stories from "../i18n/WorldStories.json";
+import common from "../i18n/Common.json";
+import { localize, type Language } from "./urls";
 import copy from "../i18n/World.json";
 
 export const worldGuide = "/real-world-minecraft-generator";
@@ -40,6 +43,25 @@ export function worldContent(lang: string) {
       city: "Lucerne",
       image: "lucerne",
     },
-  ];
+  ] as const;
   return { t, cases };
+}
+
+export function worldStory(lang: Language) {
+  return lang === "en" || lang === "pt" || lang === "es"
+    ? stories[lang]
+    : undefined;
+}
+
+export function worldTrail(lang: Language, path: string) {
+  const story = worldStory(lang);
+  if (!story) return [];
+  const { cases } = worldContent(lang);
+  const example = cases.find((c) => c.path === path);
+  if (path !== worldGuide && !example) return [];
+  return [
+    { name: common[lang].home, href: localize(lang, "/") },
+    { name: story.generator, href: localize(lang, worldGuide) },
+    ...(example ? [{ name: example.title, href: localize(lang, path) }] : []),
+  ];
 }

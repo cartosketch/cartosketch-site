@@ -10,7 +10,7 @@ For maps and routes, choose one of 26 art styles including Watercolor, Ink Wash,
 - [Photo editor](https://cartosketch.com/dash/photos/new): Privately upload a JPEG, PNG or WebP up to 10 MB and 20 megapixels. Compose it in one of 26 styles. Only the selected illustration can be shared.
 - [AI Map Art Generator](https://cartosketch.com/ai-map-art-generator): Search for a place and frame the map view.
 - [Diorama](https://cartosketch.com/guides/create-a-3d-city-diorama) turns the entire visible square map into a GLB. Get a free recommendation and choose Standard (procedural, 2 credits at 256 m or 3 at 512 m) or Detailed (Astra, 5 or 8 credits respectively). Highlighting a building selects Detailed. Switching modes keeps the 15-minute quote timer. Pay only on delivery. Preview in 3D and download the ZIP.
-- [World](https://cartosketch.com/real-world-minecraft-generator) turns the entire visible map into a playable Minecraft Java Edition 1.20.4 save. Choose 256, 512 (default) or 1024 blocks per side for 1, 2 or 3 credits on delivery. Side lengths on Earth are 512, 1024 or 2048 m, on the Moon 51.2, 102.4 or 204.8 km and on Mars 128, 256 or 512 km. Choose Creative (default), Survival or Spectator. Preview the surface in 3D and download the ZIP. [Create a world](https://cartosketch.com/dash/worlds/new).
+- [World](https://cartosketch.com/real-world-minecraft-generator) turns the entire visible map into a playable Minecraft Java Edition 1.20.4 save. Choose 256, 512 (default) or 1024 blocks per side for 1, 2 or 3 credits on delivery. Side lengths on Earth are 512, 1024 or 2048 m, on the Moon 51.2, 102.4 or 204.8 km and on Mars 128, 256 or 512 km. Choose Creative (default), Survival or Spectator. Preview the surface in 3D and download the ZIP. Eligible 512 m Earth worlds can expand to 1024 m for 1 credit on delivery. The original stays in the centre and both versions remain downloadable. [Create a world](https://cartosketch.com/dash/worlds/new).
 - [GPX Route Art Generator](https://cartosketch.com/gpx-route-art-generator): Import a GPX or FIT file up to 25 MB, check the line and framing, then create a route poster.
 - [Pricing](https://cartosketch.com/pricing): New accounts get one credit for a 256-block World or a 1K illustration. A Diorama quote is free and models start at two credits. Map, Route and Photo offer 26 styles. A 1K image costs 1 credit. A 2K image costs 2 credits and requires Plus, Pro or a positive pack balance. Charges apply on delivery. Free downloads are watermarked JPEGs. Plus, Pro, a positive pack balance or an unlocked version gives you a clean PNG. Check the actual pixels before printing.
 - [Gallery](https://cartosketch.com/gallery): Every built-in AI art style (watercolor, blueprint, Ghibli, cyberpunk, and more), each with an example.
@@ -23,9 +23,9 @@ For maps and routes, choose one of 26 art styles including Watercolor, Ink Wash,
 - [Cartosketch for Cycling Route Posters](https://cartosketch.com/use-cases/cycling-posters): Turn a cycling GPX or FIT into art for a favourite climb, a Grand Tour stage, or your own ride. Create a matching set or a single keepsake, then check the file before printing.
 - [Formula Race Circuit Map Art Posters](https://cartosketch.com/use-cases/f1-circuit-posters): Turn a racing circuit GeoJSON into map art with the dedicated Map editor. Match the style to the venue and review the generated circuit before publishing or printing.
 - [Create a Personal Map Art Gift](https://cartosketch.com/use-cases/custom-map-gifts): Make a digital keepsake of a first home, a memorable trip or the place you met. Choose the place and atmosphere together, then prepare the file for your own printer.
-- [Recreate a neighbourhood](https://cartosketch.com/use-cases/minecraft-neighborhoods)
-- [Build around a landmark](https://cartosketch.com/use-cases/minecraft-landmark-builds)
-- [Explore real terrain](https://cartosketch.com/use-cases/minecraft-real-terrain)
+- [Walk across Charles Bridge in Minecraft](https://cartosketch.com/use-cases/minecraft-neighborhoods)
+- [Build a Manhattan city block in Minecraft](https://cartosketch.com/use-cases/minecraft-landmark-builds)
+- [Follow the Reuss through Lucerne in Minecraft](https://cartosketch.com/use-cases/minecraft-real-terrain)
 - [All use cases](https://cartosketch.com/use-cases): Index of every Cartosketch use case.
 
 ## Blog

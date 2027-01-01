@@ -3,10 +3,11 @@ title: Which World size fits your Minecraft build?
 description: "Compare World sizes across Earth, the Moon and Mars. The default is 512 blocks per side for 2 credits. Doubling the side covers four times the area."
 category: World Guide
 date: '2026-07-15'
-updated: '2026-12-29'
+updated: '2027-01-01'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/prague.webp
+aiDisclosure: "The Earth previews use real map and elevation data. Buildings and paths may differ from what you see on the ground."
 ---
 
 ## Explore your neighbourhood
@@ -25,5 +26,12 @@ Centre the map on a bridge or square. Leave room for the streets that lead to it
 
 Trace a river from bank to bank. Rotate the 3D preview to see how the streets climb away from the water.
 
+## From 512 m to 1024 m without rebuilding the centre
+
+Open your own 512 m Earth world. When **Expand** appears beside **Download ZIP**, open it to preview the whole 1024 m square. The original stays in the centre, with 256 m of new ground on each side. That takes you from 256 to 512 blocks per side. Check all four edges before you confirm.
+
+The new version costs 1 credit on delivery. Download either ZIP from **Version history**. For example, [keep the bridge in Prague](/use-cases/minecraft-neighborhoods) and add the streets beyond both banks. Expansion is only available for eligible Earth worlds.
+
+- [Explore a river valley in Lucerne](/use-cases/minecraft-real-terrain)
 - [Create a Minecraft world from a real place](/guides/turn-any-location-into-a-minecraft-world)
 - [Import a World ZIP into Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)

@@ -1,0 +1,128 @@
+{
+  "en": {
+    "generator": "Minecraft Java map generator",
+    "start": "Create a Minecraft world from a real place",
+    "sizes": "Compare sizes and plan an expansion",
+    "expand": "Can I expand my Minecraft world without starting over?",
+    "answer": "Yes. Open a 512 m Earth world you created. If Expand appears beside Download ZIP, you can add 256 m on each side. The original stays in the centre of the new 1024 m world. Delivery costs 1 credit. You can download either version from Version history.",
+    "preview": "Explore the build",
+    "price": "Build your own version",
+    "prague": {
+      "city": "Prague",
+      "alt": "A Minecraft bridge over the Vltava with a stone tower at the end of the deck",
+      "lead": "Can you walk through the tower onto Charles Bridge? Follow the crossing from the streets of Prague to the far bank of the Vltava.",
+      "points": [
+        ["Start on the street", "Find the road between the trees. Keep its last bend in view when you centre the map. That gives you a way to approach the bridge on foot."],
+        ["Cross the Vltava", "Look along the deck. The line of blocks runs all the way across the water. Follow it towards the tall roof on the right bank."],
+        ["Test the arch", "Import the save into Java Edition and walk from the street through the tower. The surface preview shows the roof, but only a walk will tell you whether the arch is open."]
+      ],
+      "tip": "For a longer walk, keep the bridge near the centre. An eligible 512 m Earth world can grow to 1024 m while keeping the crossing in place."
+    },
+    "nyc": {
+      "city": "New York",
+      "alt": "A narrow, tree-lined Manhattan avenue between rows of stepped Minecraft towers",
+      "lead": "A familiar skyline starts at street level. Use the avenue as a reference line to compare the footprints, heights and setbacks of a Manhattan block.",
+      "points": [
+        ["Follow the avenue", "Find the thin strip of green between the towers. On the map, trace the same street to the next junction. Keeping that junction in view makes the block easier to recognise."],
+        ["Compare the rooflines", "The pale tower steps back as it rises. Rotate the 3D view until you can see where its upper floors narrow. Compare the outline with its neighbours."],
+        ["Add the details", "On Earth, each block spans 2 m. A narrow alley or ledge may merge into a wall. Open the save in Creative mode to add a doorway or reshape a rooftop."]
+      ],
+      "tip": "Keep a neighbouring tower in the scene for scale. The available building data shapes the result, so check the outline before using it as a building plan."
+    },
+    "lucerne": {
+      "city": "Lucerne",
+      "alt": "The red roof of Chapel Bridge and the Water Tower crossing the Reuss in a Minecraft world",
+      "lead": "Follow the Reuss from the lake into Lucerne. The river gives you a level reference for reading the stepped banks and the streets behind them.",
+      "points": [
+        ["Find the waterfront", "Start where the broad road crosses the water. Follow the edge of the river towards the old town. On the map, keep both banks visible."],
+        ["Look for the bend", "The red roof of Chapel Bridge changes direction beside the Water Tower. Use the bend to line up the flat map with the rotated 3D view."],
+        ["Walk uphill", "Start at the water and take a street between the red roofs. In Java Edition, count the blocks you climb before reaching the next turn. Try a second route and compare."]
+      ],
+      "tip": "For a wider stretch of river, change the side length from 512 m to 1024 m. Each block still spans 2 m horizontally, so you gain more streets at the same scale."
+    }
+  },
+  "pt": {
+    "generator": "Gerador de mapas para Minecraft Java",
+    "start": "Crie um mundo de Minecraft a partir de um lugar real",
+    "sizes": "Compare os tamanhos e planeie a expansão",
+    "expand": "Posso expandir o meu mundo de Minecraft sem começar de novo?",
+    "answer": "Sim. Abra um mundo da Terra de 512 m que tenha criado. Se aparecer «Expand» ao lado de «Download ZIP», pode acrescentar 256 m de cada lado. O original fica no centro do novo mundo de 1024 m. A entrega custa 1 crédito. Pode descarregar ambas as versões no histórico.",
+    "preview": "Explore o cenário",
+    "price": "Crie a sua versão",
+    "prague": {
+      "city": "Praga",
+      "alt": "Ponte de Minecraft sobre o Moldava com uma torre de pedra na extremidade do tabuleiro",
+      "lead": "Consegue passar pela torre e entrar na Ponte Carlos a pé? Percorra as ruas de Praga e atravesse o Moldava até à outra margem.",
+      "points": [
+        ["Comece na rua", "Procure a rua entre as árvores. Ao centrar o mapa, mantenha a última curva à vista para poder chegar à ponte a pé."],
+        ["Atravesse o Moldava", "Siga a fila de blocos que atravessa o rio de uma ponta à outra. Caminhe em direção ao telhado alto à direita da imagem."],
+        ["Passe pelo arco", "Importe o ZIP no Java Edition e caminhe da rua até à ponte pela torre. A pré-visualização mostra o telhado. Para saber se o arco permite a passagem, experimente atravessá-lo."]
+      ],
+      "tip": "Para prolongar o passeio, mantenha a ponte perto do centro. Se o seu mundo da Terra de 512 m permitir a expansão, pode passar para 1024 m sem deslocar a ponte."
+    },
+    "nyc": {
+      "city": "Nova Iorque",
+      "alt": "Avenida arborizada de Manhattan entre filas de arranha-céus em degraus no Minecraft",
+      "lead": "Comece ao nível da rua. Use a avenida como referência para comparar a forma, a altura e os recuos das torres de um quarteirão de Manhattan.",
+      "points": [
+        ["Siga a avenida", "Procure a faixa verde entre as torres. No mapa, siga a mesma rua até ao próximo cruzamento. Deixe-o à vista para reconhecer o quarteirão."],
+        ["Compare os telhados", "A torre clara estreita-se à medida que sobe. Rode a vista 3D até ver onde os pisos superiores recuam. Compare o contorno com o das torres vizinhas."],
+        ["Acrescente pormenores", "Na Terra, cada bloco ocupa 2 m de lado. Uma viela ou uma cornija pode confundir-se com a parede. Abra o mundo no modo Criativo para acrescentar uma porta ou remodelar o telhado."]
+      ],
+      "tip": "Inclua uma torre vizinha para ter uma referência de escala. A forma dos edifícios depende dos dados disponíveis. Confira o contorno antes de planear a construção."
+    },
+    "lucerne": {
+      "city": "Lucerna",
+      "alt": "Telhado vermelho da Ponte da Capela e Torre da Água sobre o rio Reuss no Minecraft",
+      "lead": "Siga o rio Reuss desde o lago até ao centro de Lucerna. Use o nível da água para comparar a altura das margens e das ruas que sobem a partir do rio.",
+      "points": [
+        ["Localize a margem", "Comece na ponte rodoviária larga. Siga a margem em direção ao centro histórico. Mantenha as duas margens visíveis no mapa."],
+        ["Encontre a curva", "O telhado vermelho da Ponte da Capela muda de direção junto à Torre da Água. Use a curva para se orientar ao passar do mapa para a vista 3D."],
+        ["Suba a rua", "Parta da água e suba por uma rua entre os telhados vermelhos. No Java Edition, conte os blocos que sobe até à curva seguinte. Experimente outro caminho e compare."]
+      ],
+      "tip": "Para incluir um troço maior do rio, passe de 512 m para 1024 m de lado. Cada bloco continua a medir 2 m na horizontal, pelo que cabem mais ruas à mesma escala."
+    }
+  },
+  "es": {
+    "generator": "Generador de mapas para Minecraft Java",
+    "start": "Crea un mundo de Minecraft a partir de un lugar real",
+    "sizes": "Compara tamaños y planifica la ampliación",
+    "expand": "¿Puedo ampliar mi mundo de Minecraft sin empezar de cero?",
+    "answer": "Sí. Abre un mundo de la Tierra de 512 m que hayas creado. Si aparece «Expand» junto a «Download ZIP», puedes añadir 256 m a cada lado. El original queda en el centro del nuevo mundo de 1024 m. La entrega cuesta 1 crédito. Puedes descargar ambas versiones desde el historial.",
+    "preview": "Explora el escenario",
+    "price": "Crea tu propia versión",
+    "prague": {
+      "city": "Praga",
+      "alt": "Puente de Minecraft sobre el Moldava con una torre de piedra al final del recorrido",
+      "lead": "¿Puedes atravesar la torre a pie para entrar en el puente de Carlos? Recorre las calles de Praga y cruza el Moldava hasta la otra orilla.",
+      "points": [
+        ["Empieza en la calle", "Busca la calle entre los árboles. Al centrar el mapa, deja a la vista la última curva para poder acercarte al puente a pie."],
+        ["Cruza el Moldava", "Fíjate en la hilera de bloques que cruza el río de orilla a orilla. Síguela hacia el tejado alto a la derecha de la imagen."],
+        ["Pasa por el arco", "Importa el ZIP en Java Edition y camina desde la calle hasta el puente pasando por la torre. La vista 3D muestra el tejado. Para comprobar si el arco está despejado, intenta cruzarlo."]
+      ],
+      "tip": "Si quieres alargar el paseo, deja el puente cerca del centro. Si tu mundo de la Tierra de 512 m admite ampliaciones, podrás pasar a 1024 m sin mover el puente."
+    },
+    "nyc": {
+      "city": "Nueva York",
+      "alt": "Una avenida arbolada de Manhattan entre filas de rascacielos escalonados en Minecraft",
+      "lead": "Empieza a pie de calle. Usa la avenida como referencia para comparar la planta, la altura y los retranqueos de los edificios de una manzana de Manhattan.",
+      "points": [
+        ["Sigue la avenida", "Busca la franja verde entre las torres. En el mapa, sigue la misma calle hasta el siguiente cruce. Déjalo a la vista para reconocer la manzana."],
+        ["Compara las azoteas", "La torre clara se estrecha a medida que sube. Gira la vista 3D hasta distinguir dónde retroceden las plantas superiores. Compara su silueta con la de los edificios vecinos."],
+        ["Añade detalles", "En la Tierra, cada bloque mide 2 m de lado. Un callejón o una cornisa estrecha pueden confundirse con la pared. Abre el mundo en modo Creativo para añadir una puerta o cambiar la azotea."]
+      ],
+      "tip": "Incluye una torre cercana como referencia de escala. La forma de los edificios depende de los datos disponibles. Revisa el contorno antes de planificar tu construcción."
+    },
+    "lucerne": {
+      "city": "Lucerna",
+      "alt": "Tejado rojo del puente de la Capilla y torre del Agua sobre el río Reuss en Minecraft",
+      "lead": "Sigue el Reuss desde el lago hasta el centro de Lucerna. El nivel del río te ayuda a comparar la altura de las orillas y de las calles que suben desde el agua.",
+      "points": [
+        ["Localiza la orilla", "Empieza en el puente ancho por el que pasan los coches. Sigue la orilla hacia el casco antiguo. Mantén ambas orillas a la vista en el mapa."],
+        ["Busca el recodo", "El tejado rojo del puente de la Capilla cambia de dirección junto a la torre del Agua. Usa el recodo para orientarte al pasar del mapa a la vista 3D."],
+        ["Sube por la calle", "Desde el río, toma una calle entre los tejados rojos. En Java Edition, cuenta los bloques que subes hasta la siguiente curva. Prueba otra ruta y compara."]
+      ],
+      "tip": "Para abarcar un tramo más largo del río, pasa de 512 a 1024 m de lado. Cada bloque sigue midiendo 2 m en horizontal, así que caben más calles a la misma escala."
+    }
+  }
+}

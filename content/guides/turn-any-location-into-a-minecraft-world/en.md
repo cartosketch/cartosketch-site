@@ -3,10 +3,11 @@ title: Create a Minecraft world from a real place
 description: Follow a landmark from the first search to a playable Minecraft Java Edition 1.20.4 save. Check the map and the credit total before starting.
 category: World Guide
 date: '2026-07-06'
-updated: '2026-12-29'
+updated: '2027-01-01'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/nyc.webp
+aiDisclosure: "The Earth previews use real map and elevation data. Buildings and paths may differ from what you see on the ground."
 ---
 
 ## Create your first world
@@ -21,5 +22,10 @@ Extract the Cartosketch folder from the ZIP into your saves folder. Open it in M
 
 Keep the ZIP as a backup. If a folder named `Cartosketch` already exists, give the new folder a unique name. Test other game versions on a copy.
 
+## Can I expand a 512 m world later?
+
+Start with 256 blocks per side (512 m on Earth) for 1 credit. If your finished world has an **Expand** button beside **Download ZIP**, you can add the surrounding streets later. [Compare the sizes and costs](/guides/choose-the-right-area-for-your-minecraft-world).
+
+- [Recreate a city block in Manhattan](/use-cases/minecraft-landmark-builds)
 - [Which World size fits your Minecraft build?](/guides/choose-the-right-area-for-your-minecraft-world)
 - [Import a World ZIP into Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)

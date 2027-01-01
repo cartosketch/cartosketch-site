@@ -1,31 +1,34 @@
 ---
 title: Importe o ZIP do World no Minecraft Java Edition
-description: O World V3 só cria mundos para Java Edition 1.20.4. Encontre a pasta correta, resolva problemas de exibição e recupere arquivos antigos.
+description: "Os novos mundos são ficheiros ZIP para Minecraft Java Edition 1.20.4. Localize a pasta saves e abra mundos antigos de Bedrock ou Luanti."
 category: Guia de Mundos
 date: '2026-07-15'
-updated: '2026-12-29'
+updated: '2027-01-01'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
+aiDisclosure: "Antes de criar o mundo, confira todo o mapa visível. A pré-visualização 3D mostra a superfície do mundo criado."
 ---
+
+Para um novo ZIP, siga os passos para Java. Se já tem um mundo de Bedrock ou Luanti, [consulte os formatos antigos](#bedrock-luanti).
 
 ## Minecraft Java Edition 1.20.4
 
-Guarde o ZIP como backup. Se já houver uma pasta `Cartosketch`, renomeie a nova. Teste outras versões em uma cópia.
+Guarde o ZIP como cópia de segurança. Se já houver uma pasta `Cartosketch`, dê outro nome à nova pasta. Teste outras versões numa cópia.
 
 Extraia a pasta Cartosketch do ZIP para a pasta saves e abra o mundo no Minecraft Java Edition 1.20.4. O modo predefinido é Criativo. Também pode escolher Sobrevivência ou Espetador antes de criar.
 
-**Java:** extraia o ZIP. Copie a pasta que contém diretamente `level.dat` e `region/` para `saves` da instalação ativa. Os caminhos padrão são `%appdata%\.minecraft\saves` no Windows, `~/Library/Application Support/minecraft/saves` no macOS e `~/.minecraft/saves` no Linux. Outros launchers podem usar diretórios próprios. Abra Singleplayer; se o mundo não aparecer, confira se você copiou uma pasta externa a mais.
+A pasta do mundo deve conter diretamente `level.dat` e `region/`. Copie-a para a pasta `saves` da instalação ativa. Os caminhos habituais são `%appdata%\.minecraft\saves` no Windows, `~/Library/Application Support/minecraft/saves` no macOS e `~/.minecraft/saves` no Linux. Se usa outro programa para iniciar o jogo, verifique a pasta da instalação. Abra **Singleplayer**. Se o mundo não aparecer, verifique se copiou uma pasta a mais.
 
 ## Bedrock / Luanti
 
 **Importação de mundos antigos**
 
-Estas etapas valem apenas para arquivos que você já tem. O World V3 não exporta esses dois formatos.
+Estes passos aplicam-se aos ficheiros que já tem. O World V3 só gera mundos para Java Edition.
 
-**Bedrock:** abra o `.mcworld` baixado com Minecraft no Windows. No celular, use Abrir com ou Compartilhar no gerenciador de arquivos, se disponível. Aguarde a confirmação e confira a lista de mundos. Se abrir um programa de arquivos compactados, escolha Minecraft. Renomear um ZIP Java não converte o mundo. Consoles não oferecem esse mesmo import direto; pode ser possível transferir por um Realm após importar em Windows ou celular compatível, conforme requisitos de conta, assinatura e plataforma.
+**Bedrock:** abra o ficheiro `.mcworld` no Minecraft para Windows. No telemóvel, procure **Abrir com** ou **Partilhar** no gestor de ficheiros e escolha o Minecraft. Aguarde a confirmação e verifique a lista de mundos. Alterar o nome de um ZIP de Java não converte o mundo. Nas consolas, poderá transferir o mundo através de um Realm depois de o importar num dispositivo compatível, dependendo da conta, da subscrição e da plataforma.
 
-**Luanti:** instale Mineclonia, extraia o download e coloque a pasta com `world.mt` e `map.sqlite` em `worlds/`, dentro do diretório de dados do usuário do Luanti. Reinicie ou atualize a lista. Se houver problemas, confira os níveis de pastas, o caminho de dados e a instalação do Mineclonia.
+**Luanti:** instale o Mineclonia e extraia o ZIP. Coloque a pasta que contém `world.mt` e `map.sqlite` em `worlds/`, na pasta de dados do utilizador do Luanti. Reinicie a aplicação ou atualize a lista. Se o mundo não aparecer, verifique a estrutura das pastas e a instalação do Mineclonia.
 
 - [Crie um mundo de Minecraft a partir de um lugar real](/guides/turn-any-location-into-a-minecraft-world)
-- [Qual tamanho escolher para seu mundo de Minecraft?](/guides/choose-the-right-area-for-your-minecraft-world)
+- [Que tamanho escolher para o seu mundo de Minecraft?](/guides/choose-the-right-area-for-your-minecraft-world)

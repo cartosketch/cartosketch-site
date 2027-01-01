@@ -60,7 +60,7 @@
           "1K/2K por 1/2 créditos",
           "Downloads gratuitos são JPEG com marca d’água. Plus/Pro, saldo restante do pacote ou direitos permanentes de uma versão permitem PNG sem marca d’água. Os direitos dessa versão continuam após o saldo acabar.",
           "Toda a área visível do mapa passa para o modelo. Após a recomendação gratuita, escolha o modo. Só paga na entrega. Para 256 m e 512 m, o modo padrão custa 2 e 3 créditos, respetivamente, e o modo detalhado custa 5 e 8 créditos.",
-          "Recrie o seu bairro, explore uma cratera lunar ou suba um vulcão em Marte. Veja o terreno em 3D e transfira o mundo de Minecraft Java Edition 1.20.4 num ficheiro ZIP."
+          "Recrie a sua rua ou um rio no Minecraft Java Edition 1.20.4. Veja o mundo em 3D e descarregue o ficheiro ZIP para jogar."
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
@@ -854,10 +854,10 @@
     ]
   },
   "/use-cases/minecraft-neighborhoods": {
-    "title": "Recrie o seu bairro · Minecraft World",
-    "description": "Na Terra, escolha 512 m para a sua rua, 1024 m para o bairro ou 2048 m para um passeio mais longo.",
+    "title": "Atravesse a Ponte Carlos no Minecraft",
+    "description": "Consegue passar pela torre e entrar na Ponte Carlos a pé? Percorra as ruas de Praga e atravesse o Moldava até à outra margem.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
-    "alt": "World · Praga · 3D",
+    "alt": "Ponte de Minecraft sobre o Moldava com uma torre de pedra na extremidade do tabuleiro",
     "canonical": "https://cartosketch.com/pt/use-cases/minecraft-neighborhoods",
     "alternates": true,
     "schemas": []
@@ -911,19 +911,19 @@
     ]
   },
   "/use-cases/minecraft-landmark-builds": {
-    "title": "Construa em torno de um monumento · Minecraft World",
-    "description": "Centre o mapa numa ponte ou praça e deixe espaço para as ruas de acesso. Os edifícios dependem dos dados disponíveis.",
+    "title": "Construa um quarteirão de Manhattan no Minecraft",
+    "description": "Comece ao nível da rua. Use a avenida como referência para comparar a forma, a altura e os recuos das torres de um quarteirão de Manhattan.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/nyc.webp",
-    "alt": "World · Nova York · 3D",
+    "alt": "Avenida arborizada de Manhattan entre filas de arranha-céus em degraus no Minecraft",
     "canonical": "https://cartosketch.com/pt/use-cases/minecraft-landmark-builds",
     "alternates": true,
     "schemas": []
   },
   "/use-cases/minecraft-real-terrain": {
-    "title": "Siga o relevo · Minecraft World",
-    "description": "Enquadre ambas as margens do rio. Rode a vista 3D para ver como as ruas sobem a partir da água.",
+    "title": "Siga o rio Reuss em Lucerna no Minecraft",
+    "description": "Siga o rio Reuss desde o lago até ao centro de Lucerna. Use o nível da água para comparar a altura das margens e das ruas que sobem a partir do rio.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
-    "alt": "World · Lucerna · 3D",
+    "alt": "Telhado vermelho da Ponte da Capela e Torre da Água sobre o rio Reuss no Minecraft",
     "canonical": "https://cartosketch.com/pt/use-cases/minecraft-real-terrain",
     "alternates": true,
     "schemas": []
@@ -1055,10 +1055,10 @@
     ]
   },
   "/real-world-minecraft-generator": {
-    "title": "Crie um mundo de Minecraft na Terra, na Lua ou em Marte",
-    "description": "Recrie o seu bairro, explore uma cratera lunar ou suba um vulcão em Marte. Veja o terreno em 3D e transfira o mundo de Minecraft Java Edition 1.20.4 num ficheiro ZIP.",
+    "title": "Gerador de mapas de Minecraft Java a partir de lugares reais",
+    "description": "Recrie a sua rua ou um rio no Minecraft Java Edition 1.20.4. Veja o mundo em 3D e descarregue o ficheiro ZIP para jogar.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
-    "alt": "World · Lucerna · 3D",
+    "alt": "Telhado vermelho da Ponte da Capela e Torre da Água sobre o rio Reuss no Minecraft",
     "canonical": "https://cartosketch.com/pt/real-world-minecraft-generator",
     "alternates": true,
     "schemas": []

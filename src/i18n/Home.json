@@ -12,28 +12,28 @@
     "pt": "Crie uma maquete."
   },
   "worldHeadline": {
-    "en": "Explore a world.",
+    "en": "Explore Minecraft.",
     "zh": "探索一个世界",
     "ar": "استكشف عالمًا.",
     "de": "Erkunde eine Welt.",
-    "es": "Explora un mundo.",
+    "es": "Explora Minecraft.",
     "fr": "Explorez un monde.",
     "it": "Esplora un mondo.",
     "ja": "世界を冒険しよう。",
     "ko": "새로운 세계를 탐험하세요.",
-    "pt": "Explore um mundo."
+    "pt": "Explore o Minecraft."
   },
   "placesIntro": {
-    "en": "Turn your neighbourhood into a 3D model or create a Minecraft Java world on Earth, the Moon or Mars.",
+    "en": "Turn real places into 3D miniatures and playable Minecraft Java worlds.",
     "zh": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 世界。",
     "ar": "حوّل حيّك إلى مجسم ثلاثي الأبعاد أو أنشئ عالم Minecraft Java على الأرض أو القمر أو المريخ.",
     "de": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Minecraft-Java-Welt auf der Erde, dem Mond oder dem Mars.",
-    "es": "Convierte tu barrio en un modelo 3D o crea un mundo de Minecraft Java en la Tierra, la Luna o Marte.",
+    "es": "Convierte lugares reales en maquetas 3D y mundos jugables de Minecraft Java.",
     "fr": "Transformez votre quartier en maquette 3D ou créez un monde Minecraft Java sur Terre, sur la Lune ou sur Mars.",
     "it": "Trasforma il tuo quartiere in un modello 3D o crea un mondo di Minecraft Java sulla Terra, sulla Luna o su Marte.",
     "ja": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版のワールドを作ったりできます。",
     "ko": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 월드를 만들어 보세요.",
-    "pt": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java na Terra, na Lua ou em Marte."
+    "pt": "Transforme lugares reais em maquetes 3D e mundos jogáveis de Minecraft Java."
   },
   "createMiniature": {
     "en": "Create a miniature",
@@ -1572,15 +1572,15 @@
     "zh": "从文本提示生成整张地图"
   },
   "textWhatIsCartosketch2": {
-    "en": "What is Cartosketch?",
+    "en": "Turn a real map into an illustration",
     "ar": "ما هو Cartosketch؟",
     "de": "Was ist Cartosketch?",
-    "es": "¿Qué es Cartosketch?",
+    "es": "Convierte un mapa real en una ilustración",
     "fr": "Qu'est-ce que Cartosketch ?",
     "it": "Cos'è Cartosketch?",
     "ja": "Cartosketch とは？",
     "ko": "Cartosketch란?",
-    "pt": "O que é o Cartosketch?",
+    "pt": "Transforme um mapa real numa ilustração",
     "zh": "什么是 Cartosketch？"
   },
   "textDescribeAPlaceAndWhat2": {

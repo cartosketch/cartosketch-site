@@ -4,7 +4,8 @@ import type { ComponentProps } from 'astro/types'
 import Site from '../layouts/Site.astro'
 import Article from '../components/Article.astro'
 import pages from '../data/pages.json'
-import {languages,localize} from '../lib/urls'
+import {worldStory,worldTrail} from '../lib/world'
+import {languages,localize,origin} from '../lib/urls'
 import {catalogue,type Post} from '../lib/articles'
 interface Props {lang:Language;path:string;name?:string;post?:Post;translated?:Language[]}
 export async function getStaticPaths(){
@@ -26,6 +27,20 @@ const { lang,path,name,post,translated = [] }=Astro.props
 const components=import.meta.glob('../components/*.astro',{eager:true,import:'default'})
 const Page=components['../components/'+name+'.astro'] as typeof Site
 const seo=import.meta.glob<Record<string, ComponentProps<typeof Site>['meta']>>('../i18n/seo/*.json',{eager:true,import:'default'})
-const meta=seo['../i18n/seo/'+lang+'.json'][path]
+const source=seo['../i18n/seo/'+lang+'.json'][path]
+const story=worldStory(lang)
+const trail=worldTrail(lang,path)
+const meta=source && {...source, schemas:source.schemas.map(schema=>{
+  if (path!=='/' || !story || !schema || typeof schema!=='object' ||
+      !('@type' in schema) || schema['@type']!=='FAQPage' ||
+      !('mainEntity' in schema) || !Array.isArray(schema.mainEntity)) return schema
+  return {...schema,mainEntity:[...schema.mainEntity,{
+    '@type':'Question',name:story.expand,acceptedAnswer:{'@type':'Answer',text:story.answer}
+  }]}
+})}
+if (trail.length) meta.schemas.push({
+  '@context':'https://schema.org','@type':'BreadcrumbList',
+  itemListElement:trail.map(({name,href},i)=>({'@type':'ListItem',position:i+1,name,item:origin+href}))
+})
 ---
 {post?<Article {lang} {path} {post} {translated}/>:<Site {lang} {path} {meta}><Page {lang} {path} {meta}/></Site>}

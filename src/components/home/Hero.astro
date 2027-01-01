@@ -1,12 +1,13 @@
 ---
 import type { Language } from "../../lib/urls"
 import { localize } from "../../lib/urls"
-import { worldContent, createWorld, worldGuide } from "../../lib/world"
+import { worldStory, worldGuides, worldContent, createWorld, worldGuide } from "../../lib/world"
 import newYear from "../../i18n/NewYear.json"
 import copy from "../../i18n/Home.json"
 interface Props { lang: Language }
 const { lang } = Astro.props
 const { t } = worldContent(lang)
+const story = worldStory(lang)
 const examples = [
   {
     name: "Diorama", price: copy.miniatureStartingPrice[lang], format: "GLB · PNG", location: copy.dataaltNottingHillLondon[lang],
@@ -46,6 +47,7 @@ const tools = [
     <span class="inline-block">{copy.miniatureHeadline[lang]}</span> <span class="inline-block text-primary">{copy.worldHeadline[lang]}</span>
   </h1>
   <p class="mx-auto mt-4 max-w-2xl text-balance leading-relaxed text-muted-foreground sm:text-lg">{copy.placesIntro[lang]}</p>
+  {story && <a href={localize(lang,worldGuides[0])} class="mt-1 inline-flex items-center gap-1.5 py-1 text-sm font-medium text-primary underline-offset-4 hover:underline">{story.start}<span aria-hidden="true">→</span></a>}
   <div class="mt-7 grid gap-5 sm:mt-9 md:grid-cols-2">
     {examples.map(example => (
       <div class:list={["relative isolate flex flex-col rounded-3xl p-5 text-start ring-1 ring-inset sm:p-6", example.name === "Diorama" ? "bg-[#e8f1f0] text-[#172b30] ring-black/10" : "bg-[#090f1b] text-white ring-white/20"]}>

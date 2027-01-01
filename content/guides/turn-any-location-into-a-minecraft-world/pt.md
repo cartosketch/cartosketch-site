@@ -1,25 +1,31 @@
 ---
 title: Crie um mundo de Minecraft a partir de um lugar real
-description: Da busca por um monumento ao arquivo para Minecraft Java Edition 1.20.4, confira o enquadramento e o custo antes de começar.
+description: Crie um mundo de Minecraft Java Edition 1.20.4 com um lugar real. Confira o enquadramento e o custo antes de começar e descarregue o ZIP.
 category: Guia de Mundos
 date: '2026-07-06'
-updated: '2026-12-29'
+updated: '2027-01-01'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/nyc.webp
+aiDisclosure: "As imagens da Terra usam dados cartográficos e de elevação reais. Os edifícios e caminhos podem diferir dos que encontra no local."
 ---
 
-## Crie seu primeiro mundo
+## Crie o seu primeiro mundo
 
 1. Abra [World](/dash/worlds/new), escolha a Terra, a Lua ou Marte e procure um local. Também pode pedir no [chat](/dash/chats) um mundo na cratera Copérnico na Lua ou no monte Olimpo em Marte.
-2. Escolha **World size** e mova o mapa para enquadrar a cena. Confira as bordas, digite o nome em **World name** e confira o preço antes de clicar em **Create world**.
-3. Acompanhe o progresso em **Worlds**. Gire a prévia 3D da superfície para conferir ruas e encostas. Clique em **Download ZIP** para jogar no Minecraft. Compartilhar a capa mantém o arquivo privado.
+2. Escolha **World size** e mova o mapa para enquadrar a cena. Verifique as quatro margens, introduza o nome em **World name** e confirme o preço antes de clicar em **Create world**.
+3. Acompanhe o progresso em **Worlds**. Rode a pré-visualização 3D da superfície para conferir ruas e encostas. Clique em **Download ZIP** para jogar no Minecraft. Ao partilhar a capa, o ficheiro continua privado.
 
-## Baixe e jogue
+## Descarregue e jogue
 
 Extraia a pasta Cartosketch do ZIP para a pasta saves e abra o mundo no Minecraft Java Edition 1.20.4. O modo predefinido é Criativo. Também pode escolher Sobrevivência ou Espetador antes de criar.
 
-Guarde o ZIP como backup. Se já houver uma pasta `Cartosketch`, renomeie a nova. Teste outras versões em uma cópia.
+Guarde o ZIP como cópia de segurança. Se já houver uma pasta `Cartosketch`, dê outro nome à nova pasta. Teste outras versões numa cópia.
 
-- [Qual tamanho escolher para seu mundo de Minecraft?](/guides/choose-the-right-area-for-your-minecraft-world)
+## Posso expandir um mundo de 512 m mais tarde?
+
+Comece com 256 blocos de lado (512 m na Terra) por 1 crédito. Se vir a opção **Expand** junto a **Download ZIP** no mundo criado, pode acrescentar as ruas em redor mais tarde. [Compare os tamanhos e os custos](/guides/choose-the-right-area-for-your-minecraft-world).
+
+- [Recrie um quarteirão de Manhattan](/use-cases/minecraft-landmark-builds)
+- [Que tamanho escolher para o seu mundo de Minecraft?](/guides/choose-the-right-area-for-your-minecraft-world)
 - [Importe o ZIP do World no Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)

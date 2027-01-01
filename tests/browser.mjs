@@ -519,6 +519,38 @@ try {
     }
     console.log("PASS Studio screenshots, desktop, mobile and RTL");
   }
+  if (base === local) {
+    for (const prefix of ["", "/pt", "/es"]) {
+      for (const slug of ["neighborhoods", "landmark-builds", "real-terrain"]) {
+        await page.goto(base + prefix + "/use-cases/minecraft-" + slug);
+        const walk = page.locator("[data-world-walk]");
+        const pins = walk.locator("a[data-stop]");
+        assert.equal(await pins.count(), 3);
+        for (const width of [1366, 390]) {
+          await page.setViewportSize({ width, height: 844 });
+          assert(
+            await page.evaluate(
+              () => document.documentElement.scrollWidth <= innerWidth,
+            ),
+          );
+          // Keep the image centre available for the existing zoom control.
+          await walk.locator("[data-marketing-lightbox-trigger]").click();
+          await page
+            .locator("[data-marketing-lightbox-image]")
+            .waitFor({ state: "visible" });
+          await page.keyboard.press("Escape");
+          for (const [i, pin] of (await pins.all()).entries()) {
+            await pin.click();
+            assert.equal(new URL(page.url()).hash, "#stop-" + (i + 1));
+            assert.equal(await walk.locator("li:target").count(), 1);
+          }
+        }
+      }
+    }
+    console.log(
+      "PASS World case markers, zoom and mobile layout in EN, PT and ES",
+    );
+  }
   assert.deepEqual(errors, []);
   console.log("PASS World on desktop, mobile and RTL");
   console.log(

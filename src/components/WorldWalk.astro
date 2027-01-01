@@ -1,0 +1,58 @@
+---
+import type { Language } from "../lib/urls"
+import { worldStory, worldContent, createWorld } from "../lib/world"
+import WorldPreview from "./WorldPreview.astro"
+
+interface Props {lang:Language; image:"prague"|"nyc"|"lucerne"; title:string}
+const {lang,image,title}=Astro.props
+const story=worldStory(lang)!
+const place=story[image]
+const {t}=worldContent(lang)
+// Positions refer to the full, uncropped 1200 × 800 preview.
+const pins={
+  prague:[[16,68],[62,46],[86,36]],
+  nyc:[[53,26],[35,20],[71,70]],
+  lucerne:[[73,33],[48,64],[27,32]]
+}[image]
+---
+<section id="world" data-world-walk class="grid items-center gap-x-10 gap-y-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)]">
+  <div class="space-y-4">
+    <p class="text-xs font-semibold uppercase tracking-widest text-primary">{place.city} · Minecraft Java Edition 1.20.4</p>
+    <h1 class="font-heading text-4xl font-bold tracking-tight text-balance sm:text-5xl">{title}</h1>
+    <p class="text-lg leading-relaxed text-muted-foreground">{place.lead}</p>
+    <a href={createWorld} class="inline-flex items-center gap-2 rounded-full bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground hover:opacity-90">{t.create}<span aria-hidden="true">→</span></a>
+  </div>
+  <WorldPreview city={place.city} {image} alt={place.alt} eager>
+    {place.points.map(([label],i)=>(
+      <a href={'#stop-'+(i+1)} aria-label={label} data-stop={i} class="pin absolute grid size-9 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border-2 border-white bg-slate-950 font-mono text-sm font-bold text-white shadow-lg"
+        style={{left:pins[i][0]+'%', top:pins[i][1]+'%'}}>{i+1}</a>
+    ))}
+  </WorldPreview>
+  <div class="mt-3 lg:col-span-2">
+    <h2 class="text-2xl font-bold tracking-tight">{story.preview}</h2>
+    <ol class="mt-5 grid gap-5 md:grid-cols-3">
+      {place.points.map(([label,detail],i)=>(
+        <li id={'stop-'+(i+1)} tabindex="-1" data-stop={i} class="scroll-mt-24 border-t-2 border-border pt-4">
+          <h3 class="flex items-baseline gap-3 text-lg font-semibold"><span class="font-mono text-sm text-primary">0{i+1}</span>{label}</h3>
+          <p class="mt-2 leading-relaxed text-muted-foreground">{detail}</p>
+        </li>
+      ))}
+    </ol>
+  </div>
+</section>
+<style>
+  .pin:hover, .pin:focus-visible, .pin[data-active] { background: var(--primary); color: var(--primary-foreground); }
+  li:is(:target, [data-active]) { border-color: var(--primary); }
+</style>
+<script>
+  for (const walk of document.querySelectorAll('[data-world-walk]')) {
+    const stops = walk.querySelectorAll<HTMLElement>('[data-stop]')
+    const mark = (id?:string) => stops.forEach(el => el.toggleAttribute('data-active', el.dataset.stop === id))
+    for (const el of stops) {
+      el.addEventListener('pointerenter',()=>mark(el.dataset.stop))
+      el.addEventListener('pointerleave',()=>mark())
+      el.addEventListener('focus',()=>mark(el.dataset.stop))
+      el.addEventListener('blur',()=>mark())
+    }
+  }
+</script>

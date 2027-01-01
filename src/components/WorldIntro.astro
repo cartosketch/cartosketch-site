@@ -1,6 +1,6 @@
 ---
 import type { Language } from '../lib/urls'
-import { worldContent, worldGuide } from "../lib/world"
+import { worldStory, worldContent, worldGuide } from "../lib/world"
 import WorldPreview from "./WorldPreview.astro"
 import WorldPrice from "./WorldPrice.astro"
 interface Props {lang: Language; path?: string}
@@ -8,6 +8,7 @@ const {lang, path} = Astro.props
 const {t,cases} = worldContent(lang)
 const example = cases.find(c=>c.path===path)
 const {city,image} = example ?? cases[2]
+const story=worldStory(lang)
 const Heading = path ? 'h1' : 'h2'
 ---
 <section id="world" aria-labelledby="world-heading" class="grid scroll-mt-24 items-center gap-7 lg:grid-cols-2 lg:gap-12" data-guides-search-item>
@@ -18,5 +19,5 @@ const Heading = path ? 'h1' : 'h2'
     {example && <p class="leading-relaxed">{example.tip}</p>}
     <WorldPrice {lang} guide={path !== worldGuide}/>
   </div>
-  <WorldPreview {city} {image} eager={!!path}/>
+  <WorldPreview city={story?.[image].city ?? city} {image} eager={!!path} alt={story?.[image].alt}/>
 </section>

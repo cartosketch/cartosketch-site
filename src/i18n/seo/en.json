@@ -60,7 +60,7 @@
           "1K/2K for 1/2 credits",
           "Free downloads are watermarked JPEGs. Plus/Pro, a remaining pack balance or a version with permanent download rights provides watermark-free PNGs. Those version-specific rights remain after the balance is used up.",
           "The whole visible map becomes your model. Get a free recommendation and choose either mode. Pay only on delivery. At 256 m, Standard costs 2 credits and Detailed costs 5. At 512 m, the prices are 3 and 8 credits respectively.",
-          "Recreate streets and buildings on Earth, explore a lunar crater or climb a Martian volcano. Preview the surface in 3D and download a Minecraft Java Edition 1.20.4 save as a ZIP."
+          "Turn a real street, river or skyline into a playable Minecraft Java Edition 1.20.4 world. Preview it in 3D and download the save as a ZIP."
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
@@ -854,10 +854,10 @@
     ]
   },
   "/use-cases/minecraft-neighborhoods": {
-    "title": "Explore your neighbourhood · Minecraft World",
-    "description": "On Earth, try 512 m for your street, 1024 m for the surrounding blocks or 2048 m for a longer walk.",
+    "title": "Walk across Charles Bridge in Minecraft",
+    "description": "Can you walk through the tower onto Charles Bridge? Follow the crossing from the streets of Prague to the far bank of the Vltava.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/prague.webp",
-    "alt": "World · Prague · 3D",
+    "alt": "A Minecraft bridge over the Vltava with a stone tower at the end of the deck",
     "canonical": "https://cartosketch.com/use-cases/minecraft-neighborhoods",
     "alternates": true,
     "schemas": []
@@ -911,19 +911,19 @@
     ]
   },
   "/use-cases/minecraft-landmark-builds": {
-    "title": "Build around a landmark · Minecraft World",
-    "description": "Centre the map on a bridge or square. Leave room for the streets that lead to it. Building shapes depend on the available map data.",
+    "title": "Build a Manhattan city block in Minecraft",
+    "description": "A familiar skyline starts at street level. Use the avenue as a reference line to compare the footprints, heights and setbacks of a Manhattan block.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/nyc.webp",
-    "alt": "World · New York · 3D",
+    "alt": "A narrow, tree-lined Manhattan avenue between rows of stepped Minecraft towers",
     "canonical": "https://cartosketch.com/use-cases/minecraft-landmark-builds",
     "alternates": true,
     "schemas": []
   },
   "/use-cases/minecraft-real-terrain": {
-    "title": "Follow the terrain · Minecraft World",
-    "description": "Trace a river from bank to bank. Rotate the 3D preview to see how the streets climb away from the water.",
+    "title": "Follow the Reuss through Lucerne in Minecraft",
+    "description": "Follow the Reuss from the lake into Lucerne. The river gives you a level reference for reading the stepped banks and the streets behind them.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
-    "alt": "World · Lucerne · 3D",
+    "alt": "The red roof of Chapel Bridge and the Water Tower crossing the Reuss in a Minecraft world",
     "canonical": "https://cartosketch.com/use-cases/minecraft-real-terrain",
     "alternates": true,
     "schemas": []
@@ -1055,10 +1055,10 @@
     ]
   },
   "/real-world-minecraft-generator": {
-    "title": "Build a Minecraft world on Earth, the Moon or Mars",
-    "description": "Recreate streets and buildings on Earth, explore a lunar crater or climb a Martian volcano. Preview the surface in 3D and download a Minecraft Java Edition 1.20.4 save as a ZIP.",
+    "title": "Minecraft Java Map Generator for Real Places",
+    "description": "Turn a real street, river or skyline into a playable Minecraft Java Edition 1.20.4 world. Preview it in 3D and download the save as a ZIP.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
-    "alt": "World · Lucerne · 3D",
+    "alt": "The red roof of Chapel Bridge and the Water Tower crossing the Reuss in a Minecraft world",
     "canonical": "https://cartosketch.com/real-world-minecraft-generator",
     "alternates": true,
     "schemas": []

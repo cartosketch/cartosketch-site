@@ -2,7 +2,10 @@
 import type { Language } from '../../lib/urls'
 import copy from "../../i18n/Home.json"
 interface Props { lang:Language }
+import {worldStory,worldGuides} from '../../lib/world'
+import {localize} from '../../lib/urls'
 const {lang}=Astro.props
+const story=worldStory(lang)
 ---
 <section id="faq" class="py-20 bg-background border-t border-border">
   <div class="container mx-auto px-4">
@@ -80,6 +83,15 @@ const {lang}=Astro.props
         </summary>
         <div class="px-5 md:px-6 pb-5 md:pb-6 -mt-1 text-muted-foreground leading-relaxed text-sm">{copy.textYesEveryNewAccountGets[lang]}</div>
       </details>
+      {story && <details class="group rounded-xl border border-border bg-card/50">
+        <summary class="flex cursor-pointer list-none items-center justify-between gap-4 p-5 font-heading font-semibold md:p-6 md:text-lg">
+          {story.expand}<span aria-hidden="true" class="text-xl text-primary group-open:rotate-45">+</span>
+        </summary>
+        <div class="space-y-3 px-5 pb-5 leading-relaxed md:px-6">
+          <p class="text-muted-foreground">{story.answer}</p>
+          <a href={localize(lang,worldGuides[1])} class="text-primary underline underline-offset-4">{story.sizes}</a>
+        </div>
+      </details>}
     </div>
   </div>
 </section>

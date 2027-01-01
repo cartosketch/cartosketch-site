@@ -1,13 +1,16 @@
 ---
 title: Importa un ZIP de World en Minecraft Java Edition
-description: World V3 solo crea partidas para Java Edition 1.20.4. Localiza la carpeta correcta, resuelve problemas de visibilidad y recupera descargas antiguas.
+description: "Los nuevos mundos son archivos ZIP para Minecraft Java Edition 1.20.4. Localiza la carpeta saves y abre partidas antiguas de Bedrock o Luanti."
 category: Guía de mundos
 date: '2026-07-15'
-updated: '2026-12-29'
+updated: '2027-01-01'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
+aiDisclosure: "Antes de crear tu mundo, revisa todo el mapa visible. La vista 3D muestra la superficie de la partida terminada."
 ---
+
+Para un ZIP nuevo, sigue los pasos de Java. Si ya tienes una partida de Bedrock o Luanti, [consulta los formatos antiguos](#bedrock-luanti).
 
 ## Minecraft Java Edition 1.20.4
 
