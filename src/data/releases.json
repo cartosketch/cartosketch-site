@@ -1,5 +1,33 @@
 [
   {
+    "date": "2027-01-01",
+    "title": {
+      "en": "Expand your Minecraft world from 512 m to 1,024 m",
+      "zh": "把你的 Minecraft 世界从 512 米扩建到 1024 米",
+      "de": "Deine Minecraft-Welt von 512 auf 1.024 m erweitern",
+      "es": "Amplía tu mundo de Minecraft de 512 a 1024 m",
+      "fr": "Agrandissez votre monde Minecraft de 512 à 1 024 m",
+      "it": "Espandi il tuo mondo Minecraft da 512 a 1.024 m",
+      "pt": "Expanda o seu mundo de Minecraft de 512 para 1024 m",
+      "ar": "وسّع عالمك في Minecraft من 512 إلى 1024 مترًا",
+      "ko": "Minecraft 세계를 512m에서 1,024m로 확장하세요",
+      "ja": "Minecraft のワールドを一辺 512 m から 1,024 m に拡張"
+    },
+    "summary": {
+      "en": "Open one of your 512 m Earth worlds. If you see Expand next to Download ZIP, select it to preview the extra 256 m on each side. Your original world stays intact at the center. You’ll pay 1 credit for the added area when the new version is ready. You can download either version from Version history.",
+      "zh": "打开你创建的 512 米地球世界。如果「下载 ZIP」旁有「扩建」按钮，点击即可预览向四周各延伸 256 米后的完整地图。原作居中保留，只为新增区域付费，新版本交付时扣 1 积分。原版和扩建版都可以从「版本历史」打开并下载。",
+      "de": "Öffne eine deiner 512 m großen Welten auf der Erde. Wenn neben dem ZIP-Download die Schaltfläche „Expand“ erscheint, kannst du dir die zusätzlichen 256 m auf jeder Seite in der Vorschau ansehen. Die ursprüngliche Welt bleibt in der Mitte unverändert. Sobald die neue Version fertig ist, zahlst du 1 Credit für die zusätzliche Fläche. Beide Versionen kannst du über den Versionsverlauf herunterladen.",
+      "es": "Abre uno de tus mundos de la Tierra de 512 m de lado. Si ves «Expand» junto a la descarga del ZIP, pulsa el botón para ver los 256 m que se añadirán a cada lado. El mundo original se conserva intacto en el centro. Cuando la nueva versión esté lista, pagarás 1 crédito por la zona añadida. Puedes descargar ambas versiones desde el historial.",
+      "fr": "Ouvrez l’un de vos mondes terrestres de 512 m de côté. Si le bouton « Expand » apparaît à côté du téléchargement du ZIP, sélectionnez-le pour prévisualiser les 256 m ajoutés de chaque côté. Votre monde d’origine reste intact au centre. Seule la surface ajoutée vous coûte 1 crédit, débité à la livraison. Les deux versions sont téléchargeables depuis l’historique.",
+      "it": "Apri uno dei tuoi mondi sulla Terra di 512 m per lato. Se accanto al pulsante per scaricare lo ZIP trovi «Expand», selezionalo per vedere in anteprima i 256 m in più su ogni lato. Il mondo originale rimane intatto al centro. Alla consegna della nuova versione paghi 1 credito per la sola area aggiunta. Puoi scaricare entrambe le versioni dalla cronologia.",
+      "pt": "Abra um dos seus mundos da Terra com 512 m de lado. Se vir «Expand» junto à opção de descarregar o ZIP, selecione esse botão para pré-visualizar os 256 m adicionais de cada lado. O mundo original mantém-se intacto no centro. Quando a nova versão estiver pronta, paga 1 crédito apenas pela área acrescentada. Pode descarregar ambas as versões no histórico.",
+      "ar": "افتح أحد عوالمك على الأرض بطول ضلع 512 مترًا. إذا ظهر زر «Expand» بجوار زر تنزيل ملف ZIP، فاضغط عليه لمعاينة الخريطة بعد إضافة 256 مترًا من كل جانب. يبقى عالمك الأصلي كما هو في الوسط. يُخصم رصيد واحد مقابل المساحة المضافة فقط عند تسليم النسخة الجديدة. يمكنك تنزيل النسختين من سجلّ الإصدارات.",
+      "ko": "직접 만든 지구 세계 중 한 변이 512m인 세계를 여세요. ZIP 다운로드 옆에 ‘Expand’ 버튼이 보이면 눌러서 사방으로 256m씩 넓어진 지도를 미리 볼 수 있습니다. 기존 세계는 중앙에 그대로 유지됩니다. 새 버전이 완성되면 추가된 영역에 대해서만 1크레딧이 차감됩니다. 버전 기록에서 두 버전 모두 다운로드할 수 있습니다.",
+      "ja": "自分で作成した一辺 512 m の地球のワールドを開きます。ZIP ダウンロードの横に「Expand」が表示されていれば、タップして四方にそれぞれ 256 m 広がった地図をプレビューできます。元のワールドは中央にそのまま残ります。新しいバージョンの完成時に、追加エリアの分だけ 1 クレジットが引かれます。どちらのバージョンも履歴からダウンロードできます。"
+    },
+    "sections": []
+  },
+  {
     "date": "2026-12-30",
     "title": {
       "en": "Diorama and World on the homepage",
