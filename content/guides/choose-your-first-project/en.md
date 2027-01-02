@@ -1,6 +1,6 @@
 ---
 title: "Five ways to remember a place. Which one fits your trip?"
-description: "Compare a Diorama model and a Minecraft Java World in Lucerne, or choose Map, Route or Photo for an illustration of your trip."
+description: "Compare a Diorama model and a Minecraft World in Lucerne, or choose Map, Route or Photo for an illustration of your trip."
 category: "Getting started"
 date: "2026-12-15"
 author: "Jack Pan"
@@ -27,10 +27,10 @@ One afternoon in Florence could leave you with a photograph, a favourite street 
 
 ## Lucerne from the side or on foot?
 
-:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Side view of the bridge deck and supports in a Lucerne miniature" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Block surface preview of Lucerne" rightLabel="World · Java ZIP" caption="Two different views of Lucerne. Look under the bridge in the miniature. Use the surface preview to plan a walk, then check the crossing in the game."
+:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Side view of the bridge deck and supports in a Lucerne miniature" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Block surface preview of Lucerne" rightLabel="World · 3D" caption="Two different views of Lucerne. Look under the bridge in the miniature. Use the surface preview to plan a walk, then check the crossing in the game."
 :::
 
-For a 3D model, [rotate the Diorama](/guides/create-a-3d-city-diorama) and keep its GLB. To explore on foot, [check your Minecraft edition](/guides/minecraft-world-java-vs-bedrock) and [import the save](/guides/turn-any-location-into-a-minecraft-world).
+For a 3D model, [rotate the Diorama](/guides/create-a-3d-city-diorama) and keep its GLB. To explore on foot, [check your download format](/guides/minecraft-world-java-vs-bedrock) and [import the save](/guides/turn-any-location-into-a-minecraft-world).
 
 Both use the entire visible map. Diorama · At 256 m, Standard costs 2 credits and Detailed costs 5. At 512 m, the prices are 3 and 8 credits respectively. On Earth, [World](/real-world-minecraft-generator) costs 1 credit for 512 m, 2 for 1024 m or 3 for 2048 m. Pay on delivery.
 

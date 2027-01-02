@@ -1,9 +1,9 @@
 ---
 title: 'Cartosketch vs. BuildTheEarth: 개인 월드 생성과 공동 건축 프로젝트'
-description: "BuildTheEarth는 지구를 1:1로 재현하는 공동 프로젝트입니다. Cartosketch는 화면에 보이는 지도를 한 블록당 2m인 개인 Java 월드로 만듭니다."
+description: "BuildTheEarth는 지구를 1:1로 재현하는 공동 프로젝트입니다. Cartosketch는 화면에 보이는 지도를 한 블록당 2m인 개인 월드로 만듭니다."
 category: 비교
 date: '2026-07-16'
-updated: '2026-12-26'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/nyc.webp
@@ -17,8 +17,8 @@ coverImage: /content-examples/2026-12/world/nyc.webp
 
 ## Cartosketch가 적합한 경우
 
-명소로 이어지는 거리도 화면에 담으세요. Cartosketch는 스폰 지점을 자동으로 정합니다. **Worlds**에서 지표면을 3D로 확인하고 Java 저장 파일을 ZIP으로 받으세요.
+명소로 향하는 거리까지 지도에 담으세요. Cartosketch가 스폰 지점을 자동으로 설정합니다. **Worlds**에서 지형을 3D로 살펴보고 게임에 맞는 다운로드 형식을 선택하세요.
 
 - [실제 장소로 Minecraft 월드 만들기](/guides/turn-any-location-into-a-minecraft-world)
 - [Minecraft 월드 크기는 어떻게 고를까요?](/guides/choose-the-right-area-for-your-minecraft-world)
-- [World ZIP을 Minecraft Java Edition으로 가져오기](/guides/minecraft-world-java-vs-bedrock)
+- [Minecraft 또는 Luanti로 월드 가져오기](/guides/minecraft-world-java-vs-bedrock)

@@ -22,7 +22,7 @@ updated: '2027-01-02'
 | 회전 또는 다운로드할 3D 모델 | Diorama | 거리 또는 랜드마크와 그 도시 |
 | 재생 가능한 저장 | World | 천체와 지명 또는 거리와 도시 이름 |
 
-Minecraft 스타일의 이미지는 Map을, Minecraft Java Edition 1.20.4에서 플레이할 수 있는 저장 파일은 World를 선택하세요.
+Minecraft 스타일의 그림은 Map을, Minecraft 또는 Luanti에서 플레이할 월드는 World를 선택하세요.
 
 ## 생성 채팅을 시작합니다
 
@@ -54,6 +54,8 @@ GeoJSON 레이어를 추가하려면 [Map](/dash/maps/new)를 직접 열고 최�
 프로젝트의 진행 상황을 확인하십시오. 배송이 크레딧을 기다리고 있는 경우 24시간 이내에 충전하고 **Settle**를 선택하십시오.
 
 무료 이미지 다운로드는 워터마크가 있는 jpeg입니다. 유료 액세스 또는 기존 Clean-Download 권한이 원래 PNG를 제공합니다.
+
+**Java Edition · ZIP**
 
 세계가 준비되면 3D에서 표면을 미리 보고 **Download ZIP**를 선택합니다. `Cartosketch` 폴더를 Minecraft Java Edition `saves` 폴더에 추출한 다음 싱글 플레이어에서 엽니다.
 

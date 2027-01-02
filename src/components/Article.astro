@@ -25,7 +25,7 @@ const story=worldStory(lang)
 const focusedGuide=story && worldGuides.includes(path)
 const showWorldGuide = target===createWorld || slug==='create-with-ai-chat' || slug==='minecraft-style-map-art'
 const { t:world, cases }=worldContent(lang)
-const worldGuidesWithInstall=["/guides/minecraft-world-java-vs-bedrock","/guides/turn-any-location-into-a-minecraft-world"]
+const worldGuidesWithInstall=["/guides/minecraft-world-java-vs-bedrock","/guides/turn-any-location-into-a-minecraft-world","/guides/create-with-ai-chat"]
 const preview=target===createWorld && cases.find(c=>data.coverImage==='/content-examples/2026-12/world/'+c.image+'.webp')
 const city=target.startsWith('/dash/dioramas')
 const photo=target.startsWith('/dash/photos')

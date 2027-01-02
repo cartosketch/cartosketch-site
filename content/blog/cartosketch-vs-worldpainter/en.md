@@ -3,7 +3,7 @@ title: 'Cartosketch vs. WorldPainter: A Real Place or Terrain You Design?'
 description: Cartosketch starts from a small real location and generates a playable world. WorldPainter suits creators who want to shape terrain themselves with desktop tools.
 category: Comparison
 date: '2026-07-16'
-updated: '2026-12-26'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
@@ -23,4 +23,4 @@ A river bend makes a useful test. Choose Cartosketch to start with the mapped ba
 
 - [Create a Minecraft world from a real place](/guides/turn-any-location-into-a-minecraft-world)
 - [Which World size fits your Minecraft build?](/guides/choose-the-right-area-for-your-minecraft-world)
-- [Import a World ZIP into Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)
+- [Import a world into Minecraft or Luanti](/guides/minecraft-world-java-vs-bedrock)

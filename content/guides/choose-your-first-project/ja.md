@@ -1,6 +1,6 @@
 ---
 title: "旅先の思い出を残す五つの方法、あなたに合うのは？"
-description: "ルツェルンの Diorama モデルと Minecraft Java World を比較するか、旅行のイラストとして Map、Route、Photo を選択します。"
+description: "ルツェルンの Diorama モデルと Minecraft World を比較するか、旅行のイラストとして Map、Route、Photo を選択します。"
 category: "はじめに"
 date: "2026-12-15"
 author: "Jack Pan"
@@ -27,10 +27,10 @@ updated: '2027-01-02'
 
 ## ルツェルンは横からですか、それとも徒歩ですか？
 
-:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="ブリッジ デッキの側面図とルツェルンのミニチュアでのサポート" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Lucerne のブロック サーフェス プレビュー" rightLabel="World · Java ZIP" caption="ルツェルンの 2 つの異なるビュー。 ミニチュアの橋の下を見てください。 Surface プレビューを使用してウォークを計画し、ゲーム内の交差点を確認します。"
+:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="ブリッジ デッキの側面図とルツェルンのミニチュアでのサポート" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Lucerne のブロック サーフェス プレビュー" rightLabel="World · 3D" caption="ルツェルンの 2 つの異なるビュー。 ミニチュアの橋の下を見てください。 Surface プレビューを使用してウォークを計画し、ゲーム内の交差点を確認します。"
 :::
 
-[ジオラマを回転](/guides/create-a-3d-city-diorama)して GLB を保存できます。岸辺を歩くには [Minecraft のエディションを確認](/guides/minecraft-world-java-vs-bedrock)し、[セーブデータを読み込みます](/guides/turn-any-location-into-a-minecraft-world)。
+[ジオラマを回転](/guides/create-a-3d-city-diorama)して GLB を保存できます。岸辺を歩くには [ダウンロード形式を確認](/guides/minecraft-world-java-vs-bedrock)し、[セーブデータを読み込みます](/guides/turn-any-location-into-a-minecraft-world)。
 
 どちらも表示中の地図全体を使います。 Diorama · 256 m、512 m の順に、標準は 2、3 クレジット、詳細は 5、8 クレジットです。[World](/ja/real-world-minecraft-generator) の地球では 512 m、1024 m、2048 m の順に 1、2、3 クレジットです。完成時にのみ消費します。
 

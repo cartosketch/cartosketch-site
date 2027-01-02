@@ -5,11 +5,11 @@ category: 风格指南
 date: '2026-06-20'
 author: Jack Pan
 ctaHref: /dash/chats
-updated: '2026-12-26'
+updated: '2027-01-02'
 ---
 
 :::lead
-Minecraft 风格地图是一张二维图片。想在 Minecraft Java 版 1.20.4 里探索这个地点，请创建 [World](/dash/worlds/new)。
+Minecraft 风格地图是一张二维图片。想在 Minecraft 或 Luanti 里走进同一地点，可以创建 [World](/dash/worlds/new)。
 :::
 
 ## 已有风格示例

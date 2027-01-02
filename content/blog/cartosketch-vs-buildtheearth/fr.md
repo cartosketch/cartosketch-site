@@ -1,9 +1,9 @@
 ---
 title: 'Cartosketch ou BuildTheEarth : un monde personnel ou une construction collective ?'
-description: "BuildTheEarth réunit une communauté pour reproduire la Terre à l’échelle 1:1. Cartosketch crée une sauvegarde Java personnelle à partir de la carte visible, à raison de 2 mètres par bloc."
+description: "BuildTheEarth réunit une communauté pour reproduire la Terre à l’échelle 1:1. Cartosketch crée une sauvegarde personnelle à partir de la carte visible, à raison de 2 mètres par bloc."
 category: Comparatif
 date: '2026-07-16'
-updated: '2026-12-26'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/nyc.webp
@@ -17,8 +17,8 @@ Des téléchargements existent : la [page officielle](https://buildtheearth.net/
 
 ## Quand choisir Cartosketch
 
-Cadrez aussi les rues qui mènent au monument. Cartosketch place automatiquement le point d’apparition. Dans **Worlds**, examinez la surface en 3D et téléchargez votre sauvegarde Java au format ZIP.
+Gardez à l’écran les rues qui mènent au monument. Cartosketch définit automatiquement un point d’apparition. Dans **Worlds**, examinez le relief en 3D et choisissez le format de votre jeu.
 
 - [Créer un monde Minecraft à partir d’un lieu réel](/guides/turn-any-location-into-a-minecraft-world)
 - [Quelle taille choisir pour votre monde Minecraft ?](/guides/choose-the-right-area-for-your-minecraft-world)
-- [Importer un ZIP de World dans Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)
+- [Importer un monde dans Minecraft ou Luanti](/guides/minecraft-world-java-vs-bedrock)

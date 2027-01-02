@@ -5,7 +5,7 @@ category: 비교
 date: '2026-07-16'
 author: Jack Pan
 ctaHref: /dash/worlds/new
-updated: '2026-12-29'
+updated: '2027-01-02'
 coverImage: /content-examples/2026-12/world/prague.webp
 ---
 
@@ -15,10 +15,10 @@ coverImage: /content-examples/2026-12/world/prague.webp
 
 ## Cartosketch World V3
 
-명소로 이어지는 거리도 화면에 담으세요. Cartosketch는 스폰 지점을 자동으로 정합니다. **Worlds**에서 지표면을 3D로 확인하고 Java 저장 파일을 ZIP으로 받으세요.
+명소로 향하는 거리까지 지도에 담으세요. Cartosketch가 스폰 지점을 자동으로 설정합니다. **Worlds**에서 지형을 3D로 살펴보고 게임에 맞는 다운로드 형식을 선택하세요.
 
 지구에서 집 앞 거리는 512 m, 주변 동네는 1024 m, 긴 산책로는 2048 m를 선택해 보세요.
 
 - [실제 장소로 Minecraft 월드 만들기](/guides/turn-any-location-into-a-minecraft-world)
 - [Minecraft 월드 크기는 어떻게 고를까요?](/guides/choose-the-right-area-for-your-minecraft-world)
-- [World ZIP을 Minecraft Java Edition으로 가져오기](/guides/minecraft-world-java-vs-bedrock)
+- [Minecraft 또는 Luanti로 월드 가져오기](/guides/minecraft-world-java-vs-bedrock)

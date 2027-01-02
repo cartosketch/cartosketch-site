@@ -5,7 +5,7 @@ category: مقارنة
 date: '2026-07-16'
 author: Jack Pan
 ctaHref: /dash/worlds/new
-updated: '2026-12-29'
+updated: '2027-01-02'
 coverImage: /content-examples/2026-12/world/prague.webp
 ---
 
@@ -15,10 +15,10 @@ coverImage: /content-examples/2026-12/world/prague.webp
 
 ## Cartosketch World V3
 
-أظهر الشوارع المؤدية إلى المعلم في المشهد. يحدد Cartosketch نقطة الظهور تلقائيًا. في **Worlds** يمكنك معاينة السطح بالأبعاد الثلاثة وتنزيل ملف حفظ Java بصيغة ZIP.
+أبقِ الشوارع المؤدية إلى المعلم ضمن الخريطة. يحدد Cartosketch نقطة الظهور تلقائيًا. عاين السطح بالأبعاد الثلاثة في **Worlds** واختر صيغة التنزيل المناسبة للعبتك.
 
 على الأرض، اختر 512 مترًا لشارعك أو 1024 مترًا للحيّ أو 2048 مترًا لمسار أطول.
 
 - [أنشئ عالم Minecraft من مكان حقيقي](/guides/turn-any-location-into-a-minecraft-world)
 - [أي حجم يناسب عالمك في Minecraft؟](/guides/choose-the-right-area-for-your-minecraft-world)
-- [استيراد ملف World المضغوط إلى Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)
+- [استيراد عالم في Minecraft أو Luanti](/guides/minecraft-world-java-vs-bedrock)

@@ -5,11 +5,11 @@ category: Guide de style
 date: '2026-06-20'
 author: Jack Pan
 ctaHref: /dash/chats
-updated: '2026-12-26'
+updated: '2027-01-02'
 ---
 
 :::lead
-Une carte de style Minecraft est une image 2D. Pour explorer le lieu dans Minecraft Java Edition 1.20.4, créez un [World](/dash/worlds/new).
+Une carte de style Minecraft est une image en 2D. Pour explorer le même lieu dans Minecraft ou Luanti, créez un [World](/dash/worlds/new).
 :::
 
 ## Exemples de style existants

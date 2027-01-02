@@ -22,7 +22,7 @@ Comece um mapa com um lugar, uma rota com sua pista gravada ou um mundo com um m
 | Um modelo 3D para girar ou baixar | Diorama | uma rua ou marco e sua cidade |
 | Um salvamento jogável | World | Um astro e um local ou uma rua e a cidade |
 
-Escolha Map para uma imagem ao estilo de Minecraft ou World para um mundo jogável no Minecraft Java Edition 1.20.4.
+Escolha Map para uma imagem ao estilo Minecraft ou World para um mundo jogável no Minecraft ou no Luanti.
 
 ## Iniciar um bate-papo de criação
 
@@ -54,6 +54,8 @@ Para adicionar uma camada GeoJSON, abra [Map](/dash/maps/new) diretamente e use 
 Verifique o progresso do projeto. Se a entrega estiver aguardando créditos, complete em 24 horas e selecione **Settle**.
 
 Os downloads gratuitos de imagens são JPEGs com marca d'água. O acesso pago ou um direito de download limpo existente fornece o PNG original.
+
+**Java Edition · ZIP**
 
 Quando seu mundo estiver pronto, visualize a superfície em 3D e selecione **Download ZIP**. Extraia a pasta `Cartosketch` em sua pasta Minecraft Java Edition `saves` e abra-a no singleplayer.
 

@@ -1,9 +1,9 @@
 ---
 title: 'Cartosketch مقابل BuildTheEarth: عالم شخصي أم مشروع بناء جماعي؟'
-description: "يتعاون مجتمع BuildTheEarth لإعادة بناء الأرض بمقياس 1:1. يحوّل Cartosketch الخريطة الظاهرة إلى ملف حفظ Java شخصي بمقياس مترين لكل كتلة."
+description: "يتعاون مجتمع BuildTheEarth لإعادة بناء الأرض بمقياس 1:1. يحوّل Cartosketch الخريطة الظاهرة إلى ملف حفظ شخصي بمقياس مترين لكل كتلة."
 category: مقارنة
 date: '2026-07-16'
-updated: '2026-12-26'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/nyc.webp
@@ -17,8 +17,8 @@ coverImage: /content-examples/2026-12/world/nyc.webp
 
 ## متى تختار Cartosketch
 
-أظهر الشوارع المؤدية إلى المعلم في المشهد. يحدد Cartosketch نقطة الظهور تلقائيًا. في **Worlds** يمكنك معاينة السطح بالأبعاد الثلاثة وتنزيل ملف حفظ Java بصيغة ZIP.
+أبقِ الشوارع المؤدية إلى المعلم ضمن الخريطة. يحدد Cartosketch نقطة الظهور تلقائيًا. عاين السطح بالأبعاد الثلاثة في **Worlds** واختر صيغة التنزيل المناسبة للعبتك.
 
 - [أنشئ عالم Minecraft من مكان حقيقي](/guides/turn-any-location-into-a-minecraft-world)
 - [أي حجم يناسب عالمك في Minecraft؟](/guides/choose-the-right-area-for-your-minecraft-world)
-- [استيراد ملف World المضغوط إلى Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)
+- [استيراد عالم في Minecraft أو Luanti](/guides/minecraft-world-java-vs-bedrock)

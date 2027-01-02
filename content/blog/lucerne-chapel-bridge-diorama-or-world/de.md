@@ -3,7 +3,7 @@ title: "Luzerns Kapellbrücke aus der Vogelperspektive und zu Fuß"
 description: "Wohin dreht sich die Brücke? Wo kann man den Fluss durch die Pfosten sehen? Versuchen Sie, eine überdachte Kreuzung in Luzern zu erkunden."
 category: "Beobachtungen"
 date: "2026-12-28"
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: "Jack Pan"
 readingTime: "3 Min. Lesezeit"
 coverImage: "/content-examples/2026-12/diorama/lucerne-side.jpg"
@@ -15,7 +15,7 @@ aiDisclosure: "Die Miniatur hat KI-unterstützte Details. Die Laufschüsse werde
 Das spitze Dach des Wasserturms ist ein gutes Lesezeichen. Finde es in der Miniatur. Stellen Sie sich dann vor, Sie stehen unter dem Dach der Brücke. Wie lange könnten Sie den Turm in Sichtweite halten?
 :::
 
-:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Seitenansicht des Brückendecks und unterstützt in einer Luzerner Miniatur" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Blockoberflächenvorschau von Luzern" rightLabel="World · Java ZIP" caption="Zwei verschiedene Ansichten von Luzern. Schauen Sie in der Miniatur unter die Brücke. Planen Sie einen Spaziergang mit der Oberflächenvorschau und überprüfen Sie die Kreuzung im Spiel."
+:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Seitenansicht des Brückendecks und unterstützt in einer Luzerner Miniatur" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Blockoberflächenvorschau von Luzern" rightLabel="World · 3D" caption="Zwei verschiedene Ansichten von Luzern. Schauen Sie in der Miniatur unter die Brücke. Planen Sie einen Spaziergang mit der Oberflächenvorschau und überprüfen Sie die Kreuzung im Spiel."
 :::
 
 ## Finde die Wende
@@ -34,11 +34,11 @@ Beobachten Sie jetzt das Wasser statt des Daches. Auf dem Weg dorthin taucht zwi
 :::youtube key="walk" note="Die Kamera folgt 191 aufgezeichneten Positionen. Tempo und Blickwinkel wurden für die 3D-Wiedergabe angepasst. Nur dieser Weg wurde getestet."
 :::
 
-Eine Oberflächenvorschau zeigt das Dach. Um die darunter liegende Passage zu testen, [Erstellen Sie ein World](/dash/worlds/new) und [Importieren Sie seine kreative Speicherung](/guides/turn-any-location-into-a-minecraft-world) in Minecraft Java Edition 1.20.4. Versuchen Sie es von der Straße aus. Überprüfen Sie den ersten Schritt zur Brücke, bevor Sie den ganzen Weg gehen.
+Eine Oberflächenvorschau zeigt das Dach. Um die darunter liegende Passage zu testen, [Erstellen Sie ein World](/dash/worlds/new) und [Importieren Sie seine kreative Speicherung](/guides/turn-any-location-into-a-minecraft-world). Versuchen Sie es von der Straße aus. Überprüfen Sie den ersten Schritt zur Brücke, bevor Sie den ganzen Weg gehen.
 
 ## Welche Datei sollten Sie senden?
 
-Verschicke für das Modell die Diorama-ZIP mit der GLB-Datei. Wollt ihr gemeinsam über die Brücke gehen, [prüft die Minecraft-Edition](/guides/minecraft-world-java-vs-bedrock), bevor ihr die World-ZIP teilt.
+Für das Modell verschickst du das Diorama-ZIP mit der GLB-Datei. Möchtet ihr zusammen über die Brücke gehen, [prüfe das benötigte Format](/guides/minecraft-world-java-vs-bedrock), bevor du den Spielstand verschickst.
 
 Beide nutzen die gesamte sichtbare Karte. Diorama · Für 256 m und 512 m kostet Standard 2 bzw. 3 Credits, die Detailmodellierung 5 bzw. 8 Credits. Bei [World](/de/real-world-minecraft-generator) kosten auf der Erde 512 m, 1024 m und 2048 m jeweils 1, 2 und 3 Credits. Abgerechnet wird bei Lieferung.
 

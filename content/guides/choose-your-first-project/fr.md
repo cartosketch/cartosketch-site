@@ -1,6 +1,6 @@
 ---
 title: "Cinq façons de garder un souvenir de voyage. Laquelle vous convient ?"
-description: "Comparez un modèle Diorama et un Minecraft Java World à Lucerne, ou choisissez Map, Route ou Photo pour une illustration de votre voyage."
+description: "Comparez un modèle Diorama et un Minecraft World à Lucerne, ou choisissez Map, Route ou Photo pour une illustration de votre voyage."
 category: "Premiers pas"
 date: "2026-12-15"
 author: "Jack Pan"
@@ -27,10 +27,10 @@ Un après-midi à Florence pourrait vous laisser une photo, un coin de rue préf
 
 ## Lucerne de côté ou à pied ?
 
-:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Vue latérale du tablier du pont et des supports dans une miniature de Lucerne" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Aperçu de la surface de bloc de Lucerne" rightLabel="World · Java ZIP" caption="Deux vues différentes de Lucerne. Regardez sous le pont dans la miniature. Utilisez l'aperçu de la surface pour planifier une promenade, puis vérifiez le passage à niveau dans le jeu."
+:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Vue latérale du tablier du pont et des supports dans une miniature de Lucerne" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Aperçu de la surface de bloc de Lucerne" rightLabel="World · 3D" caption="Deux vues différentes de Lucerne. Regardez sous le pont dans la miniature. Utilisez l'aperçu de la surface pour planifier une promenade, puis vérifiez le passage à niveau dans le jeu."
 :::
 
-[Faites pivoter le diorama](/guides/create-a-3d-city-diorama) et conservez le GLB. Pour marcher sur la rive, [vérifiez votre édition de Minecraft](/guides/minecraft-world-java-vs-bedrock) et [importez la sauvegarde](/guides/turn-any-location-into-a-minecraft-world).
+[Faites pivoter le diorama](/guides/create-a-3d-city-diorama) et conservez le GLB. Pour marcher sur la rive, [vérifiez le format de téléchargement](/guides/minecraft-world-java-vs-bedrock) et [importez la sauvegarde](/guides/turn-any-location-into-a-minecraft-world).
 
 Les deux utilisent toute la carte visible. Diorama · Pour 256 m et 512 m, le mode standard coûte respectivement 2 et 3 crédits, le mode détaillé 5 et 8 crédits. Sur Terre, [World](/fr/real-world-minecraft-generator) coûte 1 crédit pour 512 m, 2 pour 1024 m ou 3 pour 2048 m. Les crédits sont débités à la livraison.
 

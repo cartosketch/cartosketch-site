@@ -22,7 +22,7 @@ Starten Sie eine Karte mit einem Ort, einer Route mit Ihrem aufgezeichneten Trac
 | Ein 3D-Modell zum Drehen oder Herunterladen | Diorama | eine Straße oder ein Wahrzeichen und seine Stadt |
 | Eine spielbare Speicherung | World | Himmelskörper und Ort oder Straße und Stadt |
 
-Wähle Map für ein Bild im Minecraft-Stil oder World für einen spielbaren Spielstand in Minecraft Java Edition 1.20.4.
+Wähle Map für ein Bild im Minecraft-Stil oder World für eine spielbare Welt in Minecraft oder Luanti.
 
 ## Starten Sie einen Erstellungs-Chat
 
@@ -54,6 +54,8 @@ Um eine GeoJSON-Ebene hinzuzufügen, öffnen Sie [Map](/dash/maps/new) direkt un
 Überprüfen Sie den Fortschritt im Projekt. Wenn die Lieferung auf Guthaben wartet, füllen Sie sie innerhalb von 24 Stunden auf und wählen Sie **Settle**.
 
 Kostenlose Bild-Downloads sind JPEGs mit Wasserzeichen. Bezahlter Zugriff oder eine vorhandene Clean-Download-Berechtigung liefert das Original PNG.
+
+**Java Edition · ZIP**
 
 Wenn Ihre Welt fertig ist, sehen Sie sich die Oberfläche in 3D an und wählen Sie **Download ZIP** aus. Extrahieren Sie den Ordner `Cartosketch` in Ihren Minecraft Java Edition `saves`-Ordner und öffnen Sie ihn dann im Einzelspielermodus.
 

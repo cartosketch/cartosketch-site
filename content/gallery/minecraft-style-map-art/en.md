@@ -5,11 +5,11 @@ category: Style Guide
 date: '2026-06-20'
 author: Jack Pan
 ctaHref: /dash/chats
-updated: '2026-12-26'
+updated: '2027-01-02'
 ---
 
 :::lead
-A Minecraft-style map is a 2D image. To explore the place in Minecraft Java Edition 1.20.4, create a [World](/dash/worlds/new).
+A Minecraft-style map is a 2D image. To walk around the same place in Minecraft or Luanti, create a [World](/dash/worlds/new).
 :::
 
 ## Existing style examples

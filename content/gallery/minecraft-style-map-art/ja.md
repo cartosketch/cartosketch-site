@@ -5,11 +5,11 @@ category: スタイルガイド
 date: '2026-06-20'
 author: Jack Pan
 ctaHref: /dash/chats
-updated: '2026-12-26'
+updated: '2027-01-02'
 ---
 
 :::lead
-Minecraft 風の地図は 2D 画像です。Minecraft Java Edition 1.20.4 で探索するには [World](/dash/worlds/new) を作成します。
+Minecraft 風の地図は 2D 画像です。同じ場所を Minecraft や Luanti で歩くには、[World](/dash/worlds/new) を作成します。
 :::
 
 ## 既存のスタイル例

@@ -27,10 +27,10 @@ updated: '2027-01-02'
 
 ## 卢塞恩的桥，想从侧面看还是走上去？
 
-:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="从侧面看卢塞恩微缩模型的桥面和支撑" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="卢塞恩方块世界的地表预览" rightLabel="World · Java ZIP" caption="两张图取景不同。左图可以观察桥下的空隙，右图是地表预览，实际通行情况要在游戏里检查。"
+:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="从侧面看卢塞恩微缩模型的桥面和支撑" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="卢塞恩方块世界的地表预览" rightLabel="World · 3D" caption="两张图取景不同。左图可以观察桥下的空隙，右图是地表预览，实际通行情况要在游戏里检查。"
 :::
 
-想看清桥墩，可以[旋转微缩模型](/guides/create-a-3d-city-diorama)，把 GLB 下载到本地。想沿岸散步，先[核对游戏版本](/guides/minecraft-world-java-vs-bedrock)，再[导入存档](/guides/turn-any-location-into-a-minecraft-world)。
+想看清桥墩，可以[旋转微缩模型](/guides/create-a-3d-city-diorama)，把 GLB 下载到本地。想沿岸散步，先[核对下载格式](/guides/minecraft-world-java-vs-bedrock)，再[导入存档](/guides/turn-any-location-into-a-minecraft-world)。
 
 两种作品都使用整张可见地图。 Diorama · 256 米和 512 米两档，标准建模分别需 2、3 积分，精细建模分别需 5、8 积分。[World](/zh/real-world-minecraft-generator) 的地球档位为 512 米、1024 米和 2048 米，分别需要 1、2 和 3 积分。成功交付才扣点。
 

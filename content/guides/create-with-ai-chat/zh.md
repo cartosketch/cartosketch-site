@@ -22,7 +22,7 @@ updated: '2027-01-02'
 | 可旋转、下载的三维模型 | Diorama 微缩景观 | 街道或地标，以及所在城市 |
 | 可玩的游戏存档 | World 世界 | 星球和地标，或街道和城市 |
 
-想要 Minecraft 风格的图片，选择 Map。想在游戏里探索，选择 World，生成 Minecraft Java 版 1.20.4 的可玩存档。
+想画一张 Minecraft 风格的图片，选择 Map。想在 Minecraft 或 Luanti 里探索，选择 World。
 
 ## 开始创建对话
 
@@ -54,6 +54,8 @@ Map 和 Route 先选风格与构图。免费权限生成 1K；Plus/Pro 或有积
 从项目里查看进度。如果交付时余额不足，24 小时内补足积分并点击 **Settle**。
 
 免费图片下载为带水印 JPEG；当前付费权限或作品已有的无水印下载权益可取得原始 PNG。
+
+**Java Edition · ZIP**
 
 World 生成后，可以在线预览 3D 地表，再点 **Download ZIP** 下载存档。将压缩包里的 `Cartosketch` 文件夹解压到 Minecraft Java Edition 的 `saves` 目录，然后在单人游戏里打开。
 

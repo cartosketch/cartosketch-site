@@ -3,7 +3,7 @@ title: 'Cartosketch مقابل WorldPainter: مكان حقيقي أم تضاري
 description: ينشئ Cartosketch عالمًا قابلًا للعب من مساحة صغيرة لمكان حقيقي. يناسب WorldPainter من يريد تشكيل التضاريس بنفسه باستخدام أدوات سطح المكتب.
 category: مقارنة
 date: '2026-07-16'
-updated: '2026-12-26'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
@@ -23,4 +23,4 @@ coverImage: /content-examples/2026-12/world/lucerne.webp
 
 - [أنشئ عالم Minecraft من مكان حقيقي](/guides/turn-any-location-into-a-minecraft-world)
 - [أي حجم يناسب عالمك في Minecraft؟](/guides/choose-the-right-area-for-your-minecraft-world)
-- [استيراد ملف World المضغوط إلى Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)
+- [استيراد عالم في Minecraft أو Luanti](/guides/minecraft-world-java-vs-bedrock)

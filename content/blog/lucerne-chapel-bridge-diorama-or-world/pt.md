@@ -3,7 +3,7 @@ title: "A Ponte da Capela de Lucerna vista do alto e a pé"
 description: "Para onde gira a ponte? Onde você pode ver o rio através dos postes? Experimente duas maneiras de explorar uma travessia coberta em Lucerna."
 category: "Notas de campo"
 date: "2026-12-28"
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: "Jack Pan"
 readingTime: "3 min de leitura"
 coverImage: "/content-examples/2026-12/diorama/lucerne-side.jpg"
@@ -15,7 +15,7 @@ aiDisclosure: "A miniatura tem detalhes assistidos por IA. As fotos são editada
 O telhado pontiagudo da torre de água é um bom marcador. Encontre-o em miniatura. Então imagine ficar sob o telhado da ponte. Por quanto tempo você seria capaz de manter a torre à vista?
 :::
 
-:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Vista lateral do deck da ponte e suportes em uma miniatura de Lucerna" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Bloqueie a visualização da superfície de Lucerna" rightLabel="World · Java ZIP" caption="Duas vistas diferentes de Lucerna. Olhe sob a ponte na miniatura. Use a pré-visualização da superfície para planejar uma caminhada e, em seguida, verifique a travessia do jogo."
+:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Vista lateral do deck da ponte e suportes em uma miniatura de Lucerna" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Bloqueie a visualização da superfície de Lucerna" rightLabel="World · 3D" caption="Duas vistas diferentes de Lucerna. Olhe sob a ponte na miniatura. Use a pré-visualização da superfície para planejar uma caminhada e, em seguida, verifique a travessia do jogo."
 :::
 
 ## Encontre a volta
@@ -34,11 +34,11 @@ Agora observe a água em vez do telhado. No caminho, uma lasca brilhante de rio 
 :::youtube key="walk" note="A câmara segue as 191 posições registadas durante a travessia. O ritmo e os ângulos foram ajustados para a reconstituição 3D. Só este percurso foi testado."
 :::
 
-Uma prévia da superfície mostra o telhado. Para testar a passagem abaixo dela, [Crie um World](/dash/worlds/new) e [Importe seu save criativo](/guides/turn-any-location-into-a-minecraft-world) em Minecraft Java Edition 1.20.4. Tente começar na rua. Verifique o primeiro passo para a ponte antes de caminhar o caminho todo.
+Uma prévia da superfície mostra o telhado. Para testar a passagem abaixo dela, [Crie um World](/dash/worlds/new) e [Importe seu save criativo](/guides/turn-any-location-into-a-minecraft-world). Tente começar na rua. Verifique o primeiro passo para a ponte antes de caminhar o caminho todo.
 
 ## Qual arquivo você deve enviar?
 
-Para partilhar o modelo, envie o ZIP de Diorama com o GLB. Para atravessarem a ponte juntos, [confirme a edição de Minecraft](/guides/minecraft-world-java-vs-bedrock) antes de enviar o ZIP de World.
+Para o modelo, envie o ZIP de Diorama com o GLB. Para atravessarem a ponte juntos, [confirme o formato de que o seu amigo precisa](/guides/minecraft-world-java-vs-bedrock) antes de enviar o ficheiro do mundo.
 
 Ambos usam todo o mapa visível. Diorama · Para 256 m e 512 m, o modo padrão custa 2 e 3 créditos, respetivamente, e o modo detalhado custa 5 e 8 créditos. Na Terra, [World](/pt/real-world-minecraft-generator) custa 1 crédito para 512 m, 2 para 1024 m ou 3 para 2048 m. Só paga na entrega.
 

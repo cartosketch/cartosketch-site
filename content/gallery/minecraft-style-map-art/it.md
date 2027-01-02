@@ -5,11 +5,11 @@ category: Guida allo stile
 date: '2026-06-20'
 author: Jack Pan
 ctaHref: /dash/chats
-updated: '2026-12-26'
+updated: '2027-01-02'
 ---
 
 :::lead
-Una mappa in stile Minecraft è un’immagine 2D. Per esplorare il luogo in Minecraft Java Edition 1.20.4 crea un [World](/dash/worlds/new).
+Una mappa in stile Minecraft è un’immagine 2D. Per esplorare lo stesso luogo in Minecraft o Luanti, crea un [World](/dash/worlds/new).
 :::
 
 ## Esempi di stile esistenti

@@ -5,11 +5,11 @@ category: دليل الأسلوب
 date: '2026-06-20'
 author: Jack Pan
 ctaHref: /dash/chats
-updated: '2026-12-26'
+updated: '2027-01-02'
 ---
 
 :::lead
-الخريطة بأسلوب Minecraft صورة ثنائية الأبعاد. لاستكشاف المكان في Minecraft Java Edition 1.20.4، أنشئ [World](/dash/worlds/new).
+الخريطة بأسلوب Minecraft صورة ثنائية الأبعاد. لاستكشاف المكان نفسه في Minecraft أو Luanti، أنشئ عالمًا عبر [World](/dash/worlds/new).
 :::
 
 ## أمثلة أسلوب سابقة

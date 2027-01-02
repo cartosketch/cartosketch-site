@@ -4,7 +4,7 @@
 
 | 文档 | 用途 |
 | --- | --- |
-| [Astro 与 Cloudflare Pages](astro_pages.md) | 核对匿名访问与渠道分类、首页双入口、World 下载格式、案例标注与扩建说明、行星案例范围与报价、静态路由、原生 Pages 构建、预览隔离、爬虫规则、发布和回退。 |
+| [Astro 与 Cloudflare Pages](astro_pages.md) | 核对匿名访问与渠道分类、首页双入口、World 下载格式与文案核对、案例标注及扩建说明、行星案例范围与报价、静态路由、原生 Pages 构建、预览隔离、爬虫规则、发布和回退。 |
 | [内容与多语言](blog_content_and_i18n.md) | 编写文章、引用公开视频、核对多语言公共订阅、Pinterest 专用 RSS 去重与旧链接。 |
 | [阿拉伯语与 RTL](arabic_rtl_localization.md) | 核对文字方向、字体、混排与触屏交互。 |
 | [维护日志](log.md) | 跟踪文档变更。 |

@@ -9,7 +9,7 @@
     "schemas": []
   },
   "/": {
-    "title": "Cartosketch — 3D city miniatures and Minecraft Java worlds",
+    "title": "Cartosketch — 3D city miniatures and Minecraft and Luanti worlds",
     "description": "Turn your neighbourhood into a 3D model or create a Minecraft Java or Luanti world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles.",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "Notting Hill, London · Diorama",
@@ -314,7 +314,7 @@
   },
   "/about": {
     "title": "About Cartosketch — Built by Jack Pan",
-    "description": "Built by one person who loves maps · Jack Pan · 3D city miniatures and Minecraft Java worlds",
+    "description": "Built by one person who loves maps · Jack Pan · 3D city miniatures and Minecraft and Luanti worlds",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "Notting Hill, London · Diorama",
     "canonical": "https://cartosketch.com/about",
@@ -327,7 +327,7 @@
         "name": "Jack Pan",
         "url": "https://cartosketch.com/about",
         "jobTitle": "Founder",
-        "description": "Built by one person who loves maps · Jack Pan · 3D city miniatures and Minecraft Java worlds",
+        "description": "Built by one person who loves maps · Jack Pan · 3D city miniatures and Minecraft and Luanti worlds",
         "worksFor": {
           "@type": "Organization",
           "name": "Cartosketch",
@@ -353,7 +353,7 @@
         "@id": "https://cartosketch.com/about#aboutpage",
         "url": "https://cartosketch.com/about",
         "name": "About Cartosketch",
-        "description": "Built by one person who loves maps · Jack Pan · 3D city miniatures and Minecraft Java worlds",
+        "description": "Built by one person who loves maps · Jack Pan · 3D city miniatures and Minecraft and Luanti worlds",
         "inLanguage": "en",
         "mainEntity": {
           "@id": "https://cartosketch.com/#jack-pan"

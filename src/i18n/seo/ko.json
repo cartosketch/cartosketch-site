@@ -9,7 +9,7 @@
     "schemas": []
   },
   "/": {
-    "title": "Cartosketch — 3D 도시 모형과 Minecraft Java 월드",
+    "title": "Cartosketch — 3D 도시 모형과 Minecraft 및 Luanti 월드",
     "description": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 또는 Luanti 월드를 만들어 보세요. 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요.",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "런던 노팅힐 · Diorama",
@@ -314,7 +314,7 @@
   },
   "/about": {
     "title": "Cartosketch 소개 — Jack Pan 제작",
-    "description": "지도를 사랑하는 한 사람이 만들었습니다 · Jack Pan · 3D 도시 모형과 Minecraft Java 월드",
+    "description": "지도를 사랑하는 한 사람이 만들었습니다 · Jack Pan · 3D 도시 모형과 Minecraft 및 Luanti 월드",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "런던 노팅힐 · Diorama",
     "canonical": "https://cartosketch.com/ko/about",
@@ -327,7 +327,7 @@
         "name": "Jack Pan",
         "url": "https://cartosketch.com/ko/about",
         "jobTitle": "Founder",
-        "description": "지도를 사랑하는 한 사람이 만들었습니다 · Jack Pan · 3D 도시 모형과 Minecraft Java 월드",
+        "description": "지도를 사랑하는 한 사람이 만들었습니다 · Jack Pan · 3D 도시 모형과 Minecraft 및 Luanti 월드",
         "worksFor": {
           "@type": "Organization",
           "name": "Cartosketch",
@@ -353,7 +353,7 @@
         "@id": "https://cartosketch.com/about#aboutpage",
         "url": "https://cartosketch.com/ko/about",
         "name": "Cartosketch에 대해",
-        "description": "지도를 사랑하는 한 사람이 만들었습니다 · Jack Pan · 3D 도시 모형과 Minecraft Java 월드",
+        "description": "지도를 사랑하는 한 사람이 만들었습니다 · Jack Pan · 3D 도시 모형과 Minecraft 및 Luanti 월드",
         "inLanguage": "ko",
         "mainEntity": {
           "@id": "https://cartosketch.com/#jack-pan"

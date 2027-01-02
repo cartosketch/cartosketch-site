@@ -3,7 +3,7 @@ title: 'Cartosketch vs. WorldPainter: un lugar real o un terreno diseñado por t
 description: Cartosketch genera un mundo jugable a partir de un pequeño lugar real. WorldPainter sirve para dar forma al terreno manualmente con herramientas de escritorio.
 category: Comparativa
 date: '2026-07-16'
-updated: '2026-12-26'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
@@ -23,4 +23,4 @@ Prueba con un meandro. Cartosketch parte de las orillas y calles cartografiadas.
 
 - [Crea un mundo de Minecraft a partir de un lugar real](/guides/turn-any-location-into-a-minecraft-world)
 - [¿Qué tamaño de mundo te conviene en Minecraft?](/guides/choose-the-right-area-for-your-minecraft-world)
-- [Importa un ZIP de World en Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)
+- [Cómo importar un mundo en Minecraft o Luanti](/guides/minecraft-world-java-vs-bedrock)

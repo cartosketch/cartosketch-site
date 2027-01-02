@@ -5,11 +5,11 @@ category: 스타일 가이드
 date: '2026-06-20'
 author: Jack Pan
 ctaHref: /dash/chats
-updated: '2026-12-26'
+updated: '2027-01-02'
 ---
 
 :::lead
-Minecraft 스타일 지도는 2D 이미지입니다. Minecraft Java Edition 1.20.4에서 탐험하려면 [World](/dash/worlds/new)를 만드세요.
+Minecraft 스타일 지도는 2D 이미지입니다. 같은 장소를 Minecraft나 Luanti에서 걸어 보려면 [World](/dash/worlds/new)를 만드세요.
 :::
 
 ## 기존 스타일 예시

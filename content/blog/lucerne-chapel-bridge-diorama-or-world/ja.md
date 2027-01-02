@@ -3,7 +3,7 @@ title: "ルツェルンのカペル橋を上空から眺め、歩いて渡る"
 description: "橋はどこを曲がる？ ポストを通して川はどこに見えますか? ルツェルンで覆われた交差点を探索するには、2 つの方法を試してください。"
 category: "観察ノート"
 date: "2026-12-28"
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: "Jack Pan"
 readingTime: "読了時間 約3分"
 coverImage: "/content-examples/2026-12/diorama/lucerne-side.jpg"
@@ -15,7 +15,7 @@ aiDisclosure: "ミニチュアには AI 支援の詳細があります。 ウォ
 給水塔の尖った屋根は、良いブックマークになります。 ミニチュアで見つけてください。 次に、橋の屋根の下に立っていると想像してください。 タワーをいつまで見たままにすることができますか?
 :::
 
-:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="ブリッジ デッキの側面図とルツェルンのミニチュアでのサポート" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Lucerne のブロック サーフェス プレビュー" rightLabel="World · Java ZIP" caption="ルツェルンの 2 つの異なるビュー。 ミニチュアの橋の下を見てください。 Surface プレビューを使用してウォークを計画し、ゲーム内の交差点を確認します。"
+:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="ブリッジ デッキの側面図とルツェルンのミニチュアでのサポート" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Lucerne のブロック サーフェス プレビュー" rightLabel="World · 3D" caption="ルツェルンの 2 つの異なるビュー。 ミニチュアの橋の下を見てください。 Surface プレビューを使用してウォークを計画し、ゲーム内の交差点を確認します。"
 :::
 
 ## ターンを見つけます
@@ -34,11 +34,11 @@ aiDisclosure: "ミニチュアには AI 支援の詳細があります。 ウォ
 :::youtube key="walk" note="渡るときに記録した191地点をカメラがたどります。3D再現のために時間と角度を調整しています。通行を検証したのはこの経路のみです。"
 :::
 
-サーフェス プレビューは、屋根を表示します。 その下の文章をテストするために、 [は World](/dash/worlds/new) を作成し、 [はそのクリエイティブ セーブ](/guides/turn-any-location-into-a-minecraft-world) を Minecraft Java Edition 1.20.4 にインポートします。 通りから始めてみてください。 全体を歩く前に、最初のステップアップを確認してください。
+地表のプレビューには屋根が映ります。屋根の下を通れるか確かめるには、[World を作成](/dash/worlds/new)して、[クリエイティブのセーブデータを取り込みます](/guides/turn-any-location-into-a-minecraft-world)。通りから出発し、まずは橋の最初の段を上がれるか試しましょう。
 
 ## どのファイルを送信する必要がありますか?
 
-模型を共有するには GLB を含む Diorama の ZIP を送ります。一緒に橋を渡るには、[相手の Minecraft エディションを確認](/guides/minecraft-world-java-vs-bedrock)してから World の ZIP を送ります。
+模型を共有するには、GLB が入った Diorama の ZIP を送ります。一緒に橋を渡るなら、[友だちが使える形式を確認](/guides/minecraft-world-java-vs-bedrock)してからセーブデータを送りましょう。
 
 どちらも表示中の地図全体を使います。 Diorama · 256 m、512 m の順に、標準は 2、3 クレジット、詳細は 5、8 クレジットです。[World](/ja/real-world-minecraft-generator) の地球では 512 m、1024 m、2048 m の順に 1、2、3 クレジットです。完成時にのみ消費します。
 

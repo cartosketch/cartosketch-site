@@ -3,7 +3,7 @@ title: Cartosketch vs. WorldPainter：从真实地点生成，还是亲手设计
 description: Cartosketch 从一小块真实地点出发生成可游玩的世界。WorldPainter 适合希望通过桌面工具亲手塑造地形的创作者。
 category: 对比评测
 date: '2026-07-16'
-updated: '2026-12-26'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
@@ -23,4 +23,4 @@ coverImage: /content-examples/2026-12/world/lucerne.webp
 
 - [把真实地点做成 Minecraft 世界](/guides/turn-any-location-into-a-minecraft-world)
 - [Minecraft 世界该选多大？](/guides/choose-the-right-area-for-your-minecraft-world)
-- [如何把 World 存档导入 Minecraft Java 版](/guides/minecraft-world-java-vs-bedrock)
+- [将世界存档导入 Minecraft 或 Luanti](/guides/minecraft-world-java-vs-bedrock)

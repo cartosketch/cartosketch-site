@@ -9,7 +9,7 @@
     "schemas": []
   },
   "/": {
-    "title": "Cartosketch — 3D-Stadtmodelle und Minecraft-Java-Welten",
+    "title": "Cartosketch — 3D-Stadtmodelle und Welten für Minecraft und Luanti",
     "description": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Welt für Minecraft Java oder Luanti auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen.",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "Notting Hill, London · Diorama",
@@ -314,7 +314,7 @@
   },
   "/about": {
     "title": "Über Cartosketch — Entwickelt von Jack Pan",
-    "description": "Gebaut von einer Person, die Karten liebt · Jack Pan · 3D-Stadtmodelle und Minecraft-Java-Welten",
+    "description": "Gebaut von einer Person, die Karten liebt · Jack Pan · 3D-Stadtmodelle und Welten für Minecraft und Luanti",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "Notting Hill, London · Diorama",
     "canonical": "https://cartosketch.com/de/about",
@@ -327,7 +327,7 @@
         "name": "Jack Pan",
         "url": "https://cartosketch.com/de/about",
         "jobTitle": "Founder",
-        "description": "Gebaut von einer Person, die Karten liebt · Jack Pan · 3D-Stadtmodelle und Minecraft-Java-Welten",
+        "description": "Gebaut von einer Person, die Karten liebt · Jack Pan · 3D-Stadtmodelle und Welten für Minecraft und Luanti",
         "worksFor": {
           "@type": "Organization",
           "name": "Cartosketch",
@@ -353,7 +353,7 @@
         "@id": "https://cartosketch.com/about#aboutpage",
         "url": "https://cartosketch.com/de/about",
         "name": "Über Cartosketch",
-        "description": "Gebaut von einer Person, die Karten liebt · Jack Pan · 3D-Stadtmodelle und Minecraft-Java-Welten",
+        "description": "Gebaut von einer Person, die Karten liebt · Jack Pan · 3D-Stadtmodelle und Welten für Minecraft und Luanti",
         "inLanguage": "de",
         "mainEntity": {
           "@id": "https://cartosketch.com/#jack-pan"

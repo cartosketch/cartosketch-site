@@ -22,7 +22,7 @@ Start a map with a place, a route with your recorded track or a world with a lan
 | A 3D model to rotate or download | Diorama | A street or landmark and its city |
 | A playable save | World | A planet and landmark, or a street and city |
 
-Choose Map for a Minecraft-style picture or World for a playable Minecraft Java Edition 1.20.4 save.
+Choose Map for a Minecraft-style picture or World for a playable world in Minecraft or Luanti.
 
 ## Start a creation chat
 
@@ -54,6 +54,8 @@ To add a GeoJSON layer, open [Map](/dash/maps/new) directly and use **Import Geo
 Check progress in the project. If delivery is waiting for credits, top up within 24 hours and select **Settle**.
 
 Free image downloads are watermarked JPEGs. Paid access or an existing clean-download entitlement provides the original PNG.
+
+**Java Edition · ZIP**
 
 When your world is ready, preview the surface in 3D and select **Download ZIP**. Extract the `Cartosketch` folder into your Minecraft Java Edition `saves` folder, then open it in Singleplayer.
 

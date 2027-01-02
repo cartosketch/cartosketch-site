@@ -304,6 +304,31 @@ for (const lang of languages) {
   assert.equal(hero.find("[data-experimental]").text(), t.experimental, lang);
   assert.equal(choices("[data-experimental]").text(), t.experimental, lang);
   assert.match(home("title").text(), /Minecraft/, lang);
+  assert.match(home("title").text(), /Luanti/, lang);
+  assert.match(
+    page("/about")('meta[name="description"]').attr("content")!,
+    /Luanti/,
+    lang,
+  );
+  for (const path of [
+    worldGuide,
+    worldGuides[0],
+    chatGuide,
+    "/gallery/minecraft-style-map-art",
+  ]) {
+    const doc = page(path);
+    const prose = doc("main").clone();
+    prose.find("[data-world-pricing], [data-world-area-pricing]").remove();
+    assert.match(prose.text(), /Luanti/, path + lang);
+    if (path !== "/gallery/minecraft-style-map-art")
+      assert.match(prose.text(), /Bedrock|基岩版/, path + lang);
+  }
+  for (const path of worldArticles.filter((key) => key.startsWith("/blog/"))) {
+    const link = page(path)(
+      'article a[href$="/guides/minecraft-world-java-vs-bedrock"]',
+    );
+    assert.match(link.text(), /Luanti/, path + lang);
+  }
   const holiday = localize(lang, "/new-year-2027");
   assert.equal(home("#new-year-invite").attr("href"), holiday);
   const postcard = page("/new-year-2027");

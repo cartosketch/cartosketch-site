@@ -5,7 +5,7 @@ category: Comparativa
 date: '2026-07-16'
 author: Jack Pan
 ctaHref: /dash/worlds/new
-updated: '2026-12-29'
+updated: '2027-01-02'
 coverImage: /content-examples/2026-12/world/prague.webp
 ---
 
@@ -15,10 +15,10 @@ coverImage: /content-examples/2026-12/world/prague.webp
 
 ## Cartosketch World V3
 
-Incluye las calles que llevan al monumento. Cartosketch asigna el punto de aparición automáticamente. En **Worlds** puedes revisar la superficie en 3D y descargar tu partida Java en ZIP.
+Incluye en la vista las calles que llevan al monumento. Cartosketch fija automáticamente un punto de aparición. En **Worlds**, revisa la superficie en 3D y elige el formato de descarga para tu juego.
 
 En la Tierra, elige 512 m para tu calle, 1024 m para el barrio o 2048 m para un paseo más largo.
 
 - [Crea un mundo de Minecraft a partir de un lugar real](/guides/turn-any-location-into-a-minecraft-world)
 - [¿Qué tamaño de mundo te conviene en Minecraft?](/guides/choose-the-right-area-for-your-minecraft-world)
-- [Importa un ZIP de World en Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)
+- [Cómo importar un mundo en Minecraft o Luanti](/guides/minecraft-world-java-vs-bedrock)

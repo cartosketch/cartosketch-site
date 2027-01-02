@@ -3,7 +3,7 @@ title: "卢塞恩卡佩尔桥，转着看还是走进去？"
 description: "桥在哪里转弯？走到哪里能从立柱间看见河水？用两段短片，试试从桥外和桥里观察同一座廊桥。"
 category: "模型观察"
 date: "2026-12-28"
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: "Jack Pan"
 readingTime: "阅读约 3 分钟"
 coverImage: "/content-examples/2026-12/diorama/lucerne-side.jpg"
@@ -15,7 +15,7 @@ aiDisclosure: "微缩模型的部分细节由 AI 辅助生成。步行镜头根�
 先在微缩模型里找到水塔的尖顶。它很显眼，正适合用来认路。想象一下，走进廊桥以后，还能看见它多久？
 :::
 
-:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="从侧面看卢塞恩微缩模型的桥面和支撑" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="卢塞恩方块世界的地表预览" rightLabel="World · Java ZIP" caption="两张图取景不同。左图可以观察桥下的空隙，右图是地表预览，实际通行情况要在游戏里检查。"
+:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="从侧面看卢塞恩微缩模型的桥面和支撑" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="卢塞恩方块世界的地表预览" rightLabel="World · 3D" caption="两张图取景不同。左图可以观察桥下的空隙，右图是地表预览，实际通行情况要在游戏里检查。"
 :::
 
 ## 桥在哪里转了弯？
@@ -34,11 +34,11 @@ aiDisclosure: "微缩模型的部分细节由 AI 辅助生成。步行镜头根�
 :::youtube key="walk" note="这段 3D 回放沿着实测的 191 个位置移动，镜头角度和节奏经过剪辑。测试只覆盖这条过桥路线。"
 :::
 
-地表预览可以看清屋顶。要验证屋顶下能否通行，可以[创建 World](/dash/worlds/new)，再用 Minecraft Java 版 1.20.4 [导入创造模式存档](/guides/turn-any-location-into-a-minecraft-world)。从街道出发，先试试能否踏上桥头的第一级台阶。
+地表预览可以看清屋顶。要验证屋顶下能否通行，可以[创建 World](/dash/worlds/new)，再[导入创造模式存档](/guides/turn-any-location-into-a-minecraft-world)。从街道出发，先试试能否踏上桥头的第一级台阶。
 
 ## 送给朋友，该选哪份文件？
 
-想让朋友旋转查看模型，发送含 GLB 的 Diorama 压缩包。想一起在游戏里走过这座桥，先[核对朋友的 Minecraft 版本](/guides/minecraft-world-java-vs-bedrock)，再发送 World 存档。
+想让朋友旋转查看模型，发送含 GLB 的 Diorama 压缩包。想一起在游戏里走过这座桥，先[核对朋友需要的格式](/guides/minecraft-world-java-vs-bedrock)，再发送世界存档。
 
 两种作品都使用整张可见地图。 Diorama · 256 米和 512 米两档，标准建模分别需 2、3 积分，精细建模分别需 5、8 积分。[World](/zh/real-world-minecraft-generator) 的地球档位为 512 米、1024 米和 2048 米，分别需要 1、2 和 3 积分。成功交付才扣点。
 

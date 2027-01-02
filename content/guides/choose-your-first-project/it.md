@@ -1,6 +1,6 @@
 ---
 title: "Cinque modi per ricordare un luogo. Quale scegliere per il tuo viaggio?"
-description: "Confronta un modello Diorama e un Minecraft Java World a Lucerna, oppure scegli Map, Route o Photo per un'illustrazione del tuo viaggio."
+description: "Confronta un modello Diorama e un Minecraft World a Lucerna, oppure scegli Map, Route o Photo per un'illustrazione del tuo viaggio."
 category: "Primi passi"
 date: "2026-12-15"
 author: "Jack Pan"
@@ -27,10 +27,10 @@ Un pomeriggio a Firenze potrebbe lasciarti con una fotografia, un angolo di stra
 
 ## Lucerna di lato oa piedi?
 
-:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Vista laterale del ponte e supporti in miniatura di erba medica" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Anteprima della superficie del blocco di Lucerna" rightLabel="World · Java ZIP" caption="Due diverse vedute di Lucerna. Guarda sotto il ponte in miniatura. Usa l'anteprima di superficie per pianificare una passeggiata, quindi controlla l'incrocio nel gioco."
+:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Vista laterale del ponte e supporti in miniatura di erba medica" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Anteprima della superficie del blocco di Lucerna" rightLabel="World · 3D" caption="Due diverse vedute di Lucerna. Guarda sotto il ponte in miniatura. Usa l'anteprima di superficie per pianificare una passeggiata, quindi controlla l'incrocio nel gioco."
 :::
 
-[Ruota il diorama](/guides/create-a-3d-city-diorama) e conserva il GLB. Per passeggiare sulla riva, [verifica la tua edizione di Minecraft](/guides/minecraft-world-java-vs-bedrock) e [importa il salvataggio](/guides/turn-any-location-into-a-minecraft-world).
+[Ruota il diorama](/guides/create-a-3d-city-diorama) e conserva il GLB. Per passeggiare sulla riva, [verifica il formato di download](/guides/minecraft-world-java-vs-bedrock) e [importa il salvataggio](/guides/turn-any-location-into-a-minecraft-world).
 
 Entrambi usano tutta la mappa visibile. Diorama · Per 256 m e 512 m, la modalità standard costa rispettivamente 2 e 3 crediti, quella dettagliata 5 e 8 crediti. Sulla Terra, [World](/it/real-world-minecraft-generator) costa 1 credito per 512 m, 2 per 1024 m o 3 per 2048 m. Paghi alla consegna.
 

@@ -1,9 +1,9 @@
 ---
 title: Cartosketch vs. BuildTheEarth：个人世界生成与社区共建如何选择？
-description: "BuildTheEarth 让社区协作以 1:1 比例重建地球。Cartosketch 将整张可见地图按每方块 2 米生成个人 Java 存档。"
+description: "BuildTheEarth 让社区协作以 1:1 比例重建地球。Cartosketch 将整张可见地图按每方块 2 米生成个人存档。"
 category: 对比评测
 date: '2026-07-16'
-updated: '2026-12-26'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/nyc.webp
@@ -17,8 +17,8 @@ coverImage: /content-examples/2026-12/world/nyc.webp
 
 ## 什么时候选择 Cartosketch
 
-如果想围绕真实地标搭建，建议把通往地标的街道一起放进画面。Cartosketch 自动设置出生点，生成独立的 Java 存档。到 **Worlds** 旋转查看 3D 地表，再下载 ZIP。
+把通往地标的街道一起放进画面。Cartosketch 会自动设置出生点。在 **Worlds** 中旋转查看 3D 地表，再选择适合游戏的下载格式。
 
 - [把真实地点做成 Minecraft 世界](/guides/turn-any-location-into-a-minecraft-world)
 - [Minecraft 世界该选多大？](/guides/choose-the-right-area-for-your-minecraft-world)
-- [如何把 World 存档导入 Minecraft Java 版](/guides/minecraft-world-java-vs-bedrock)
+- [将世界存档导入 Minecraft 或 Luanti](/guides/minecraft-world-java-vs-bedrock)

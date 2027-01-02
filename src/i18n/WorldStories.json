@@ -14,7 +14,7 @@
       "points": [
         ["Start on the street", "Find the road between the trees. Keep its last bend in view when you centre the map. That gives you a way to approach the bridge on foot."],
         ["Cross the Vltava", "Look along the deck. The line of blocks runs all the way across the water. Follow it towards the tall roof on the right bank."],
-        ["Test the arch", "Import the save into Java Edition and walk from the street through the tower. The surface preview shows the roof, but only a walk will tell you whether the arch is open."]
+        ["Test the arch", "Open the save in your game and walk from the street through the tower. The surface preview shows the roof, but only a walk will tell you whether the arch is open."]
       ],
       "tip": "For a longer walk, keep the bridge near the centre. An eligible 512 m Earth world can grow to 1024 m while keeping the crossing in place."
     },
@@ -36,7 +36,7 @@
       "points": [
         ["Find the waterfront", "Start where the broad road crosses the water. Follow the edge of the river towards the old town. On the map, keep both banks visible."],
         ["Look for the bend", "The red roof of Chapel Bridge changes direction beside the Water Tower. Use the bend to line up the flat map with the rotated 3D view."],
-        ["Walk uphill", "Start at the water and take a street between the red roofs. In Java Edition, count the blocks you climb before reaching the next turn. Try a second route and compare."]
+        ["Walk uphill", "Start at the water and take a street between the red roofs. Count the blocks you climb before reaching the next turn. Try a second route and compare."]
       ],
       "tip": "For a wider stretch of river, change the side length from 512 m to 1024 m. Each block still spans 2 m horizontally, so you gain more streets at the same scale."
     }
@@ -56,7 +56,7 @@
       "points": [
         ["Comece na rua", "Procure a rua entre as árvores. Ao centrar o mapa, mantenha a última curva à vista para poder chegar à ponte a pé."],
         ["Atravesse o Moldava", "Siga a fila de blocos que atravessa o rio de uma ponta à outra. Caminhe em direção ao telhado alto à direita da imagem."],
-        ["Passe pelo arco", "Importe o ZIP no Java Edition e caminhe da rua até à ponte pela torre. A pré-visualização mostra o telhado. Para saber se o arco permite a passagem, experimente atravessá-lo."]
+        ["Passe pelo arco", "Abra o mundo no jogo e caminhe da rua até à ponte pela torre. A pré-visualização mostra o telhado. Para saber se o arco permite a passagem, experimente atravessá-lo."]
       ],
       "tip": "Para prolongar o passeio, mantenha a ponte perto do centro. Se o seu mundo da Terra de 512 m permitir a expansão, pode passar para 1024 m sem deslocar a ponte."
     },
@@ -78,7 +78,7 @@
       "points": [
         ["Localize a margem", "Comece na ponte rodoviária larga. Siga a margem em direção ao centro histórico. Mantenha as duas margens visíveis no mapa."],
         ["Encontre a curva", "O telhado vermelho da Ponte da Capela muda de direção junto à Torre da Água. Use a curva para se orientar ao passar do mapa para a vista 3D."],
-        ["Suba a rua", "Parta da água e suba por uma rua entre os telhados vermelhos. No Java Edition, conte os blocos que sobe até à curva seguinte. Experimente outro caminho e compare."]
+        ["Suba a rua", "Parta da água e suba por uma rua entre os telhados vermelhos. Conte os blocos que sobe até à curva seguinte. Experimente outro caminho e compare."]
       ],
       "tip": "Para incluir um troço maior do rio, passe de 512 m para 1024 m de lado. Cada bloco continua a medir 2 m na horizontal, pelo que cabem mais ruas à mesma escala."
     }
@@ -98,7 +98,7 @@
       "points": [
         ["Empieza en la calle", "Busca la calle entre los árboles. Al centrar el mapa, deja a la vista la última curva para poder acercarte al puente a pie."],
         ["Cruza el Moldava", "Fíjate en la hilera de bloques que cruza el río de orilla a orilla. Síguela hacia el tejado alto a la derecha de la imagen."],
-        ["Pasa por el arco", "Importa el ZIP en Java Edition y camina desde la calle hasta el puente pasando por la torre. La vista 3D muestra el tejado. Para comprobar si el arco está despejado, intenta cruzarlo."]
+        ["Pasa por el arco", "Abre el mundo en el juego y camina desde la calle hasta el puente pasando por la torre. La vista 3D muestra el tejado. Para comprobar si el arco está despejado, intenta cruzarlo."]
       ],
       "tip": "Si quieres alargar el paseo, deja el puente cerca del centro. Si tu mundo de la Tierra de 512 m admite ampliaciones, podrás pasar a 1024 m sin mover el puente."
     },
@@ -120,7 +120,7 @@
       "points": [
         ["Localiza la orilla", "Empieza en el puente ancho por el que pasan los coches. Sigue la orilla hacia el casco antiguo. Mantén ambas orillas a la vista en el mapa."],
         ["Busca el recodo", "El tejado rojo del puente de la Capilla cambia de dirección junto a la torre del Agua. Usa el recodo para orientarte al pasar del mapa a la vista 3D."],
-        ["Sube por la calle", "Desde el río, toma una calle entre los tejados rojos. En Java Edition, cuenta los bloques que subes hasta la siguiente curva. Prueba otra ruta y compara."]
+        ["Sube por la calle", "Desde el río, toma una calle entre los tejados rojos. Cuenta los bloques que subes hasta la siguiente curva. Prueba otra ruta y compara."]
       ],
       "tip": "Para abarcar un tramo más largo del río, pasa de 512 a 1024 m de lado. Cada bloque sigue midiendo 2 m en horizontal, así que caben más calles a la misma escala."
     }

@@ -1,6 +1,6 @@
 ---
 title: "장소를 기억하는 다섯 가지 방법, 내 여행에는 무엇이 어울릴까요?"
-description: "Lucerne에서 Diorama 모델과 Minecraft Java World를 비교하거나 여행을 설명하려면 Map, Route 또는 Photo를 선택하십시오."
+description: "Lucerne에서 Diorama 모델과 Minecraft World를 비교하거나 여행을 설명하려면 Map, Route 또는 Photo를 선택하십시오."
 category: "시작하기"
 date: "2026-12-15"
 author: "Jack Pan"
@@ -27,10 +27,10 @@ updated: '2027-01-02'
 
 ## 옆에서 또는 도보로 루체른?
 
-:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="루체른 미니어처의 교량 데크 및 지지대의 측면도" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Lucerne의 블록 표면 미리보기" rightLabel="World · Java ZIP" caption="루체른의 두 가지 다른 견해. 미니어처에서 다리 아래를보십시오. 표면 미리보기를 사용하여 산책을 계획한 다음 게임에서 횡단을 확인하십시오."
+:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="루체른 미니어처의 교량 데크 및 지지대의 측면도" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Lucerne의 블록 표면 미리보기" rightLabel="World · 3D" caption="루체른의 두 가지 다른 견해. 미니어처에서 다리 아래를보십시오. 표면 미리보기를 사용하여 산책을 계획한 다음 게임에서 횡단을 확인하십시오."
 :::
 
-[디오라마를 회전](/guides/create-a-3d-city-diorama)하고 GLB를 저장하세요. 강변을 걸으려면 [Minecraft 에디션을 확인](/guides/minecraft-world-java-vs-bedrock)한 뒤 [저장 파일을 불러오세요](/guides/turn-any-location-into-a-minecraft-world).
+[디오라마를 회전](/guides/create-a-3d-city-diorama)하고 GLB를 저장하세요. 강변을 걸으려면 [다운로드 형식을 확인](/guides/minecraft-world-java-vs-bedrock)한 뒤 [저장 파일을 불러오세요](/guides/turn-any-location-into-a-minecraft-world).
 
 두 유형 모두 화면에 보이는 지도 전체를 사용합니다. Diorama · 256 m와 512 m의 표준 모델링은 각각 2, 3크레딧이며 정밀 모델링은 각각 5, 8크레딧입니다. [World](/ko/real-world-minecraft-generator)의 지구에서는 512 m, 1024 m, 2048 m에 각각 1, 2, 3크레딧이 듭니다. 완성된 후에만 차감됩니다.
 

@@ -1,6 +1,6 @@
 ---
 title: "Fünf Möglichkeiten, einen Ort in Erinnerung zu behalten"
-description: "Vergleichen Sie ein Diorama-Modell und ein Minecraft Java World in Luzern oder wählen Sie Map, Route oder Photo für eine Illustration Ihrer Reise."
+description: "Vergleichen Sie ein Diorama-Modell und ein Minecraft World in Luzern oder wählen Sie Map, Route oder Photo für eine Illustration Ihrer Reise."
 category: "Erste Schritte"
 date: "2026-12-15"
 author: "Jack Pan"
@@ -27,10 +27,10 @@ An einem Nachmittag in Florenz könnten Sie ein Foto, eine Lieblingsstraßenecke
 
 ## Luzern von der Seite oder zu Fuß?
 
-:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Seitenansicht des Brückendecks und unterstützt in einer Luzerner Miniatur" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Blockoberflächenvorschau von Luzern" rightLabel="World · Java ZIP" caption="Zwei verschiedene Ansichten von Luzern. Schauen Sie in der Miniatur unter die Brücke. Planen Sie einen Spaziergang mit der Oberflächenvorschau und überprüfen Sie die Kreuzung im Spiel."
+:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Seitenansicht des Brückendecks und unterstützt in einer Luzerner Miniatur" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Blockoberflächenvorschau von Luzern" rightLabel="World · 3D" caption="Zwei verschiedene Ansichten von Luzern. Schauen Sie in der Miniatur unter die Brücke. Planen Sie einen Spaziergang mit der Oberflächenvorschau und überprüfen Sie die Kreuzung im Spiel."
 :::
 
-[Drehe das Diorama](/guides/create-a-3d-city-diorama) und speichere die GLB-Datei. Für einen Spaziergang am Ufer [prüfe deine Minecraft-Edition](/guides/minecraft-world-java-vs-bedrock) und [importiere den Spielstand](/guides/turn-any-location-into-a-minecraft-world).
+[Drehe das Diorama](/guides/create-a-3d-city-diorama) und speichere die GLB-Datei. Für einen Spaziergang am Ufer [prüfe das Downloadformat](/guides/minecraft-world-java-vs-bedrock) und [importiere den Spielstand](/guides/turn-any-location-into-a-minecraft-world).
 
 Beide nutzen die gesamte sichtbare Karte. Diorama · Für 256 m und 512 m kostet Standard 2 bzw. 3 Credits, die Detailmodellierung 5 bzw. 8 Credits. Bei [World](/de/real-world-minecraft-generator) kosten auf der Erde 512 m, 1024 m und 2048 m jeweils 1, 2 und 3 Credits. Abgerechnet wird bei Lieferung.
 

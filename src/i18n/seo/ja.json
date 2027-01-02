@@ -9,7 +9,7 @@
     "schemas": []
   },
   "/": {
-    "title": "Cartosketch — 街の3D模型と Minecraft Java 版のワールド",
+    "title": "Cartosketch — 街の3D模型と Minecraft と Luanti のワールド",
     "description": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版や Luantiのワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "ロンドン・ノッティングヒル · Diorama",
@@ -314,7 +314,7 @@
   },
   "/about": {
     "title": "Cartosketchについて — Jack Panが制作しました",
-    "description": "地図を愛する一人の手で作られています · Jack Pan · 街の3D模型と Minecraft Java 版のワールド",
+    "description": "地図を愛する一人の手で作られています · Jack Pan · 街の3D模型と Minecraft と Luanti のワールド",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "ロンドン・ノッティングヒル · Diorama",
     "canonical": "https://cartosketch.com/ja/about",
@@ -327,7 +327,7 @@
         "name": "Jack Pan",
         "url": "https://cartosketch.com/ja/about",
         "jobTitle": "Founder",
-        "description": "地図を愛する一人の手で作られています · Jack Pan · 街の3D模型と Minecraft Java 版のワールド",
+        "description": "地図を愛する一人の手で作られています · Jack Pan · 街の3D模型と Minecraft と Luanti のワールド",
         "worksFor": {
           "@type": "Organization",
           "name": "Cartosketch",
@@ -353,7 +353,7 @@
         "@id": "https://cartosketch.com/about#aboutpage",
         "url": "https://cartosketch.com/ja/about",
         "name": "Cartosketch について",
-        "description": "地図を愛する一人の手で作られています · Jack Pan · 街の3D模型と Minecraft Java 版のワールド",
+        "description": "地図を愛する一人の手で作られています · Jack Pan · 街の3D模型と Minecraft と Luanti のワールド",
         "inLanguage": "ja",
         "mainEntity": {
           "@id": "https://cartosketch.com/#jack-pan"

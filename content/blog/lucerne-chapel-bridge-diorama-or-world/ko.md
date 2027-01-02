@@ -3,7 +3,7 @@ title: "루체른 카펠교, 위에서 보고 직접 걸어 보기"
 description: "다리는 어디로 가나요? 포스트를 통해 강을 어디에서 볼 수 있습니까? 루체른에서 덮인 횡단을 탐험하는 두 가지 방법을 시도하십시오."
 category: "관찰 기록"
 date: "2026-12-28"
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: "Jack Pan"
 readingTime: "읽는 시간 3분"
 coverImage: "/content-examples/2026-12/diorama/lucerne-side.jpg"
@@ -15,7 +15,7 @@ aiDisclosure: "미니어처에는 AI 지원 세부 정보가 있습니다. 워�
 급수탑의 뾰족한 지붕은 좋은 책갈피를 만듭니다. 미니어처에서 찾으십시오. 그런 다음 다리 지붕 아래에 서 있다고 상상해보십시오. 언제까지 타워를 시야에 유지할 수 있습니까?
 :::
 
-:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="루체른 미니어처의 교량 데크 및 지지대의 측면도" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Lucerne의 블록 표면 미리보기" rightLabel="World · Java ZIP" caption="루체른의 두 가지 다른 견해. 미니어처에서 다리 아래를보십시오. 표면 미리보기를 사용하여 산책을 계획한 다음 게임에서 횡단을 확인하십시오."
+:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="루체른 미니어처의 교량 데크 및 지지대의 측면도" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Lucerne의 블록 표면 미리보기" rightLabel="World · 3D" caption="루체른의 두 가지 다른 견해. 미니어처에서 다리 아래를보십시오. 표면 미리보기를 사용하여 산책을 계획한 다음 게임에서 횡단을 확인하십시오."
 :::
 
 ## 차례를 찾으십시오
@@ -34,11 +34,11 @@ aiDisclosure: "미니어처에는 AI 지원 세부 정보가 있습니다. 워�
 :::youtube key="walk" note="건너면서 기록한 191개 위치를 카메라가 따라갑니다. 3D 재현을 위해 속도와 각도를 편집했으며 이 경로만 검증했습니다."
 :::
 
-표면 미리보기는 지붕을 보여줍니다. 그 아래에 있는 구절을 테스트하려면 [World를 생성하고](/dash/worlds/new) Minecraft Java Edition 1.20.4에서 [Creative Save를 가져옵니다](/guides/turn-any-location-into-a-minecraft-world). 거리에서 시작해 보세요. 전체를 걷기 전에 다리로의 첫 번째 단계를 확인하십시오.
+지표면 미리보기에서는 지붕이 보입니다. 그 아래를 지나갈 수 있는지 확인하려면 [World를 만들고](/dash/worlds/new) [크리에이티브 모드 저장 파일을 가져오세요](/guides/turn-any-location-into-a-minecraft-world). 거리에서 출발해 다리의 첫 계단을 오를 수 있는지 확인하세요.
 
 ## 어떤 파일을 보내야 합니까?
 
-모형을 공유하려면 GLB가 포함된 Diorama ZIP을 보내세요. 함께 다리를 건너려면 [Minecraft 에디션을 확인](/guides/minecraft-world-java-vs-bedrock)한 후 World ZIP을 보내세요.
+모형을 공유하려면 GLB가 들어 있는 Diorama ZIP을 보내세요. 함께 다리를 건너려면 [친구에게 필요한 형식을 확인](/guides/minecraft-world-java-vs-bedrock)한 후 저장 파일을 보내세요.
 
 두 유형 모두 화면에 보이는 지도 전체를 사용합니다. Diorama · 256 m와 512 m의 표준 모델링은 각각 2, 3크레딧이며 정밀 모델링은 각각 5, 8크레딧입니다. [World](/ko/real-world-minecraft-generator)의 지구에서는 512 m, 1024 m, 2048 m에 각각 1, 2, 3크레딧이 듭니다. 완성된 후에만 차감됩니다.
 

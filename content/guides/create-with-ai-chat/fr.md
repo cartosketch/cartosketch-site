@@ -22,7 +22,7 @@ Démarrez une carte avec un lieu, un itinéraire avec votre piste enregistrée o
 | Un modèle 3D à faire pivoter ou à télécharger | Diorama | une rue ou un point de repère et sa ville |
 | Une sauvegarde jouable | World | Un astre et un site, ou une rue et une ville |
 
-Choisissez Map pour une image de style Minecraft ou World pour une sauvegarde jouable dans Minecraft Java Edition 1.20.4.
+Choisissez Map pour une image de style Minecraft ou World pour un monde jouable dans Minecraft ou Luanti.
 
 ## Démarrer un chat de création
 
@@ -54,6 +54,8 @@ Pour ajouter une couche GeoJSON, ouvrez [Map](/dash/maps/new) directement et uti
 Vérifier l'avancement du projet. Si la livraison attend des crédits, rechargez dans les 24 heures et sélectionnez **Settle**.
 
 Les téléchargements d'images gratuits sont des JPEG en filigrane. Un accès payant ou un droit de téléchargement propre existant fournit le PNG d'origine.
+
+**Java Edition · ZIP**
 
 Lorsque votre monde est prêt, prévisualisez la surface dans 3D et sélectionnez **Download ZIP**. Extrayez le dossier `Cartosketch` dans votre dossier Minecraft Java Edition `saves`, puis ouvrez-le en mode solo.
 

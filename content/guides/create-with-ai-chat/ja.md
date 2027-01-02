@@ -22,7 +22,7 @@ updated: '2027-01-02'
 | ローテーションまたはダウンロードする 3D モデル | Diorama | 通りまたはランドマークとその都市 |
 | プレイ可能なセーブ | World | 天体と地名、または通りと都市名 |
 
-Minecraft 風の画像は Map、Minecraft Java Edition 1.20.4 で遊べるセーブデータは World を選びます。
+Minecraft 風の画像には Map、Minecraft や Luanti で遊べるワールドには World を選びます。
 
 ## 作成チャットを開始します
 
@@ -54,6 +54,8 @@ GeoJSON レイヤーを追加するには、 [Map](/dash/maps/new) を直接開�
 プロジェクトの進捗状況を確認してください。 配達がクレジットを待っている場合は、24 時間以内にチャージして **Settle** を選択します。
 
 無料の画像ダウンロードは、ウォーターマークの JPEG です。 有料アクセスまたは既存のクリーン ダウンロード権限により、元の PNG が提供されます。
+
+**Java Edition · ZIP**
 
 世界の準備が整ったら、3D でサーフェスをプレビューし、**Download ZIP** を選択します。 `Cartosketch` フォルダを Minecraft Java Edition `saves` フォルダに抽出し、シングルプレイヤーで開きます。
 

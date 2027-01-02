@@ -9,7 +9,7 @@
     "schemas": []
   },
   "/": {
-    "title": "Cartosketch — 3D 城市微缩模型与 Minecraft Java 世界",
+    "title": "Cartosketch — 3D 城市微缩模型与 Minecraft 和 Luanti 世界",
     "description": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 版或 Luanti 世界。用 26 种画风把地图、GPS 路线或照片变成插画。",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "伦敦 · 诺丁山 · Diorama",
@@ -314,7 +314,7 @@
   },
   "/about": {
     "title": "关于 Cartosketch — 由 Jack Pan 独立开发",
-    "description": "由一个热爱地图的人独立打造 · Jack Pan · 3D 城市微缩模型与 Minecraft Java 世界",
+    "description": "由一个热爱地图的人独立打造 · Jack Pan · 3D 城市微缩模型与 Minecraft 和 Luanti 世界",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "伦敦 · 诺丁山 · Diorama",
     "canonical": "https://cartosketch.com/zh/about",
@@ -327,7 +327,7 @@
         "name": "Jack Pan",
         "url": "https://cartosketch.com/zh/about",
         "jobTitle": "Founder",
-        "description": "由一个热爱地图的人独立打造 · Jack Pan · 3D 城市微缩模型与 Minecraft Java 世界",
+        "description": "由一个热爱地图的人独立打造 · Jack Pan · 3D 城市微缩模型与 Minecraft 和 Luanti 世界",
         "worksFor": {
           "@type": "Organization",
           "name": "Cartosketch",
@@ -353,7 +353,7 @@
         "@id": "https://cartosketch.com/about#aboutpage",
         "url": "https://cartosketch.com/zh/about",
         "name": "关于 Cartosketch",
-        "description": "由一个热爱地图的人独立打造 · Jack Pan · 3D 城市微缩模型与 Minecraft Java 世界",
+        "description": "由一个热爱地图的人独立打造 · Jack Pan · 3D 城市微缩模型与 Minecraft 和 Luanti 世界",
         "inLanguage": "zh",
         "mainEntity": {
           "@id": "https://cartosketch.com/#jack-pan"

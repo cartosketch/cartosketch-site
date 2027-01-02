@@ -3,7 +3,7 @@ title: "Le pont de la Chapelle à Lucerne, vu du ciel et à pied"
 description: "Où tourne le pont ? Où pouvez-vous voir la rivière à travers les poteaux ? Essayez deux façons d'explorer une traversée couverte à Lucerne."
 category: "Notes de terrain"
 date: "2026-12-28"
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: "Jack Pan"
 readingTime: "3 min de lecture"
 coverImage: "/content-examples/2026-12/diorama/lucerne-side.jpg"
@@ -15,7 +15,7 @@ aiDisclosure: "La miniature a des détails assistés par l'IA. Les coups de pied
 Le toit pointu du château d'eau est un bon signet. Trouvez-le dans la miniature. Imaginez ensuite debout sous le toit du pont. Combien de temps pourriez-vous garder la tour en vue ?
 :::
 
-:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Vue latérale du tablier du pont et des supports dans une miniature de Lucerne" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Aperçu de la surface de bloc de Lucerne" rightLabel="World · Java ZIP" caption="Deux vues différentes de Lucerne. Regardez sous le pont dans la miniature. Utilisez l'aperçu de la surface pour planifier une promenade, puis vérifiez le passage à niveau dans le jeu."
+:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="Vue latérale du tablier du pont et des supports dans une miniature de Lucerne" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="Aperçu de la surface de bloc de Lucerne" rightLabel="World · 3D" caption="Deux vues différentes de Lucerne. Regardez sous le pont dans la miniature. Utilisez l'aperçu de la surface pour planifier une promenade, puis vérifiez le passage à niveau dans le jeu."
 :::
 
 ## Trouver le tour
@@ -34,11 +34,11 @@ Maintenant, surveillez l'eau au lieu du toit. Sur le chemin, un éclat brillant 
 :::youtube key="walk" note="La caméra suit les 191 positions enregistrées pendant la traversée. Le rythme et les angles ont été adaptés pour la reconstitution 3D. Seul cet itinéraire a été testé."
 :::
 
-Un aperçu de la surface montre le toit. Pour tester le passage en dessous, [Créez un World](/dash/worlds/new) et [Importez sa sauvegarde créative](/guides/turn-any-location-into-a-minecraft-world) dans Minecraft Java Edition 1.20.4. Essayez de partir de la rue. Vérifiez la première étape jusqu'au pont avant de marcher tout le chemin.
+Un aperçu de la surface montre le toit. Pour tester le passage en dessous, [Créez un World](/dash/worlds/new) et [Importez sa sauvegarde créative](/guides/turn-any-location-into-a-minecraft-world). Essayez de partir de la rue. Vérifiez la première étape jusqu'au pont avant de marcher tout le chemin.
 
 ## Quel fichier faut-il envoyer ?
 
-Pour partager le modèle, envoyez le ZIP Diorama avec son GLB. Pour traverser le pont ensemble, [vérifiez l’édition de Minecraft](/guides/minecraft-world-java-vs-bedrock) avant d’envoyer le ZIP World.
+Pour le modèle, envoyez le ZIP Diorama contenant le GLB. Pour traverser le pont ensemble, [vérifiez le format dont votre ami a besoin](/guides/minecraft-world-java-vs-bedrock) avant d’envoyer la sauvegarde.
 
 Les deux utilisent toute la carte visible. Diorama · Pour 256 m et 512 m, le mode standard coûte respectivement 2 et 3 crédits, le mode détaillé 5 et 8 crédits. Sur Terre, [World](/fr/real-world-minecraft-generator) coûte 1 crédit pour 512 m, 2 pour 1024 m ou 3 pour 2048 m. Les crédits sont débités à la livraison.
 

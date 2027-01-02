@@ -9,7 +9,7 @@
     "schemas": []
   },
   "/": {
-    "title": "Cartosketch — مجسمات مدن ثلاثية الأبعاد وعوالم Minecraft Java",
+    "title": "Cartosketch — مجسمات مدن ثلاثية الأبعاد وعوالم Minecraft وLuanti",
     "description": "حوّل حيّك إلى مجسم ثلاثي الأبعاد أو أنشئ عالمًا في Minecraft Java أو Luanti على الأرض أو القمر أو المريخ. حوّل خريطة أو مسار GPS أو صورة إلى رسم بأحد 26 أسلوبًا.",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "نوتينغ هيل، لندن · Diorama",
@@ -314,7 +314,7 @@
   },
   "/about": {
     "title": "حول Cartosketch — من إبداع Jack Pan",
-    "description": "صُنع بواسطة شخص واحد يعشق الخرائط · Jack Pan · مجسمات مدن ثلاثية الأبعاد وعوالم Minecraft Java",
+    "description": "صُنع بواسطة شخص واحد يعشق الخرائط · Jack Pan · مجسمات مدن ثلاثية الأبعاد وعوالم Minecraft وLuanti",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "نوتينغ هيل، لندن · Diorama",
     "canonical": "https://cartosketch.com/ar/about",
@@ -327,7 +327,7 @@
         "name": "Jack Pan",
         "url": "https://cartosketch.com/ar/about",
         "jobTitle": "Founder",
-        "description": "صُنع بواسطة شخص واحد يعشق الخرائط · Jack Pan · مجسمات مدن ثلاثية الأبعاد وعوالم Minecraft Java",
+        "description": "صُنع بواسطة شخص واحد يعشق الخرائط · Jack Pan · مجسمات مدن ثلاثية الأبعاد وعوالم Minecraft وLuanti",
         "worksFor": {
           "@type": "Organization",
           "name": "Cartosketch",
@@ -353,7 +353,7 @@
         "@id": "https://cartosketch.com/about#aboutpage",
         "url": "https://cartosketch.com/ar/about",
         "name": "حول Cartosketch",
-        "description": "صُنع بواسطة شخص واحد يعشق الخرائط · Jack Pan · مجسمات مدن ثلاثية الأبعاد وعوالم Minecraft Java",
+        "description": "صُنع بواسطة شخص واحد يعشق الخرائط · Jack Pan · مجسمات مدن ثلاثية الأبعاد وعوالم Minecraft وLuanti",
         "inLanguage": "ar",
         "mainEntity": {
           "@id": "https://cartosketch.com/#jack-pan"

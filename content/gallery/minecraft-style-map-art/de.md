@@ -5,11 +5,11 @@ category: Stil-Ratgeber
 date: '2026-06-20'
 author: Jack Pan
 ctaHref: /dash/chats
-updated: '2026-12-26'
+updated: '2027-01-02'
 ---
 
 :::lead
-Eine Karte im Minecraft-Stil ist ein 2D-Bild. Für einen Spielstand in Minecraft Java Edition 1.20.4 erstelle eine [World](/dash/worlds/new).
+Eine Karte im Minecraft-Stil ist ein 2D-Bild. Erstelle eine [World](/dash/worlds/new), um denselben Ort in Minecraft oder Luanti zu erkunden.
 :::
 
 ## Vorhandene Stilbeispiele

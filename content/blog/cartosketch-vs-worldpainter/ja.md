@@ -3,7 +3,7 @@ title: Cartosketch と WorldPainter：実在の場所から生成するか、地
 description: Cartosketch は小さな実在の場所から遊べるワールドを生成します。WorldPainter はデスクトップで自分の手で地形を設計したい場合に適しています。
 category: 比較
 date: '2026-07-16'
-updated: '2026-12-26'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
@@ -23,4 +23,4 @@ coverImage: /content-examples/2026-12/world/lucerne.webp
 
 - [実在の場所から Minecraft のワールドを作る](/guides/turn-any-location-into-a-minecraft-world)
 - [Minecraft のワールドはどのサイズにする？](/guides/choose-the-right-area-for-your-minecraft-world)
-- [World の ZIP を Minecraft Java Edition に読み込む](/guides/minecraft-world-java-vs-bedrock)
+- [Minecraft や Luanti にワールドを取り込む方法](/guides/minecraft-world-java-vs-bedrock)

@@ -1,6 +1,6 @@
 ---
 title: "خمس طرق لتوثيق مكان، أيها يناسب رحلتك؟"
-description: "قارن بين طراز Diorama و Minecraft Java World في لوسيرن، أو اختر Map أو Route أو Photo لتوضيح رحلتك."
+description: "قارن بين طراز Diorama و Minecraft World في لوسيرن، أو اختر Map أو Route أو Photo لتوضيح رحلتك."
 category: "البداية"
 date: "2026-12-15"
 author: "Jack Pan"
@@ -27,10 +27,10 @@ updated: '2027-01-02'
 
 ## لوسيرن من الجانب أم سيرا على الأقدام؟
 
-:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="منظر جانبي لسطح الجسر ويدعم في منمنمة لوسيرن" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="معاينة سطح كتلة لوسيرن" rightLabel="World · Java ZIP" caption="وجهتان مختلفتان من لوسيرن. انظر تحت الجسر في المنمنمات. استخدم معاينة السطح للتخطيط للمشي، ثم تحقق من التقاطع في اللعبة."
+:::pair left="/content-examples/2026-12/diorama/lucerne-side.jpg" leftAlt="منظر جانبي لسطح الجسر ويدعم في منمنمة لوسيرن" leftLabel="Diorama · GLB" right="/content-examples/2026-12/world/lucerne.webp" rightAlt="معاينة سطح كتلة لوسيرن" rightLabel="World · 3D" caption="وجهتان مختلفتان من لوسيرن. انظر تحت الجسر في المنمنمات. استخدم معاينة السطح للتخطيط للمشي، ثم تحقق من التقاطع في اللعبة."
 :::
 
-[أدر المجسّم](/guides/create-a-3d-city-diorama) واحتفظ بملف GLB. للتنزه على الضفة، [تحقّق من إصدار Minecraft](/guides/minecraft-world-java-vs-bedrock) ثم [استورد ملف الحفظ](/guides/turn-any-location-into-a-minecraft-world).
+[أدر المجسّم](/guides/create-a-3d-city-diorama) واحتفظ بملف GLB. للتنزه على الضفة، [تحقّق من صيغة التنزيل](/guides/minecraft-world-java-vs-bedrock) ثم [استورد ملف الحفظ](/guides/turn-any-location-into-a-minecraft-world).
 
 يستخدم كلاهما كامل الخريطة الظاهرة. Diorama · لمقاسي 256 و512 مترًا على الترتيب، تكلّف النمذجة القياسية رصيدين و3 أرصدة، والمفصّلة 5 و8 أرصدة. على الأرض، يكلف [World](/ar/real-world-minecraft-generator) رصيدًا واحدًا لطول 512 مترًا ورصيدين لطول 1024 مترًا وثلاثة أرصدة لطول 2048 مترًا. تُخصم الأرصدة عند التسليم فقط.
 

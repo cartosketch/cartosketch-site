@@ -3,7 +3,7 @@ title: 'Cartosketch vs. WorldPainter: 실제 장소 생성과 직접 지형 설�
 description: Cartosketch는 작은 실제 장소에서 플레이 가능한 월드를 생성합니다. WorldPainter는 데스크톱에서 지형을 직접 설계하려는 제작자에게 적합합니다.
 category: 비교
 date: '2026-07-16'
-updated: '2026-12-26'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
@@ -23,4 +23,4 @@ coverImage: /content-examples/2026-12/world/lucerne.webp
 
 - [실제 장소로 Minecraft 월드 만들기](/guides/turn-any-location-into-a-minecraft-world)
 - [Minecraft 월드 크기는 어떻게 고를까요?](/guides/choose-the-right-area-for-your-minecraft-world)
-- [World ZIP을 Minecraft Java Edition으로 가져오기](/guides/minecraft-world-java-vs-bedrock)
+- [Minecraft 또는 Luanti로 월드 가져오기](/guides/minecraft-world-java-vs-bedrock)

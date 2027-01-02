@@ -5,11 +5,11 @@ category: Guía de estilo
 date: '2026-06-20'
 author: Jack Pan
 ctaHref: /dash/chats
-updated: '2026-12-26'
+updated: '2027-01-02'
 ---
 
 :::lead
-Un mapa de estilo Minecraft es una imagen 2D. Para recorrer el lugar en Minecraft Java Edition 1.20.4, crea un [World](/dash/worlds/new).
+Un mapa al estilo Minecraft es una imagen en 2D. Para recorrer el mismo lugar en Minecraft o Luanti, crea un [World](/dash/worlds/new).
 :::
 
 ## Ejemplos de estilo existentes

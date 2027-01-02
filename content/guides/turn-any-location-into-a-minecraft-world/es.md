@@ -1,6 +1,6 @@
 ---
 title: Crea un mundo de Minecraft a partir de un lugar real
-description: Pasa de buscar un monumento a descargar una partida de Minecraft Java Edition 1.20.4. Revisa el encuadre y el coste antes de empezar.
+description: "Comprueba el encuadre y el coste para crear un mundo a partir de un lugar real. Descárgalo para Java Edition, Luanti o Bedrock (experimental)."
 category: Guía de mundos
 date: '2026-07-06'
 updated: '2027-01-02'
@@ -14,9 +14,13 @@ aiDisclosure: "Las vistas de la Tierra utilizan datos reales de mapas y elevaci�
 
 1. Abre [World](/dash/worlds/new), elige la Tierra, la Luna o Marte y busca un lugar. También puedes pedir en el [chat](/dash/chats) un mundo del cráter Copérnico en la Luna o del monte Olimpo en Marte.
 2. Elige **World size** y desplaza el mapa hasta encuadrar la escena. Revisa los bordes, escribe el nombre en **World name** y comprueba el precio antes de pulsar **Create world**.
-3. Sigue el progreso en **Worlds**. Gira la vista previa 3D de la superficie para comprobar las calles y pendientes. Pulsa **Download ZIP** para jugar en Minecraft. Compartir la portada mantiene privada la partida.
+3. Sigue el progreso en **Worlds**. Al terminar, gira la vista 3D para comprobar las calles y pendientes. Si compartes la portada, tu partida sigue siendo privada.
 
 ## Descarga y juega
+
+Abre el mundo terminado y elige el formato de descarga. Java Edition 1.20.4 es la opción predeterminada. Los mundos compatibles también permiten exportar a Luanti con Mineclonia (Creativo o Supervivencia) y a Bedrock (.mcworld, experimental).
+
+**Java Edition · ZIP**
 
 Extrae la carpeta Cartosketch del ZIP en la carpeta saves y abre el mundo en Minecraft Java Edition 1.20.4. El modo predeterminado es Creativo. También puedes elegir Supervivencia o Espectador antes de generar el mundo.
 
