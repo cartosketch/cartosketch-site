@@ -1,4 +1,5 @@
 ---
+import WorldFormats from "../WorldFormats.astro"
 import type { Language } from "../../lib/urls"
 import { localize } from "../../lib/urls"
 import { worldStory, worldGuides, worldContent, createWorld, worldGuide } from "../../lib/world"
@@ -16,7 +17,7 @@ const examples = [
     icon: "M12 2 2.8 7v10L12 22l9.2-5V7L12 2Zm0 20V12m9.2-5L12 12 2.8 7m4.6-2.5 9.2 5"
   },
   {
-    name: "World", price: copy.worldStartingPrice[lang], format: "Java 1.20.4 · ZIP", location: t.moon+" · "+t.copernicus,
+    name: "World", price: copy.worldStartingPrice[lang], location: t.moon+" · "+t.copernicus,
     src: "/content-examples/2026-12/world/copernicus.jpg", width: 680, height: 556,
     guide: worldGuide+"#planet-samples", href: createWorld, action: t.create,
     icon: "M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0ZM2 12h20M12 2c-6 5-6 15 0 20 6-5 6-15 0-20Z"
@@ -56,7 +57,7 @@ const tools = [
             <svg aria-hidden="true" class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.6"><path d={example.icon}/></svg>
             {example.name}
           </h2>
-          <span dir="ltr" class="font-mono text-xs font-medium opacity-80">{example.format}</span>
+          {example.format ? <span dir="ltr" class="font-mono text-xs font-medium opacity-80">{example.format}</span> : <WorldFormats {lang} compact/>}
         </div>
         <div class="group flex grow flex-col justify-between">
           <img class="preview mx-auto h-[clamp(10.5rem,22vw,18rem)] object-contain motion-safe:transition-transform motion-safe:duration-300 motion-safe:group-has-[.guide:hover]:scale-[1.035]" src={example.src} width={example.width} height={example.height} fetchpriority="high" alt={example.name+" · "+example.location}/>

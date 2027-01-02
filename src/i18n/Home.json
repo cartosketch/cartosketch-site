@@ -24,16 +24,16 @@
     "pt": "Explore o Minecraft."
   },
   "placesIntro": {
-    "en": "Turn real places into 3D miniatures and playable Minecraft Java worlds.",
-    "zh": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 世界。",
-    "ar": "حوّل حيّك إلى مجسم ثلاثي الأبعاد أو أنشئ عالم Minecraft Java على الأرض أو القمر أو المريخ.",
-    "de": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Minecraft-Java-Welt auf der Erde, dem Mond oder dem Mars.",
-    "es": "Convierte lugares reales en maquetas 3D y mundos jugables de Minecraft Java.",
-    "fr": "Transformez votre quartier en maquette 3D ou créez un monde Minecraft Java sur Terre, sur la Lune ou sur Mars.",
-    "it": "Trasforma il tuo quartiere in un modello 3D o crea un mondo di Minecraft Java sulla Terra, sulla Luna o su Marte.",
-    "ja": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版のワールドを作ったりできます。",
-    "ko": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 월드를 만들어 보세요.",
-    "pt": "Transforme lugares reais em maquetes 3D e mundos jogáveis de Minecraft Java."
+    "en": "Turn real places into 3D miniatures and playable worlds for Minecraft Java or Luanti.",
+    "zh": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 版或 Luanti 世界。",
+    "ar": "حوّل حيّك إلى مجسم ثلاثي الأبعاد أو أنشئ عالمًا في Minecraft Java أو Luanti على الأرض أو القمر أو المريخ.",
+    "de": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Welt für Minecraft Java oder Luanti auf der Erde, dem Mond oder dem Mars.",
+    "es": "Convierte lugares reales en maquetas 3D y mundos jugables de Minecraft Java o Luanti.",
+    "fr": "Transformez votre quartier en maquette 3D ou créez un monde pour Minecraft Java ou Luanti sur Terre, sur la Lune ou sur Mars.",
+    "it": "Trasforma il tuo quartiere in un modello 3D o crea un mondo per Minecraft Java o Luanti sulla Terra, sulla Luna o su Marte.",
+    "ja": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版や Luantiのワールドを作ったりできます。",
+    "ko": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 또는 Luanti 월드를 만들어 보세요.",
+    "pt": "Transforme lugares reais em maquetes 3D e mundos jogáveis de Minecraft Java ou Luanti."
   },
   "createMiniature": {
     "en": "Create a miniature",
@@ -1152,16 +1152,16 @@
     "zh": "Cartosketch 是什么？"
   },
   "textCartosketchIsAnAIPowered": {
-    "en": "Turn your neighbourhood into a 3D model or create a Minecraft Java world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles.",
-    "ar": "حوّل حيّك إلى مجسم ثلاثي الأبعاد أو أنشئ عالم Minecraft Java على الأرض أو القمر أو المريخ. حوّل خريطة أو مسار GPS أو صورة إلى رسم بأحد 26 أسلوبًا.",
-    "de": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Minecraft-Java-Welt auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen.",
-    "es": "Convierte tu barrio en un modelo 3D o crea un mundo de Minecraft Java en la Tierra, la Luna o Marte. Ilustra un mapa, una ruta GPS o una foto en 26 estilos.",
-    "fr": "Transformez votre quartier en maquette 3D ou créez un monde Minecraft Java sur Terre, sur la Lune ou sur Mars. Illustrez une carte, un parcours GPS ou une photo dans 26 styles.",
-    "it": "Trasforma il tuo quartiere in un modello 3D o crea un mondo di Minecraft Java sulla Terra, sulla Luna o su Marte. Illustra una mappa, un percorso GPS o una foto in 26 stili.",
-    "ja": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版のワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。",
-    "ko": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 월드를 만들어 보세요. 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요.",
-    "pt": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java na Terra, na Lua ou em Marte. Ilustre um mapa, percurso GPS ou foto em 26 estilos.",
-    "zh": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 世界。用 26 种画风把地图、GPS 路线或照片变成插画。"
+    "en": "Turn your neighbourhood into a 3D model or create a Minecraft Java or Luanti world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles.",
+    "ar": "حوّل حيّك إلى مجسم ثلاثي الأبعاد أو أنشئ عالمًا في Minecraft Java أو Luanti على الأرض أو القمر أو المريخ. حوّل خريطة أو مسار GPS أو صورة إلى رسم بأحد 26 أسلوبًا.",
+    "de": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Welt für Minecraft Java oder Luanti auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen.",
+    "es": "Convierte tu barrio en un modelo 3D o crea un mundo de Minecraft Java o Luanti en la Tierra, la Luna o Marte. Ilustra un mapa, una ruta GPS o una foto en 26 estilos.",
+    "fr": "Transformez votre quartier en maquette 3D ou créez un monde pour Minecraft Java ou Luanti sur Terre, sur la Lune ou sur Mars. Illustrez une carte, un parcours GPS ou une photo dans 26 styles.",
+    "it": "Trasforma il tuo quartiere in un modello 3D o crea un mondo per Minecraft Java o Luanti sulla Terra, sulla Luna o su Marte. Illustra una mappa, un percorso GPS o una foto in 26 stili.",
+    "ja": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版や Luantiのワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。",
+    "ko": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 또는 Luanti 월드를 만들어 보세요. 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요.",
+    "pt": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java ou Luanti na Terra, na Lua ou em Marte. Ilustre um mapa, percurso GPS ou foto em 26 estilos.",
+    "zh": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 版或 Luanti 世界。用 26 种画风把地图、GPS 路线或照片变成插画。"
   },
   "textHowIsCartosketchDifferentFrom": {
     "en": "How is Cartosketch different from AI fantasy map generators?",

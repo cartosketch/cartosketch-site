@@ -1,8 +1,9 @@
 {
   "en": {
     "create": "Create a world",
-    "title": "Minecraft Java Map Generator for Real Places",
-    "intro": "Turn a real street, river or skyline into a playable Minecraft Java Edition 1.20.4 world. Preview it in 3D and download the save as a ZIP.",
+    "title": "Minecraft Map Generator for Real Places",
+    "intro": "Turn a real street or river into a world for Minecraft Java or Luanti. Preview the terrain in 3D before downloading. Bedrock export is experimental.",
+    "experimental": "Experimental",
     "frame": "Select Earth, the Moon or Mars in the 3D view and search for a place. Pick a size and pan the map. The entire visible map becomes your world. Check all four edges after changing size.",
     "billing": "Credits are charged only on delivery. Failed or cancelled builds cost nothing.",
     "install": "Extract the Cartosketch folder from the ZIP into your saves folder. Open it in Minecraft Java Edition 1.20.4. Creative is the default. You can also choose Survival or Spectator before building.",
@@ -38,7 +39,8 @@
   "zh": {
     "create": "创建 World",
     "title": "在 Minecraft 探索地球、月球和火星",
-    "intro": "还原地球上的街区，走进月球的环形山，或登上火星的奥林匹斯山。生成后可旋转查看 3D 地表，再下载 Minecraft Java 版 1.20.4 存档。",
+    "intro": "把地球上的街区、月球的环形山或火星的山峰做成 Minecraft Java 版或 Luanti 世界。下载前可旋转查看 3D 地表。基岩版导出为实验性功能。",
+    "experimental": "实验性",
     "frame": "在 3D 视图中选择地球、月球或火星，搜索地点，选好尺寸后平移地图。整张可见地图就是生成范围。切换尺寸后，再检查一次四边和四角。",
     "billing": "成功交付后才扣积分。生成失败或取消均不扣积分。",
     "install": "将 ZIP 里的 Cartosketch 文件夹解压到 saves 目录，在 Minecraft Java 版 1.20.4 中打开。默认使用创造模式，生成前也可以选择生存或旁观模式。",
@@ -74,7 +76,8 @@
   "de": {
     "create": "Welt erstellen",
     "title": "Minecraft-Welten auf der Erde, dem Mond und dem Mars",
-    "intro": "Baue Straßen und Häuser nach, erkunde einen Mondkrater oder besteige einen Marsvulkan. Sieh dir das Gelände in 3D an und lade den Spielstand für Minecraft Java Edition 1.20.4 als ZIP herunter.",
+    "intro": "Baue deine Straße in Minecraft Java oder Luanti nach. Sieh dir das Gelände vor dem Download in 3D an. Der Export für Bedrock ist experimentell.",
+    "experimental": "Experimentell",
     "frame": "Wähle am 3D-Globus Erde, Mond oder Mars und suche einen Ort. Wähle die Größe und verschiebe die Karte. Die gesamte sichtbare Karte wird zu deiner Welt. Prüfe nach jeder Größenänderung alle vier Ränder.",
     "billing": "Credits werden erst bei erfolgreicher Lieferung abgezogen. Bei Fehlern oder Abbruch zahlst du nichts.",
     "install": "Entpacke den Ordner Cartosketch aus der ZIP-Datei in deinen saves-Ordner und öffne die Welt in Minecraft Java Edition 1.20.4. Statt des voreingestellten Kreativmodus kannst du vorab den Überlebens- oder Zuschauermodus wählen.",
@@ -109,8 +112,9 @@
   },
   "es": {
     "create": "Crear un mundo",
-    "title": "Generador de mapas de Minecraft Java con lugares reales",
-    "intro": "Convierte tu calle o un río en un mundo de Minecraft Java Edition 1.20.4. Explora la vista 3D y descarga la partida en un ZIP para jugar.",
+    "title": "Generador de mapas de Minecraft con lugares reales",
+    "intro": "Recrea tu calle o un río en Minecraft Java o Luanti. Explora el terreno en 3D antes de descargarlo. La exportación a Bedrock es experimental.",
+    "experimental": "Experimental",
     "frame": "Elige la Tierra, la Luna o Marte en el globo 3D y busca un lugar. Ajusta el tamaño y desplaza el mapa. Todo el mapa visible se convierte en tu mundo. Revisa los cuatro bordes al cambiar el tamaño.",
     "billing": "Solo se descuentan créditos al entregar el mundo. Si falla o lo cancelas, no se cobra nada.",
     "install": "Extrae la carpeta Cartosketch del ZIP en la carpeta saves y abre el mundo en Minecraft Java Edition 1.20.4. El modo predeterminado es Creativo. También puedes elegir Supervivencia o Espectador antes de generar el mundo.",
@@ -146,7 +150,8 @@
   "fr": {
     "create": "Créer un monde",
     "title": "Créez un monde Minecraft sur Terre, sur la Lune ou sur Mars",
-    "intro": "Recréez votre quartier, explorez un cratère lunaire ou grimpez sur un volcan martien. Observez le relief en 3D puis téléchargez la sauvegarde Minecraft Java Edition 1.20.4 au format ZIP.",
+    "intro": "Recréez votre quartier dans Minecraft Java ou Luanti. Explorez le relief en 3D avant de télécharger le monde. L’export vers Bedrock est expérimental.",
+    "experimental": "Expérimental",
     "frame": "Choisissez un astre sur le globe 3D et recherchez un lieu. Réglez la taille et déplacez la carte. Toute la carte visible devient votre monde. Vérifiez les quatre bords après chaque changement de taille.",
     "billing": "Les crédits sont débités à la livraison. En cas d’échec ou d’annulation, aucun crédit n’est prélevé.",
     "install": "Extrayez le dossier Cartosketch du ZIP dans votre dossier saves et ouvrez le monde dans Minecraft Java Edition 1.20.4. Le mode Créatif est sélectionné par défaut. Vous pouvez aussi choisir Survie ou Spectateur avant la création.",
@@ -182,7 +187,8 @@
   "it": {
     "create": "Crea un mondo",
     "title": "Crea un mondo Minecraft sulla Terra, sulla Luna o su Marte",
-    "intro": "Ricrea il tuo quartiere, esplora un cratere lunare o sali su un vulcano marziano. Osserva il terreno in 3D e scarica il salvataggio di Minecraft Java Edition 1.20.4 in formato ZIP.",
+    "intro": "Ricrea il tuo quartiere in Minecraft Java o Luanti. Esplora il terreno in 3D prima di scaricare il mondo. L’esportazione per Bedrock è sperimentale.",
+    "experimental": "Sperimentale",
     "frame": "Scegli il corpo celeste sul globo 3D e cerca un luogo. Imposta le dimensioni e sposta la mappa. Tutta la mappa visibile diventa il tuo mondo. Controlla i quattro bordi dopo ogni modifica.",
     "billing": "I crediti vengono scalati solo alla consegna. In caso di errore o annullamento non paghi nulla.",
     "install": "Estrai la cartella Cartosketch dallo ZIP nella cartella saves e apri il mondo in Minecraft Java Edition 1.20.4. La modalità predefinita è Creativa. Prima di generare puoi scegliere anche Sopravvivenza o Spettatore.",
@@ -217,8 +223,9 @@
   },
   "pt": {
     "create": "Criar um mundo",
-    "title": "Gerador de mapas de Minecraft Java a partir de lugares reais",
-    "intro": "Recrie a sua rua ou um rio no Minecraft Java Edition 1.20.4. Veja o mundo em 3D e descarregue o ficheiro ZIP para jogar.",
+    "title": "Gerador de mapas de Minecraft a partir de lugares reais",
+    "intro": "Recrie a sua rua ou um rio no Minecraft Java ou no Luanti. Explore o terreno em 3D antes de descarregar o mundo. A exportação para Bedrock é experimental.",
+    "experimental": "Experimental",
     "frame": "Escolha o astro no globo 3D e procure um local. Defina o tamanho e desloque o mapa. Todo o mapa visível passa a ser o seu mundo. Verifique as quatro margens sempre que mudar o tamanho.",
     "billing": "Os créditos só são descontados na entrega. Em caso de falha ou cancelamento, não há cobrança.",
     "install": "Extraia a pasta Cartosketch do ZIP para a pasta saves e abra o mundo no Minecraft Java Edition 1.20.4. O modo predefinido é Criativo. Também pode escolher Sobrevivência ou Espetador antes de criar.",
@@ -254,7 +261,8 @@
   "ar": {
     "create": "أنشئ عالمًا",
     "title": "أنشئ عالم Minecraft على الأرض أو القمر أو المريخ",
-    "intro": "أعد بناء شوارع حيّك أو استكشف فوهة على القمر أو تسلّق بركانًا على المريخ. عاين التضاريس بالأبعاد الثلاثة ثم نزّل ملف الحفظ لإصدار Minecraft Java Edition 1.20.4 بصيغة ZIP.",
+    "intro": "أنشئ حيّك في Minecraft Java أو Luanti. استكشف التضاريس بالأبعاد الثلاثة قبل تنزيل العالم. التصدير إلى Bedrock تجريبي.",
+    "experimental": "تجريبي",
     "frame": "اختر الجرم على الكرة ثلاثية الأبعاد وابحث عن المكان. حدّد الحجم وحرّك الخريطة. ستصبح الخريطة المرئية بأكملها عالمك. راجع الحواف الأربع بعد تغيير الحجم.",
     "billing": "تُخصم النقاط عند التسليم فقط. لا تُخصم أي نقاط عند الفشل أو الإلغاء.",
     "install": "استخرج مجلد Cartosketch من ملف ZIP وضعه في مجلد saves ثم افتح العالم في Minecraft Java Edition 1.20.4. الوضع الافتراضي هو الإبداعي ويمكنك اختيار وضع البقاء أو المشاهدة قبل الإنشاء.",
@@ -290,7 +298,8 @@
   "ko": {
     "create": "월드 만들기",
     "title": "지구와 달, 화성을 Minecraft 월드로 만들기",
-    "intro": "익숙한 동네를 재현하고 달의 크레이터를 걷거나 화성의 화산에 올라 보세요. 지형을 3D로 확인한 뒤 Minecraft Java Edition 1.20.4 저장 파일을 ZIP으로 다운로드할 수 있습니다.",
+    "intro": "우리 동네를 Minecraft Java 또는 Luanti 월드로 만들어 보세요. 다운로드 전에 지형을 3D로 확인할 수 있습니다. Bedrock 내보내기는 실험 기능입니다.",
+    "experimental": "실험 기능",
     "frame": "3D 구체에서 천체를 선택하고 장소를 검색하세요. 크기를 선택한 뒤 지도를 이동하면 화면에 보이는 지도 전체가 월드가 됩니다. 크기를 바꿀 때마다 네 가장자리를 확인하세요.",
     "billing": "완성된 월드가 전달될 때만 크레딧이 차감됩니다. 실패하거나 취소하면 차감되지 않습니다.",
     "install": "ZIP의 Cartosketch 폴더를 saves 폴더에 풀고 Minecraft Java Edition 1.20.4에서 여세요. 기본값은 크리에이티브 모드이며 생성 전에 서바이벌이나 관전 모드도 선택할 수 있습니다.",
@@ -326,7 +335,8 @@
   "ja": {
     "create": "ワールドを作成",
     "title": "地球・月・火星を Minecraft のワールドに",
-    "intro": "地球の街並みを再現したり、月のクレーターを歩いたり、火星の火山に登ったりできます。地表を 3D で確認し、Minecraft Java Edition 1.20.4 のセーブデータを ZIP でダウンロードできます。",
+    "intro": "身近な街を Minecraft Java 版や Luanti のワールドに。ダウンロード前に地形を 3D で確認できます。Bedrock 版への書き出しは試験版です。",
+    "experimental": "試験版",
     "frame": "3D の天体を切り替え、場所を検索します。サイズを選んで地図を移動すると、表示中の地図全体がワールドになります。サイズを変えたら四辺を確認しましょう。",
     "billing": "クレジットは完成時にのみ消費します。失敗時やキャンセル時には消費しません。",
     "install": "ZIP 内の Cartosketch フォルダを saves フォルダに展開し、Minecraft Java Edition 1.20.4 で開きます。初期設定はクリエイティブです。生成前にサバイバルやスペクテイターも選べます。",

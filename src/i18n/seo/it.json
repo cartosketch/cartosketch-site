@@ -10,7 +10,7 @@
   },
   "/": {
     "title": "Cartosketch — Modelli 3D di città e mondi Minecraft Java",
-    "description": "Trasforma il tuo quartiere in un modello 3D o crea un mondo di Minecraft Java sulla Terra, sulla Luna o su Marte. Illustra una mappa, un percorso GPS o una foto in 26 stili.",
+    "description": "Trasforma il tuo quartiere in un modello 3D o crea un mondo per Minecraft Java o Luanti sulla Terra, sulla Luna o su Marte. Illustra una mappa, un percorso GPS o una foto in 26 stili.",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "Notting Hill, Londra · Diorama",
     "canonical": "https://cartosketch.com/it",
@@ -23,7 +23,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "it",
-        "description": "Trasforma il tuo quartiere in un modello 3D o crea un mondo di Minecraft Java sulla Terra, sulla Luna o su Marte. Illustra una mappa, un percorso GPS o una foto in 26 stili.",
+        "description": "Trasforma il tuo quartiere in un modello 3D o crea un mondo per Minecraft Java o Luanti sulla Terra, sulla Luna o su Marte. Illustra una mappa, un percorso GPS o una foto in 26 stili.",
         "featureList": [
           "Stili artistici con IA integrati",
           "Acquerello style",
@@ -60,7 +60,7 @@
           "1K/2K per 1/2 crediti",
           "I download gratuiti sono JPEG con filigrana. Plus/Pro, un saldo residuo del pacchetto o diritti permanenti su una versione consentono PNG senza filigrana. I diritti di quella versione restano validi anche dopo l’esaurimento del saldo.",
           "Il modello comprende tutta la mappa visibile. Dopo il controllo gratuito, valuta il suggerimento e scegli la modalità. Paghi solo alla consegna. Per 256 m e 512 m, la modalità standard costa rispettivamente 2 e 3 crediti, quella dettagliata 5 e 8 crediti.",
-          "Ricrea il tuo quartiere, esplora un cratere lunare o sali su un vulcano marziano. Osserva il terreno in 3D e scarica il salvataggio di Minecraft Java Edition 1.20.4 in formato ZIP."
+          "Ricrea il tuo quartiere in Minecraft Java o Luanti. Esplora il terreno in 3D prima di scaricare il mondo. L’esportazione per Bedrock è sperimentale."
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
@@ -155,7 +155,7 @@
             "name": "Cos'è Cartosketch?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Trasforma il tuo quartiere in un modello 3D o crea un mondo di Minecraft Java sulla Terra, sulla Luna o su Marte. Illustra una mappa, un percorso GPS o una foto in 26 stili."
+              "text": "Trasforma il tuo quartiere in un modello 3D o crea un mondo per Minecraft Java o Luanti sulla Terra, sulla Luna o su Marte. Illustra una mappa, un percorso GPS o una foto in 26 stili."
             }
           },
           {
@@ -1056,7 +1056,7 @@
   },
   "/real-world-minecraft-generator": {
     "title": "Crea un mondo Minecraft sulla Terra, sulla Luna o su Marte",
-    "description": "Ricrea il tuo quartiere, esplora un cratere lunare o sali su un vulcano marziano. Osserva il terreno in 3D e scarica il salvataggio di Minecraft Java Edition 1.20.4 in formato ZIP.",
+    "description": "Ricrea il tuo quartiere in Minecraft Java o Luanti. Esplora il terreno in 3D prima di scaricare il mondo. L’esportazione per Bedrock è sperimentale.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "World · Lucerna · 3D",
     "canonical": "https://cartosketch.com/it/real-world-minecraft-generator",

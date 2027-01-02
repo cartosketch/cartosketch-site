@@ -3,7 +3,7 @@ title: Crie um mundo de Minecraft a partir de um lugar real
 description: Crie um mundo de Minecraft Java Edition 1.20.4 com um lugar real. Confira o enquadramento e o custo antes de começar e descarregue o ZIP.
 category: Guia de Mundos
 date: '2026-07-06'
-updated: '2027-01-01'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/nyc.webp
@@ -28,4 +28,4 @@ Comece com 256 blocos de lado (512 m na Terra) por 1 crédito. Se vir a opção 
 
 - [Recrie um quarteirão de Manhattan](/use-cases/minecraft-landmark-builds)
 - [Que tamanho escolher para o seu mundo de Minecraft?](/guides/choose-the-right-area-for-your-minecraft-world)
-- [Importe o ZIP do World no Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)
+- [Como importar um mundo no Minecraft ou no Luanti](/guides/minecraft-world-java-vs-bedrock)

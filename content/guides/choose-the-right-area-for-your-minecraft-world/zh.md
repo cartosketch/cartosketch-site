@@ -3,7 +3,7 @@ title: "Minecraft 世界该选多大？"
 description: "比较地球、月球和火星的生成范围。默认每边 512 个方块，消耗 2 积分。边长翻倍，覆盖面积变为四倍。"
 category: 世界指南
 date: '2026-07-15'
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/prague.webp
@@ -26,4 +26,4 @@ World 每边可选 256、512 或 1024 个方块，分别消耗 1、2 或 3 积�
 让河流两岸同时入镜。旋转 3D 预览，看看街道如何从水边向高处延伸。
 
 - [把真实地点做成 Minecraft 世界](/guides/turn-any-location-into-a-minecraft-world)
-- [如何把 World 存档导入 Minecraft Java 版](/guides/minecraft-world-java-vs-bedrock)
+- [将世界存档导入 Minecraft 或 Luanti](/guides/minecraft-world-java-vs-bedrock)

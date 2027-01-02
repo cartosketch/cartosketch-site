@@ -1,6 +1,7 @@
 ---
 import VideoBadge from "./VideoBadge.astro"
 import type { Language } from '../lib/urls'
+import WorldFormats from "./WorldFormats.astro"
 import WorldCases from "./WorldCases.astro"
 import {worldContent, worldGuide, createWorld} from "../lib/world"
 import copy from "../i18n/UseCases.json"
@@ -20,11 +21,11 @@ const { lang } = Astro.props
       <div class="grid gap-3 sm:grid-cols-3">
         {[
           {format:"GLB · ZIP", actions:[["Diorama","/dash/dioramas/new"]]},
-          {format:"Minecraft Java 1.20.4 · ZIP", actions:[["World",createWorld]]},
+          {actions:[["World",createWorld]]},
           {format:copy.images[lang]+" · JPEG / PNG", actions:[["Map","/dash/maps/new"],["Route","/dash/routes/new"],["Photo","/dash/photos/new"]]},
         ].map(({format,actions})=>
           <div class="flex flex-col justify-between gap-2 rounded-xl border bg-card p-4">
-            <p dir="auto" class="text-sm text-muted-foreground">{format}</p>
+            {format ? <p dir="auto" class="text-sm text-muted-foreground">{format}</p> : <WorldFormats {lang}/>}
             <div class="flex flex-wrap gap-x-4">{actions.map(([name,href])=>
               <a href={href} class="inline-flex min-h-11 items-center font-semibold text-primary underline underline-offset-4">{name}</a>)}</div>
           </div>

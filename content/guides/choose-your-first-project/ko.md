@@ -8,7 +8,7 @@ readingTime: "읽는 시간 2분"
 ctaHref: "/dash/chats"
 coverImage: "/content-examples/2026-12/diorama/florence/0.webp"
 aiDisclosure: "피렌체 미니어처는 AI 지원 모델링을 사용합니다. 두 개의 Lucerne 뷰는 다른 프레임의 모델과 블록 표면을 보여줍니다."
-updated: '2026-12-29'
+updated: '2027-01-02'
 ---
 
 :::lead
@@ -23,7 +23,7 @@ updated: '2026-12-29'
 | 이웃의 모양 | [Map](/dash/maps/new) | 인쇄물의 가장자리는 어디에 떨어질까요? |
 | 당신이 택한 정확한 경로 | [Route](/dash/routes/new) | 녹음된 트랙에 전체 산책이 포함되어 있습니까? |
 | 건물의 높이와 간격 | [Diorama](/dash/dioramas/new?lat=43.768&lng=11.2531&size=512) | 피사체와 그 주변을 하나의 사각형에 맞출 수 있습니까? |
-| 마인크래프트에서 걷고 싶은 거리 | [World](/dash/worlds/new) | Java Edition 1.20.4가 있습니까? 산책의 양쪽 끝이 보일 때까지 팬하십시오. |
+| 마인크래프트에서 걷고 싶은 거리 | [World](/dash/worlds/new) | 출발지와 도착지가 모두 보이도록 지도를 옮기세요. 게임에 맞는 저장 형식을 확인하세요. |
 
 ## 옆에서 또는 도보로 루체른?
 

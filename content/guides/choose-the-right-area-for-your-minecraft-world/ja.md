@@ -3,7 +3,7 @@ title: "Minecraft ワールドのサイズの選び方"
 description: "地球・月・火星の範囲を比較できます。初期設定は一辺 512 ブロックで 2 クレジットです。一辺を 2 倍にすると面積は 4 倍になります。"
 category: ワールドガイド
 date: '2026-07-15'
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/prague.webp
@@ -26,4 +26,4 @@ coverImage: /content-examples/2026-12/world/prague.webp
 川の両岸を収めて3Dプレビューを回すと、水辺から坂道が続く様子を確認できます。
 
 - [実在の場所から Minecraft のワールドを作る](/guides/turn-any-location-into-a-minecraft-world)
-- [World の ZIP を Minecraft Java Edition に読み込む](/guides/minecraft-world-java-vs-bedrock)
+- [Minecraft や Luanti にワールドを取り込む方法](/guides/minecraft-world-java-vs-bedrock)

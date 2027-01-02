@@ -3,7 +3,7 @@ title: Create a Minecraft world from a real place
 description: Follow a landmark from the first search to a playable Minecraft Java Edition 1.20.4 save. Check the map and the credit total before starting.
 category: World Guide
 date: '2026-07-06'
-updated: '2027-01-01'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/nyc.webp
@@ -28,4 +28,4 @@ Start with 256 blocks per side (512 m on Earth) for 1 credit. If your finished w
 
 - [Recreate a city block in Manhattan](/use-cases/minecraft-landmark-builds)
 - [Which World size fits your Minecraft build?](/guides/choose-the-right-area-for-your-minecraft-world)
-- [Import a World ZIP into Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)
+- [Import a world into Minecraft or Luanti](/guides/minecraft-world-java-vs-bedrock)

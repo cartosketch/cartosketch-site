@@ -3,7 +3,7 @@ title: Crea un mundo de Minecraft a partir de un lugar real
 description: Pasa de buscar un monumento a descargar una partida de Minecraft Java Edition 1.20.4. Revisa el encuadre y el coste antes de empezar.
 category: Guía de mundos
 date: '2026-07-06'
-updated: '2027-01-01'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/nyc.webp
@@ -28,4 +28,4 @@ Empieza con 256 bloques de lado (512 m en la Tierra) por 1 crédito. Si al termi
 
 - [Recrea una manzana de Manhattan](/use-cases/minecraft-landmark-builds)
 - [¿Qué tamaño de mundo te conviene en Minecraft?](/guides/choose-the-right-area-for-your-minecraft-world)
-- [Importa un ZIP de World en Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)
+- [Cómo importar un mundo en Minecraft o Luanti](/guides/minecraft-world-java-vs-bedrock)

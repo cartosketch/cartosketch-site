@@ -8,7 +8,7 @@ readingTime: "2 Min. Lesezeit"
 ctaHref: "/dash/chats"
 coverImage: "/content-examples/2026-12/diorama/florence/0.webp"
 aiDisclosure: "Die Florence Miniatur verwendet KI-unterstützte Modellierung. Die beiden Luzerner Ansichten zeigen ein Modell und eine Blockoberfläche mit unterschiedlichem Rahmen."
-updated: '2026-12-29'
+updated: '2027-01-02'
 ---
 
 :::lead
@@ -23,7 +23,7 @@ An einem Nachmittag in Florenz könnten Sie ein Foto, eine Lieblingsstraßenecke
 | Die Form einer Nachbarschaft | [Map](/dash/maps/new) | Wohin sollen die Kanten des Drucks fallen? |
 | Der genaue Weg, den Sie eingeschlagen haben | [Route](/dash/routes/new) | Beinhaltet der aufgenommene Track den ganzen Spaziergang? |
 | Höhe und Abstand von Gebäuden | [Diorama](/dash/dioramas/new?lat=43.768&lng=11.2531&size=512) | Können Sie das Thema und seine Umgebung in einem Quadrat unterbringen? |
-| Eine Straße, die Sie in Minecraft gehen möchten | [World](/dash/worlds/new) | Haben Sie Java Edition 1.20.4? Schwenken Sie, bis beide Enden Ihres Spaziergangs sichtbar sind. |
+| Eine Straße, die Sie in Minecraft gehen möchten | [World](/dash/worlds/new) | Verschiebe die Karte, bis Start und Ziel sichtbar sind. Prüfe, welches Format dein Spiel benötigt. |
 
 ## Luzern von der Seite oder zu Fuß?
 

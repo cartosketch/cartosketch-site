@@ -8,7 +8,7 @@ readingTime: "2 min de lectura"
 ctaHref: "/dash/chats"
 coverImage: "/content-examples/2026-12/diorama/florence/0.webp"
 aiDisclosure: "La miniatura Florence utiliza modelado asistido por IA. Las dos vistas de Lucerna muestran un modelo y una superficie de bloque con diferentes encuadres."
-updated: '2026-12-29'
+updated: '2027-01-02'
 ---
 
 :::lead
@@ -23,7 +23,7 @@ Una tarde en Florencia podría dejarte con una fotografía, una esquina favorita
 | La forma de un barrio | [Map](/dash/maps/new) | ¿Dónde deben caer los bordes de la impresión? |
 | El camino exacto que tomaste | [Route](/dash/routes/new) | ¿La pista grabada incluye toda la caminata? |
 | La altura y el espacio de los edificios | [Diorama](/dash/dioramas/new?lat=43.768&lng=11.2531&size=512) | ¿Puedes encajar el tema y sus alrededores en un solo cuadrado? |
-| Una calle que quieres caminar en Minecraft | [World](/dash/worlds/new) | tienes Java Edition 1.20.4? Pan hasta que ambos extremos de su caminata sean visibles. |
+| Una calle que quieres caminar en Minecraft | [World](/dash/worlds/new) | Mueve el mapa hasta ver los dos extremos del paseo. Comprueba qué formato necesita tu juego. |
 
 ## ¿Lucerna de lado o a pie?
 

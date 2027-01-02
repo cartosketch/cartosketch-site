@@ -10,7 +10,7 @@
   },
   "/": {
     "title": "Cartosketch — 3D-Stadtmodelle und Minecraft-Java-Welten",
-    "description": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Minecraft-Java-Welt auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen.",
+    "description": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Welt für Minecraft Java oder Luanti auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen.",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "Notting Hill, London · Diorama",
     "canonical": "https://cartosketch.com/de",
@@ -23,7 +23,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "de",
-        "description": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Minecraft-Java-Welt auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen.",
+        "description": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Welt für Minecraft Java oder Luanti auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen.",
         "featureList": [
           "Integrierte KI-Kunststile",
           "Aquarell-Stil",
@@ -60,7 +60,7 @@
           "1K/2K für 1/2 Credits",
           "Kostenlose Downloads sind JPEGs mit Wasserzeichen. Plus/Pro, verbleibende Pack-Credits oder dauerhafte Downloadrechte für eine Version ermöglichen PNGs ohne Wasserzeichen. Diese Versionsrechte bleiben auch nach Verbrauch des Guthabens erhalten.",
           "Der gesamte sichtbare Kartenausschnitt wird zum Modell. Nach der kostenlosen Empfehlung wählst du den Modus selbst. Du zahlst erst bei Lieferung. Für 256 m und 512 m kostet Standard 2 bzw. 3 Credits, die Detailmodellierung 5 bzw. 8 Credits.",
-          "Baue Straßen und Häuser nach, erkunde einen Mondkrater oder besteige einen Marsvulkan. Sieh dir das Gelände in 3D an und lade den Spielstand für Minecraft Java Edition 1.20.4 als ZIP herunter."
+          "Baue deine Straße in Minecraft Java oder Luanti nach. Sieh dir das Gelände vor dem Download in 3D an. Der Export für Bedrock ist experimentell."
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
@@ -155,7 +155,7 @@
             "name": "Was ist Cartosketch?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Minecraft-Java-Welt auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen."
+              "text": "Gestalte dein Viertel als 3D-Modell oder erstelle eine Welt für Minecraft Java oder Luanti auf der Erde, dem Mond oder dem Mars. Illustriere eine Karte, GPS-Route oder ein Foto in 26 Stilen."
             }
           },
           {
@@ -1056,7 +1056,7 @@
   },
   "/real-world-minecraft-generator": {
     "title": "Minecraft-Welten auf der Erde, dem Mond und dem Mars",
-    "description": "Baue Straßen und Häuser nach, erkunde einen Mondkrater oder besteige einen Marsvulkan. Sieh dir das Gelände in 3D an und lade den Spielstand für Minecraft Java Edition 1.20.4 als ZIP herunter.",
+    "description": "Baue deine Straße in Minecraft Java oder Luanti nach. Sieh dir das Gelände vor dem Download in 3D an. Der Export für Bedrock ist experimentell.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "World · Luzern · 3D",
     "canonical": "https://cartosketch.com/de/real-world-minecraft-generator",

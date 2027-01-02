@@ -10,7 +10,7 @@
   },
   "/": {
     "title": "Cartosketch — 3D city miniatures and Minecraft Java worlds",
-    "description": "Turn your neighbourhood into a 3D model or create a Minecraft Java world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles.",
+    "description": "Turn your neighbourhood into a 3D model or create a Minecraft Java or Luanti world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles.",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "Notting Hill, London · Diorama",
     "canonical": "https://cartosketch.com/",
@@ -23,7 +23,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "en",
-        "description": "Turn your neighbourhood into a 3D model or create a Minecraft Java world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles.",
+        "description": "Turn your neighbourhood into a 3D model or create a Minecraft Java or Luanti world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles.",
         "featureList": [
           "built-in AI art styles",
           "Watercolor style",
@@ -60,7 +60,7 @@
           "1K/2K for 1/2 credits",
           "Free downloads are watermarked JPEGs. Plus/Pro, a remaining pack balance or a version with permanent download rights provides watermark-free PNGs. Those version-specific rights remain after the balance is used up.",
           "The whole visible map becomes your model. Get a free recommendation and choose either mode. Pay only on delivery. At 256 m, Standard costs 2 credits and Detailed costs 5. At 512 m, the prices are 3 and 8 credits respectively.",
-          "Turn a real street, river or skyline into a playable Minecraft Java Edition 1.20.4 world. Preview it in 3D and download the save as a ZIP."
+          "Turn a real street or river into a world for Minecraft Java or Luanti. Preview the terrain in 3D before downloading. Bedrock export is experimental."
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
@@ -155,7 +155,7 @@
             "name": "What is Cartosketch?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Turn your neighbourhood into a 3D model or create a Minecraft Java world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles."
+              "text": "Turn your neighbourhood into a 3D model or create a Minecraft Java or Luanti world on Earth, the Moon or Mars. Illustrate a map, GPS route or photo in 26 styles."
             }
           },
           {
@@ -1055,8 +1055,8 @@
     ]
   },
   "/real-world-minecraft-generator": {
-    "title": "Minecraft Java Map Generator for Real Places",
-    "description": "Turn a real street, river or skyline into a playable Minecraft Java Edition 1.20.4 world. Preview it in 3D and download the save as a ZIP.",
+    "title": "Minecraft Map Generator for Real Places",
+    "description": "Turn a real street or river into a world for Minecraft Java or Luanti. Preview the terrain in 3D before downloading. Bedrock export is experimental.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "The red roof of Chapel Bridge and the Water Tower crossing the Reuss in a Minecraft world",
     "canonical": "https://cartosketch.com/real-world-minecraft-generator",

@@ -3,7 +3,7 @@ title: أنشئ عالم Minecraft من مكان حقيقي
 description: من البحث عن معلم إلى تنزيل ملف لعب في Minecraft Java Edition 1.20.4، راجع حدود المشهد والتكلفة قبل البدء.
 category: دليل العوالم
 date: '2026-07-06'
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/nyc.webp
@@ -22,4 +22,4 @@ coverImage: /content-examples/2026-12/world/nyc.webp
 احتفظ بملف ZIP الأصلي كنسخة احتياطية. إذا وجدت مجلدًا باسم `Cartosketch` فغيّر اسم المجلد الجديد. جرّب الإصدارات الأخرى على نسخة.
 
 - [أي حجم يناسب عالمك في Minecraft؟](/guides/choose-the-right-area-for-your-minecraft-world)
-- [استيراد ملف World المضغوط إلى Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)
+- [استيراد عالم في Minecraft أو Luanti](/guides/minecraft-world-java-vs-bedrock)

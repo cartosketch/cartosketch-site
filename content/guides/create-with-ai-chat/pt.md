@@ -6,7 +6,7 @@ date: '2026-10-24'
 author: Jack Pan
 readingTime: "5 min de leitura"
 ctaHref: "/dash/chats"
-updated: '2026-12-29'
+updated: '2027-01-02'
 ---
 
 :::lead
@@ -57,9 +57,9 @@ Os downloads gratuitos de imagens são JPEGs com marca d'água. O acesso pago ou
 
 Quando seu mundo estiver pronto, visualize a superfície em 3D e selecione **Download ZIP**. Extraia a pasta `Cartosketch` em sua pasta Minecraft Java Edition `saves` e abra-a no singleplayer.
 
-**Importar economias mais antigas**
+O Luanti com Mineclonia tem suporte oficial nos modos Criativo e Sobrevivência. A exportação para Bedrock é experimental. Os materiais e a jogabilidade podem diferir da Java Edition.
 
-World V3 cria apenas Java Edition salva apenas. Se você tiver um arquivo Bedrock `.mcworld` mais antigo ou Luanti ZIP, abra o [Guia de importação](/guides/minecraft-world-java-vs-bedrock#bedrock-luanti) para obter instruções para o seu jogo.
+[Escolher o formato de descarga](/guides/minecraft-world-java-vs-bedrock#bedrock-luanti)
 
 ## Verifique o preço em gerar
 

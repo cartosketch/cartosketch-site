@@ -151,6 +151,17 @@ for (const lang of languages) {
     }
     const price = $("main [data-world-pricing]");
     assert.equal(price.length, 1, key);
+    const formats = price.find("[data-world-formats]");
+    for (const name of [
+      "Java Edition 1.20.4",
+      "Luanti / Mineclonia",
+      "Bedrock · .mcworld",
+    ])
+      assert(formats.text().includes(name), key);
+    const badge = formats.find("[data-experimental]");
+    assert.equal(badge.length, 1, key);
+    assert.equal(badge.text(), t.experimental, key);
+    assert.equal(badge.prev().text(), "Bedrock · .mcworld", key);
     assert.equal(
       price.find('a[href="/dash/worlds/new"]').text(),
       t.create,
@@ -223,17 +234,12 @@ for (const lang of languages) {
         key,
       );
       assert($("article").text().includes("Java Edition 1.20.4"), key);
-      if (path !== importGuide)
-        assert.doesNotMatch(
-          $("article").text(),
-          /Bedrock|Luanti|\.mcworld/i,
-          key,
-        );
+      assert.equal($("article [data-world-formats]").length, 1, key);
     }
     if (path === importGuide) {
-      const legacy = $("#bedrock-luanti").nextAll().text();
+      const instructions = $("#bedrock-luanti").nextAll().text();
       for (const name of [".mcworld", "Mineclonia", "world.mt", "map.sqlite"])
-        assert(legacy.includes(name), key);
+        assert(instructions.includes(name), key);
       assert($("article").text().includes("level.dat"), key);
     }
     if (path === chatGuide) {
@@ -294,6 +300,9 @@ for (const lang of languages) {
     lang,
   );
   assert(hero.find("h1").text().includes(homeCopy.worldHeadline[lang]), lang);
+  const { t } = worldContent(lang);
+  assert.equal(hero.find("[data-experimental]").text(), t.experimental, lang);
+  assert.equal(choices("[data-experimental]").text(), t.experimental, lang);
   assert.match(home("title").text(), /Minecraft/, lang);
   const holiday = localize(lang, "/new-year-2027");
   assert.equal(home("#new-year-invite").attr("href"), holiday);

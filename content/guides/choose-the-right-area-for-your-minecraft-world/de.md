@@ -3,7 +3,7 @@ title: Welche Größe passt zu deiner Minecraft-Welt?
 description: "Vergleiche die Größen für Erde, Mond und Mars. Standard sind 512 Blöcke pro Seite für 2 Credits. Die doppelte Seitenlänge ergibt die vierfache Fläche."
 category: Welt-Guide
 date: '2026-07-15'
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/prague.webp
@@ -26,4 +26,4 @@ Zentriere eine Brücke oder einen Platz und lass Raum für die Zufahrtsstraßen.
 Nimm beide Flussufer ins Bild. Drehe die 3D-Vorschau, um zu sehen, wie die Straßen vom Wasser aus ansteigen.
 
 - [Aus einem realen Ort eine Minecraft-Welt erstellen](/guides/turn-any-location-into-a-minecraft-world)
-- [Eine World-ZIP in Minecraft Java Edition importieren](/guides/minecraft-world-java-vs-bedrock)
+- [Eine Welt in Minecraft oder Luanti importieren](/guides/minecraft-world-java-vs-bedrock)

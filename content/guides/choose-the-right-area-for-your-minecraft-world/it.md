@@ -3,7 +3,7 @@ title: "Quale dimensione scegliere per il mondo Minecraft?"
 description: "Confronta le dimensioni su Terra, Luna e Marte. L’impostazione predefinita è di 512 blocchi per lato e costa 2 crediti. Raddoppiando il lato, l’area quadruplica."
 category: Guida ai mondi
 date: '2026-07-15'
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/prague.webp
@@ -26,4 +26,4 @@ Centra un ponte o una piazza lasciando spazio alle vie di accesso. Gli edifici d
 Inquadra entrambe le rive del fiume. Ruota la vista 3D per vedere le strade salire dall’acqua.
 
 - [Crea un mondo Minecraft da un luogo reale](/guides/turn-any-location-into-a-minecraft-world)
-- [Importare uno ZIP di World in Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)
+- [Importare un mondo in Minecraft o Luanti](/guides/minecraft-world-java-vs-bedrock)

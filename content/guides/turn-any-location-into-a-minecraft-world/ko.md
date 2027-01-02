@@ -3,7 +3,7 @@ title: 실제 장소로 Minecraft 월드 만들기
 description: 명소 검색부터 Minecraft Java Edition 1.20.4 저장 파일을 받는 과정까지 살펴보고, 생성 전에 지도 범위와 비용을 확인하세요.
 category: 월드 가이드
 date: '2026-07-06'
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/nyc.webp
@@ -22,4 +22,4 @@ ZIP의 Cartosketch 폴더를 saves 폴더에 풀고 Minecraft Java Edition 1.20.
 원본 ZIP을 백업으로 보관하세요. 기존 `Cartosketch` 폴더가 있으면 새 폴더 이름을 바꾸세요. 다른 버전은 복사본으로 시험하세요.
 
 - [Minecraft 월드 크기는 어떻게 고를까요?](/guides/choose-the-right-area-for-your-minecraft-world)
-- [World ZIP을 Minecraft Java Edition으로 가져오기](/guides/minecraft-world-java-vs-bedrock)
+- [Minecraft 또는 Luanti로 월드 가져오기](/guides/minecraft-world-java-vs-bedrock)

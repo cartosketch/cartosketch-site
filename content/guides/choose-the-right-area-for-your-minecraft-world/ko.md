@@ -3,7 +3,7 @@ title: "Minecraft 월드 크기 선택 방법"
 description: "지구와 달, 화성의 생성 범위를 비교하세요. 기본값은 한 변에 512블록이며 2크레딧이 듭니다. 한 변의 길이를 두 배로 늘리면 면적은 네 배가 됩니다."
 category: 월드 가이드
 date: '2026-07-15'
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/prague.webp
@@ -26,4 +26,4 @@ coverImage: /content-examples/2026-12/world/prague.webp
 강 양쪽을 화면에 담고 3D 미리보기를 돌려 강변에서 길이 어떻게 높아지는지 살펴보세요.
 
 - [실제 장소로 Minecraft 월드 만들기](/guides/turn-any-location-into-a-minecraft-world)
-- [World ZIP을 Minecraft Java Edition으로 가져오기](/guides/minecraft-world-java-vs-bedrock)
+- [Minecraft 또는 Luanti로 월드 가져오기](/guides/minecraft-world-java-vs-bedrock)

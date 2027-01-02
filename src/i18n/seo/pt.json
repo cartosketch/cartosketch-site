@@ -10,7 +10,7 @@
   },
   "/": {
     "title": "Cartosketch — Maquetes 3D e mundos de Minecraft Java",
-    "description": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java na Terra, na Lua ou em Marte. Ilustre um mapa, percurso GPS ou foto em 26 estilos.",
+    "description": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java ou Luanti na Terra, na Lua ou em Marte. Ilustre um mapa, percurso GPS ou foto em 26 estilos.",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "Notting Hill, Londres · Diorama",
     "canonical": "https://cartosketch.com/pt",
@@ -23,7 +23,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "pt",
-        "description": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java na Terra, na Lua ou em Marte. Ilustre um mapa, percurso GPS ou foto em 26 estilos.",
+        "description": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java ou Luanti na Terra, na Lua ou em Marte. Ilustre um mapa, percurso GPS ou foto em 26 estilos.",
         "featureList": [
           "Estilos de arte com IA integrados",
           "Estilo Aquarela",
@@ -60,7 +60,7 @@
           "1K/2K por 1/2 créditos",
           "Downloads gratuitos são JPEG com marca d’água. Plus/Pro, saldo restante do pacote ou direitos permanentes de uma versão permitem PNG sem marca d’água. Os direitos dessa versão continuam após o saldo acabar.",
           "Toda a área visível do mapa passa para o modelo. Após a recomendação gratuita, escolha o modo. Só paga na entrega. Para 256 m e 512 m, o modo padrão custa 2 e 3 créditos, respetivamente, e o modo detalhado custa 5 e 8 créditos.",
-          "Recrie a sua rua ou um rio no Minecraft Java Edition 1.20.4. Veja o mundo em 3D e descarregue o ficheiro ZIP para jogar."
+          "Recrie a sua rua ou um rio no Minecraft Java ou no Luanti. Explore o terreno em 3D antes de descarregar o mundo. A exportação para Bedrock é experimental."
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
@@ -155,7 +155,7 @@
             "name": "O que é o Cartosketch?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java na Terra, na Lua ou em Marte. Ilustre um mapa, percurso GPS ou foto em 26 estilos."
+              "text": "Transforme o seu bairro num modelo 3D ou crie um mundo de Minecraft Java ou Luanti na Terra, na Lua ou em Marte. Ilustre um mapa, percurso GPS ou foto em 26 estilos."
             }
           },
           {
@@ -1055,8 +1055,8 @@
     ]
   },
   "/real-world-minecraft-generator": {
-    "title": "Gerador de mapas de Minecraft Java a partir de lugares reais",
-    "description": "Recrie a sua rua ou um rio no Minecraft Java Edition 1.20.4. Veja o mundo em 3D e descarregue o ficheiro ZIP para jogar.",
+    "title": "Gerador de mapas de Minecraft a partir de lugares reais",
+    "description": "Recrie a sua rua ou um rio no Minecraft Java ou no Luanti. Explore o terreno em 3D antes de descarregar o mundo. A exportação para Bedrock é experimental.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "Telhado vermelho da Ponte da Capela e Torre da Água sobre o rio Reuss no Minecraft",
     "canonical": "https://cartosketch.com/pt/real-world-minecraft-generator",

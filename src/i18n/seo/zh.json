@@ -10,7 +10,7 @@
   },
   "/": {
     "title": "Cartosketch — 3D 城市微缩模型与 Minecraft Java 世界",
-    "description": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 世界。用 26 种画风把地图、GPS 路线或照片变成插画。",
+    "description": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 版或 Luanti 世界。用 26 种画风把地图、GPS 路线或照片变成插画。",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "伦敦 · 诺丁山 · Diorama",
     "canonical": "https://cartosketch.com/zh",
@@ -23,7 +23,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "zh",
-        "description": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 世界。用 26 种画风把地图、GPS 路线或照片变成插画。",
+        "description": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 版或 Luanti 世界。用 26 种画风把地图、GPS 路线或照片变成插画。",
         "featureList": [
           "多种内置 AI 艺术风格",
           "水彩风格",
@@ -60,7 +60,7 @@
           "1K/2K 对应 1/2 credits",
           "免费下载为带水印 JPEG。Plus/Pro、剩余积分包余额或已获永久下载权益的作品版本可下载无水印 PNG。该版本的永久权益在余额用完后仍保留。",
           "整张可见地图就是模型范围。免费预检后，系统给出推荐，你可以自行选择建模方式。成功交付才扣积分。 256 米和 512 米两档，标准建模分别需 2、3 积分，精细建模分别需 5、8 积分。",
-          "还原地球上的街区，走进月球的环形山，或登上火星的奥林匹斯山。生成后可旋转查看 3D 地表，再下载 Minecraft Java 版 1.20.4 存档。"
+          "把地球上的街区、月球的环形山或火星的山峰做成 Minecraft Java 版或 Luanti 世界。下载前可旋转查看 3D 地表。基岩版导出为实验性功能。"
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
@@ -155,7 +155,7 @@
             "name": "Cartosketch 是什么？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 世界。用 26 种画风把地图、GPS 路线或照片变成插画。"
+              "text": "把熟悉的街区做成 3D 模型，或在地球、月球和火星上创建 Minecraft Java 版或 Luanti 世界。用 26 种画风把地图、GPS 路线或照片变成插画。"
             }
           },
           {
@@ -1056,7 +1056,7 @@
   },
   "/real-world-minecraft-generator": {
     "title": "在 Minecraft 探索地球、月球和火星",
-    "description": "还原地球上的街区，走进月球的环形山，或登上火星的奥林匹斯山。生成后可旋转查看 3D 地表，再下载 Minecraft Java 版 1.20.4 存档。",
+    "description": "把地球上的街区、月球的环形山或火星的山峰做成 Minecraft Java 版或 Luanti 世界。下载前可旋转查看 3D 地表。基岩版导出为实验性功能。",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "World · 卢塞恩·3D",
     "canonical": "https://cartosketch.com/zh/real-world-minecraft-generator",

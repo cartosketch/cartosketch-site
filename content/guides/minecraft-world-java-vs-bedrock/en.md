@@ -1,16 +1,18 @@
 ---
-title: Import a World ZIP into Minecraft Java Edition
-description: "New worlds download as Minecraft Java Edition 1.20.4 ZIPs. Find the saves folder, fix missing worlds and open older Bedrock or Luanti files."
+title: "Import a world into Minecraft or Luanti"
+description: "Download the Java ZIP, a Luanti save for Mineclonia or an experimental Bedrock .mcworld file. Find the right folder for each game."
 category: World Guide
 date: '2026-07-15'
-updated: '2027-01-01'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/lucerne.webp
 aiDisclosure: "Check the whole visible map before you create the world. The 3D preview shows the surface of the finished save."
 ---
 
-For a new ZIP, follow the Java steps below. If you already have a Bedrock or Luanti download, [jump to the older formats](#bedrock-luanti).
+Open a finished world. Java Edition is the default download. For other formats, choose one from the menu and select **Prepare download**. You can leave and come back when the file is ready. Conversion costs no extra credits.
+
+[Choose a download format](#bedrock-luanti)
 
 ## Minecraft Java Edition 1.20.4
 
@@ -22,13 +24,13 @@ Extract the Cartosketch folder from the ZIP into your saves folder. Open it in M
 
 ## Bedrock / Luanti
 
-**Import older saves only**
+Luanti is officially supported for Creative and Survival worlds with Mineclonia. Bedrock export is experimental. Materials and gameplay may differ from Java Edition.
 
-These steps apply to files you already have. World V3 does not export either format.
-
-**Bedrock:** open the downloaded `.mcworld` with Minecraft on Windows, or use your mobile file manager's Open with/Share action if available. Wait for the import confirmation, then check the worlds list. If an archive utility opens instead, choose Minecraft as the app; renaming a Java ZIP does not convert it. Consoles do not offer the same direct file import. A Realm transfer from a supported Windows/mobile device may be an option, subject to account, subscription and platform requirements; do not assume one-tap console import.
+If you already have an older download, follow the steps for its file type below.
 
 **Luanti:** install Mineclonia, unzip the download and place the world folder containing `world.mt` and `map.sqlite` in the `worlds/` directory of your Luanti user-data folder. Restart or refresh the world list and select it. If it fails to appear, check folder nesting and the user-data path for your installation; if the game is missing, check Mineclonia.
+
+**Bedrock (Experimental):** open the downloaded `.mcworld` with Minecraft on Windows, or use your mobile file manager's Open with/Share action if available. Wait for the import confirmation, then check the worlds list. If an archive utility opens instead, choose Minecraft as the app; renaming a Java ZIP does not convert it. Consoles do not offer the same direct file import. A Realm transfer from a supported Windows/mobile device may be an option, subject to account, subscription and platform requirements; do not assume one-tap console import.
 
 - [Create a Minecraft world from a real place](/guides/turn-any-location-into-a-minecraft-world)
 - [Which World size fits your Minecraft build?](/guides/choose-the-right-area-for-your-minecraft-world)

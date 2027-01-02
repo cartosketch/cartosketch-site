@@ -1,4 +1,5 @@
 ---
+import WorldFormats from "./WorldFormats.astro"
 import type { Language } from "../lib/urls"
 import { worldStory, createWorld, worldContent, worldGuide, worldSizes } from "../lib/world"
 import { localize } from "../lib/urls"
@@ -8,6 +9,7 @@ const { t } = worldContent(lang)
 const format = new Intl.NumberFormat(lang, {useGrouping:false, numberingSystem:"latn"})
 ---
 <div class="space-y-3 text-sm" data-world-pricing>
+  <WorldFormats {lang}/>
   <table class="w-full table-fixed text-center text-xs tabular-nums sm:text-sm">
     <caption class="pb-2 text-start font-medium">{t.side} · <span class="inline-block">{t.defaultSize}</span></caption>
     <thead class="text-muted-foreground">

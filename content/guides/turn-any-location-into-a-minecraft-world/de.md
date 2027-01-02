@@ -3,7 +3,7 @@ title: Aus einem realen Ort eine Minecraft-Welt erstellen
 description: Vom ersten Suchbegriff bis zum Spielstand für Minecraft Java Edition 1.20.4. Prüfe vor dem Start den Kartenausschnitt und die Kosten.
 category: Welt-Guide
 date: '2026-07-06'
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/nyc.webp
@@ -22,4 +22,4 @@ Entpacke den Ordner Cartosketch aus der ZIP-Datei in deinen saves-Ordner und öf
 Bewahre die ZIP als Sicherung auf. Existiert bereits ein Ordner `Cartosketch`, benenne den neuen um. Teste andere Spielversionen mit einer Kopie.
 
 - [Welche Größe passt zu deiner Minecraft-Welt?](/guides/choose-the-right-area-for-your-minecraft-world)
-- [Eine World-ZIP in Minecraft Java Edition importieren](/guides/minecraft-world-java-vs-bedrock)
+- [Eine Welt in Minecraft oder Luanti importieren](/guides/minecraft-world-java-vs-bedrock)

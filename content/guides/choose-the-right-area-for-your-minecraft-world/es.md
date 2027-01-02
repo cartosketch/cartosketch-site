@@ -3,7 +3,7 @@ title: "¿Qué tamaño elegir para tu mundo de Minecraft?"
 description: "Compara tamaños en la Tierra, la Luna y Marte. El tamaño predeterminado es de 512 bloques por lado y cuesta 2 créditos. Al duplicar el lado, el área se cuadruplica."
 category: Guía de mundos
 date: '2026-07-15'
-updated: '2027-01-01'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/prague.webp
@@ -34,4 +34,4 @@ La nueva versión cuesta 1 crédito al entregarse. Puedes descargar ambos ZIP de
 
 - [Explora las orillas del río en Lucerna](/use-cases/minecraft-real-terrain)
 - [Crea un mundo de Minecraft a partir de un lugar real](/guides/turn-any-location-into-a-minecraft-world)
-- [Importa un ZIP de World en Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)
+- [Cómo importar un mundo en Minecraft o Luanti](/guides/minecraft-world-java-vs-bedrock)

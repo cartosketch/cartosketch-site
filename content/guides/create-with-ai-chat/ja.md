@@ -6,7 +6,7 @@ date: '2026-10-24'
 author: Jack Pan
 readingTime: "読了時間 約5分"
 ctaHref: "/dash/chats"
-updated: '2026-12-29'
+updated: '2027-01-02'
 ---
 
 :::lead
@@ -57,9 +57,9 @@ GeoJSON レイヤーを追加するには、 [Map](/dash/maps/new) を直接開�
 
 世界の準備が整ったら、3D でサーフェスをプレビューし、**Download ZIP** を選択します。 `Cartosketch` フォルダを Minecraft Java Edition `saves` フォルダに抽出し、シングルプレイヤーで開きます。
 
-**古いセーブのインポート**
+Luanti は Mineclonia のクリエイティブとサバイバルに正式対応しています。Bedrock 版への書き出しは試験版で、素材や遊び方が Java 版と異なる場合があります。
 
-World V3 は、Java Edition セーブのみを作成します。 古い Bedrock `.mcworld` ファイルまたは Luanti ZIP をお持ちの場合は、ゲームの手順について [インポート ガイド](/guides/minecraft-world-java-vs-bedrock#bedrock-luanti) を開きます。
+[ダウンロード形式を選ぶ](/guides/minecraft-world-java-vs-bedrock#bedrock-luanti)
 
 ## [生成] で価格を確認します
 

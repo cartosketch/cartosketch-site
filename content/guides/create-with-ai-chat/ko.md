@@ -6,7 +6,7 @@ date: '2026-10-24'
 author: Jack Pan
 readingTime: "읽는 시간 5분"
 ctaHref: "/dash/chats"
-updated: '2026-12-29'
+updated: '2027-01-02'
 ---
 
 :::lead
@@ -57,9 +57,9 @@ GeoJSON 레이어를 추가하려면 [Map](/dash/maps/new)를 직접 열고 최�
 
 세계가 준비되면 3D에서 표면을 미리 보고 **Download ZIP**를 선택합니다. `Cartosketch` 폴더를 Minecraft Java Edition `saves` 폴더에 추출한 다음 싱글 플레이어에서 엽니다.
 
-**오래된 세이브 가져오기**
+Luanti는 Mineclonia의 크리에이티브 및 서바이벌 모드를 공식 지원합니다. Bedrock 내보내기는 실험 기능으로, 재질과 게임 방식이 Java Edition과 다를 수 있습니다.
 
-World V3 Java Edition 저장만 생성합니다. 구형 기반 `.mcworld` 파일 또는 Luanti ZIP가 있는 경우 [가져오기 가이드](/guides/minecraft-world-java-vs-bedrock#bedrock-luanti)를 열어 게임에 대한 지침을 확인하십시오.
+[다운로드 형식 선택](/guides/minecraft-world-java-vs-bedrock#bedrock-luanti)
 
 ## 생성 에서 가격을 확인하십시오
 

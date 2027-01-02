@@ -6,7 +6,7 @@ date: '2026-10-24'
 author: Jack Pan
 readingTime: "وقت القراءة بالدقائق: 5"
 ctaHref: "/dash/chats"
-updated: '2026-12-29'
+updated: '2027-01-02'
 ---
 
 :::lead
@@ -57,9 +57,9 @@ updated: '2026-12-29'
 
 عندما يكون عالمك جاهزًا، قم بمعاينة السطح في 3D وحدد **Download ZIP**. قم باستخراج مجلد `Cartosketch` في مجلد Minecraft Java Edition `saves`، ثم افتحه في SinglePlayer.
 
-**استيراد الحفظات القديمة**
+ندعم Luanti رسميًا مع Mineclonia في وضعي الإبداع والبقاء. التصدير إلى Bedrock تجريبي، وقد تختلف المواد وطريقة اللعب عن إصدار Java.
 
-يُنشئ World V3 ملفات حفظ لإصدار Java Edition فقط. إذا كان لديك ملف Bedrock `.mcworld` قديم أو أرشيف ZIP للعبة Luanti، فراجع [دليل الاستيراد](/guides/minecraft-world-java-vs-bedrock#bedrock-luanti) لمعرفة الخطوات الخاصة بلعبتك.
+[اختر صيغة التنزيل](/guides/minecraft-world-java-vs-bedrock#bedrock-luanti)
 
 ## تحقق من السعر على Generate
 

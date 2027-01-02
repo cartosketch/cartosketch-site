@@ -1,5 +1,33 @@
 [
   {
+    "date": "2027-01-02",
+    "title": {
+      "en": "World exports for Luanti and experimental Bedrock support",
+      "zh": "World 正式支持 Luanti，开放 Bedrock 实验性导出",
+      "de": "World unterstützt jetzt Luanti und bietet einen experimentellen Bedrock-Export",
+      "es": "World ya admite Luanti y ofrece exportación experimental a Bedrock",
+      "fr": "World prend en charge Luanti et propose un export expérimental vers Bedrock",
+      "it": "World ora supporta Luanti e offre l’esportazione sperimentale per Bedrock",
+      "pt": "O World já suporta o Luanti e oferece exportação experimental para Bedrock",
+      "ar": "يدعم World الآن لعبة Luanti ويتيح التصدير التجريبي إلى Bedrock",
+      "ko": "World에서 Luanti 공식 지원 및 Bedrock 내보내기 실험 기능 제공",
+      "ja": "World が Luanti に正式対応し、Bedrock 版への書き出しを試験公開"
+    },
+    "summary": {
+      "en": "Open a finished world. Java Edition is the default download. For other formats, choose one from the menu and select Prepare download. You can leave and come back when the file is ready. Conversion costs no extra credits. Luanti is officially supported for Creative and Survival worlds with Mineclonia. Bedrock export is experimental. Materials and gameplay may differ from Java Edition.",
+      "zh": "打开已完成的世界，默认可直接下载 Java 版 ZIP。要使用其他格式，请在菜单中选择格式，点击「准备下载」。可以先离开页面，稍后回来下载。格式转换不额外扣积分。 Luanti 已正式支持，需安装 Mineclonia，可导出创造和生存模式存档。Bedrock（基岩版）导出为实验性功能，材质和玩法可能与 Java 版不同。",
+      "de": "Öffne eine fertige Welt. Das Java-ZIP ist der Standarddownload. Wähle für andere Formate den gewünschten Eintrag und dann „Download vorbereiten“. Du kannst die Datei später hier abholen. Der Export kostet keine zusätzlichen Credits. Luanti mit Mineclonia wird für den Kreativ- und den Überlebensmodus offiziell unterstützt. Der Bedrock-Export ist experimentell. Materialien und Spielmechanik können von der Java Edition abweichen.",
+      "es": "Abre un mundo terminado. El ZIP de Java es la descarga predeterminada. Para usar otro formato, selecciónalo en el menú y pulsa «Preparar descarga». Puedes volver más tarde a por el archivo. La conversión no cuesta créditos adicionales. Luanti con Mineclonia tiene soporte oficial en los modos Creativo y Supervivencia. La exportación a Bedrock es experimental. Los materiales y la jugabilidad pueden variar con respecto a Java Edition.",
+      "fr": "Ouvrez un monde terminé. Le ZIP Java est proposé par défaut. Pour un autre format, choisissez-le dans le menu et cliquez sur « Préparer le téléchargement ». Vous pourrez revenir chercher le fichier plus tard. La conversion ne coûte aucun crédit supplémentaire. Luanti avec Mineclonia est officiellement pris en charge en modes Créatif et Survie. L’export Bedrock est expérimental. Les matériaux et le gameplay peuvent différer de Java Edition.",
+      "it": "Apri un mondo completato. Il download predefinito è lo ZIP di Java. Per un altro formato, selezionalo nel menu e premi «Prepara download». Puoi tornare più tardi a scaricare il file. La conversione non costa crediti aggiuntivi. Luanti con Mineclonia è supportato ufficialmente nelle modalità Creativa e Sopravvivenza. L’esportazione per Bedrock è sperimentale. I materiali e le meccaniche di gioco possono differire da Java Edition.",
+      "pt": "Abra um mundo concluído. O ZIP de Java é a opção predefinida. Para outro formato, selecione-o no menu e clique em «Preparar download». Pode voltar mais tarde para obter o ficheiro. A conversão não custa créditos adicionais. O Luanti com Mineclonia tem suporte oficial nos modos Criativo e Sobrevivência. A exportação para Bedrock é experimental. Os materiais e a jogabilidade podem diferir da Java Edition.",
+      "ar": "افتح عالمًا مكتملًا. الخيار الافتراضي هو ملف ZIP لإصدار Java. لتنزيل صيغة أخرى، اخترها من القائمة واضغط على «تجهيز التنزيل». يمكنك العودة لاحقًا لتنزيل الملف. لا تُخصم أرصدة إضافية مقابل التحويل. ندعم Luanti رسميًا مع Mineclonia في وضعي الإبداع والبقاء. التصدير إلى Bedrock تجريبي، وقد تختلف المواد وطريقة اللعب عن إصدار Java.",
+      "ko": "완성된 월드를 열면 기본으로 Java ZIP을 다운로드할 수 있습니다. 다른 형식은 메뉴에서 선택하고 ‘다운로드 준비’를 누르세요. 준비가 끝나면 나중에 돌아와서 받아도 됩니다. 변환 시 크레딧이 추가로 차감되지 않습니다. Luanti는 Mineclonia의 크리에이티브 및 서바이벌 모드를 공식 지원합니다. Bedrock 내보내기는 실험 기능으로, 재질과 게임 방식이 Java Edition과 다를 수 있습니다.",
+      "ja": "完成したワールドを開くと、標準で Java 版の ZIP をダウンロードできます。別の形式を選ぶ場合は、メニューで形式を選び「ダウンロードを準備」を押します。後から戻ってファイルを受け取れます。変換に追加のクレジットはかかりません。 Luanti は Mineclonia のクリエイティブとサバイバルに正式対応しています。Bedrock 版への書き出しは試験版で、素材や遊び方が Java 版と異なる場合があります。"
+    },
+    "sections": []
+  },
+  {
     "date": "2027-01-01",
     "title": {
       "en": "Expand your Minecraft world from 512 m to 1,024 m",

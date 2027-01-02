@@ -63,7 +63,7 @@ const meta={title:data.title, description,canonical:url,image:absolute(image||'/
     {focusedGuide && <div class="space-y-6 break-words" set:html={result.html}/>}
     {showWorldGuide &&
       <aside lang={lang} class="space-y-4 rounded-2xl border bg-card p-5" data-world-area-pricing>
-        <h2 class="font-heading text-xl font-semibold">World V3 · Minecraft Java Edition 1.20.4</h2>
+        <h2 class="font-heading text-xl font-semibold">World · Minecraft &amp; Luanti</h2>
         {!focusedGuide && <p>{world.intro}</p>}
         <p>{world.frame}</p>
         {!focusedGuide && !worldGuidesWithInstall.includes(path) && <p>{world.install}</p>}

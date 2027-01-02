@@ -8,7 +8,7 @@ readingTime: "2 min read"
 ctaHref: "/dash/chats"
 coverImage: "/content-examples/2026-12/diorama/florence/0.webp"
 aiDisclosure: "The Florence miniature uses AI-assisted modelling. The two Lucerne views show a model and a block surface with different framing."
-updated: '2026-12-29'
+updated: '2027-01-02'
 ---
 
 :::lead
@@ -23,7 +23,7 @@ One afternoon in Florence could leave you with a photograph, a favourite street 
 | The shape of a neighbourhood | [Map](/dash/maps/new) | Where should the edges of the print fall? |
 | The exact path you took | [Route](/dash/routes/new) | Does the recorded track include the whole walk? |
 | The height and spacing of buildings | [Diorama](/dash/dioramas/new?lat=43.768&lng=11.2531&size=512) | Can you fit the subject and its surroundings in one square? |
-| A street you want to walk in Minecraft | [World](/dash/worlds/new) | Do you have Java Edition 1.20.4? Pan until both ends of your walk are visible. |
+| A street you want to walk in Minecraft | [World](/dash/worlds/new) | Pan until both ends of your walk are visible. Check which format your game uses. |
 
 ## Lucerne from the side or on foot?
 

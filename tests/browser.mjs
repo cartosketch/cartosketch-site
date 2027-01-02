@@ -515,6 +515,12 @@ try {
         );
         await page.keyboard.press("Escape");
       }
+      const formats = page.locator("[data-world-pricing] [data-world-formats]");
+      assert(await formats.getByText(/Luanti/).isVisible());
+      const badge = formats.locator("[data-experimental]");
+      assert(await badge.isVisible());
+      assert.match(await badge.locator("..").innerText(), /Bedrock/);
+      assert(await formats.evaluate((el) => el.scrollWidth <= el.clientWidth));
       await page.goto(base + prefix + "/guides/create-with-ai-chat");
       await page.locator('article a[href$="#bedrock-luanti"]').click();
       await page.locator("#bedrock-luanti").waitFor({ state: "visible" });

@@ -8,7 +8,7 @@ readingTime: "2 分钟阅读"
 ctaHref: "/dash/chats"
 coverImage: "/content-examples/2026-12/diorama/florence/0.webp"
 aiDisclosure: "佛罗伦萨微缩模型使用了 AI 辅助建模。卢塞恩的两张图分别展示模型与方块地表，取景不同。"
-updated: '2026-12-29'
+updated: '2027-01-02'
 ---
 
 :::lead
@@ -23,7 +23,7 @@ updated: '2026-12-29'
 | 一片街区的轮廓 | [Map](/dash/maps/new) | 平移地图后，四边各落在哪条街？ |
 | 自己走过的路 | [Route](/dash/routes/new) | 轨迹有没有录全？ |
 | 楼房的高低和间距 | [Diorama](/dash/dioramas/new?lat=43.768&lng=11.2531&size=512) | 主体和周围街道能否一起出现在地图上？ |
-| 在游戏里走过的街道 | [World](/dash/worlds/new) | 有 Minecraft Java 版 1.20.4 吗？平移地图，让起点和目的地都在画面里。 |
+| 在游戏里走过的街道 | [World](/dash/worlds/new) | 平移地图，让起点和目的地都在画面里。确认游戏所需的存档格式。 |
 
 ## 卢塞恩的桥，想从侧面看还是走上去？
 

@@ -8,7 +8,7 @@ readingTime: "読了時間 約2分"
 ctaHref: "/dash/chats"
 coverImage: "/content-examples/2026-12/diorama/florence/0.webp"
 aiDisclosure: "フローレンス ミニチュアは、AI 支援モデリングを使用しています。 2 つのルツェルン ビューは、モデルとブロック サーフェスが異なるフレーミングを示しています。"
-updated: '2026-12-29'
+updated: '2027-01-02'
 ---
 
 :::lead
@@ -23,7 +23,7 @@ updated: '2026-12-29'
 | 近所の形 | [Map](/dash/maps/new) | プリントの端はどこに落ちますか? |
 | あなたがたどった正確な道 | [Route](/dash/routes/new) | 録音されたトラックには全体のウォークが含まれていますか? |
 | 建物の高さと間隔 | [Diorama](/dash/dioramas/new?lat=43.768&lng=11.2531&size=512) | 被写体とその周囲を 1 つの広場に収めることができますか? |
-| マインクラフトで歩きたい街 | [World](/dash/worlds/new) | Java Edition 1.20.4 を持っていますか? 散歩の両端が見えるまでパンします。 |
+| マインクラフトで歩きたい街 | [World](/dash/worlds/new) | 出発点と到着点が両方見えるように地図を動かし、ゲームに合う保存形式を確認します。 |
 
 ## ルツェルンは横からですか、それとも徒歩ですか？
 

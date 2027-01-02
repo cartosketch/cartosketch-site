@@ -61,3 +61,7 @@
 ## 2027-01-01 · Pinterest 专用订阅
 
 [订阅说明](blog_content_and_i18n.md)记录两条英文专用源、历史网址与配图排除规则、规范 GUID 和空频道。[匿名统计](astro_pages.md)增加两种 Pinterest Pin 归因。公共订阅保持原样。
+
+## [2027-01-02] update | World 下载格式
+
+官网十种语言同步 Luanti 正式支持和 Bedrock 实验性导出。更新首页、World、案例、指南和更新日志，保留旧存档导入链接。检查方式见[构建与验收](astro_pages.md)。

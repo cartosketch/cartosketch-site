@@ -3,7 +3,7 @@ title: Créer un monde Minecraft à partir d’un lieu réel
 description: De la recherche d’un monument à la sauvegarde Minecraft Java Edition 1.20.4, vérifiez le cadrage et le coût avant de lancer la création.
 category: Guide des mondes
 date: '2026-07-06'
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/nyc.webp
@@ -22,4 +22,4 @@ Extrayez le dossier Cartosketch du ZIP dans votre dossier saves et ouvrez le mon
 Gardez le ZIP comme sauvegarde. Si un dossier `Cartosketch` existe déjà, renommez le nouveau. Testez les autres versions sur une copie.
 
 - [Quelle taille choisir pour votre monde Minecraft ?](/guides/choose-the-right-area-for-your-minecraft-world)
-- [Importer un ZIP de World dans Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)
+- [Importer un monde dans Minecraft ou Luanti](/guides/minecraft-world-java-vs-bedrock)

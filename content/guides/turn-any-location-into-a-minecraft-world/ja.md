@@ -3,7 +3,7 @@ title: 実在の場所から Minecraft のワールドを作る
 description: 目印の検索から Minecraft Java Edition 1.20.4 のセーブデータのダウンロードまで、作成前に地図の範囲と料金を確認しましょう。
 category: ワールドガイド
 date: '2026-07-06'
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/nyc.webp
@@ -22,4 +22,4 @@ ZIP 内の Cartosketch フォルダを saves フォルダに展開し、Minecraf
 元の ZIP はバックアップとして保管します。`Cartosketch` フォルダーがすでにある場合は新しい方の名前を変更します。別のバージョンを試すときはコピーを使います。
 
 - [Minecraft のワールドはどのサイズにする？](/guides/choose-the-right-area-for-your-minecraft-world)
-- [World の ZIP を Minecraft Java Edition に読み込む](/guides/minecraft-world-java-vs-bedrock)
+- [Minecraft や Luanti にワールドを取り込む方法](/guides/minecraft-world-java-vs-bedrock)

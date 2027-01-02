@@ -10,7 +10,7 @@
   },
   "/": {
     "title": "Cartosketch — 3D 도시 모형과 Minecraft Java 월드",
-    "description": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 월드를 만들어 보세요. 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요.",
+    "description": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 또는 Luanti 월드를 만들어 보세요. 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요.",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "런던 노팅힐 · Diorama",
     "canonical": "https://cartosketch.com/ko",
@@ -23,7 +23,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "ko",
-        "description": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 월드를 만들어 보세요. 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요.",
+        "description": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 또는 Luanti 월드를 만들어 보세요. 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요.",
         "featureList": [
           "다양한 빌트인 AI 아트 스타일",
           "수채화 스타일",
@@ -60,7 +60,7 @@
           "1K/2K에 1/2크레딧",
           "무료 다운로드는 워터마크가 있는 JPEG입니다. Plus/Pro, 팩 잔액 또는 버전별 영구 다운로드 권한이 있으면 워터마크 없는 PNG를 받을 수 있습니다. 해당 버전의 권한은 잔액을 소진한 후에도 유지됩니다.",
           "지도에 보이는 전체 영역이 모델이 됩니다. 무료 확인 후 추천을 참고해 원하는 방식을 선택하세요. 완성된 모델을 받을 때만 결제됩니다. 256 m와 512 m의 표준 모델링은 각각 2, 3크레딧이며 정밀 모델링은 각각 5, 8크레딧입니다.",
-          "익숙한 동네를 재현하고 달의 크레이터를 걷거나 화성의 화산에 올라 보세요. 지형을 3D로 확인한 뒤 Minecraft Java Edition 1.20.4 저장 파일을 ZIP으로 다운로드할 수 있습니다."
+          "우리 동네를 Minecraft Java 또는 Luanti 월드로 만들어 보세요. 다운로드 전에 지형을 3D로 확인할 수 있습니다. Bedrock 내보내기는 실험 기능입니다."
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
@@ -155,7 +155,7 @@
             "name": "Cartosketch란 무엇인가요?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 월드를 만들어 보세요. 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요."
+              "text": "우리 동네를 3D 모형으로 만들거나 지구, 달, 화성의 지형으로 Minecraft Java 또는 Luanti 월드를 만들어 보세요. 지도, GPS 경로, 사진을 26가지 스타일로 그려 보세요."
             }
           },
           {
@@ -1056,7 +1056,7 @@
   },
   "/real-world-minecraft-generator": {
     "title": "지구와 달, 화성을 Minecraft 월드로 만들기",
-    "description": "익숙한 동네를 재현하고 달의 크레이터를 걷거나 화성의 화산에 올라 보세요. 지형을 3D로 확인한 뒤 Minecraft Java Edition 1.20.4 저장 파일을 ZIP으로 다운로드할 수 있습니다.",
+    "description": "우리 동네를 Minecraft Java 또는 Luanti 월드로 만들어 보세요. 다운로드 전에 지형을 3D로 확인할 수 있습니다. Bedrock 내보내기는 실험 기능입니다.",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "World · 루체른 · 3D",
     "canonical": "https://cartosketch.com/ko/real-world-minecraft-generator",

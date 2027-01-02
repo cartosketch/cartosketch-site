@@ -10,7 +10,7 @@
   },
   "/": {
     "title": "Cartosketch — 街の3D模型と Minecraft Java 版のワールド",
-    "description": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版のワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。",
+    "description": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版や Luantiのワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。",
     "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
     "alt": "ロンドン・ノッティングヒル · Diorama",
     "canonical": "https://cartosketch.com/ja",
@@ -23,7 +23,7 @@
         "applicationCategory": "DesignApplication",
         "operatingSystem": "Web",
         "inLanguage": "ja",
-        "description": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版のワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。",
+        "description": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版や Luantiのワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。",
         "featureList": [
           "組み込みAIアートスタイル",
           "水彩スタイル",
@@ -60,7 +60,7 @@
           "より1K/2Kで1/2クレジット",
           "無料ダウンロードは透かし付きJPEGです。Plus/Pro、パック残高、またはバージョンごとの永続的なダウンロード権がある場合は、透かしなしPNGを利用できます。そのバージョンの権利は残高を使い切った後も維持されます。",
           "地図に表示された範囲全体が模型になります。無料チェック後におすすめを確認し、モードを選べます。完成時にのみ課金されます。 256 m、512 m の順に、標準は 2、3 クレジット、詳細は 5、8 クレジットです。",
-          "地球の街並みを再現したり、月のクレーターを歩いたり、火星の火山に登ったりできます。地表を 3D で確認し、Minecraft Java Edition 1.20.4 のセーブデータを ZIP でダウンロードできます。"
+          "身近な街を Minecraft Java 版や Luanti のワールドに。ダウンロード前に地形を 3D で確認できます。Bedrock 版への書き出しは試験版です。"
         ],
         "url": "https://cartosketch.com",
         "image": "https://cartosketch.com/content-examples/2026-12/diorama/london/0.webp",
@@ -155,7 +155,7 @@
             "name": "Cartosketch とは？",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版のワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。"
+              "text": "身近な街を3D模型にしたり、地球・月・火星の地形から Minecraft Java 版や Luantiのワールドを作ったりできます。地図、GPSルート、写真を26種類のスタイルでイラストにできます。"
             }
           },
           {
@@ -1056,7 +1056,7 @@
   },
   "/real-world-minecraft-generator": {
     "title": "地球・月・火星を Minecraft のワールドに",
-    "description": "地球の街並みを再現したり、月のクレーターを歩いたり、火星の火山に登ったりできます。地表を 3D で確認し、Minecraft Java Edition 1.20.4 のセーブデータを ZIP でダウンロードできます。",
+    "description": "身近な街を Minecraft Java 版や Luanti のワールドに。ダウンロード前に地形を 3D で確認できます。Bedrock 版への書き出しは試験版です。",
     "image": "https://cartosketch.com/content-examples/2026-12/world/lucerne.webp",
     "alt": "World · ルツェルン · 3D",
     "canonical": "https://cartosketch.com/ja/real-world-minecraft-generator",

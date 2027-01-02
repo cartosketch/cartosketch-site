@@ -6,7 +6,7 @@ date: '2026-10-24'
 author: Jack Pan
 readingTime: 5 分钟阅读
 ctaHref: "/dash/chats"
-updated: '2026-12-29'
+updated: '2027-01-02'
 ---
 
 :::lead
@@ -57,9 +57,9 @@ Map 和 Route 先选风格与构图。免费权限生成 1K；Plus/Pro 或有积
 
 World 生成后，可以在线预览 3D 地表，再点 **Download ZIP** 下载存档。将压缩包里的 `Cartosketch` 文件夹解压到 Minecraft Java Edition 的 `saves` 目录，然后在单人游戏里打开。
 
-**导入旧存档**
+Luanti 已正式支持，需安装 Mineclonia，可导出创造和生存模式存档。Bedrock（基岩版）导出为实验性功能，材质和玩法可能与 Java 版不同。
 
-World V3 新建存档仅支持 Java Edition。如果你有旧版 Bedrock 的 `.mcworld` 文件或 Luanti 的 ZIP 存档，请打开[旧存档导入指南](/zh/guides/minecraft-world-java-vs-bedrock#bedrock-luanti)，查看对应游戏的导入步骤。
+[选择下载格式](/zh/guides/minecraft-world-java-vs-bedrock#bedrock-luanti)
 
 ## 核对生成按钮上的积分
 

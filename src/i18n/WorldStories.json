@@ -1,6 +1,6 @@
 {
   "en": {
-    "generator": "Minecraft Java map generator",
+    "generator": "Minecraft map generator",
     "start": "Create a Minecraft world from a real place",
     "sizes": "Compare sizes and plan an expansion",
     "expand": "Can I expand my Minecraft world without starting over?",
@@ -42,7 +42,7 @@
     }
   },
   "pt": {
-    "generator": "Gerador de mapas para Minecraft Java",
+    "generator": "Gerador de mapas para Minecraft",
     "start": "Crie um mundo de Minecraft a partir de um lugar real",
     "sizes": "Compare os tamanhos e planeie a expansão",
     "expand": "Posso expandir o meu mundo de Minecraft sem começar de novo?",
@@ -84,7 +84,7 @@
     }
   },
   "es": {
-    "generator": "Generador de mapas para Minecraft Java",
+    "generator": "Generador de mapas para Minecraft",
     "start": "Crea un mundo de Minecraft a partir de un lugar real",
     "sizes": "Compara tamaños y planifica la ampliación",
     "expand": "¿Puedo ampliar mi mundo de Minecraft sin empezar de cero?",

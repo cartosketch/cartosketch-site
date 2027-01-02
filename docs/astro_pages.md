@@ -23,6 +23,8 @@
 
 [路由表](../pages/routes.json)保留业务路径，避免新增静态页面占用。新增 API 版本不需要修改营销站。
 
+[World 下载格式](../src/components/WorldFormats.astro)在首页、介绍页、案例与指南共用。Java 原件默认下载，Luanti / Mineclonia 正式支持创造与生存模式，只有 Bedrock 显示本地化的「实验性」标签。符合条件的成品可按需转换，不额外扣积分。保留导入指南的 `#bedrock-luanti` 锚点和旧文件导入步骤。
+
 ## 构建与验收
 
 ```sh

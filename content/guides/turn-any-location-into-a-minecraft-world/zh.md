@@ -3,7 +3,7 @@ title: 把真实地点做成 Minecraft 世界
 description: 从搜索地标到下载 Minecraft Java 版 1.20.4 存档，跟着示例核对地图范围和积分报价。
 category: 世界指南
 date: '2026-07-06'
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/nyc.webp
@@ -22,4 +22,4 @@ coverImage: /content-examples/2026-12/world/nyc.webp
 保留原始 ZIP 作为备份。如果已有同名的 `Cartosketch` 文件夹，先给新文件夹改名。尝试其他游戏版本时请使用副本。
 
 - [Minecraft 世界该选多大？](/guides/choose-the-right-area-for-your-minecraft-world)
-- [如何把 World 存档导入 Minecraft Java 版](/guides/minecraft-world-java-vs-bedrock)
+- [将世界存档导入 Minecraft 或 Luanti](/guides/minecraft-world-java-vs-bedrock)

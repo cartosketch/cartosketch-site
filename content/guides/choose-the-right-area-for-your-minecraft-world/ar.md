@@ -3,7 +3,7 @@ title: "ما الحجم المناسب لعالم Minecraft؟"
 description: "قارن المساحات على الأرض والقمر والمريخ. الحجم الافتراضي 512 مكعبًا لكل ضلع بتكلفة رصيدين. مضاعفة طول الضلع تزيد المساحة إلى أربعة أضعاف."
 category: دليل العوالم
 date: '2026-07-15'
-updated: '2026-12-29'
+updated: '2027-01-02'
 author: Jack Pan
 ctaHref: /dash/worlds/new
 coverImage: /content-examples/2026-12/world/prague.webp
@@ -26,4 +26,4 @@ coverImage: /content-examples/2026-12/world/prague.webp
 اجمع ضفتي النهر في المشهد. أدر المعاينة ثلاثية الأبعاد لترى كيف ترتفع الشوارع بعيدًا عن الماء.
 
 - [أنشئ عالم Minecraft من مكان حقيقي](/guides/turn-any-location-into-a-minecraft-world)
-- [استيراد ملف World المضغوط إلى Minecraft Java Edition](/guides/minecraft-world-java-vs-bedrock)
+- [استيراد عالم في Minecraft أو Luanti](/guides/minecraft-world-java-vs-bedrock)
