@@ -5,6 +5,7 @@ import copy from "../i18n/CaseMarathonPosters.json"
 import {localize} from "../lib/urls"
 interface Props {lang: Language; path: string}
 const { lang } = Astro.props
+const florenceRoute = "https://cdn.cartosketch.com/examples/route/marathon/input/da-vinci-florence-marathon.png"
 ---
 <main class="container mx-auto px-4 pt-4 pb-10 md:pb-16">
   <div class="mb-4 xl:mb-0 xl:fixed xl:top-[4.75rem] xl:start-8 xl:z-30">
@@ -167,7 +168,7 @@ const { lang } = Astro.props
       </figure>
       <figure class="my-2">
         <div dir="ltr" class="image-comparison relative w-full touch-none select-none overflow-hidden rounded-xl border border-border bg-muted" data-image-comparison style="--comparison-position: 50%;">
-          <img src="https://cdn.cartosketch.com/examples/route/marathon/input/da-vinci-florence-marathon.png" alt={copy.altFlorenceMarathonRouteRouteMap[lang]} class="block h-auto w-full" loading="lazy" />
+          <img src={florenceRoute} alt={copy.altFlorenceMarathonRouteRouteMap[lang]} class="block h-auto w-full" loading="lazy" />
           <span class="pointer-events-none absolute end-2 top-2 rounded-full border border-border/50 bg-background/85 px-2 py-0.5 text-[11px] font-semibold text-foreground backdrop-blur">{copy.textRouteMap[lang]}</span>
           <div class="pointer-events-none absolute inset-0 z-10" style="clip-path: inset(0 calc(100% - var(--comparison-position)) 0 0);">
             <img src="https://cdn.cartosketch.com/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt={copy.altFlorenceMarathonRouteCartosketch[lang]} class="h-full w-full object-cover" loading="lazy" />
@@ -518,7 +519,7 @@ const { lang } = Astro.props
       </figure>
       <figure class="my-2">
         <div dir="ltr" class="image-comparison relative w-full touch-none select-none overflow-hidden rounded-xl border border-border bg-muted" data-image-comparison style="--comparison-position: 50%;">
-          <img src={copy.srcHttpsCdnCartosketchComExamples[lang]} alt={copy.altItinRaireDuMarathonDe11[lang]} class="block h-auto w-full" loading="lazy" />
+          <img src={florenceRoute} alt={copy.altItinRaireDuMarathonDe11[lang]} class="block h-auto w-full" loading="lazy" />
           <span class="pointer-events-none absolute end-2 top-2 rounded-full border border-border/50 bg-background/85 px-2 py-0.5 text-[11px] font-semibold text-foreground backdrop-blur">{copy.textCarteDItinRaire[lang]}</span>
           <div class="pointer-events-none absolute inset-0 z-10" style="clip-path: inset(0 calc(100% - var(--comparison-position)) 0 0);">
             <img src="https://cdn.cartosketch.com/examples/route/marathon/sketch/da-vinci-florence-marathon.jpg" alt={copy.altItinRaireDuMarathonDe12[lang]} class="h-full w-full object-cover" loading="lazy" />

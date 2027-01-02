@@ -280,6 +280,17 @@ for (const lang of languages) {
   for (const sport of ["cycling", "marathon"]) {
     const poster = page("/use-cases/" + sport + "-posters");
     assert.equal(poster("#paris").length, 1, lang + sport);
+    if (sport === "marathon") {
+      const florence = poster(
+        'img[src$="/da-vinci-florence-marathon.jpg"]',
+      ).closest("[data-image-comparison]");
+      assert.equal(florence.length, 1, lang);
+      assert.equal(
+        florence.find("img").first().attr("src"),
+        "https://cdn.cartosketch.com/examples/route/marathon/input/da-vinci-florence-marathon.png",
+        lang,
+      );
+    }
     for (const path of ["/dash/routes/new", "/dash/chats"]) {
       assert(poster('main a[href="' + path + '"]').length, lang + sport + path);
     }
